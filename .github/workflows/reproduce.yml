@@ -1,0 +1,44 @@
+name: Reproduce
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      BLIS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.13'
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7
+        with:
+          enable-cache: false
+      - name: Install pinned dependencies
+        run: |
+          uv venv --python 3.13 "$RUNNER_TEMP/risk-research"
+          uv venv --python 3.13 "$RUNNER_TEMP/risk-paper"
+          uv pip sync --require-hashes --only-binary :all: --python "$RUNNER_TEMP/risk-research/bin/python" experiments/public_synthetic/requirements.lock
+          uv pip sync --require-hashes --only-binary :all: --python "$RUNNER_TEMP/risk-paper/bin/python" paper/requirements.lock
+      - name: Verify tracked tables and run isolated synthetic smoke
+        run: |
+          PY="$RUNNER_TEMP/risk-research/bin/python"
+          "$PY" -m unittest discover -s tests -p 'test_publication_experiment*.py' -v
+          "$PY" -m experiments.public_synthetic.report verify --root .
+          mkdir -p "$RUNNER_TEMP/risk-smoke-check/experiments"
+          cp -R experiments/public_synthetic "$RUNNER_TEMP/risk-smoke-check/experiments/"
+          "$PY" -m experiments.public_synthetic.run smoke --output "$RUNNER_TEMP/risk-smoke-check/paper/tables/public-synthetic"
+          "$PY" -m experiments.public_synthetic.report verify --root "$RUNNER_TEMP/risk-smoke-check"
+      - name: Test and render the paper with Typst
+        run: |
+          PY="$RUNNER_TEMP/risk-paper/bin/python"
+          "$PY" -m unittest discover -s tests -p 'test_publication_artifact*.py' -v
+          "$PY" paper/render.py --format typst --output "$RUNNER_TEMP/risk-typst/Cardio_Risk.pdf"
