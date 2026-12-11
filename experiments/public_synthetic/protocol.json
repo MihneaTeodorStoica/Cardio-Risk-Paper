@@ -1,0 +1,87 @@
+{
+  "id": "cardio-risk-public-synthetic-v1",
+  "frozen_date_utc": "2026-12-11",
+  "intent": "Post-study synthetic engineering sensitivity experiment; not a replay of the 32 tasks. Not for patient care or live clinical use.",
+  "inspection_at_freeze": "Only upstream source, licensing and wheel metadata plus historical aggregates were inspected. No new profiles, predictions, fit or timing were opened.",
+  "deviations": [],
+  "platform": "CPython 3.13, Linux x86-64",
+  "requirements_lock_sha256": "73e208a9a8887843a7bc3eb9d8af9497720655fe24a8fb9b7e85d412b87a0bc1",
+  "reference": {
+    "version": "2.1.2",
+    "source": "https://github.com/m-aljasem/PyCVDRisk/tree/v2.1.2",
+    "distribution": "https://pypi.org/project/cvd-risk/2.1.2/",
+    "tag_commit": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+    "tag_archive_sha256": "405d901d85e7c0ec513539566a6c3da36377373cc5a9ad04dfe3ab3ad3111dd6",
+    "wheel_sha256": "2af134bfa13c4e47e3c20e6ee2eeda0b66fea6c6cbe198e5118aeb2c3616d3eb",
+    "license": "MIT except QRISK2 and QRISK3 (LGPL-3.0-or-later); install unchanged as external dependency. See the upstream ClinRisk disclaimer.",
+    "modules_sha256": {
+      "cvd_risk/prevent/prevent.py": "4171960e1d0716bf56222fe114483f8058bfa3023a5dd5d6511c3795e8cb25dd",
+      "cvd_risk/qrisk3/qrisk3.py": "5686dcdccbe8d8832842eb8fbf7ed1389780fb80aef2d8d55ff2a8e61cf19bcf",
+      "cvd_risk/smart2/smart2.py": "f64474246eb28c21e133d137d268dd35aba0e3f57f4bf0203e977ce1ef96ad64"
+    },
+    "parity_limit": "QRISK3 shares ClinRisk coefficient lineage. SMART2 uses SBP per 10 mmHg and is not the frozen teacher. No clinical parity is claimed."
+  },
+  "task_order": ["PREVENT-ASCVD", "QRISK3", "SMART2"],
+  "sex": ["female", "male"],
+  "features": {
+    "PREVENT-ASCVD": {
+      "endpoint": "ascvd", "horizon_years": 10,
+      "continuous": {"age": [30, 79], "sbp": [90, 200], "total_chol": [131, 319], "hdl_chol": [21, 99], "bmi": [18.5, 40], "egfr": [15, 150]},
+      "flags": ["bp_treated", "statin", "diabetes", "smoker"], "flag_probability": 0.25,
+      "upper_open": ["bmi"], "lipid_mg_dl_to_mmol_l": 0.02586,
+      "exact_options": {"model": "base", "years": 10, "outcome": "ascvd"}
+    },
+    "QRISK3": {
+      "endpoint": "cvd", "horizon_years": 10,
+      "continuous": {"age": [25, 84], "bmi": [18.5, 45], "chol_hdl_ratio": [2, 9], "sbp": [90, 200], "sbp_sd": [3, 25], "townsend": [-5, 8]},
+      "categorical": {"ethnicity": ["white_or_not_stated", "indian", "pakistani", "bangladeshi", "other_asian", "black_caribbean", "black_african", "chinese", "other"], "smoking": ["non", "ex", "light", "moderate", "heavy"], "diabetes": ["none", "type1", "type2"]},
+      "diabetes_probabilities": [0.8, 0.04, 0.16],
+      "flags": ["af", "atypical_antipsychotics", "corticosteroids", "erectile_dysfunction", "migraine", "rheumatoid_arthritis", "ckd", "severe_mental_illness", "sle", "bp_treated", "family_history"],
+      "flag_probability": 0.15, "female_erectile_dysfunction": 0
+    },
+    "SMART2": {
+      "endpoint": "recurrent_ascvd", "horizon_years": 10,
+      "continuous": {"age": [40, 80], "sbp": [90, 200], "non_hdl_chol": [1, 7], "egfr": [15, 150], "years_since_diagnosis": [0, 20], "hscrp": [0.2, 20]},
+      "categorical": {"region": ["europe_low", "europe_moderate", "europe_high", "europe_very_high", "asia", "australia", "japan", "north_america", "latin_america"]},
+      "flags": ["smoker", "diabetes", "antithrombotic"], "flag_probability": 0.25,
+      "disease_bits_lsb_first": ["cad", "cerebrovascular", "pad", "aaa"], "mask_uniform_inclusive": [1, 15],
+      "years_since_diagnosis_ceiling": "min(20, age-30)", "log_uniform": ["hscrp"], "exact_options": {"horizon": 10}
+    }
+  },
+  "sampling": {
+    "rng": "PCG64(SeedSequence([partition_seed, lexical_task_index]))",
+    "column_draw_order": "continuous JSON order, sex, other categorical JSON order, flags in list order, disease mask; vector draws by column; age integer inclusive, uniform float upper-exclusive; hscrp exp of uniform log bounds",
+    "deduplication": "First unique normalized feature tuple in draw order; broad excludes training; near excludes training and broad. Fail on incomplete broad counts; no imputation or invalid-row replacement.",
+    "train_seed": 20261212, "test_seed": 20261213, "near_seed": 20261214, "fixture_seed": 20261217,
+    "full": {"train": 16384, "test": 10000, "near_candidates": 100000},
+    "smoke": {"train": 256, "test": 64, "near_candidates": 256},
+    "near": {"task": "PREVENT-ASCVD", "cuts_percent": [3, 5, 10], "distance_pp": 0.25, "first_per_cut_cap": 1000, "nearest_ties": "lower cut", "no_fill": true, "cut_equality": "upper band"}
+  },
+  "fits": {
+    "full_seeds": [0, 1, 2], "smoke_seeds": [0], "representative_seed": 0,
+    "training_order": "concatenate lexical task blocks in draw order, sklearn shuffle enabled",
+    "encoding": "Continuous training mean and population SD, divisor 1 for constant fields; one-hot categories in protocol order (matches upstream); binary flags numeric; shared prepends task one-hot and writes each task only to its active block",
+    "parameters": {"hidden_layer_sizes": [64, 64], "activation": "relu", "solver": "adam", "alpha": 0.0001, "batch_size": 256, "learning_rate_init": 0.001, "max_iter": 40, "tol": 0, "n_iter_no_change": 40, "early_stopping": false, "shuffle": true},
+    "target": "fraction, inference clip [0,1] then multiply by 100", "parity_tolerance_pp": 1e-8
+  },
+  "metrics": {
+    "signed_error": "emulated minus exact in percentage points",
+    "values": ["n", "mean_signed_error_pp", "mae_pp", "p95_pp", "p99_pp", "max_pp"],
+    "inclusive_abs_error_cuts_pp": [1, 5, 10],
+    "wilson_95": ["broad error at least 5 pp", "PREVENT broad band disagreement"],
+    "primary": "seed 0 shared minus independent MAE; equally weighted across tasks; 2000 paired within-task row bootstrap draws, percentile 95% limits conditional on fixed fits and synthetic streams",
+    "bootstrap_draws": 2000, "bootstrap_seed": 20261215
+  },
+  "timing": {
+    "workloads": [["named", 1], ["named", 32], ["named", 1024], ["mixed", 32], ["mixed", 1024]],
+    "input": "First accepted test rows in draw order; mixed round-robins lexical task order without replacement. Smoke uses named/mixed 1 and 32 only.",
+    "scope": "Warm wall time from ordered already-deserialized request records to ordered results; common parser/rejection; teacher-free shared and independent. Single pinned CPU and OMP/MKL/OPENBLAS/BLIS thread caps of one.",
+    "full": {"processes": 10, "warmups": 5, "rounds": 30}, "smoke": {"processes": 1, "warmups": 1, "rounds": 3},
+    "route_order": ["exact", "shared", "independent"], "rotate_by": "process + round; same workloads for all routes",
+    "statistics": "P50/P95 pooled wall time, paired per-process median differences, percentile 95% intervals",
+    "bootstrap_draws": 2000, "bootstrap_seed": 20261216,
+    "sizes": "Fresh matching environments; NumPy all routes, cvd-risk exact only; report logical route code, non-bootstrap dependency files, numeric array model files, total; no caches or bytecode."
+  },
+  "outputs": ["fidelity.csv", "thresholds.csv", "timing.csv", "sizes.csv", "coverage.csv", "run_manifest.json"],
+  "disclosure": "Only aggregates and sanitized environment metadata. No examples, absolute paths, hostnames, secrets, individual predictions or models. Scratch artifacts excluded."
+}

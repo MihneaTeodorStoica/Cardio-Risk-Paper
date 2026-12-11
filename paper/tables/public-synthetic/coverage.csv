@@ -1,0 +1,8 @@
+task,partition,requested,accepted,overlap_with_train,overlap_with_test
+PREVENT-ASCVD,train,16384,16384,0,0
+PREVENT-ASCVD,test,10000,10000,0,0
+QRISK3,train,16384,16384,0,0
+QRISK3,test,10000,10000,0,0
+SMART2,train,16384,16384,0,0
+SMART2,test,10000,10000,0,0
+PREVENT-ASCVD,near_candidates,100000,100000,0,0

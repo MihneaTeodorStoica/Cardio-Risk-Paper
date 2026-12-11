@@ -1,0 +1,13 @@
+% SPDX-License-Identifier: MIT
+% Keep the archival build compatible with pdfLaTeX.
+\usepackage[subtle,floats=normal]{savetrees}
+\makeatletter
+\renewcommand{\fps@figure}{htbp}
+\makeatother
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\leq}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\to}}
+\DeclareUnicodeCharacter{03BC}{\textmu}
+\DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
+\DeclareUnicodeCharacter{202F}{\,}

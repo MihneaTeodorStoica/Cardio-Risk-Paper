@@ -1,0 +1,2 @@
+endpoint,horizon_years,parity,fixture_requested,fixture_matched,max_difference_pp,tolerance_pp,exact_eligible,later_than_cap,matched,outside_common_support,outside_train_pool,raw,train
+cvd,10,pass,51,51,9.947598300641403e-14,1e-06,2705,1681,1024,0,1229,4096,2867

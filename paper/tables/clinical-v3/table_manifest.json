@@ -1,0 +1,28 @@
+{
+  "fragments": {
+    "benchmark.md": "42b478ccafae1a640bfec34c6734357b027f39e82ec9799b3eb293ed431b70c9",
+    "confirmation.md": "a8d396e31c1ee2aecc303f99aca774e497586de5cadfb0f39bc720f8c8231bf3",
+    "refits.md": "c66883afdb8085057bc8ef2096364a03f36de6fb164165fdb05700df7f68f561"
+  },
+  "figures": {
+    "tables/clinical-v3/historical-engineering.pdf": "1f412603e79a258f37c869e7c0cf2b411021ee0eb2d195ed37718cef4467f0bd",
+    "tables/clinical-v3/historical-engineering.png": "ffb24c47496866467addb783a1a18f2c2123a2c6db04b90de0b30873f38530cc",
+    "tables/clinical-v3/historical-engineering.svg": "543d40a12e15dff7ea8d1c296678fe66abe18fb0df307f298aba74ad4a82fed6",
+    "tables/clinical-v3/historical-tails.pdf": "db6147ac35d76cd7101f1b020e9b68414a4d650ebf02a43ada9270a6f61bf745",
+    "tables/clinical-v3/historical-tails.png": "719fe7b3e8d98320e19136fd866f6af0a608a7f2492e530f7de1fab7e99d4dbb",
+    "tables/clinical-v3/historical-tails.svg": "c13493d744960ad9c7a9bcc3482d46be2c2a3792dfd40dc5bdd0e7a2db2e484d"
+  },
+  "aggregate_files_sha256": {
+    "benchmark-environment.json": "aff7a20598510fc112b20ddad5d75b5519c81e93f09368fac7ffffb780609236",
+    "benchmark.csv": "9b5a484a53b8514e4cd00d9f26a0c65dbb131151599c5ae8a1bf4facb6139858",
+    "installed-bytes.csv": "ff66de996ff268e1a408eace554d855449a847bebba1b1a5fc16c74202680492",
+    "qrisk3-parity.csv": "cce44e8c3e0dea29ce1bbf6090163306be97e7884cf2a447c93fc019b14fe16f",
+    "refit-seeds.csv": "2a382d92cc6684fc594632efe14a23906f7c50f2c0cc0189cf9e0a6d9ce19fcc",
+    "representative-broad.csv": "e16974b72307f26ed73f81dec79e27e43c49ce6db4939af836989901c572ece3",
+    "synthetic-coverage.csv": "a24748fbc6aa64770509830097bff7f3328fe4ef010b174a53ffd8b9ad368122"
+  },
+  "source_files_sha256": {
+    "paper/tables/historical-ledger.csv": "07b8ddbdcbc702b3185cdd228829506394296dab5d70784113a86644ca612167",
+    "paper/tables/cohort-ledger.csv": "3f18e59f2f6551d62754b5e034123d5518831df997777bcd096c8228eb972189"
+  }
+}

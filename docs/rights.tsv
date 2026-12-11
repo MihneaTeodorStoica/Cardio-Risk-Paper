@@ -1,0 +1,62 @@
+path	scope	status
+LICENSE	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+README.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+docs/rights.tsv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+docs/third-party.md	Third-party package notices and attributed ClinRisk disclaimer	Local revision candidate; not uploaded
+experiments/public_synthetic/README.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+experiments/public_synthetic/adapters.py	Original MIT source	Local revision candidate; not uploaded
+experiments/public_synthetic/benchmark.py	Original MIT source	Local revision candidate; not uploaded
+experiments/public_synthetic/learners.py	Original MIT source	Local revision candidate; not uploaded
+experiments/public_synthetic/protocol.json	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+experiments/public_synthetic/report.py	Original MIT source	Local revision candidate; not uploaded
+experiments/public_synthetic/requirements.in	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+experiments/public_synthetic/requirements.lock	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+experiments/public_synthetic/run.py	Original MIT source	Local revision candidate; not uploaded
+paper/arxiv-header.tex	Original MIT source	Local revision candidate; not uploaded
+paper/bind_tables.py	Original MIT source	Local revision candidate; not uploaded
+paper/biomed-central.csl	BioMed Central CSL contributors; CC BY-SA 3.0; upstream attribution retained	Local revision candidate; not uploaded
+paper/build_displays.py	Original MIT source	Local revision candidate; not uploaded
+paper/layout.typ	Original MIT source	Local revision candidate; not uploaded
+paper/manuscript.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/references.bib	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/render.py	Original MIT source	Local revision candidate; not uploaded
+paper/requirements.in	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/requirements.lock	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v2/band-agreement.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v2/calculator-catalogue.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v2/extension-pairs.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v2/full-variant.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v2/representative-broad.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v2/table_manifest.json	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/benchmark-environment.json	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/benchmark.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/benchmark.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/confirmation.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/historical-engineering.pdf	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/historical-engineering.png	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/historical-engineering.svg	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/historical-tails.pdf	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/historical-tails.png	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/historical-tails.svg	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/installed-bytes.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/qrisk3-parity.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/refit-seeds.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/refits.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/representative-broad.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/synthetic-coverage.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/clinical-v3/table_manifest.json	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/cohort-ledger.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/historical-ledger.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/coverage.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/fidelity.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/run_manifest.json	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/sizes.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/summary.md	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/table_manifest.json	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/thresholds.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+paper/tables/public-synthetic/timing.csv	Original project material; no manuscript or aggregate reuse license granted	Local revision candidate; not uploaded
+tests/test_publication_artifact_render.py	Original MIT source	Local revision candidate; not uploaded
+tests/test_publication_experiment_contract.py	Original MIT source	Local revision candidate; not uploaded
+tests/test_publication_experiment_learners.py	Original MIT source	Local revision candidate; not uploaded
+tests/test_publication_experiment_run.py	Original MIT source	Local revision candidate; not uploaded
+tests/test_publication_experiment_stats.py	Original MIT source	Local revision candidate; not uploaded

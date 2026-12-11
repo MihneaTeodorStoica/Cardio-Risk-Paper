@@ -1,0 +1,4 @@
+role,status,site_packages_bytes,checkpoint_bytes,total_bytes
+exact,complete,97631099,0,97631099
+representative,complete,1018931047,1669161,1020600208
+matched_independent,complete,615819986,43026970,658846956

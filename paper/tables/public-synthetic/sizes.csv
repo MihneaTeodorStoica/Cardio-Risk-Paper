@@ -1,0 +1,4 @@
+route,code_bytes,dependency_bytes,model_bytes,total_bytes
+exact,16036,58722898,0,58738934
+shared,26745,56385828,76052,56488625
+independent,26745,56385828,146104,56558677
