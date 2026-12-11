@@ -1,18 +1,35 @@
-# Independent three-task synthetic benchmark
+# Three-calculator benchmark on generated inputs
 
-Version 1; protocol frozen 2026-12-11 UTC before new data generation, fitting or timing. Owner: Cardio Risk research author. This is post-study research software for engineering and numerical-fidelity evaluation. **Not for patient care or live clinical use.** No real persons, clinical outcomes, private teacher, frozen training files or historical checkpoints are inputs. Synthetic envelopes are not population priors or complete clinical eligibility rules. This experiment does not reproduce or resolve the original tails, validate a calculator or validate an emulator against events. No named independent clinical/statistical review is claimed.
+This experiment compares three ways to return risk scores: run the calculator directly, use one neural network shared across calculators, or use one neural network per calculator. It covers PREVENT-ASCVD, QRISK3, and SMART2. The reference scores come from [PyCVDRisk (`cvd-risk` 2.1.2)](https://pypi.org/project/cvd-risk/2.1.2/). All inputs are generated, not drawn from patient records. The test ranges are not clinical eligibility rules, and the results measure agreement with software, not accuracy against patient outcomes. **Not for patient care or live clinical use.**
 
-From the companion root on Linux x86-64:
+This is separate from the preprint's earlier 32-calculator study. It does not use that study's calculator implementation, data, or fitted models. See the [repository overview](../../README.md) for what is available from the earlier study and the [dependency notices](../../docs/third-party.md) for the public comparator's provenance.
+
+## Install
+
+From the repository root on Linux x86-64, use CPython 3.13 and [`uv`](https://docs.astral.sh/uv/getting-started/installation/). The lockfile specifies package versions and hashes.
 
 ```sh
-uv venv --python 3.13 .venv-research
-uv pip sync --require-hashes --only-binary :all: --python .venv-research/bin/python experiments/public_synthetic/requirements.lock
-.venv-research/bin/python -m experiments.public_synthetic.run smoke --output /tmp/cardio-smoke
-.venv-research/bin/python -m experiments.public_synthetic.run run --output /tmp/cardio-run
+scratch=$(mktemp -d)
+uv venv --python 3.13 "$scratch/venv"
+py="$scratch/venv/bin/python"
+uv pip sync --require-hashes --only-binary :all: --python "$py" experiments/public_synthetic/requirements.lock
+export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 BLIS_NUM_THREADS=1
 ```
 
-Use absent or empty output paths. The smoke checks executability only. The six successful outputs are enumerated in `protocol.json`. Thresholds use unrounded percentages (equality enters the upper band); the near-cut stream is enriched and reported separately. An invalid reference result or incomplete broad panel fails the run. Timings are machine-specific; no timing in continuous integration is publication evidence.
+## Run and verify
 
-The external [PyCVDRisk distribution](https://pypi.org/project/cvd-risk/2.1.2/) is installed unchanged. Its PREVENT and SMART2 package code is MIT; QRISK3 is LGPL-3.0-or-later and retains the [ClinRisk disclaimer](https://github.com/m-aljasem/PyCVDRisk/blob/98024bea88a9bbc2898c8900f3082e1e47b3b293/src/cvd_risk/qrisk3/qrisk3.py#L1-L21). The wheel, module and tag archive hashes are recorded in the protocol, and all runtime dependencies are locked with artifact hashes. No upstream implementation or coefficient tables are copied into this companion. The SMART2 port uses systolic blood pressure per 10 mmHg. It is not the historical teacher and does not resolve the historical discrepancy with a literal reading of the published supplement.
-+
-+Documentation correction after the full run: the original README misstated the frozen teacher's SBP transformation. The historical audit records division by ten in the frozen teacher; the disagreement was with the literal supplement. The frozen protocol, code, inputs and results were not changed.
+Start with `mode=smoke` for a small test that exercises the runner. For the full benchmark, run this block again in the same shell with `mode=run`. Use a new scratch directory to repeat a completed run. The commands keep generated files separate from the published tables; the verifier uses the source copy to check the run's file hashes.
+
+```sh
+mode=smoke
+out="$scratch/$mode"
+mkdir -p "$out/experiments"
+cp -R experiments/public_synthetic "$out/experiments/"
+"$py" -m experiments.public_synthetic.run "$mode" --output "$out/paper/tables/public-synthetic"
+"$py" -m experiments.public_synthetic.report verify --root "$out"
+printf '%s\n' "$out/paper/tables/public-synthetic"
+```
+
+Each run writes five tables (`coverage.csv`, `fidelity.csv`, `thresholds.csv`, `timing.csv`, `sizes.csv`) and `run_manifest.json`. The smoke uses 64 broad test cases per calculator and one model seed. The full benchmark uses 10,000 broad test cases per calculator and fits three model seeds in order: 0, 1, 2. Seed 0 is the main comparison reported in the paper. Compare with the [published tables](../../paper/tables/public-synthetic/) and [run manifest](../../paper/tables/public-synthetic/run_manifest.json). Timing depends on the machine.
+
+The [experiment protocol](protocol.json) defines how inputs are generated, how models are fitted, and what is measured. For PREVENT-ASCVD, an unrounded score exactly at a threshold enters the higher band. Cases sampled specifically near the thresholds are reported separately from the broad test sample.
