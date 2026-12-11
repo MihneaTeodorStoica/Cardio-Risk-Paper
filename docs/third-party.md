@@ -1,10 +1,12 @@
-# External dependencies and notices
+# Dependencies and license notices
 
-**Not for patient care or live clinical use.** Install dependencies from their original distributions using the hash locks. This repo does not redistribute an external wheel, coefficients, vectorized calculator code, private teacher, calibration data or fitted weights.
+The [benchmark](../experiments/public_synthetic/README.md) and [paper build](../README.md#rebuild-the-paper) install dependencies from public package distributions. The lockfiles specify versions and hashes. This repository does not redistribute upstream calculator packages or coefficient tables. It does not include the calculator implementation, calibration data, or trained models from the earlier 32-calculator study. **Not for patient care or live clinical use.**
 
 ## PyCVDRisk
 
-[`cvd-risk` 2.1.2](https://pypi.org/project/cvd-risk/2.1.2/) is the external reference for the three-task post-study benchmark. Its upstream [tag](https://github.com/m-aljasem/PyCVDRisk/tree/v2.1.2) resolves to `98024bea88a9bbc2898c8900f3082e1e47b3b293`. The downloaded PyPI wheel was SHA-256 `2af134bfa13c4e47e3c20e6ee2eeda0b66fea6c6cbe198e5118aeb2c3616d3eb`; all 107 installed-package source archive members matched the tagged files byte-for-byte, before import or scoring. The wheel ships the original MIT notice and separate QRISK2/QRISK3 LGPL-3.0-or-later notices. PREVENT base and SMART2 use the package's MIT-licensed implementations; QRISK3 is an LGPL-3.0-or-later port of the ClinRisk code. None of these licenses is a statement of clinical accuracy. The SMART2 port scales SBP per 10 mmHg and is not the frozen historical teacher.
+The three-calculator benchmark uses [`cvd-risk` 2.1.2](https://pypi.org/project/cvd-risk/2.1.2/) to calculate its reference scores. Its upstream [tag](https://github.com/m-aljasem/PyCVDRisk/tree/v2.1.2) resolves to `98024bea88a9bbc2898c8900f3082e1e47b3b293`. The downloaded wheel had SHA-256 `2af134bfa13c4e47e3c20e6ee2eeda0b66fea6c6cbe198e5118aeb2c3616d3eb`. The 107 package source files in the wheel matched the tagged files byte-for-byte before the benchmark ran.
+
+The wheel includes MIT notices for PREVENT base and SMART2, and separate LGPL-3.0-or-later notices for QRISK2 and QRISK3. QRISK3 is a port of the ClinRisk code. These licenses do not establish clinical accuracy. The SMART2 port takes systolic blood pressure in mmHg and uses the effect per 10 mmHg. It is not the implementation used in the earlier 32-calculator study.
 
 ### QRISK3 ClinRisk disclaimer
 
@@ -14,4 +16,4 @@ The [upstream port](https://github.com/m-aljasem/PyCVDRisk/blob/98024bea88a9bbc2
 
 ## Other package notices
 
-The scientific runtime lock uses NumPy and SciPy (BSD plus bundled notices), scikit-learn, cloudpickle, joblib and threadpoolctl (BSD-3-Clause), and narwhals (MIT). Read their license files in the distributions for bundled works. The separate paper lock uses Pandoc through pypandoc-binary, Typst, Matplotlib and dependencies. The release does not redistribute their wheels or claim their work under the companion's renderer license. Use DejaVu Serif for the Typst build; renderer outputs may embed font subsets under the respective font licenses.
+The benchmark uses NumPy and SciPy (BSD plus bundled notices), scikit-learn, cloudpickle, joblib, and threadpoolctl (BSD-3-Clause), and narwhals (MIT). See the license files in their distributions for bundled works. The paper build uses Pandoc through pypandoc-binary, Typst, Matplotlib, and their dependencies. This repository does not redistribute their wheels, and its MIT license does not apply to those packages. The Typst build uses DejaVu Serif. Rendered files may embed font subsets under the respective font licenses. The bibliography uses the separately attributed BioMed Central citation style (CC BY-SA 3.0).
