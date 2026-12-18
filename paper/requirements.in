@@ -1,0 +1,4 @@
+# Optional manuscript rendering, separate from model training/inference.
+pypandoc-binary==1.17
+typst==0.15.2
+matplotlib==3.11.2

@@ -1,0 +1,13 @@
+{
+  "fragments": {
+    "band-agreement.md": "1bbf6ba21ff36da7856d801e03b0281429f4ad50fcf598841670eaf7ce67fb92",
+    "calculator-catalogue.md": "77bd9c1c906638a1310c316ded8dc1d324ef37117266dda601a4da0d67a21bc6",
+    "extension-pairs.md": "059cb45f689c1c9589b533cf66705d1d58ce7725927512a6f6b79fbda92e384d"
+  },
+  "figures": {},
+  "aggregate_files_sha256": {
+    "full-variant.csv": "12ce6112dba903ec1d9891ba902e0c0204a588e115c499b3d9753eb68b90e8a1",
+    "representative-broad.csv": "fc662eb7666d4a391142fc93dedb55bfd10fd6644ac0a5874f177d63a330d73b"
+  },
+  "source_files_sha256": {}
+}

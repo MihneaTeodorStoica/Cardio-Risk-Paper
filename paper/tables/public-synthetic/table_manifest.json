@@ -1,0 +1,15 @@
+{
+  "fragments": {
+    "summary.md": "26de996ce294e3d779104475a43d90d509811208b13f5f4a75b4a1543e97b00c"
+  },
+  "figures": {},
+  "aggregate_files_sha256": {
+    "coverage.csv": "d48dfa2bce55580be15308cc59c456ba32b6bbdc364d8dd73372e6c028f1dc26",
+    "fidelity.csv": "85e20b10769ff3745a8ae41fd33cb8406027377bef673481348a7a249e298b35",
+    "run_manifest.json": "996c07a128562e48f27fcd22395d9599a154ee81272fbeef18bae517b7f1b4a1",
+    "sizes.csv": "b5ada0600df7e2e3db9ed085869423c257df7aa776d50bfb8bd8b103d479aab0",
+    "thresholds.csv": "566ba5ec14efb3ea7c11deb405f793254c4f9ba5bb9fa2cf9c706d42e9b2461a",
+    "timing.csv": "dbbde817c0db76a82a90de81e64252d5f8cd794feb6eec4e06f15bff8ace1e76"
+  },
+  "source_files_sha256": {}
+}
