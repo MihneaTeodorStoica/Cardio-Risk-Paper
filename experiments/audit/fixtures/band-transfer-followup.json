@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "status": "Post hoc mathematical diagnostics. We had seen all the initial band and transfer results, including the turnover of PCE crossing IDs at tenths, the QRISK3 misses and the incomplete coverage of the full preventr correction. Recorded before calculating the following bounds. Keep those analyses unchanged. No new profiles, revised selectors, prospective claims or clinical margins.",
+  "previous_sha256": {
+    "fixtures/band-transfer-design.json": "6d1b07d4d884d2e2c00a5b7d74153e0646b02dfad227604c4f247c76530e2f38",
+    "versions.py": "0333ffe86333ef435b6db9e90c094d77001a2df0ef80dca39798ddcf22f70084",
+    "development/band-changes.csv": "0eb0decf856d7e0722ffbfe85b5969d1d2a03f49ae1fc90ac9a99a48c384da24",
+    "development/band-displays.csv": "b7213bac33bb2227dd7ab40d2f2027f00a41ebd877c6aeb569cdf42142c4eb8b",
+    "development/band-distances.csv": "57b96d8f411392caa21a60c611974e8d934963733a60e3d211ee1a1134b4750c",
+    "development/band-shifts.csv": "a553835384dea00ebe448375d5c68db5c786379f23fb2e6f805fb5ca79a98e07",
+    "development/transfer-inputs.json": "b2c435cae4b6d736c3a60f748132075804ce289891561793ab6b170f32defd42",
+    "development/transfer-alarms.json": "ec0bac49fbc1ef68cdeb4485a07f1213d7a5884038d244be84b0b6c87fa0c016",
+    "development/transfer-receipt.json": "ebb9d644c0db1e3fd6461b0add36f6542b55f96a08ffb9db92e00a3049248500",
+    "development/transfer-sets.csv": "ab14d4097cdbfcd7c63f4f58443c67970c49848eaac33f149297a1ca35d12791",
+    "development/transfer-summary.csv": "2d035902e536e0a1fe6bdbcc07ce24922c4f3f2d0e3372c51f22a5a7c992370d",
+    "development/transfer-targets.csv": "6c718c0bb1c41f33a40488aeffb40db135b3a0429be270e6ab7514294241c88b",
+    "development/common-summary.csv": "03f037b20458806a15ad4d8d8bc399f9faa3716fdf8af3aa445da0c714ca1f91",
+    "development/common-trials.csv": "6a6d67bc4c5a1433af273f7971eadd6d704bcb74be436e24f7e4be7cf319a274"
+  },
+  "windows": "Separate from empirical maxima. For historical PCE 7.5 compare both alternatives to printed on log cumulative hazard, for the two affected PREVENT ASCVD models compare corrected to old on log odds at 3, 5 and 10. Include the anchor shift zero. Use all branches, all three original display resolutions and the entire configured engineering box, including absent HbA1c with zero shift. Bound multi-affine differences at vertices of log inputs or of the raw HbA1c interval. Invert monotone transforms at the effective display cut to obtain a sufficient exclusion of disagreement. This is a conditional calculation about stated equations in real arithmetic, not an extrapolation of software observations. Use decimal arithmetic with outward reporting, confirm inclusion of all previous accepted crossing IDs and retain the number of agreements inside. No claim that every point inside is feasible or discordant.",
+  "selection": "For each original series, both budgets and all endpoints partition the gap to full detection into: targets without an alarm anywhere, additional loss at the best attainable set of this cost, further loss at the best flags-and-units maximizer, then possible loss across ties. Compute the smallest sacrifice of input-state coverage required to attain the cost ceiling. Outcomes determine a diagnostic upper bound only. Do not select or recommend such an oracle strategy. Carry over the prerequisite constraints and check the extrema against the original histograms. Do not count the quiet post-correction control as a failure."
+}

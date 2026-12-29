@@ -1,0 +1,5 @@
+group,variants,with_pairs,with_unrounded,unrounded_pairs,unrounded_misses,with_mismatch,mismatches,display_misses,chart_misses,planned_pairs,tasks
+planned without prior barrier,3,3,3,115,0,0,0,0,0,30000,Framingham-CVD-BMI;Framingham-CVD-labs;QRISK3
+executable not selected,2,2,2,41952,0,0,0,0,0,0,Globorisk-lab;Globorisk-office
+no executable,26,25,9,18,0,6,184,0,179,0,MESA-CHD;MESA-CHD-CAC;PCE-2013;PREVENT-ASCVD;PREVENT-ASCVD-HbA1c;PREVENT-ASCVD-SDI;PREVENT-ASCVD-UACR;PREVENT-ASCVD-full;PREVENT-CVD;PREVENT-CVD-HbA1c;PREVENT-CVD-SDI;PREVENT-CVD-UACR;PREVENT-CVD-full;PREVENT-HF;PREVENT-HF-HbA1c;PREVENT-HF-SDI;PREVENT-HF-UACR;PREVENT-HF-full;Reynolds-Men;Reynolds-Women;SCORE2;SCORE2-OP;SMART;SMART2;WHO-2019-lab;WHO-2019-nonlab
+planned with prior barrier,1,1,1,40,0,1,4,3,0,10000,SCORE2-Diabetes

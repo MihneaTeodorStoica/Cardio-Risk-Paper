@@ -1,0 +1,125 @@
+{
+  "Framingham-CVD-BMI": {
+    "FHS cached": 4
+  },
+  "Framingham-CVD-labs": {
+    "FHS cached": 4,
+    "paper": 2
+  },
+  "Globorisk-lab": {
+    "Globorisk R 1.0.2": 21079
+  },
+  "Globorisk-office": {
+    "Globorisk R 1.0.2": 21079
+  },
+  "MESA-CHD": {
+    "MESA Figure 2": 1,
+    "MESA Figure 6": 2,
+    "MESA archived displays": 12,
+    "MESA Table 2": 32,
+    "MESA age stress": 1
+  },
+  "MESA-CHD-CAC": {
+    "MESA Figure 2": 1,
+    "MESA Figure 6": 2,
+    "MESA archived displays": 12,
+    "MESA Table 2": 32,
+    "MESA age stress": 1
+  },
+  "PCE-2013": {
+    "paper": 4,
+    "ACC constants": 20000
+  },
+  "PREVENT-ASCVD": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 18
+  },
+  "PREVENT-ASCVD-HbA1c": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 5
+  },
+  "PREVENT-ASCVD-SDI": {
+    "S12 old labels": 2
+  },
+  "PREVENT-ASCVD-UACR": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 6
+  },
+  "PREVENT-ASCVD-full": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 5
+  },
+  "PREVENT-CVD": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 18
+  },
+  "PREVENT-CVD-HbA1c": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 5
+  },
+  "PREVENT-CVD-SDI": {
+    "S12 old labels": 2
+  },
+  "PREVENT-CVD-UACR": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 6
+  },
+  "PREVENT-CVD-full": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 5
+  },
+  "PREVENT-HF": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 18
+  },
+  "PREVENT-HF-HbA1c": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 5
+  },
+  "PREVENT-HF-SDI": {
+    "S12 old labels": 2
+  },
+  "PREVENT-HF-UACR": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 6
+  },
+  "PREVENT-HF-full": {
+    "S12 old labels": 2,
+    "AHA ZIP blank": 5
+  },
+  "QRISK3": {},
+  "Reynolds-Men": {
+    "paper": 1,
+    "Cook SAS": 1
+  },
+  "Reynolds-Women": {
+    "paper": 16,
+    "Cook SAS": 16
+  },
+  "SCORE2": {
+    "paper": 4,
+    "ESC chart": 1536
+  },
+  "SCORE2-Diabetes": {
+    "paper": 8,
+    "graphical abstract": 16,
+    "Appendix 2 recalculated": 39,
+    "Appendix 2 cached": 1,
+    "U-Prevent Diabetes": 32
+  },
+  "SCORE2-OP": {
+    "Methods Table 3": 2,
+    "ESC chart": 1024
+  },
+  "SMART": {},
+  "SMART2": {
+    "U-Prevent 1": 30,
+    "U-Prevent 2": 22
+  },
+  "WHO-2019-lab": {
+    "WHO chart": 29400
+  },
+  "WHO-2019-nonlab": {
+    "WHO chart": 14700
+  }
+}

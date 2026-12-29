@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-25",
+  "status": "Local exploratory comparison defined before this analysis. All 18 single Framingham challenges, case selection, earlier results and failures were already known. Not a new test set, registration, independent evaluation or clinical validation. No changes to the earlier suites or study gates.",
+  "previous_sha256": {
+    "fixtures/challenge-design.json": "b011c2766db5daf08ecb19b46f9d25c931f49243b7a04501011d24dd3ae35f70",
+    "transfer.py": "98de800a5b90781e387e12f8c68266924e71db05e0114cca266024884a09e0cf",
+    "eligibility.py": "9d71d2ed8e878d5ccc8b59f38fe6e5a206f1bf90ea3b0c93eb07c34c48afb9d2",
+    "development/fault-signatures.csv": "526ca1cd3cb36fb6dcb31338c88536d273a410184c7046146dd58a3b3e5271bb",
+    "development/challenge-cases.csv": "a3b379c2f8d2d034ceae944487d063a43920321111db99c74721c03c124d015a",
+    "development/challenge-summary.csv": "7a275473952e749c434bba8210f236f4a261b24be8de1e20fb77f042a898002d",
+    "development/eligibility-rules.csv": "5df826d60060d288c39e91a37597471c040301e7a22cae9fd492a23eeda5ef8d"
+  },
+  "budget": {
+    "unit": "One distinct entered Framingham lipid request, not one assertion or second of runtime. Charge the mg/dL call once even when both alternative lipids use it. A mmol/L call requires its matched base. Include all available checks for selected calls. With no numerical check on the base, do not include it alone.",
+    "pools": ["all", "cache and acceptance"],
+    "budgets": "Every attainable positive call count in each pool. Emphasize five calls (the existing portable example) and ten (twice that). Do not combine pools. No sequential choices.",
+    "strategies": {
+      "uniform": "All feasible unordered call sets at that cost, equally weighted, not a random order of individual assertions.",
+      "boundary": "Maximize distinct sex by field by endpoint combinations: exact low and high engineering bounds of age, systolic pressure, total and HDL cholesterol, in standard units. Nearest neighbors are not endpoints.",
+      "flags and units": "Maximize distinct sex by binary predictor by value and sex by lipid by entered unit combinations. Both values of smoking, diabetes and pressure treatment and both units of each lipid count; no scores used.",
+      "original faults": "Maximize coverage of the original seven single faults, not the later eleven."
+    },
+    "estimand": "Enumerate or count all ties exactly. Give each maximizing set the same weight. Report set count, mean number of original seven and later eleven detected, distribution and extrema for the later eleven, and count detecting all eighteen. Do not select a winning set with later outcomes. No sampling intervals or hypothesis tests."
+  },
+  "relations": {
+    "basis": "No expected numerical scores. Use the Framingham Heart Study primary model coefficients and equation for signs, order and functional form, https://www.framinghamheartstudy.org/fhs-for-researchers/fhs-risk-functions/cardiovascular-disease-10-year-risk/ . This is specification-based, not source-free.",
+    "panel": "Per sex use the interior, both exact bounds on four continuous predictors, three individual active flags, high_display, and both equivalent-unit calls. Require acceptance separately; do not score a failed precondition as a broken numerical relation. Check clean and all 18 single faults, compare with the original assertions on the same calls, preserve overlaps and misses.",
+    "conditions": "Check equality in alternative units, strict ordering of the three levels of each continuous predictor (HDL decreases, others increase), positive flag effects and smoking vs diabetes ordering (men: smoking larger, women: diabetes larger). On log(-log(1-p)), interpolate the interior from both endpoints in log input space. Reconstruct the high case from age 74, smoking and diabetes increments, the untreated log-pressure slope, and the treatment increment scaled by log(190)/log(145). Back-transform before applying 0.000001 percentage points. Undefined transforms are unresolved, not passes. Only unrounded outputs.",
+    "other": "Repeat all existing development unit pairs. Compare isolated versus interleaved, duplicated and reversed requests for each runnable task, including one refused row. Challenge the order check by swapping distinct results within task. On the raw Reynolds women's interface vary HbA1c from 3 to 15 percent holding diabetes off, then on as a positive control (Cook SAS variable diaba1c). Keep this separate from the study validator. No assertion of global monotonicity."
+  },
+  "interactions": {
+    "panels": "All 153 unordered pairs of 18 Framingham lipid faults on the original 52 checks. Also combine each earlier two-fault panel within task only. For QRISK3 include the two general reporting errors early tenth and fraction as percent as well, hence six pairs. Retain all 107 QRISK3, 39 SCORE2-Diabetes and 12 PREVENT-ASCVD-UACR cases, with previous acceptance and precision rules. Never release new reference score vectors.",
+    "order": ["exclude 30", "exclude 74", "require UACR", "round total_chol", "round hdl_chol", "mmol divisor", "shared factor", "reverse sex", "pressure swap", "flag swap", "female smoker", "male smoker", "female diabetes", "male diabetes", "female bp_treated", "male bp_treated", "reverse smoking", "reverse diabetes types", "erase UACR", "low region", "omit age by pressure", "cap at 30", "early tenth", "fraction as percent"],
+    "sensitivity": "Apply in listed order: refusal, input changes, score once, then output changes. Sex-specific omissions use the mapped sex. Reuse the earlier input transformations. For SCORE2-Diabetes omit the term using the selected region's slope. Separately reverse within-stage order on the 153 lipid pairs and reverse the timing of the missing-UACR requirement relative to erasure. Compare scores beyond tolerance or refusal and changes of verdict. Do not count reverse runs as new pairs.",
+    "outcomes": "For each check retain each constituent and joint outcome. A lost alarm requires at least one single alarm then a definite joint pass; distinguish both singles alerting. A new alarm requires both definite single passes. Separate these from numerical cancellation: both shifts exceed tolerance with opposite signs, and the pair is within tolerance of clean. Partial offset requires a joint absolute shift smaller than both by more than tolerance. Exclude refusals from numerical comparisons. Keep ties and pre-existing flags separate. At suite level compare the full checks, unchanged portable checks including age-74 acceptance only, and the score-free relations. Report portable pattern matches to original faults that are not in the pair. Do not infer causes.",
+    "bands": "Only on tasks with an existing band rule. Use unrounded port outputs, with equality above, comparing each constituent and the joint score to the clean port on the same input at each cut. A hidden crossing is a constituent crossing lost jointly; a new crossing is joint only. Report direction, rejections and unavailable contrasts. Keep QRISK3 type 1 inputs as separate stress cases. Clinical eligibility is not established. Do not borrow a threshold for Framingham or SCORE2-Diabetes."
+  },
+  "population": "Translate only the 119 selected population task-rule pairs in the source register. Keep source basis and machine availability separate. Count distinct additional facts per task; use a fact once even if two rules require it. Missing or null facts never default to no. A failed requirement takes precedence over missing facts; otherwise unresolved requirements give unknown. Unavailable original SMART remains unknown. This is a check of selected rules, not a scoring validator, treatment rule, complete eligibility assessment or study admission mechanism."
+}

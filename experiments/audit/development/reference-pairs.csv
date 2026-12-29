@@ -1,0 +1,10 @@
+task,calculation,output,paired,calculation_misses,output_misses,indeterminate,implementation_rejected,reference_rejected,both_rejected,output_to_calculation
+MESA-CHD,MESA Table 2,MESA Figure 2,1,0,1,0,0,0,0,"{""McClelland 2015 Figure 2"":""McClelland 2015 Figure 2""}"
+MESA-CHD-CAC,MESA Table 2,MESA Figure 2,1,0,0,0,0,0,0,"{""McClelland 2015 Figure 2"":""McClelland 2015 Figure 2""}"
+Reynolds-Men,printed Model B equation,paper,1,0,1,0,0,0,0,same case IDs
+Reynolds-Women,printed Model B equation,paper,16,0,2,0,0,0,0,same case IDs
+SCORE2,printed equation at inferred inputs,ESC chart,1536,0,7,0,0,0,0,same case IDs
+SCORE2-Diabetes,Appendix 2 recalculated,paper,8,0,1,0,0,0,0,"{""0"":""figure:2"",""1"":""figure:10"",""2"":""figure:3"",""3"":""figure:11"",""4"":""figure:8"",""5"":""figure:9"",""6"":""figure:14"",""7"":""figure:15""}"
+SCORE2-Diabetes,Appendix 2 recalculated,graphical abstract,16,0,0,0,0,0,0,"{""0"":""figure:0"",""1"":""figure:1"",""10"":""figure:10"",""11"":""figure:11"",""12"":""figure:12"",""13"":""figure:13"",""14"":""figure:14"",""15"":""figure:15"",""2"":""figure:2"",""3"":""figure:3"",""4"":""figure:4"",""5"":""figure:5"",""6"":""figure:6"",""7"":""figure:7"",""8"":""figure:8"",""9"":""figure:9""}"
+SCORE2-Diabetes,Appendix 2 recalculated,U-Prevent Diabetes,22,0,3,0,0,10,0,"{""0"":""form:0"",""10"":""form:10"",""11"":""form:11"",""12"":""form:12"",""13"":""form:13"",""14"":""form:14"",""15"":""form:15"",""16"":""form:16"",""17"":""form:17"",""19"":""form:19"",""2"":""form:2"",""21"":""form:21"",""23"":""form:23"",""28"":""form:28"",""3"":""form:3"",""30"":""form:30"",""4"":""form:4"",""5"":""form:5"",""6"":""form:6"",""7"":""form:7"",""8"":""form:8"",""9"":""form:9""}"
+SCORE2-OP,printed equation at inferred inputs,ESC chart,1024,0,172,0,0,0,0,same case IDs

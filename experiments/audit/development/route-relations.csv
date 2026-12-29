@@ -1,0 +1,392 @@
+task,kind,case,injected,result
+Framingham-CVD-BMI,interleaved,interior,0,pass
+Framingham-CVD-labs,interleaved,interior,0,pass
+Globorisk-lab,interleaved,interior,0,pass
+Globorisk-office,interleaved,interior,0,pass
+MESA-CHD,interleaved,interior,0,pass
+MESA-CHD-CAC,interleaved,interior,0,pass
+PCE-2013,interleaved,interior,0,pass
+PREVENT-ASCVD,interleaved,interior,0,pass
+PREVENT-ASCVD-HbA1c,interleaved,interior,0,pass
+PREVENT-ASCVD-SDI,interleaved,interior,0,pass
+PREVENT-ASCVD-UACR,interleaved,interior,0,pass
+PREVENT-ASCVD-full,interleaved,interior,0,pass
+PREVENT-CVD,interleaved,interior,0,pass
+PREVENT-CVD-HbA1c,interleaved,interior,0,pass
+PREVENT-CVD-SDI,interleaved,interior,0,pass
+PREVENT-CVD-UACR,interleaved,interior,0,pass
+PREVENT-CVD-full,interleaved,interior,0,pass
+PREVENT-HF,interleaved,interior,0,pass
+PREVENT-HF-HbA1c,interleaved,interior,0,pass
+PREVENT-HF-SDI,interleaved,interior,0,pass
+PREVENT-HF-UACR,interleaved,interior,0,pass
+PREVENT-HF-full,interleaved,interior,0,pass
+QRISK3,interleaved,interior,0,pass
+Reynolds-Men,interleaved,interior,0,pass
+Reynolds-Women,interleaved,interior,0,pass
+SCORE2,interleaved,interior,0,pass
+SCORE2-Diabetes,interleaved,interior,0,pass
+SCORE2-OP,interleaved,interior,0,pass
+SMART2,interleaved,interior,0,pass
+WHO-2019-lab,interleaved,interior,0,pass
+WHO-2019-nonlab,interleaved,interior,0,pass
+Framingham-CVD-BMI,interleaved,minimum age,0,pass
+Framingham-CVD-labs,interleaved,minimum age,0,pass
+Globorisk-lab,interleaved,minimum age,0,pass
+Globorisk-office,interleaved,minimum age,0,pass
+MESA-CHD,interleaved,minimum age,0,pass
+MESA-CHD-CAC,interleaved,minimum age,0,pass
+PCE-2013,interleaved,minimum age,0,pass
+PREVENT-ASCVD,interleaved,minimum age,0,pass
+PREVENT-ASCVD-HbA1c,interleaved,minimum age,0,pass
+PREVENT-ASCVD-SDI,interleaved,minimum age,0,pass
+PREVENT-ASCVD-UACR,interleaved,minimum age,0,pass
+PREVENT-ASCVD-full,interleaved,minimum age,0,pass
+PREVENT-CVD,interleaved,minimum age,0,pass
+PREVENT-CVD-HbA1c,interleaved,minimum age,0,pass
+PREVENT-CVD-SDI,interleaved,minimum age,0,pass
+PREVENT-CVD-UACR,interleaved,minimum age,0,pass
+PREVENT-CVD-full,interleaved,minimum age,0,pass
+PREVENT-HF,interleaved,minimum age,0,pass
+PREVENT-HF-HbA1c,interleaved,minimum age,0,pass
+PREVENT-HF-SDI,interleaved,minimum age,0,pass
+PREVENT-HF-UACR,interleaved,minimum age,0,pass
+PREVENT-HF-full,interleaved,minimum age,0,pass
+QRISK3,interleaved,minimum age,0,pass
+Reynolds-Men,interleaved,minimum age,0,pass
+Reynolds-Women,interleaved,minimum age,0,pass
+SCORE2,interleaved,minimum age,0,pass
+SCORE2-Diabetes,interleaved,minimum age,0,pass
+SCORE2-OP,interleaved,minimum age,0,pass
+SMART2,interleaved,minimum age,0,pass
+WHO-2019-lab,interleaved,minimum age,0,pass
+WHO-2019-nonlab,interleaved,minimum age,0,pass
+Framingham-CVD-BMI,interleaved,age missing,0,pass
+Framingham-CVD-labs,interleaved,age missing,0,pass
+Globorisk-lab,interleaved,age missing,0,pass
+Globorisk-office,interleaved,age missing,0,pass
+MESA-CHD,interleaved,age missing,0,pass
+MESA-CHD-CAC,interleaved,age missing,0,pass
+PCE-2013,interleaved,age missing,0,pass
+PREVENT-ASCVD,interleaved,age missing,0,pass
+PREVENT-ASCVD-HbA1c,interleaved,age missing,0,pass
+PREVENT-ASCVD-SDI,interleaved,age missing,0,pass
+PREVENT-ASCVD-UACR,interleaved,age missing,0,pass
+PREVENT-ASCVD-full,interleaved,age missing,0,pass
+PREVENT-CVD,interleaved,age missing,0,pass
+PREVENT-CVD-HbA1c,interleaved,age missing,0,pass
+PREVENT-CVD-SDI,interleaved,age missing,0,pass
+PREVENT-CVD-UACR,interleaved,age missing,0,pass
+PREVENT-CVD-full,interleaved,age missing,0,pass
+PREVENT-HF,interleaved,age missing,0,pass
+PREVENT-HF-HbA1c,interleaved,age missing,0,pass
+PREVENT-HF-SDI,interleaved,age missing,0,pass
+PREVENT-HF-UACR,interleaved,age missing,0,pass
+PREVENT-HF-full,interleaved,age missing,0,pass
+QRISK3,interleaved,age missing,0,pass
+Reynolds-Men,interleaved,age missing,0,pass
+Reynolds-Women,interleaved,age missing,0,pass
+SCORE2,interleaved,age missing,0,pass
+SCORE2-Diabetes,interleaved,age missing,0,pass
+SCORE2-OP,interleaved,age missing,0,pass
+SMART2,interleaved,age missing,0,pass
+WHO-2019-lab,interleaved,age missing,0,pass
+WHO-2019-nonlab,interleaved,age missing,0,pass
+Framingham-CVD-BMI,interleaved,duplicate,0,pass
+Framingham-CVD-labs,interleaved,duplicate,0,pass
+Globorisk-lab,interleaved,duplicate,0,pass
+Globorisk-office,interleaved,duplicate,0,pass
+MESA-CHD,interleaved,duplicate,0,pass
+MESA-CHD-CAC,interleaved,duplicate,0,pass
+PCE-2013,interleaved,duplicate,0,pass
+PREVENT-ASCVD,interleaved,duplicate,0,pass
+PREVENT-ASCVD-HbA1c,interleaved,duplicate,0,pass
+PREVENT-ASCVD-SDI,interleaved,duplicate,0,pass
+PREVENT-ASCVD-UACR,interleaved,duplicate,0,pass
+PREVENT-ASCVD-full,interleaved,duplicate,0,pass
+PREVENT-CVD,interleaved,duplicate,0,pass
+PREVENT-CVD-HbA1c,interleaved,duplicate,0,pass
+PREVENT-CVD-SDI,interleaved,duplicate,0,pass
+PREVENT-CVD-UACR,interleaved,duplicate,0,pass
+PREVENT-CVD-full,interleaved,duplicate,0,pass
+PREVENT-HF,interleaved,duplicate,0,pass
+PREVENT-HF-HbA1c,interleaved,duplicate,0,pass
+PREVENT-HF-SDI,interleaved,duplicate,0,pass
+PREVENT-HF-UACR,interleaved,duplicate,0,pass
+PREVENT-HF-full,interleaved,duplicate,0,pass
+QRISK3,interleaved,duplicate,0,pass
+Reynolds-Men,interleaved,duplicate,0,pass
+Reynolds-Women,interleaved,duplicate,0,pass
+SCORE2,interleaved,duplicate,0,pass
+SCORE2-Diabetes,interleaved,duplicate,0,pass
+SCORE2-OP,interleaved,duplicate,0,pass
+SMART2,interleaved,duplicate,0,pass
+WHO-2019-lab,interleaved,duplicate,0,pass
+WHO-2019-nonlab,interleaved,duplicate,0,pass
+Framingham-CVD-BMI,swapped outputs,interior vs minimum age,1,alarm
+Framingham-CVD-labs,swapped outputs,interior vs minimum age,1,alarm
+Globorisk-lab,swapped outputs,interior vs minimum age,1,alarm
+Globorisk-office,swapped outputs,interior vs minimum age,1,alarm
+MESA-CHD,swapped outputs,interior vs minimum age,1,alarm
+MESA-CHD-CAC,swapped outputs,interior vs minimum age,1,alarm
+PCE-2013,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-ASCVD,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-ASCVD-HbA1c,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-ASCVD-SDI,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-ASCVD-UACR,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-ASCVD-full,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-CVD,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-CVD-HbA1c,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-CVD-SDI,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-CVD-UACR,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-CVD-full,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-HF,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-HF-HbA1c,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-HF-SDI,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-HF-UACR,swapped outputs,interior vs minimum age,1,alarm
+PREVENT-HF-full,swapped outputs,interior vs minimum age,1,alarm
+QRISK3,swapped outputs,interior vs minimum age,1,alarm
+Reynolds-Men,swapped outputs,interior vs minimum age,1,alarm
+Reynolds-Women,swapped outputs,interior vs minimum age,1,alarm
+SCORE2,swapped outputs,interior vs minimum age,1,alarm
+SCORE2-Diabetes,swapped outputs,interior vs minimum age,1,alarm
+SCORE2-OP,swapped outputs,interior vs minimum age,1,alarm
+SMART2,swapped outputs,interior vs minimum age,1,alarm
+WHO-2019-lab,swapped outputs,interior vs minimum age,1,alarm
+WHO-2019-nonlab,swapped outputs,interior vs minimum age,1,alarm
+WHO-2019-nonlab,reversed,duplicate,0,pass
+WHO-2019-lab,reversed,duplicate,0,pass
+SMART2,reversed,duplicate,0,pass
+SCORE2-OP,reversed,duplicate,0,pass
+SCORE2-Diabetes,reversed,duplicate,0,pass
+SCORE2,reversed,duplicate,0,pass
+Reynolds-Women,reversed,duplicate,0,pass
+Reynolds-Men,reversed,duplicate,0,pass
+QRISK3,reversed,duplicate,0,pass
+PREVENT-HF-full,reversed,duplicate,0,pass
+PREVENT-HF-UACR,reversed,duplicate,0,pass
+PREVENT-HF-SDI,reversed,duplicate,0,pass
+PREVENT-HF-HbA1c,reversed,duplicate,0,pass
+PREVENT-HF,reversed,duplicate,0,pass
+PREVENT-CVD-full,reversed,duplicate,0,pass
+PREVENT-CVD-UACR,reversed,duplicate,0,pass
+PREVENT-CVD-SDI,reversed,duplicate,0,pass
+PREVENT-CVD-HbA1c,reversed,duplicate,0,pass
+PREVENT-CVD,reversed,duplicate,0,pass
+PREVENT-ASCVD-full,reversed,duplicate,0,pass
+PREVENT-ASCVD-UACR,reversed,duplicate,0,pass
+PREVENT-ASCVD-SDI,reversed,duplicate,0,pass
+PREVENT-ASCVD-HbA1c,reversed,duplicate,0,pass
+PREVENT-ASCVD,reversed,duplicate,0,pass
+PCE-2013,reversed,duplicate,0,pass
+MESA-CHD-CAC,reversed,duplicate,0,pass
+MESA-CHD,reversed,duplicate,0,pass
+Globorisk-office,reversed,duplicate,0,pass
+Globorisk-lab,reversed,duplicate,0,pass
+Framingham-CVD-labs,reversed,duplicate,0,pass
+Framingham-CVD-BMI,reversed,duplicate,0,pass
+WHO-2019-nonlab,reversed,age missing,0,pass
+WHO-2019-lab,reversed,age missing,0,pass
+SMART2,reversed,age missing,0,pass
+SCORE2-OP,reversed,age missing,0,pass
+SCORE2-Diabetes,reversed,age missing,0,pass
+SCORE2,reversed,age missing,0,pass
+Reynolds-Women,reversed,age missing,0,pass
+Reynolds-Men,reversed,age missing,0,pass
+QRISK3,reversed,age missing,0,pass
+PREVENT-HF-full,reversed,age missing,0,pass
+PREVENT-HF-UACR,reversed,age missing,0,pass
+PREVENT-HF-SDI,reversed,age missing,0,pass
+PREVENT-HF-HbA1c,reversed,age missing,0,pass
+PREVENT-HF,reversed,age missing,0,pass
+PREVENT-CVD-full,reversed,age missing,0,pass
+PREVENT-CVD-UACR,reversed,age missing,0,pass
+PREVENT-CVD-SDI,reversed,age missing,0,pass
+PREVENT-CVD-HbA1c,reversed,age missing,0,pass
+PREVENT-CVD,reversed,age missing,0,pass
+PREVENT-ASCVD-full,reversed,age missing,0,pass
+PREVENT-ASCVD-UACR,reversed,age missing,0,pass
+PREVENT-ASCVD-SDI,reversed,age missing,0,pass
+PREVENT-ASCVD-HbA1c,reversed,age missing,0,pass
+PREVENT-ASCVD,reversed,age missing,0,pass
+PCE-2013,reversed,age missing,0,pass
+MESA-CHD-CAC,reversed,age missing,0,pass
+MESA-CHD,reversed,age missing,0,pass
+Globorisk-office,reversed,age missing,0,pass
+Globorisk-lab,reversed,age missing,0,pass
+Framingham-CVD-labs,reversed,age missing,0,pass
+Framingham-CVD-BMI,reversed,age missing,0,pass
+WHO-2019-nonlab,reversed,minimum age,0,pass
+WHO-2019-lab,reversed,minimum age,0,pass
+SMART2,reversed,minimum age,0,pass
+SCORE2-OP,reversed,minimum age,0,pass
+SCORE2-Diabetes,reversed,minimum age,0,pass
+SCORE2,reversed,minimum age,0,pass
+Reynolds-Women,reversed,minimum age,0,pass
+Reynolds-Men,reversed,minimum age,0,pass
+QRISK3,reversed,minimum age,0,pass
+PREVENT-HF-full,reversed,minimum age,0,pass
+PREVENT-HF-UACR,reversed,minimum age,0,pass
+PREVENT-HF-SDI,reversed,minimum age,0,pass
+PREVENT-HF-HbA1c,reversed,minimum age,0,pass
+PREVENT-HF,reversed,minimum age,0,pass
+PREVENT-CVD-full,reversed,minimum age,0,pass
+PREVENT-CVD-UACR,reversed,minimum age,0,pass
+PREVENT-CVD-SDI,reversed,minimum age,0,pass
+PREVENT-CVD-HbA1c,reversed,minimum age,0,pass
+PREVENT-CVD,reversed,minimum age,0,pass
+PREVENT-ASCVD-full,reversed,minimum age,0,pass
+PREVENT-ASCVD-UACR,reversed,minimum age,0,pass
+PREVENT-ASCVD-SDI,reversed,minimum age,0,pass
+PREVENT-ASCVD-HbA1c,reversed,minimum age,0,pass
+PREVENT-ASCVD,reversed,minimum age,0,pass
+PCE-2013,reversed,minimum age,0,pass
+MESA-CHD-CAC,reversed,minimum age,0,pass
+MESA-CHD,reversed,minimum age,0,pass
+Globorisk-office,reversed,minimum age,0,pass
+Globorisk-lab,reversed,minimum age,0,pass
+Framingham-CVD-labs,reversed,minimum age,0,pass
+Framingham-CVD-BMI,reversed,minimum age,0,pass
+WHO-2019-nonlab,reversed,interior,0,pass
+WHO-2019-lab,reversed,interior,0,pass
+SMART2,reversed,interior,0,pass
+SCORE2-OP,reversed,interior,0,pass
+SCORE2-Diabetes,reversed,interior,0,pass
+SCORE2,reversed,interior,0,pass
+Reynolds-Women,reversed,interior,0,pass
+Reynolds-Men,reversed,interior,0,pass
+QRISK3,reversed,interior,0,pass
+PREVENT-HF-full,reversed,interior,0,pass
+PREVENT-HF-UACR,reversed,interior,0,pass
+PREVENT-HF-SDI,reversed,interior,0,pass
+PREVENT-HF-HbA1c,reversed,interior,0,pass
+PREVENT-HF,reversed,interior,0,pass
+PREVENT-CVD-full,reversed,interior,0,pass
+PREVENT-CVD-UACR,reversed,interior,0,pass
+PREVENT-CVD-SDI,reversed,interior,0,pass
+PREVENT-CVD-HbA1c,reversed,interior,0,pass
+PREVENT-CVD,reversed,interior,0,pass
+PREVENT-ASCVD-full,reversed,interior,0,pass
+PREVENT-ASCVD-UACR,reversed,interior,0,pass
+PREVENT-ASCVD-SDI,reversed,interior,0,pass
+PREVENT-ASCVD-HbA1c,reversed,interior,0,pass
+PREVENT-ASCVD,reversed,interior,0,pass
+PCE-2013,reversed,interior,0,pass
+MESA-CHD-CAC,reversed,interior,0,pass
+MESA-CHD,reversed,interior,0,pass
+Globorisk-office,reversed,interior,0,pass
+Globorisk-lab,reversed,interior,0,pass
+Framingham-CVD-labs,reversed,interior,0,pass
+Framingham-CVD-BMI,reversed,interior,0,pass
+Framingham-CVD-labs,units,0:equivalent:total_chol,0,pass
+Framingham-CVD-labs,units,0:equivalent:hdl_chol,0,pass
+Framingham-CVD-labs,units,1:equivalent:total_chol,0,pass
+Framingham-CVD-labs,units,1:equivalent:hdl_chol,0,pass
+Globorisk-lab,units,0:equivalent:total_chol,0,pass
+Globorisk-lab,units,1:equivalent:total_chol,0,pass
+MESA-CHD,units,0:equivalent:total_chol,0,pass
+MESA-CHD,units,0:equivalent:hdl_chol,0,pass
+MESA-CHD,units,1:equivalent:total_chol,0,pass
+MESA-CHD,units,1:equivalent:hdl_chol,0,pass
+MESA-CHD-CAC,units,0:equivalent:total_chol,0,pass
+MESA-CHD-CAC,units,0:equivalent:hdl_chol,0,pass
+MESA-CHD-CAC,units,1:equivalent:total_chol,0,pass
+MESA-CHD-CAC,units,1:equivalent:hdl_chol,0,pass
+PCE-2013,units,0:equivalent:total_chol,0,pass
+PCE-2013,units,0:equivalent:hdl_chol,0,pass
+PCE-2013,units,1:equivalent:total_chol,0,pass
+PCE-2013,units,1:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD,units,0:equivalent:total_chol,0,pass
+PREVENT-ASCVD,units,0:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD,units,1:equivalent:total_chol,0,pass
+PREVENT-ASCVD,units,1:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-HbA1c,units,0:equivalent:total_chol,0,pass
+PREVENT-ASCVD-HbA1c,units,0:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-HbA1c,units,0:equivalent:hba1c,0,pass
+PREVENT-ASCVD-HbA1c,units,1:equivalent:total_chol,0,pass
+PREVENT-ASCVD-HbA1c,units,1:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-HbA1c,units,1:equivalent:hba1c,0,pass
+PREVENT-ASCVD-SDI,units,0:equivalent:total_chol,0,pass
+PREVENT-ASCVD-SDI,units,0:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-SDI,units,1:equivalent:total_chol,0,pass
+PREVENT-ASCVD-SDI,units,1:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-UACR,units,0:equivalent:total_chol,0,pass
+PREVENT-ASCVD-UACR,units,0:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-UACR,units,1:equivalent:total_chol,0,pass
+PREVENT-ASCVD-UACR,units,1:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-full,units,0:equivalent:total_chol,0,pass
+PREVENT-ASCVD-full,units,0:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-full,units,0:equivalent:hba1c,0,pass
+PREVENT-ASCVD-full,units,1:equivalent:total_chol,0,pass
+PREVENT-ASCVD-full,units,1:equivalent:hdl_chol,0,pass
+PREVENT-ASCVD-full,units,1:equivalent:hba1c,0,pass
+PREVENT-CVD,units,0:equivalent:total_chol,0,pass
+PREVENT-CVD,units,0:equivalent:hdl_chol,0,pass
+PREVENT-CVD,units,1:equivalent:total_chol,0,pass
+PREVENT-CVD,units,1:equivalent:hdl_chol,0,pass
+PREVENT-CVD-HbA1c,units,0:equivalent:total_chol,0,pass
+PREVENT-CVD-HbA1c,units,0:equivalent:hdl_chol,0,pass
+PREVENT-CVD-HbA1c,units,0:equivalent:hba1c,0,pass
+PREVENT-CVD-HbA1c,units,1:equivalent:total_chol,0,pass
+PREVENT-CVD-HbA1c,units,1:equivalent:hdl_chol,0,pass
+PREVENT-CVD-HbA1c,units,1:equivalent:hba1c,0,pass
+PREVENT-CVD-SDI,units,0:equivalent:total_chol,0,pass
+PREVENT-CVD-SDI,units,0:equivalent:hdl_chol,0,pass
+PREVENT-CVD-SDI,units,1:equivalent:total_chol,0,pass
+PREVENT-CVD-SDI,units,1:equivalent:hdl_chol,0,pass
+PREVENT-CVD-UACR,units,0:equivalent:total_chol,0,pass
+PREVENT-CVD-UACR,units,0:equivalent:hdl_chol,0,pass
+PREVENT-CVD-UACR,units,1:equivalent:total_chol,0,pass
+PREVENT-CVD-UACR,units,1:equivalent:hdl_chol,0,pass
+PREVENT-CVD-full,units,0:equivalent:total_chol,0,pass
+PREVENT-CVD-full,units,0:equivalent:hdl_chol,0,pass
+PREVENT-CVD-full,units,0:equivalent:hba1c,0,pass
+PREVENT-CVD-full,units,1:equivalent:total_chol,0,pass
+PREVENT-CVD-full,units,1:equivalent:hdl_chol,0,pass
+PREVENT-CVD-full,units,1:equivalent:hba1c,0,pass
+PREVENT-HF,units,0:equivalent:total_chol,0,pass
+PREVENT-HF,units,0:equivalent:hdl_chol,0,pass
+PREVENT-HF,units,1:equivalent:total_chol,0,pass
+PREVENT-HF,units,1:equivalent:hdl_chol,0,pass
+PREVENT-HF-HbA1c,units,0:equivalent:total_chol,0,pass
+PREVENT-HF-HbA1c,units,0:equivalent:hdl_chol,0,pass
+PREVENT-HF-HbA1c,units,0:equivalent:hba1c,0,pass
+PREVENT-HF-HbA1c,units,1:equivalent:total_chol,0,pass
+PREVENT-HF-HbA1c,units,1:equivalent:hdl_chol,0,pass
+PREVENT-HF-HbA1c,units,1:equivalent:hba1c,0,pass
+PREVENT-HF-SDI,units,0:equivalent:total_chol,0,pass
+PREVENT-HF-SDI,units,0:equivalent:hdl_chol,0,pass
+PREVENT-HF-SDI,units,1:equivalent:total_chol,0,pass
+PREVENT-HF-SDI,units,1:equivalent:hdl_chol,0,pass
+PREVENT-HF-UACR,units,0:equivalent:total_chol,0,pass
+PREVENT-HF-UACR,units,0:equivalent:hdl_chol,0,pass
+PREVENT-HF-UACR,units,1:equivalent:total_chol,0,pass
+PREVENT-HF-UACR,units,1:equivalent:hdl_chol,0,pass
+PREVENT-HF-full,units,0:equivalent:total_chol,0,pass
+PREVENT-HF-full,units,0:equivalent:hdl_chol,0,pass
+PREVENT-HF-full,units,0:equivalent:hba1c,0,pass
+PREVENT-HF-full,units,1:equivalent:total_chol,0,pass
+PREVENT-HF-full,units,1:equivalent:hdl_chol,0,pass
+PREVENT-HF-full,units,1:equivalent:hba1c,0,pass
+Reynolds-Men,units,1:equivalent:total_chol,0,pass
+Reynolds-Men,units,1:equivalent:hdl_chol,0,pass
+Reynolds-Women,units,0:equivalent:total_chol,0,pass
+Reynolds-Women,units,0:equivalent:hdl_chol,0,pass
+SCORE2,units,0:equivalent:total_chol,0,pass
+SCORE2,units,0:equivalent:hdl_chol,0,pass
+SCORE2,units,1:equivalent:total_chol,0,pass
+SCORE2,units,1:equivalent:hdl_chol,0,pass
+SCORE2-Diabetes,units,0:equivalent:total_chol,0,pass
+SCORE2-Diabetes,units,0:equivalent:hdl_chol,0,pass
+SCORE2-Diabetes,units,0:equivalent:hba1c,0,pass
+SCORE2-Diabetes,units,1:equivalent:total_chol,0,pass
+SCORE2-Diabetes,units,1:equivalent:hdl_chol,0,pass
+SCORE2-Diabetes,units,1:equivalent:hba1c,0,pass
+SCORE2-OP,units,0:equivalent:total_chol,0,pass
+SCORE2-OP,units,0:equivalent:hdl_chol,0,pass
+SCORE2-OP,units,1:equivalent:total_chol,0,pass
+SCORE2-OP,units,1:equivalent:hdl_chol,0,pass
+WHO-2019-lab,units,0:equivalent:total_chol,0,pass
+WHO-2019-lab,units,1:equivalent:total_chol,0,pass
+Reynolds-Women,conditional HbA1c,invariant,0,pass
+Reynolds-Women,conditional HbA1c,increasing,0,pass

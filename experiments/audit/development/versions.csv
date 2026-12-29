@@ -1,0 +1,912 @@
+task,source,case,n,implementation_pp,alternative_pp,alternative_minus_implementation_pp,up,down,max_abs_pp,residual_over_tolerance,interpretation,alternative_vs_implementation
+PCE-2013,paper,2,1,,,,,,,,Appendix 7 Table B uses intermediate 60.69; not higher precision ACC constants,below
+MESA-CHD,MESA survival precision,McClelland 2015 Figure 2,1,,,,,,,,"round S(10) only to four decimals; not a correction. With half-digit uncertainty in all printed slopes and survival the range is [8.324052, 8.911281]%",above
+MESA-CHD,MESA survival precision,Blaha 2016 Figure 6A,1,,,,,,,,"round S(10) only to four decimals; not a correction. With half-digit uncertainty in all printed slopes and survival the range is [14.061324, 14.978792]%",above
+MESA-CHD,MESA survival precision,Blaha 2016 Figure 6B,1,,,,,,,,"round S(10) only to four decimals; not a correction. With half-digit uncertainty in all printed slopes and survival the range is [3.560731, 3.808821]%",above
+MESA-CHD-CAC,MESA survival precision,McClelland 2015 Figure 2,1,,,,,,,,"round S(10) only to four decimals; not a correction. With half-digit uncertainty in all printed slopes and survival the range is [2.984146, 3.135627]%",above
+MESA-CHD-CAC,MESA survival precision,Blaha 2016 Figure 6A,1,,,,,,,,"round S(10) only to four decimals; not a correction. With half-digit uncertainty in all printed slopes and survival the range is [4.736551, 4.960639]%",above
+MESA-CHD-CAC,MESA survival precision,Blaha 2016 Figure 6B,1,,,,,,,,"round S(10) only to four decimals; not a correction. With half-digit uncertainty in all printed slopes and survival the range is [7.379159, 7.728720]%",above
+PCE-2013,ACC constants,181,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,920,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,3549,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,6034,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,10203,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,10612,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,11675,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,11731,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,11822,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,15352,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,16953,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,19466,1,,,,0,1,,,"historical 7.5% precision probe; direction only, not a study band",
+PCE-2013,ACC constants,all,20000,,,,0,12,0.4884091277483691,0,ACC vs guideline at historical 7.5%; residual after precision substitution,
+PREVENT-ASCVD,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-ASCVD,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-ASCVD-HbA1c,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,below
+PREVENT-ASCVD-HbA1c,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,below
+PREVENT-ASCVD-SDI,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-ASCVD-SDI,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-ASCVD-UACR,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-ASCVD-UACR,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-ASCVD-full,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,below
+PREVENT-ASCVD-full,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,below
+PREVENT-CVD,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-CVD,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-CVD-HbA1c,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,below
+PREVENT-CVD-HbA1c,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,above
+PREVENT-CVD-SDI,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-CVD-SDI,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-CVD-UACR,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-CVD-UACR,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-CVD-full,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,below
+PREVENT-CVD-full,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,above
+PREVENT-HF,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-HF,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-HF-HbA1c,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,above
+PREVENT-HF-HbA1c,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,above
+PREVENT-HF-SDI,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-HF-SDI,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-HF-UACR,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-HF-UACR,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,within tolerance
+PREVENT-HF-full,S12 old labels,female,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,above
+PREVENT-HF-full,S12 old labels,male,1,,,,,,,0,reconstructed old labels vs historical fraction ×100,above
+Reynolds-Men,Model B,16,1,,,,,,,1,printed equation vs printed example,within tolerance
+Reynolds-Men,Cook statements,16,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,within tolerance
+Reynolds-Women,Model B,0,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,0,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,0,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,0,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,1,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,1,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,1,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,1,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,2,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,2,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,2,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,2,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,3,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,3,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,3,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,3,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,4,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,4,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,4,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,4,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,5,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,5,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,5,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,5,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,6,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,6,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,6,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,6,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,7,1,,,,,,,1,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,7,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,7,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,7,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,8,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,8,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,8,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,8,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,9,1,,,,,,,1,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,9,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,9,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,9,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,10,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,10,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,10,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,10,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,11,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,11,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,11,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,11,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,12,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,12,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,12,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,12,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,13,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,13,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,13,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,13,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,14,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,14,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,14,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,14,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Model B,15,1,,,,,,,0,printed equation vs printed example,within tolerance
+Reynolds-Women,Cook statements,15,1,,,,,,,1,transcribed arithmetic vs paper; not SAS execution,below
+Reynolds-Women,Cook slopes and center,15,1,,,,,,,0,sensitivity only: Cook slopes and center with paper S0 0.98634 vs Table 6,below
+Reynolds-Women,Cook 8-to-10-year extrapolation,15,1,,,,,,,0,constant-hazard sensitivity from 0.989057; not the published ten-year equation or proof of the extrapolation method,below
+Reynolds-Women,Cook SAS,0,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,1,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,2,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,3,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,4,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,5,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,6,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,7,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,8,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,9,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,10,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,11,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,12,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,13,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,14,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+Reynolds-Women,Cook SAS,15,1,,,,,,,,only S0 changed from 0.98634 to 0.989057; not all SAS constants,below
+SCORE2,ESC chart,421,1,,,,,,,,low female smoker=1 age 55–59 SBP 120–139 non-HDL 4.0–4.9: different published cells,
+SCORE2,ESC chart,997,1,,,,,,,,moderate female smoker=1 age 60–64 SBP 120–139 non-HDL 4.0–4.9: different published cells,
+SCORE2,ESC chart,1197,1,,,,,,,,moderate male smoker=1 age 45–49 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2,ESC chart,1609,1,,,,,,,,high male smoker=0 age 60–64 SBP 160–179 non-HDL 4.0–4.9: different published cells,
+SCORE2,ESC chart,1857,1,,,,,,,,high female smoker=0 age 40–44 SBP 160–179 non-HDL 4.0–4.9: different published cells,
+SCORE2,ESC chart,2249,1,,,,,,,,very_high male smoker=0 age 60–64 SBP 160–179 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2,ESC chart,2390,1,,,,,,,,very_high female smoker=1 age 50–54 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,Methods Table 3,0,1,,,,,,,0,"printed intermediate 0.2966 with Table 3 scales (-0.61, 0.89), not Table 1",above
+SCORE2-OP,Methods Table 3,1,1,,,,,,,0,"printed intermediate 0.2442 with Table 3 scales (-0.85, 0.82), not Table 1",below
+SCORE2-OP,ESC chart,7,1,,,,,,,,low female smoker=1 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,14,1,,,,,,,,low male smoker=1 age 85–89 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,25,1,,,,,,,,low male smoker=0 age 85–89 SBP 140–159 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,28,1,,,,,,,,low male smoker=1 age 85–89 SBP 140–159 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,40,1,,,,,,,,low male smoker=0 age 85–89 SBP 120–139 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,42,1,,,,,,,,low male smoker=0 age 85–89 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,43,1,,,,,,,,low male smoker=0 age 85–89 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,48,1,,,,,,,,low female smoker=0 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,49,1,,,,,,,,low female smoker=0 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,50,1,,,,,,,,low female smoker=0 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,51,1,,,,,,,,low female smoker=0 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,57,1,,,,,,,,low male smoker=0 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,58,1,,,,,,,,low male smoker=0 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,59,1,,,,,,,,low male smoker=0 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,61,1,,,,,,,,low male smoker=1 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,62,1,,,,,,,,low male smoker=1 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,63,1,,,,,,,,low male smoker=1 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,105,1,,,,,,,,low male smoker=0 age 80–84 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,106,1,,,,,,,,low male smoker=0 age 80–84 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,109,1,,,,,,,,low male smoker=1 age 80–84 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,111,1,,,,,,,,low male smoker=1 age 80–84 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,112,1,,,,,,,,low female smoker=0 age 80–84 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,115,1,,,,,,,,low female smoker=0 age 80–84 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,121,1,,,,,,,,low male smoker=0 age 80–84 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,124,1,,,,,,,,low male smoker=1 age 80–84 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,127,1,,,,,,,,low male smoker=1 age 80–84 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,144,1,,,,,,,,low female smoker=0 age 75–79 SBP 140–159 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,157,1,,,,,,,,low male smoker=1 age 75–79 SBP 140–159 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,158,1,,,,,,,,low male smoker=1 age 75–79 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,163,1,,,,,,,,low female smoker=0 age 75–79 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,169,1,,,,,,,,low male smoker=0 age 75–79 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,182,1,,,,,,,,low female smoker=1 age 75–79 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,190,1,,,,,,,,low male smoker=1 age 75–79 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,208,1,,,,,,,,low female smoker=0 age 70–74 SBP 140–159 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,214,1,,,,,,,,low female smoker=1 age 70–74 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,221,1,,,,,,,,low male smoker=1 age 70–74 SBP 140–159 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,231,1,,,,,,,,low female smoker=1 age 70–74 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,236,1,,,,,,,,low male smoker=1 age 70–74 SBP 120–139 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,249,1,,,,,,,,low male smoker=0 age 70–74 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,642,1,,,,,,,,moderate female smoker=0 age 85–89 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,644,1,,,,,,,,moderate female smoker=1 age 85–89 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,646,1,,,,,,,,moderate female smoker=1 age 85–89 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,647,1,,,,,,,,moderate female smoker=1 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,667,1,,,,,,,,moderate male smoker=0 age 85–89 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,668,1,,,,,,,,moderate male smoker=1 age 85–89 SBP 140–159 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,673,1,,,,,,,,moderate female smoker=0 age 85–89 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,675,1,,,,,,,,moderate female smoker=0 age 85–89 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,677,1,,,,,,,,moderate female smoker=1 age 85–89 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,679,1,,,,,,,,moderate female smoker=1 age 85–89 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,683,1,,,,,,,,moderate male smoker=0 age 85–89 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,686,1,,,,,,,,moderate male smoker=1 age 85–89 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,689,1,,,,,,,,moderate female smoker=0 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,690,1,,,,,,,,moderate female smoker=0 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,692,1,,,,,,,,moderate female smoker=1 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,694,1,,,,,,,,moderate female smoker=1 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,696,1,,,,,,,,moderate male smoker=0 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,697,1,,,,,,,,moderate male smoker=0 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,699,1,,,,,,,,moderate male smoker=0 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,700,1,,,,,,,,moderate male smoker=1 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,702,1,,,,,,,,moderate male smoker=1 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,709,1,,,,,,,,moderate female smoker=1 age 80–84 SBP 160–179 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,719,1,,,,,,,,moderate male smoker=1 age 80–84 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,730,1,,,,,,,,moderate male smoker=0 age 80–84 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,731,1,,,,,,,,moderate male smoker=0 age 80–84 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,738,1,,,,,,,,moderate female smoker=0 age 80–84 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,751,1,,,,,,,,moderate male smoker=1 age 80–84 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,758,1,,,,,,,,moderate female smoker=1 age 80–84 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,767,1,,,,,,,,moderate male smoker=1 age 80–84 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,772,1,,,,,,,,moderate female smoker=1 age 75–79 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,774,1,,,,,,,,moderate female smoker=1 age 75–79 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,793,1,,,,,,,,moderate male smoker=0 age 75–79 SBP 140–159 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,799,1,,,,,,,,moderate male smoker=1 age 75–79 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,801,1,,,,,,,,moderate female smoker=0 age 75–79 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,808,1,,,,,,,,moderate male smoker=0 age 75–79 SBP 120–139 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,814,1,,,,,,,,moderate male smoker=1 age 75–79 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,826,1,,,,,,,,moderate male smoker=0 age 75–79 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,828,1,,,,,,,,moderate male smoker=1 age 75–79 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,847,1,,,,,,,,moderate male smoker=1 age 70–74 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,858,1,,,,,,,,moderate male smoker=0 age 70–74 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,873,1,,,,,,,,moderate male smoker=0 age 70–74 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1283,1,,,,,,,,high female smoker=0 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1285,1,,,,,,,,high female smoker=1 age 85–89 SBP 160–179 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1286,1,,,,,,,,high female smoker=1 age 85–89 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1287,1,,,,,,,,high female smoker=1 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1288,1,,,,,,,,high male smoker=0 age 85–89 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1290,1,,,,,,,,high male smoker=0 age 85–89 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1291,1,,,,,,,,high male smoker=0 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1293,1,,,,,,,,high male smoker=1 age 85–89 SBP 160–179 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1295,1,,,,,,,,high male smoker=1 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1299,1,,,,,,,,high female smoker=0 age 85–89 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1301,1,,,,,,,,high female smoker=1 age 85–89 SBP 140–159 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1314,1,,,,,,,,high female smoker=0 age 85–89 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1316,1,,,,,,,,high female smoker=1 age 85–89 SBP 120–139 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1326,1,,,,,,,,high male smoker=1 age 85–89 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1329,1,,,,,,,,high female smoker=0 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1330,1,,,,,,,,high female smoker=0 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1331,1,,,,,,,,high female smoker=0 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1332,1,,,,,,,,high female smoker=1 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1333,1,,,,,,,,high female smoker=1 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1335,1,,,,,,,,high female smoker=1 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1336,1,,,,,,,,high male smoker=0 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1337,1,,,,,,,,high male smoker=0 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1339,1,,,,,,,,high male smoker=0 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1340,1,,,,,,,,high male smoker=1 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1342,1,,,,,,,,high male smoker=1 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1343,1,,,,,,,,high male smoker=1 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1347,1,,,,,,,,high female smoker=0 age 80–84 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1353,1,,,,,,,,high male smoker=0 age 80–84 SBP 160–179 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1362,1,,,,,,,,high female smoker=0 age 80–84 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1364,1,,,,,,,,high female smoker=1 age 80–84 SBP 140–159 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1378,1,,,,,,,,high female smoker=0 age 80–84 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1393,1,,,,,,,,high female smoker=0 age 80–84 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1395,1,,,,,,,,high female smoker=0 age 80–84 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1398,1,,,,,,,,high female smoker=1 age 80–84 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1407,1,,,,,,,,high male smoker=1 age 80–84 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1410,1,,,,,,,,high female smoker=0 age 75–79 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1417,1,,,,,,,,high male smoker=0 age 75–79 SBP 160–179 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1422,1,,,,,,,,high male smoker=1 age 75–79 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1439,1,,,,,,,,high male smoker=1 age 75–79 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1440,1,,,,,,,,high female smoker=0 age 75–79 SBP 120–139 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1465,1,,,,,,,,high male smoker=0 age 75–79 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1476,1,,,,,,,,high female smoker=1 age 70–74 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1484,1,,,,,,,,high male smoker=1 age 70–74 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1923,1,,,,,,,,very_high female smoker=0 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1926,1,,,,,,,,very_high female smoker=1 age 85–89 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1927,1,,,,,,,,very_high female smoker=1 age 85–89 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1928,1,,,,,,,,very_high male smoker=0 age 85–89 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1943,1,,,,,,,,very_high female smoker=1 age 85–89 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1959,1,,,,,,,,very_high female smoker=1 age 85–89 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1962,1,,,,,,,,very_high male smoker=0 age 85–89 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1963,1,,,,,,,,very_high male smoker=0 age 85–89 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1966,1,,,,,,,,very_high male smoker=1 age 85–89 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1967,1,,,,,,,,very_high male smoker=1 age 85–89 SBP 120–139 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1968,1,,,,,,,,very_high female smoker=0 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1971,1,,,,,,,,very_high female smoker=0 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1972,1,,,,,,,,very_high female smoker=1 age 85–89 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1975,1,,,,,,,,very_high female smoker=1 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1977,1,,,,,,,,very_high male smoker=0 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1978,1,,,,,,,,very_high male smoker=0 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1979,1,,,,,,,,very_high male smoker=0 age 85–89 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1981,1,,,,,,,,very_high male smoker=1 age 85–89 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1982,1,,,,,,,,very_high male smoker=1 age 85–89 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1986,1,,,,,,,,very_high female smoker=0 age 80–84 SBP 160–179 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1989,1,,,,,,,,very_high female smoker=1 age 80–84 SBP 160–179 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,1992,1,,,,,,,,very_high male smoker=0 age 80–84 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2010,1,,,,,,,,very_high male smoker=0 age 80–84 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2014,1,,,,,,,,very_high male smoker=1 age 80–84 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2022,1,,,,,,,,very_high female smoker=1 age 80–84 SBP 120–139 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2025,1,,,,,,,,very_high male smoker=0 age 80–84 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2029,1,,,,,,,,very_high male smoker=1 age 80–84 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2034,1,,,,,,,,very_high female smoker=0 age 80–84 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2038,1,,,,,,,,very_high female smoker=1 age 80–84 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2041,1,,,,,,,,very_high male smoker=0 age 80–84 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2043,1,,,,,,,,very_high male smoker=0 age 80–84 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2044,1,,,,,,,,very_high male smoker=1 age 80–84 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2047,1,,,,,,,,very_high male smoker=1 age 80–84 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2048,1,,,,,,,,very_high female smoker=0 age 75–79 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2052,1,,,,,,,,very_high female smoker=1 age 75–79 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2071,1,,,,,,,,very_high female smoker=1 age 75–79 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2075,1,,,,,,,,very_high male smoker=0 age 75–79 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2077,1,,,,,,,,very_high male smoker=1 age 75–79 SBP 140–159 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2105,1,,,,,,,,very_high male smoker=0 age 75–79 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2111,1,,,,,,,,very_high male smoker=1 age 75–79 SBP 100–119 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2120,1,,,,,,,,very_high male smoker=0 age 70–74 SBP 160–179 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2123,1,,,,,,,,very_high male smoker=0 age 70–74 SBP 160–179 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2133,1,,,,,,,,very_high female smoker=1 age 70–74 SBP 140–159 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2139,1,,,,,,,,very_high male smoker=0 age 70–74 SBP 140–159 non-HDL 6.0–6.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2142,1,,,,,,,,very_high male smoker=1 age 70–74 SBP 140–159 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2157,1,,,,,,,,very_high male smoker=1 age 70–74 SBP 120–139 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2164,1,,,,,,,,very_high female smoker=1 age 70–74 SBP 100–119 non-HDL 3.0–3.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2169,1,,,,,,,,very_high male smoker=0 age 70–74 SBP 100–119 non-HDL 4.0–4.9: same printed cell; see joint precision check,
+SCORE2-OP,ESC chart,2174,1,,,,,,,,very_high male smoker=1 age 70–74 SBP 100–119 non-HDL 5.0–5.9: same printed cell; see joint precision check,
+SCORE2-Diabetes,U-Prevent Diabetes,0,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,2,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,3,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,4,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,5,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,6,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,7,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,8,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,9,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,10,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,11,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,12,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,13,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,14,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,15,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,16,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,17,1,,,,,,,1,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,19,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,21,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,23,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,28,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SCORE2-Diabetes,U-Prevent Diabetes,30,1,,,,,,,0,"two-step rounding sensitivity; residual indicates a missed display, not a documented rule",
+SMART2,U-Prevent 1,0,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,0,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,0,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,0,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,1,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,1,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,1,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,1,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,2,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,2,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,2,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,2,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,3,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,3,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,3,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,3,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,4,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,4,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,4,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,4,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,5,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,5,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,5,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,5,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,6,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,6,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,6,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,6,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,7,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,7,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,7,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,7,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,8,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,8,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,8,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,8,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,9,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,9,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,9,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,9,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,10,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,10,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,10,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,10,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,11,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,11,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,11,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,11,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,12,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,12,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,12,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,12,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,13,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,13,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,13,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,13,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,14,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,14,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,14,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,14,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,15,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,15,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,15,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,15,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,16,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,16,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,16,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,16,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,17,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,17,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,17,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,17,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,18,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,18,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,18,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,18,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,19,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,19,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,19,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,19,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,20,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,20,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,20,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,20,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,21,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,21,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,21,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,21,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,22,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,22,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,22,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,22,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,23,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,23,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,23,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,23,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,24,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,24,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,24,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,24,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,25,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,25,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,25,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,25,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,26,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,26,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,26,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,26,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,27,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,27,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,27,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,27,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,28,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,28,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,28,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,28,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 1,29,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 1,29,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 1,29,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 1,29,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,100,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,100,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,100,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,100,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,101,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,101,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,101,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,101,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,102,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,102,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,102,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,102,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,103,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,103,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,103,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,103,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,104,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,104,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,104,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,104,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,105,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,105,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,105,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,105,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,106,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,106,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,106,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,106,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,107,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,107,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,107,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,107,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,108,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,108,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,108,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,108,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,109,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,109,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,109,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,109,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,110,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,110,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,110,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,110,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,111,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,111,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,111,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,111,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,112,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,112,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,112,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,112,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,113,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,113,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,113,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,113,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,114,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,114,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,114,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,114,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,115,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,115,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,115,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,115,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,116,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,116,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,116,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,116,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,117,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,117,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,117,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,117,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,118,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,118,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,118,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,118,1,,,,,,,,SBP/10; center inferred,within tolerance
+SMART2,U-Prevent 2,119,1,,,,,,,,SBP/1; center published,above
+SMART2,U-Prevent 2,119,1,,,,,,,,SBP/1; center inferred,above
+SMART2,U-Prevent 2,119,1,,,,,,,,SBP/10; center published,below
+SMART2,U-Prevent 2,119,1,,,,,,,,SBP/10; center inferred,within tolerance
+PREVENT-ASCVD,sensitivity,0:addon:0:None,1,2.583754294702519,2.583754294702519,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD,sensitivity,0:absent:0,1,2.583754294702519,2.583754294702519,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD,sensitivity,0:addon:1:None,1,5.892731873759162,5.892731873759162,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD,sensitivity,0:absent:1,1,5.892731873759162,5.892731873759162,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD,sensitivity,1:addon:0:None,1,3.626590767182397,3.626590767182397,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD,sensitivity,1:absent:0,1,3.626590767182397,3.626590767182397,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD,sensitivity,1:addon:1:None,1,7.304750391762087,7.304750391762087,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD,sensitivity,1:absent:1,1,7.304750391762087,7.304750391762087,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,0:addon:0:None,1,4.06793967726827,4.45630656819844,0.38836689093017007,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,0:absent:0,1,2.5224630494007956,2.5224630494007956,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,0:addon:1:None,1,7.345940724689913,6.723463887227324,-0.6224768374625889,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,0:absent:1,1,4.21342107242619,4.21342107242619,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,1:addon:0:None,1,5.331348708036641,5.581623026084729,0.25027431804808753,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,1:absent:0,1,3.536837148201957,3.536837148201957,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,1:addon:1:None,1,8.465939318096826,8.097426652839037,-0.36851266525778925,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-HbA1c,sensitivity,1:absent:1,1,5.425220031664002,5.425220031664002,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:1,1,2.2273981939364362,2.2273981939364362,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:2,1,2.2273981939364362,2.2273981939364362,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:3,1,2.2273981939364362,2.2273981939364362,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:4,1,2.5719752417588575,2.5719752417588575,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:5,1,2.5719752417588575,2.5719752417588575,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:6,1,2.5719752417588575,2.5719752417588575,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:7,1,2.8287982415548676,2.8287982415548676,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:8,1,2.8287982415548676,2.8287982415548676,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:9,1,2.8287982415548676,2.8287982415548676,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:0:10,1,2.8287982415548676,2.8287982415548676,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:absent:0,1,2.627142065734654,2.627142065734654,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:1,1,5.122180298337047,5.122180298337047,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:2,1,5.122180298337047,5.122180298337047,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:3,1,5.122180298337047,5.122180298337047,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:4,1,5.887611640229991,5.887611640229991,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:5,1,5.887611640229991,5.887611640229991,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:6,1,5.887611640229991,5.887611640229991,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:7,1,6.453584833107998,6.453584833107998,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:8,1,6.453584833107998,6.453584833107998,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:9,1,6.453584833107998,6.453584833107998,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:addon:1:10,1,6.453584833107998,6.453584833107998,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,0:absent:1,1,6.009509576228853,6.009509576228853,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:1,1,3.172952508531451,3.172952508531451,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:2,1,3.172952508531451,3.172952508531451,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:3,1,3.172952508531451,3.172952508531451,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:4,1,3.404481728528943,3.404481728528943,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:5,1,3.404481728528943,3.404481728528943,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:6,1,3.404481728528943,3.404481728528943,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:7,1,4.165371869534719,4.165371869534719,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:8,1,4.165371869534719,4.165371869534719,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:9,1,4.165371869534719,4.165371869534719,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:0:10,1,4.165371869534719,4.165371869534719,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:absent:0,1,3.645540542186883,3.645540542186883,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:1,1,6.399554788421992,6.399554788421992,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:2,1,6.399554788421992,6.399554788421992,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:3,1,6.399554788421992,6.399554788421992,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:4,1,6.849871928772078,6.849871928772078,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:5,1,6.849871928772078,6.849871928772078,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:6,1,6.849871928772078,6.849871928772078,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:7,1,8.314514084053135,8.314514084053135,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:8,1,8.314514084053135,8.314514084053135,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:9,1,8.314514084053135,8.314514084053135,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:addon:1:10,1,8.314514084053135,8.314514084053135,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-SDI,sensitivity,1:absent:1,1,7.31640828686958,7.31640828686958,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,0:addon:0:None,1,7.028481262853436,7.028481262853436,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,0:absent:0,1,1.810194507250319,1.810194507250319,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,0:addon:1:None,1,14.419258947385858,14.419258947385858,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,0:absent:1,1,3.946633222655353,3.946633222655353,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,1:addon:0:None,1,9.734895864327976,9.734895864327976,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,1:absent:0,1,2.6701799739716785,2.6701799739716785,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,1:addon:1:None,1,17.553127741926126,17.553127741926126,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-UACR,sensitivity,1:absent:1,1,5.1375701490482175,5.1375701490482175,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:1,1,8.383114657825816,8.904960833439029,0.5218461756132129,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:2,1,8.383114657825816,8.904960833439029,0.5218461756132129,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:3,1,8.383114657825816,8.904960833439029,0.5218461756132129,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:4,1,9.534950203274946,10.120577182625121,0.5856269793501756,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:5,1,9.534950203274946,10.120577182625121,0.5856269793501756,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:6,1,9.534950203274946,10.120577182625121,0.5856269793501756,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:7,1,10.309860487024745,10.937327477280267,0.6274669902555221,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:8,1,10.309860487024745,10.937327477280267,0.6274669902555221,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:9,1,10.309860487024745,10.937327477280267,0.6274669902555221,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:0:10,1,10.309860487024745,10.937327477280267,0.6274669902555221,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:absent:0,1,1.851661073054665,1.851661073054665,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:1,1,13.87921405398416,13.107812386628781,-0.771401667355379,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:2,1,13.87921405398416,13.107812386628781,-0.771401667355379,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:3,1,13.87921405398416,13.107812386628781,-0.771401667355379,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:4,1,15.657155128758532,14.803922564319068,-0.8532325644394643,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:5,1,15.657155128758532,14.803922564319068,-0.8532325644394643,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:6,1,15.657155128758532,14.803922564319068,-0.8532325644394643,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:7,1,16.83701711336662,15.931633288105056,-0.9053838252615645,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:8,1,16.83701711336662,15.931633288105056,-0.9053838252615645,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:9,1,16.83701711336662,15.931633288105056,-0.9053838252615645,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:addon:1:10,1,16.83701711336662,15.931633288105056,-0.9053838252615645,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,0:absent:1,1,3.016450614467683,3.016450614467683,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:1,1,10.780711761843982,11.068398925258933,0.28768716341495093,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:2,1,10.780711761843982,11.068398925258933,0.28768716341495093,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:3,1,10.780711761843982,11.068398925258933,0.28768716341495093,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:4,1,11.423169994752211,11.725748186664527,0.30257819191231583,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:5,1,11.423169994752211,11.725748186664527,0.30257819191231583,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:6,1,11.423169994752211,11.725748186664527,0.30257819191231583,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:7,1,13.63820479250846,13.990188161164358,0.3519833686558975,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:8,1,13.63820479250846,13.990188161164358,0.3519833686558975,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:9,1,13.63820479250846,13.990188161164358,0.3519833686558975,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:0:10,1,13.63820479250846,13.990188161164358,0.3519833686558975,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:absent:0,1,2.677575172617628,2.677575172617628,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:1,1,15.852876072075214,15.462453760077576,-0.39042231199763755,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:2,1,15.852876072075214,15.462453760077576,-0.39042231199763755,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:3,1,15.852876072075214,15.462453760077576,-0.39042231199763755,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:4,1,16.740884702992258,16.3328375312146,-0.4080471717776568,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:5,1,16.740884702992258,16.3328375312146,-0.4080471717776568,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:6,1,16.740884702992258,16.3328375312146,-0.4080471717776568,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:7,1,19.757066097620655,19.292536836594657,-0.4645292610259979,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:8,1,19.757066097620655,19.292536836594657,-0.4645292610259979,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:9,1,19.757066097620655,19.292536836594657,-0.4645292610259979,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:addon:1:10,1,19.757066097620655,19.292536836594657,-0.4645292610259979,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-ASCVD-full,sensitivity,1:absent:1,1,3.998056012554259,3.998056012554259,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,0:addon:0:None,1,3.9319700841513123,3.9319700841513123,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,0:absent:0,1,3.9319700841513123,3.9319700841513123,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,0:addon:1:None,1,9.094930564687644,9.094930564687644,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,0:absent:1,1,9.094930564687644,9.094930564687644,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,1:addon:0:None,1,5.411748902564318,5.411748902564318,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,1:absent:0,1,5.411748902564318,5.411748902564318,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,1:addon:1:None,1,11.213105963373044,11.213105963373044,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD,sensitivity,1:absent:1,1,11.213105963373044,11.213105963373044,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,0:addon:0:None,1,6.246332364854594,6.890877400317225,0.644545035462631,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,0:absent:0,1,3.8489697361976374,3.8489697361976374,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,0:addon:1:None,1,11.46061531303598,10.43654625107043,-1.02406906196555,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,0:absent:1,1,6.543205805350312,6.543205805350312,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,1:addon:0:None,1,8.374321093166055,8.315698101159832,-0.058622992006222674,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,1:absent:0,1,5.253741533506609,5.253741533506609,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,1:addon:1:None,1,12.9331544244055,13.019706481179554,0.08655205677405498,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-HbA1c,sensitivity,1:absent:1,1,8.325373127302042,8.325373127302042,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:1,1,3.3248396323998666,3.3248396323998666,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:2,1,3.3248396323998666,3.3248396323998666,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:3,1,3.3248396323998666,3.3248396323998666,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:4,1,3.8211522064076098,3.8211522064076098,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:5,1,3.8211522064076098,3.8211522064076098,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:6,1,3.8211522064076098,3.8211522064076098,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:7,1,4.19752218346553,4.19752218346553,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:8,1,4.19752218346553,4.19752218346553,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:9,1,4.19752218346553,4.19752218346553,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:0:10,1,4.19752218346553,4.19752218346553,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:absent:0,1,3.987065369361393,3.987065369361393,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:1,1,7.725023037770991,7.725023037770991,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:2,1,7.725023037770991,7.725023037770991,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:3,1,7.725023037770991,7.725023037770991,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:4,1,8.818255914178097,8.818255914178097,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:5,1,8.818255914178097,8.818255914178097,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:6,1,8.818255914178097,8.818255914178097,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:7,1,9.63750283206766,9.63750283206766,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:8,1,9.63750283206766,9.63750283206766,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:9,1,9.63750283206766,9.63750283206766,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:addon:1:10,1,9.63750283206766,9.63750283206766,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,0:absent:1,1,9.180431269720472,9.180431269720472,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:1,1,4.7188929992506825,4.7188929992506825,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:2,1,4.7188929992506825,4.7188929992506825,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:3,1,4.7188929992506825,4.7188929992506825,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:4,1,5.135144093509837,5.135144093509837,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:5,1,5.135144093509837,5.135144093509837,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:6,1,5.135144093509837,5.135144093509837,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:7,1,6.218958296082844,6.218958296082844,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:8,1,6.218958296082844,6.218958296082844,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:9,1,6.218958296082844,6.218958296082844,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:0:10,1,6.218958296082844,6.218958296082844,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:absent:0,1,5.445214769612081,5.445214769612081,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:1,1,9.879906051022195,9.879906051022195,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:2,1,9.879906051022195,9.879906051022195,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:3,1,9.879906051022195,9.879906051022195,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:4,1,10.700281793410513,10.700281793410513,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:5,1,10.700281793410513,10.700281793410513,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:6,1,10.700281793410513,10.700281793410513,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:7,1,12.800178638531845,12.800178638531845,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:8,1,12.800178638531845,12.800178638531845,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:9,1,12.800178638531845,12.800178638531845,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:addon:1:10,1,12.800178638531845,12.800178638531845,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-SDI,sensitivity,1:absent:1,1,11.306337234290343,11.306337234290343,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,0:addon:0:None,1,12.418185795487863,12.418185795487863,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,0:absent:0,1,2.578941450498484,2.578941450498484,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,0:addon:1:None,1,24.57130153168039,24.57130153168039,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,0:absent:1,1,5.7331706579231465,5.7331706579231465,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,1:addon:0:None,1,16.96546324765414,16.96546324765414,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,1:absent:0,1,3.6354797081345973,3.6354797081345973,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,1:addon:1:None,1,29.58388464717567,29.58388464717567,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-UACR,sensitivity,1:absent:1,1,7.199018856469448,7.199018856469448,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:1,1,14.643594400946542,15.17891374058403,0.5353193396374873,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:2,1,14.643594400946542,15.17891374058403,0.5353193396374873,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:3,1,14.643594400946542,15.17891374058403,0.5353193396374873,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:4,1,16.429204634484,17.016786253296853,0.5875816188128518,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:5,1,16.429204634484,17.016786253296853,0.5875816188128518,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:6,1,16.429204634484,17.016786253296853,0.5875816188128518,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:7,1,17.701945786901867,18.325065105146034,0.6231193182441679,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:8,1,17.701945786901867,18.325065105146034,0.6231193182441679,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:9,1,17.701945786901867,18.325065105146034,0.6231193182441679,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:0:10,1,17.701945786901867,18.325065105146034,0.6231193182441679,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:absent:0,1,2.6627183496226414,2.6627183496226414,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:1,1,23.12595115377913,22.384324779435328,-0.7416263743438023,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:2,1,23.12595115377913,22.384324779435328,-0.7416263743438023,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:3,1,23.12595115377913,22.384324779435328,-0.7416263743438023,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:4,1,25.63524317468804,24.839147506133592,-0.7960956685544467,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:5,1,25.63524317468804,24.839147506133592,-0.7960956685544467,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:6,1,25.63524317468804,24.839147506133592,-0.7960956685544467,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:7,1,27.387441107539534,26.556363170162296,-0.8310779373772377,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:8,1,27.387441107539534,26.556363170162296,-0.8310779373772377,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:9,1,27.387441107539534,26.556363170162296,-0.8310779373772377,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:addon:1:10,1,27.387441107539534,26.556363170162296,-0.8310779373772377,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,0:absent:1,1,4.396458555174965,4.396458555174965,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:1,1,19.698997327174137,19.020899722249894,-0.6780976049242433,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:2,1,19.698997327174137,19.020899722249894,-0.6780976049242433,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:3,1,19.698997327174137,19.020899722249894,-0.6780976049242433,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:4,1,20.999239269595993,20.287691452121077,-0.7115478174749157,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:5,1,20.999239269595993,20.287691452121077,-0.7115478174749157,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:6,1,20.999239269595993,20.287691452121077,-0.7115478174749157,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:7,1,24.413501249587625,23.62085390568242,-0.7926473439052053,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:8,1,24.413501249587625,23.62085390568242,-0.7926473439052053,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:9,1,24.413501249587625,23.62085390568242,-0.7926473439052053,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:0:10,1,24.413501249587625,23.62085390568242,-0.7926473439052053,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:absent:0,1,3.6346910160231087,3.6346910160231087,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:1,1,27.322480875426773,28.193492836861616,0.8710119614348422,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:2,1,27.322480875426773,28.193492836861616,0.8710119614348422,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:3,1,27.322480875426773,28.193492836861616,0.8710119614348422,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:4,1,28.944538839552493,29.846025083382127,0.901486243829634,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:5,1,28.944538839552493,29.846025083382127,0.901486243829634,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:6,1,28.944538839552493,29.846025083382127,0.901486243829634,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:7,1,33.10922169301834,34.078209149515224,0.9689874564968832,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:8,1,33.10922169301834,34.078209149515224,0.9689874564968832,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:9,1,33.10922169301834,34.078209149515224,0.9689874564968832,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:addon:1:10,1,33.10922169301834,34.078209149515224,0.9689874564968832,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-CVD-full,sensitivity,1:absent:1,1,5.693141587307204,5.693141587307204,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,0:addon:0:None,1,1.6248956925819162,1.6248956925819162,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,0:absent:0,1,1.6248956925819162,1.6248956925819162,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,0:addon:1:None,1,4.612455126069547,4.612455126069547,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,0:absent:1,1,4.612455126069547,4.612455126069547,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,1:addon:0:None,1,2.2257463874241266,2.2257463874241266,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,1:absent:0,1,2.2257463874241266,2.2257463874241266,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,1:addon:1:None,1,5.580950570904039,5.580950570904039,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF,sensitivity,1:absent:1,1,5.580950570904039,5.580950570904039,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,0:addon:0:None,1,3.1850647535955137,3.1585211284913446,-0.026543625104169077,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,0:absent:0,1,1.6055415174672047,1.6055415174672047,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,0:addon:1:None,1,6.23087376819629,6.281562109889306,0.05068834169301617,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,0:absent:1,1,3.217470541369267,3.217470541369267,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,1:addon:0:None,1,3.929044647950651,3.7288098721344696,-0.20023477581618154,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,1:absent:0,1,2.146585344156611,2.146585344156611,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,1:addon:1:None,1,6.6508031003155,6.996543664240914,0.3457405639254141,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-HbA1c,sensitivity,1:absent:1,1,3.8786590158195358,3.8786590158195358,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:1,1,1.4590027542108255,1.4590027542108255,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:2,1,1.4590027542108255,1.4590027542108255,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:3,1,1.4590027542108255,1.4590027542108255,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:4,1,1.6652737311574022,1.6652737311574022,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:5,1,1.6652737311574022,1.6652737311574022,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:6,1,1.6652737311574022,1.6652737311574022,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:7,1,1.865028750453291,1.865028750453291,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:8,1,1.865028750453291,1.865028750453291,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:9,1,1.865028750453291,1.865028750453291,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:0:10,1,1.865028750453291,1.865028750453291,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:absent:0,1,1.761526401566443,1.761526401566443,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:1,1,4.104721935309848,4.104721935309848,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:2,1,4.104721935309848,4.104721935309848,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:3,1,4.104721935309848,4.104721935309848,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:4,1,4.667323104997351,4.667323104997351,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:5,1,4.667323104997351,4.667323104997351,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:6,1,4.667323104997351,4.667323104997351,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:7,1,5.208111436841947,5.208111436841947,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:8,1,5.208111436841947,5.208111436841947,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:9,1,5.208111436841947,5.208111436841947,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:addon:1:10,1,5.208111436841947,5.208111436841947,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,0:absent:1,1,4.928397470600755,4.928397470600755,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:1,1,1.9119309620571716,1.9119309620571716,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:2,1,1.9119309620571716,1.9119309620571716,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:3,1,1.9119309620571716,1.9119309620571716,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:4,1,2.157964598715,2.157964598715,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:5,1,2.157964598715,2.157964598715,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:6,1,2.157964598715,2.157964598715,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:7,1,2.7158507008818265,2.7158507008818265,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:8,1,2.7158507008818265,2.7158507008818265,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:9,1,2.7158507008818265,2.7158507008818265,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:0:10,1,2.7158507008818265,2.7158507008818265,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:absent:0,1,2.278705371435086,2.278705371435086,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:1,1,4.821825191409239,4.821825191409239,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:2,1,4.821825191409239,4.821825191409239,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:3,1,4.821825191409239,4.821825191409239,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:4,1,5.421616474368135,5.421616474368135,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:5,1,5.421616474368135,5.421616474368135,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:6,1,5.421616474368135,5.421616474368135,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:7,1,6.764899042473123,6.764899042473123,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:8,1,6.764899042473123,6.764899042473123,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:9,1,6.764899042473123,6.764899042473123,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:addon:1:10,1,6.764899042473123,6.764899042473123,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-SDI,sensitivity,1:absent:1,1,5.714297828161558,5.714297828161558,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,0:addon:0:None,1,7.040510434483352,7.040510434483352,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,0:absent:0,1,0.9750688845879424,0.9750688845879424,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,0:addon:1:None,1,17.027765804529324,17.027765804529324,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,0:absent:1,1,2.598780568523401,2.598780568523401,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,1:addon:0:None,1,9.570803863952534,9.570803863952534,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,1:absent:0,1,1.3730974662449054,1.3730974662449054,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,1:addon:1:None,1,20.133819755539665,20.133819755539665,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-UACR,sensitivity,1:absent:1,1,3.209677695117335,3.209677695117335,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:1,1,9.573859471973682,9.098627617030248,-0.47523185494343423,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:2,1,9.573859471973682,9.098627617030248,-0.47523185494343423,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:3,1,9.573859471973682,9.098627617030248,-0.47523185494343423,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:4,1,10.676747656565139,10.15291687377862,-0.5238307827865185,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:5,1,10.676747656565139,10.15291687377862,-0.5238307827865185,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:6,1,10.676747656565139,10.15291687377862,-0.5238307827865185,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:7,1,11.773228375564306,11.202348010576868,-0.5708803649874383,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:8,1,11.773228375564306,11.202348010576868,-0.5708803649874383,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:9,1,11.773228375564306,11.202348010576868,-0.5708803649874383,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:0:10,1,11.773228375564306,11.202348010576868,-0.5708803649874383,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:absent:0,1,1.080858557322049,1.080858557322049,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:1,1,16.047137606449123,16.81815079246938,0.7710131860202551,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:2,1,16.047137606449123,16.81815079246938,0.7710131860202551,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:3,1,16.047137606449123,16.81815079246938,0.7710131860202551,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:4,1,17.749361808508503,18.584056897200025,0.8346950886915216,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:5,1,17.749361808508503,18.584056897200025,0.8346950886915216,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:6,1,17.749361808508503,18.584056897200025,0.8346950886915216,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:7,1,19.4143159349458,20.307976522158494,0.8936605872126933,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:8,1,19.4143159349458,20.307976522158494,0.8936605872126933,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:9,1,19.4143159349458,20.307976522158494,0.8936605872126933,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:addon:1:10,1,19.4143159349458,20.307976522158494,0.8936605872126933,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,0:absent:1,1,2.043978312891124,2.043978312891124,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:1,1,12.066441996681295,11.122987337217886,-0.9434546594634092,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:2,1,12.066441996681295,11.122987337217886,-0.9434546594634092,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:3,1,12.066441996681295,11.122987337217886,-0.9434546594634092,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:4,1,13.290475350492855,12.264664207426886,-1.0258111430659689,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:5,1,13.290475350492855,12.264664207426886,-1.0258111430659689,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:6,1,13.290475350492855,12.264664207426886,-1.0258111430659689,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:7,1,16.123969932891136,14.91708265935275,-1.2068872735383849,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:8,1,16.123969932891136,14.91708265935275,-1.2068872735383849,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:9,1,16.123969932891136,14.91708265935275,-1.2068872735383849,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:0:10,1,16.123969932891136,14.91708265935275,-1.2068872735383849,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:absent:0,1,1.3918062500856685,1.3918062500856685,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:1,1,18.237203618497443,19.650669897669147,1.413466279171704,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:2,1,18.237203618497443,19.650669897669147,1.413466279171704,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:3,1,18.237203618497443,19.650669897669147,1.413466279171704,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:4,1,19.945222698837433,21.456329046500468,1.5111063476630342,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:5,1,19.945222698837433,21.456329046500468,1.5111063476630342,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:6,1,19.945222698837433,21.456329046500468,1.5111063476630342,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:7,1,23.807937344655418,25.518408148930853,1.7104708042754346,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:8,1,23.807937344655418,25.518408148930853,1.7104708042754346,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:9,1,23.807937344655418,25.518408148930853,1.7104708042754346,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:addon:1:10,1,23.807937344655418,25.518408148930853,1.7104708042754346,,,,,reverse HbA1c terms only; not independent corrected evidence,
+PREVENT-HF-full,sensitivity,1:absent:1,1,2.453841274311392,2.453841274311392,0.0,,,,,reverse HbA1c terms only; not independent corrected evidence,
+SMART2,one change,0:interior,1,24.278094917453853,92.99316361508185,68.715068697628,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,0:interior,1,24.278094917453853,96.24406133659168,71.96596641913783,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,0:interior,1,24.278094917453853,20.169391316736917,-4.108703600716936,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,0:interior,1,24.278094917453853,24.278094917453863,1.0658141036401503e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,0:region:europe_moderate,1,27.775465946371234,95.54119747099922,67.765731524628,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,0:region:europe_moderate,1,27.775465946371234,97.8503478064358,70.07488186006458,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,0:region:europe_moderate,1,27.775465946371234,23.169325424017863,-4.606140522353371,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,0:region:europe_moderate,1,27.775465946371234,27.77546594637125,1.4210854715202004e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,0:region:europe_high,1,35.991213613477846,98.59423145805346,62.60301784457561,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,0:region:europe_high,1,35.991213613477846,99.48301986513663,63.49180625165878,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,0:region:europe_high,1,35.991213613477846,30.328674974541848,-5.662538638935999,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,0:region:europe_high,1,35.991213613477846,35.99121361347785,7.105427357601002e-15,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,0:region:europe_very_high,1,62.94823083895573,99.99244212808836,37.044211289132626,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,0:region:europe_very_high,1,62.94823083895573,99.99918416118942,37.05095332223369,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,0:region:europe_very_high,1,62.94823083895573,55.2559544164542,-7.6922764225015285,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,0:region:europe_very_high,1,62.94823083895573,62.94823083895575,2.1316282072803006e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,0:antithrombotic:flip,1,20.169391316736906,88.38891512380076,68.21952380706385,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,0:antithrombotic:flip,1,20.169391316736906,92.99316361508184,72.82377229834493,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,0:antithrombotic:flip,1,20.169391316736906,16.678467948893815,-3.4909233678430915,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,0:antithrombotic:flip,1,20.169391316736906,20.169391316736917,1.0658141036401503e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,1:interior,1,30.981455041128093,97.11110418757521,66.12964914644712,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,1:interior,1,30.981455041128093,98.74203375058312,67.76057870945502,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,1:interior,1,30.981455041128093,25.943651021961333,-5.03780401916676,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,1:interior,1,30.981455041128093,30.981455041128104,1.0658141036401503e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,1:region:europe_moderate,1,35.19864894136817,98.41875316751052,63.22010422614235,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,1:region:europe_moderate,1,35.19864894136817,99.40221804145104,64.20356910008286,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,1:region:europe_moderate,1,35.19864894136817,29.630723000609937,-5.567925940758233,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,1:region:europe_moderate,1,35.19864894136817,35.198648941368184,1.4210854715202004e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,1:region:europe_high,1,44.83561031429015,99.66068006831384,54.82506975402369,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,1:region:europe_high,1,44.83561031429015,99.91059339627645,55.0749830819863,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,1:region:europe_high,1,44.83561031429015,38.234829862109976,-6.6007804521801745,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,1:region:europe_high,1,44.83561031429015,44.83561031429018,2.842170943040401e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,1:region:europe_very_high,1,73.38711164815236,99.99968036015758,26.612568712005228,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,1:region:europe_very_high,1,73.38711164815236,99.9999835702574,26.612871922105043,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,1:region:europe_very_high,1,73.38711164815236,65.77649158399072,-7.610620064161637,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,1:region:europe_very_high,1,73.38711164815236,73.38711164815237,1.4210854715202004e-14,,,,,SBP/10; inferred=True; no new display,
+SMART2,one change,1:antithrombotic:flip,1,25.943651021961333,94.335092528599,68.39144150663768,,,,,SBP/1; inferred=False; no new display,
+SMART2,one change,1:antithrombotic:flip,1,25.943651021961333,97.1111041875752,71.16745316561386,,,,,SBP/1; inferred=True; no new display,
+SMART2,one change,1:antithrombotic:flip,1,25.943651021961333,21.59469282182277,-4.348958200138565,,,,,SBP/10; inferred=False; no new display,
+SMART2,one change,1:antithrombotic:flip,1,25.943651021961333,25.943651021961344,1.0658141036401503e-14,,,,,SBP/10; inferred=True; no new display,

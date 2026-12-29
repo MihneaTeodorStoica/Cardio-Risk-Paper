@@ -1,0 +1,9 @@
+round,sbp_divisor,center,comparable,compatible,ties,max_outside_interval_pp,both_rounds_entered_unique,both_rounds_predictors_unique,excluded
+1,1,published,30,0,0,74.24075382553734,49,41,
+2,1,published,20,0,0,70.7279373014606,49,41,120;121 unsupported treatment modes
+1,1,inferred,30,0,0,74.96411824094248,49,41,
+2,1,inferred,20,0,0,70.7469380484413,49,41,120;121 unsupported treatment modes
+1,10,published,30,0,0,7.593754970229246,49,41,
+2,10,published,20,0,0,7.642399152847017,49,41,120;121 unsupported treatment modes
+1,10,inferred,30,30,0,0.0,49,41,
+2,10,inferred,20,20,0,0.0,49,41,120;121 unsupported treatment modes

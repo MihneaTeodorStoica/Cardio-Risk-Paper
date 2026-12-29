@@ -1,0 +1,17 @@
+basis,omit_replacement,cohort,group,calls,menu,strategy,patches,repositories,exposed,detection,probability,equal_repository,omit_one_low,omit_one_high,mean_calls
+native,0,new,repairs,4,generated,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+native,0,new,repairs,4,original,balanced,4,4,3,1/2,0.500000,1/2,1/3,2/3,5/2
+native,0,new,repairs,5,generated,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+native,0,new,repairs,5,original,balanced,4,4,3,1/2,0.500000,1/2,1/3,2/3,3
+native,1,new,repairs,4,generated,ordered,3,3,1,1/3,0.333333,1/3,0,1/2,3
+native,1,new,repairs,4,original,balanced,3,3,2,1/3,0.333333,1/3,0,1/2,3
+native,1,new,repairs,5,generated,ordered,3,3,1,1/3,0.333333,1/3,0,1/2,11/3
+native,1,new,repairs,5,original,balanced,3,3,2,1/3,0.333333,1/3,0,1/2,11/3
+before formatting; ignore sentinel,0,new,repairs,4,generated,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+before formatting; ignore sentinel,0,new,repairs,4,original,balanced,4,4,3,1/2,0.500000,1/2,1/3,2/3,5/2
+before formatting; ignore sentinel,0,new,repairs,5,generated,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+before formatting; ignore sentinel,0,new,repairs,5,original,balanced,4,4,3,1/2,0.500000,1/2,1/3,2/3,3
+before formatting; ignore sentinel,1,new,repairs,4,generated,ordered,3,3,1,1/3,0.333333,1/3,0,1/2,3
+before formatting; ignore sentinel,1,new,repairs,4,original,balanced,3,3,2,1/3,0.333333,1/3,0,1/2,3
+before formatting; ignore sentinel,1,new,repairs,5,generated,ordered,3,3,1,1/3,0.333333,1/3,0,1/2,11/3
+before formatting; ignore sentinel,1,new,repairs,5,original,balanced,3,3,2,1/3,0.333333,1/3,0,1/2,11/3

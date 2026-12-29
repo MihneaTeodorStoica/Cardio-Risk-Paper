@@ -1,0 +1,19 @@
+{
+  "fragments": {},
+  "figures": {
+    "tables/audit-development/threshold.pdf": "a7716a52b9dcc61225a2b5c25f3ae0d735d70d26549476c9021c80cae1a0e7c2",
+    "tables/audit-development/threshold.png": "87a2f082977952df2b4133d701d8c599e3b713b40f6645bba1d40afd869e8f3a",
+    "tables/audit-development/threshold.svg": "5f081e606dfe8d8df139c38f2fcc037d6ba006fa98acf545192adc3933956b5f"
+  },
+  "aggregate_files_sha256": {
+    "threshold.json": "59d695f674a9a563d77a17dc8aacdc84c3262efb82d464d922a8166c857104f1"
+  },
+  "source_files_sha256": {
+    "paper/threshold_figure.py": "d01a0f1bc58737d8c6be81402c4924a62406c6881d40a559098d2085183b0880",
+    "paper/build_displays.py": "7bc8a5baf22ff9e2473b692a2e82a7351e0d747615ba2e2e8e70ad105b29b35b",
+    "paper/requirements.lock": "d04c4213d898e2fe6064d6d833c43dc77b19b7903d60cf3ea70fdbe6e641439d",
+    "experiments/audit/development/esc-color-cases.csv": "5f6f067ee497809738967e83ed3a1bcf286c61bd1608607ba1246a60a1762c70",
+    "experiments/audit/development/esc-cell-bands.csv": "b50a061c6f7a049abc6c8a85fc0c28e73fd8da3e1420352274d6fe9796a3ac0b",
+    "experiments/audit/development/esc-pressure-steps.csv": "fe6d6e16f37c5ba76426229f9557ff1c3692ba7781e2dbd3d1ca8dfc3ef05ebd"
+  }
+}

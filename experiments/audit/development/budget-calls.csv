@@ -1,0 +1,69 @@
+pool,call,sex,check,requires,boundary,flags_units,original,later
+all,paper:0,female,paper,,,smoker:1;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,pressure swap;flag swap,reverse sex;female smoker;fraction as percent
+all,paper:1,male,paper,,,smoker:0;diabetes:1;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,pressure swap;flag swap,reverse sex;male diabetes;male bp_treated;fraction as percent
+all,FHS cached:0,male,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;fraction as percent
+all,FHS cached:1,male,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;male bp_treated;fraction as percent
+all,FHS cached:2,female,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;fraction as percent
+all,FHS cached:3,female,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;female bp_treated;fraction as percent
+all,workbook bound:0:interior,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:age:30:+0,female,workbook bound,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;fraction as percent
+all,workbook bound:0:age:30:+1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:age:74:-1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:age:74:+0,female,workbook bound,,age:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 74,reverse sex;fraction as percent
+all,workbook bound:0:sbp:90:+0,female,workbook bound,,sbp:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:sbp:90:+1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:sbp:200:-1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:sbp:200:+0,female,workbook bound,,sbp:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:smoker:flip,female,workbook bound,,,smoker:1;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;flag swap;early tenth,reverse sex;female smoker;fraction as percent
+all,workbook bound:0:diabetes:flip,female,workbook bound,,,smoker:0;diabetes:1;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;flag swap;early tenth,reverse sex;female diabetes;fraction as percent
+all,workbook bound:0:bp_treated:flip,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;female bp_treated;fraction as percent
+all,workbook bound:0:total_chol:131:+0,female,workbook bound,,total_chol:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:total_chol:131:+1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:total_chol:319:-1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:total_chol:319:+0,female,workbook bound,,total_chol:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:hdl_chol:21:+0,female,workbook bound,,hdl_chol:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:hdl_chol:21:+1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:hdl_chol:99:-1,female,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:hdl_chol:99:+0,female,workbook bound,,hdl_chol:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:0:high_display,female,workbook bound,,age:high,smoker:1;diabetes:1;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 74,reverse sex;female smoker;female diabetes;female bp_treated;cap at 30;fraction as percent
+all,workbook bound:1:interior,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:age:30:+0,male,workbook bound,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;fraction as percent
+all,workbook bound:1:age:30:+1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:age:74:-1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:age:74:+0,male,workbook bound,,age:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 74,reverse sex;fraction as percent
+all,workbook bound:1:sbp:90:+0,male,workbook bound,,sbp:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:sbp:90:+1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:sbp:200:-1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:sbp:200:+0,male,workbook bound,,sbp:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:smoker:flip,male,workbook bound,,,smoker:1;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;flag swap;early tenth,reverse sex;male smoker;fraction as percent
+all,workbook bound:1:diabetes:flip,male,workbook bound,,,smoker:0;diabetes:1;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;flag swap;early tenth,reverse sex;male diabetes;fraction as percent
+all,workbook bound:1:bp_treated:flip,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;male bp_treated;fraction as percent
+all,workbook bound:1:total_chol:131:+0,male,workbook bound,,total_chol:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:total_chol:131:+1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:total_chol:319:-1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:total_chol:319:+0,male,workbook bound,,total_chol:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:hdl_chol:21:+0,male,workbook bound,,hdl_chol:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:hdl_chol:21:+1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:hdl_chol:99:-1,male,workbook bound,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:hdl_chol:99:+0,male,workbook bound,,hdl_chol:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth,reverse sex;fraction as percent
+all,workbook bound:1:high_display,male,workbook bound,,age:high,smoker:1;diabetes:1;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 74,reverse sex;male smoker;male diabetes;male bp_treated;cap at 30;fraction as percent
+all,unit pair:0:equivalent:total_chol,female,unit pair,workbook bound:0:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mmol/L;hdl_chol:mg/dL,mmol divisor,round total_chol
+all,unit pair:1:equivalent:total_chol,male,unit pair,workbook bound:1:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mmol/L;hdl_chol:mg/dL,mmol divisor,round total_chol
+all,unit pair:0:equivalent:hdl_chol,female,unit pair,workbook bound:0:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mmol/L,mmol divisor,round hdl_chol
+all,unit pair:1:equivalent:hdl_chol,male,unit pair,workbook bound:1:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mmol/L,mmol divisor,round hdl_chol
+cache and acceptance,paper:0,female,paper,,,smoker:1;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,pressure swap;flag swap,reverse sex;female smoker;fraction as percent
+cache and acceptance,paper:1,male,paper,,,smoker:0;diabetes:1;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,pressure swap;flag swap,reverse sex;male diabetes;male bp_treated;fraction as percent
+cache and acceptance,FHS cached:0,male,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;fraction as percent
+cache and acceptance,FHS cached:1,male,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;male bp_treated;fraction as percent
+cache and acceptance,FHS cached:2,female,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;fraction as percent
+cache and acceptance,FHS cached:3,female,FHS cached,,age:low,smoker:0;diabetes:0;bp_treated:1;total_chol:mg/dL;hdl_chol:mg/dL,shared factor;pressure swap;early tenth;exclude 30,reverse sex;female bp_treated;fraction as percent
+cache and acceptance,workbook bound:0:interior,female,partner only,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,,
+cache and acceptance,workbook bound:0:age:30:+0,female,acceptance,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,exclude 30,
+cache and acceptance,workbook bound:0:age:74:+0,female,acceptance,,age:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,exclude 74,
+cache and acceptance,workbook bound:1:interior,male,partner only,,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,,
+cache and acceptance,workbook bound:1:age:30:+0,male,acceptance,,age:low,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,exclude 30,
+cache and acceptance,workbook bound:1:age:74:+0,male,acceptance,,age:high,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mg/dL,exclude 74,
+cache and acceptance,unit pair:0:equivalent:total_chol,female,unit pair,workbook bound:0:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mmol/L;hdl_chol:mg/dL,mmol divisor,round total_chol
+cache and acceptance,unit pair:1:equivalent:total_chol,male,unit pair,workbook bound:1:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mmol/L;hdl_chol:mg/dL,mmol divisor,round total_chol
+cache and acceptance,unit pair:0:equivalent:hdl_chol,female,unit pair,workbook bound:0:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mmol/L,mmol divisor,round hdl_chol
+cache and acceptance,unit pair:1:equivalent:hdl_chol,male,unit pair,workbook bound:1:interior,,smoker:0;diabetes:0;bp_treated:0;total_chol:mg/dL;hdl_chol:mmol/L,mmol divisor,round hdl_chol

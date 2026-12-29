@@ -1,0 +1,31 @@
+task,first,second,source,n,changed,detected,indeterminate
+Framingham-CVD-labs,age,sbp,paper,2,2,1,0
+Framingham-CVD-labs,age,sbp,FHS cached,4,4,4,0
+Framingham-CVD-labs,age,sbp,boundary,42,2,2,0
+Framingham-CVD-labs,age,sbp,unit pair,4,0,0,0
+Framingham-CVD-labs,age,total_chol,paper,2,2,2,0
+Framingham-CVD-labs,age,total_chol,FHS cached,4,4,4,0
+Framingham-CVD-labs,age,total_chol,boundary,42,0,0,0
+Framingham-CVD-labs,age,total_chol,unit pair,4,0,0,0
+Framingham-CVD-labs,age,hdl_chol,paper,2,2,1,0
+Framingham-CVD-labs,age,hdl_chol,FHS cached,4,4,4,0
+Framingham-CVD-labs,age,hdl_chol,boundary,42,0,0,0
+Framingham-CVD-labs,age,hdl_chol,unit pair,4,0,0,0
+Framingham-CVD-labs,sbp,total_chol,paper,2,2,2,0
+Framingham-CVD-labs,sbp,total_chol,FHS cached,4,4,4,0
+Framingham-CVD-labs,sbp,total_chol,boundary,42,0,0,0
+Framingham-CVD-labs,sbp,total_chol,unit pair,4,0,0,0
+Framingham-CVD-labs,sbp,hdl_chol,paper,2,2,2,0
+Framingham-CVD-labs,sbp,hdl_chol,FHS cached,4,4,4,0
+Framingham-CVD-labs,sbp,hdl_chol,boundary,42,0,0,0
+Framingham-CVD-labs,sbp,hdl_chol,unit pair,4,0,0,0
+Framingham-CVD-labs,total_chol,hdl_chol,paper,2,2,2,0
+Framingham-CVD-labs,total_chol,hdl_chol,FHS cached,4,4,4,0
+Framingham-CVD-labs,total_chol,hdl_chol,boundary,42,0,0,0
+Framingham-CVD-labs,total_chol,hdl_chol,unit pair,4,0,0,0
+Framingham-CVD-BMI,age,sbp,FHS cached,4,4,4,0
+Framingham-CVD-BMI,age,sbp,boundary,32,2,2,0
+Framingham-CVD-BMI,age,bmi,FHS cached,4,4,4,0
+Framingham-CVD-BMI,age,bmi,boundary,32,0,0,0
+Framingham-CVD-BMI,sbp,bmi,FHS cached,4,4,4,0
+Framingham-CVD-BMI,sbp,bmi,boundary,32,0,0,0

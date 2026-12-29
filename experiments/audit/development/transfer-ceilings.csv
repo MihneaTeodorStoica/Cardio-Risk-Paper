@@ -1,0 +1,41 @@
+pool,calls,task,series,resolution,targets,in_pool,feasible,best_tie,worst_tie,no_alarm,budget_loss,rule_loss,tie_range,max_states,states_at_ceiling,minimum_states_lost,sets_at_ceiling_with_most_states
+Framingham-CVD-labs,5,Framingham-CVD-labs,previous,,11,11,11,10,10,0,0,1,0,17,15,2,2
+Framingham-CVD-labs,4,Framingham-CVD-labs,previous,,11,11,10,9,9,0,1,1,0,16,14,2,4
+Framingham-CVD-labs,5,Framingham-CVD-labs,common,,6,6,6,6,5,0,0,0,1,17,17,0,72
+Framingham-CVD-labs,4,Framingham-CVD-labs,common,,6,6,6,6,5,0,0,0,1,16,16,0,324
+PREVENT-ASCVD-UACR,5,PREVENT-ASCVD-UACR,previous,,2,2,2,2,2,0,0,0,0,18,18,0,12
+PREVENT-ASCVD-UACR,4,PREVENT-ASCVD-UACR,previous,,2,2,2,2,2,0,0,0,0,18,18,0,1
+PREVENT-ASCVD-UACR,5,PREVENT-ASCVD-UACR,common,,6,6,6,6,6,0,0,0,0,18,18,0,12
+PREVENT-ASCVD-UACR,4,PREVENT-ASCVD-UACR,common,,6,6,6,6,6,0,0,0,0,18,18,0,1
+QRISK3,5,QRISK3,previous,,2,2,2,2,2,0,0,0,0,46,46,0,22656
+QRISK3,4,QRISK3,previous,,2,2,2,2,2,0,0,0,0,45,45,0,576
+QRISK3,5,QRISK3,common,,6,4,4,2,1,2,0,2,1,46,44,2,4672
+QRISK3,4,QRISK3,common,,6,4,4,2,1,2,0,2,1,45,43,2,128
+SCORE2-Diabetes,5,SCORE2-Diabetes,previous,,2,2,2,2,2,0,0,0,0,8,8,0,7256
+SCORE2-Diabetes,4,SCORE2-Diabetes,previous,,2,2,2,2,2,0,0,0,0,7,7,0,2082
+SCORE2-Diabetes,5,SCORE2-Diabetes,common,,6,6,6,6,6,0,0,0,0,8,8,0,7256
+SCORE2-Diabetes,4,SCORE2-Diabetes,common,,6,6,6,6,6,0,0,0,0,7,7,0,2082
+preventr full,5,PREVENT-ASCVD-full,correction,internal,4,4,4,3,2,0,0,1,1,31,30,1,80
+preventr full,4,PREVENT-ASCVD-full,correction,internal,4,4,4,2,2,0,0,2,0,30,27,3,56
+preventr full,5,PREVENT-ASCVD-full,correction,public,4,4,4,3,2,0,0,1,1,31,30,1,60
+preventr full,4,PREVENT-ASCVD-full,correction,public,4,4,4,2,2,0,0,2,0,30,27,3,42
+preventr full,5,PREVENT-CVD-full,correction,internal,4,4,4,3,2,0,0,1,1,31,30,1,80
+preventr full,4,PREVENT-CVD-full,correction,internal,4,4,4,2,2,0,0,2,0,30,27,3,56
+preventr full,5,PREVENT-CVD-full,correction,public,4,4,4,3,2,0,0,1,1,31,30,1,60
+preventr full,4,PREVENT-CVD-full,correction,public,4,4,4,2,2,0,0,2,0,30,27,3,42
+preventr full,5,PREVENT-HF-full,correction,internal,4,4,4,3,2,0,0,1,1,31,30,1,80
+preventr full,4,PREVENT-HF-full,correction,internal,4,4,4,2,2,0,0,2,0,30,27,3,56
+preventr full,5,PREVENT-HF-full,correction,public,4,4,4,3,2,0,0,1,1,31,30,1,60
+preventr full,4,PREVENT-HF-full,correction,public,4,4,4,2,2,0,0,2,0,30,27,3,42
+preventr hba1c,5,PREVENT-ASCVD-HbA1c,correction,internal,4,4,4,4,2,0,0,0,2,23,23,0,250
+preventr hba1c,4,PREVENT-ASCVD-HbA1c,correction,internal,4,4,4,4,2,0,0,0,2,22,22,0,25
+preventr hba1c,5,PREVENT-ASCVD-HbA1c,correction,public,4,4,4,4,2,0,0,0,2,23,23,0,250
+preventr hba1c,4,PREVENT-ASCVD-HbA1c,correction,public,4,4,4,4,2,0,0,0,2,22,22,0,25
+preventr hba1c,5,PREVENT-CVD-HbA1c,correction,internal,4,4,4,4,2,0,0,0,2,23,23,0,250
+preventr hba1c,4,PREVENT-CVD-HbA1c,correction,internal,4,4,4,4,2,0,0,0,2,22,22,0,25
+preventr hba1c,5,PREVENT-CVD-HbA1c,correction,public,4,4,4,4,1,0,0,0,3,23,23,0,210
+preventr hba1c,4,PREVENT-CVD-HbA1c,correction,public,4,4,4,4,1,0,0,0,3,22,22,0,20
+preventr hba1c,5,PREVENT-HF-HbA1c,correction,internal,4,4,4,4,2,0,0,0,2,23,23,0,250
+preventr hba1c,4,PREVENT-HF-HbA1c,correction,internal,4,4,4,4,2,0,0,0,2,22,22,0,25
+preventr hba1c,5,PREVENT-HF-HbA1c,correction,public,4,4,4,4,1,0,0,0,3,23,23,0,60
+preventr hba1c,4,PREVENT-HF-HbA1c,correction,public,4,4,4,4,1,0,0,0,3,22,22,0,5

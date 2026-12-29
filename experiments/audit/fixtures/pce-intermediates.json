@@ -1,0 +1,11 @@
+{
+  "source": "Goff et al. 2013 ACC/AHA guideline, Appendix 7, Table A (Individual Sum and nonzero Coefficient × Value entries in print order); Table B (worked substitution). DOI: 10.1161/01.cir.0000437741.48606.98",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4700825/table/T11/",
+  "scope": "Post hoc arithmetic check of the four existing age-55 examples only. Historical equation labels follow the task register. No developer calculation or identification of an undocumented rounding method.",
+  "branches": {
+    "female/white": {"sum": "-29.67", "products": ["-119.41", "78.44", "72.59", "-66.91", "-53.12", "49.37", "9.37"]},
+    "female/african_american": {"sum": "86.16", "products": ["68.58", "5.04", "-74.01", "70.15", "133.19", "-116.79"]},
+    "male/white": {"sum": "60.69", "products": ["49.47", "63.55", "-57.24", "-31.26", "27.73", "8.45"]},
+    "male/african_american": {"sum": "18.97", "products": ["9.89", "1.62", "-1.20", "8.66"]}
+  }
+}

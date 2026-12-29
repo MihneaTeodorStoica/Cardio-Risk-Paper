@@ -1,0 +1,508 @@
+{
+  "female-terms": {
+    "repository": "cyhuang76/alice-gamma-net",
+    "commit_date": "2026-03-10",
+    "parent": "fb47d7be0e4212bcae8bc926f87a7a07b863f522",
+    "fixed": "5b05f58476ac94cd4b9ff3b4396a6873133e2315",
+    "license": "AGPL-3.0-or-later",
+    "kind": "arithmetic",
+    "scope": "ascvd_pooled_cohort; white equation only, TC and HDL in mg/dL, sex label, binary treatment/smoking/diabetes. Restore three log terms in women. Tenths of a percent; check the unchanged male branch separately.",
+    "documentation": "https://github.com/cyhuang76/alice-gamma-net/commit/5b05f58476ac94cd4b9ff3b4396a6873133e2315",
+    "files": {
+      "docs/app/gamma_compute.py": {
+        "parent": {
+          "bytes": 15071,
+          "sha256": "ad6916a2d33d4fcbfceaec599894f1a25f515b1e78b7e03c122acf93c5b5510a"
+        },
+        "fixed": {
+          "bytes": 15189,
+          "sha256": "4b53307c925821aa20a319630aae0060967b685fcac97fc71116f0bb678f48b3"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 35456,
+          "sha256": "ded64c258134709929f94bf6e4733b8c2e95ee9585c2a4c64a42674b9cd3ff70"
+        },
+        "fixed": {
+          "bytes": 35456,
+          "sha256": "ded64c258134709929f94bf6e4733b8c2e95ee9585c2a4c64a42674b9cd3ff70"
+        }
+      }
+    }
+  },
+  "category-cut": {
+    "repository": "Aabyyss/PulseIQ-",
+    "commit_date": "2026-10-15",
+    "parent": "89de034afc5090babd639570977269038650cee3",
+    "fixed": "76296c51deeb1886f1c910f20583818efd40610b",
+    "license": "MIT",
+    "kind": "category",
+    "scope": "ascvd_score; explicit white or african_american, named binary fields, mg/dL. Compare category of the returned one-decimal score. Score alone is the invariant comparison. Check the three cut values separately in the original category helper.",
+    "documentation": "https://github.com/Aabyyss/PulseIQ-/commit/76296c51deeb1886f1c910f20583818efd40610b",
+    "files": {
+      "cardio-ai-system/agents/risk_scores_agent.py": {
+        "parent": {
+          "bytes": 32277,
+          "sha256": "ae5ae20c91073fc24ed62b5f0e892fc9daa70b34ac535d3412aabe0455dd7eaa"
+        },
+        "fixed": {
+          "bytes": 32709,
+          "sha256": "91a0fab2211d4ae7af9c640559a63668157554a4efe16251a0f55a1880f94175"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 1077,
+          "sha256": "3d85e2283009e7a6de4f3060cea005579fea800ce21705748ae77224c8a1d124"
+        },
+        "fixed": {
+          "bytes": 1077,
+          "sha256": "3d85e2283009e7a6de4f3060cea005579fea800ce21705748ae77224c8a1d124"
+        }
+      }
+    }
+  },
+  "unit-steps": {
+    "repository": "laurapiro17/medikquantis",
+    "commit_date": "2026-06-07",
+    "parent": "bda308b938b1771436f3d8e77b45644d0bd4d69b",
+    "fixed": "9b45ec720c856fccb87f448d64e12ece5f3b407a",
+    "license": "MIT",
+    "kind": "arithmetic",
+    "scope": "formula; low region only. SCORE2: age/5, pressure/20, HDL/0.5. SCORE2-OP: change centers; no diabetes. Run unmodified constants and functions, not the Zod UI. Use mmol/L, integer mmHg, public 0.1 pp. Weight the two age tasks equally within one patch. An improved component does not validate the rest of the model.",
+    "documentation": "https://github.com/laurapiro17/medikquantis/commit/9b45ec720c856fccb87f448d64e12ece5f3b407a",
+    "files": {
+      "packages/calculators/src/score2.ts": {
+        "parent": {
+          "bytes": 5737,
+          "sha256": "695553461859613024acb4f1bb0fc1b60b87674dd2fc2804fe0fdaaf95f4389d"
+        },
+        "fixed": {
+          "bytes": 6465,
+          "sha256": "dd5385fd2143f60e8b6ff06e2e8f4eeb48d0a9fe57dd21150da6967ed5baade6"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 1371,
+          "sha256": "1a1eae651b8ff70253f20a2398a2f2ab9d14c42404f0d6843b1b921db5fab089"
+        },
+        "fixed": {
+          "bytes": 1371,
+          "sha256": "1a1eae651b8ff70253f20a2398a2f2ab9d14c42404f0d6843b1b921db5fab089"
+        }
+      }
+    }
+  },
+  "low-region": {
+    "repository": "dvicencio/RiskScorescvd",
+    "commit_date": "2024-03-16",
+    "parent": "d2e69e9bf0ec8ccf30973c3a5f43c2f155a11724",
+    "fixed": "55660d2fa6a19c23bab024deeb45edc581c06a38",
+    "license": "MIT",
+    "kind": "arithmetic",
+    "scope": "SCORE2(..., classify=FALSE), implicit low to explicit Low, cholesterol in mmol/L; whole percent after internal rounding. SCORE2-OP uses different rescaling constants. Issue 2: conflicting supplementary example versus table, not a new model. Check the unaltered under-70 Low branch separately. Show a sensitivity excluding this disputed source.",
+    "documentation": "https://github.com/dvicencio/RiskScorescvd/commit/55660d2fa6a19c23bab024deeb45edc581c06a38",
+    "files": {
+      "R/11_SCORE2_func.R": {
+        "parent": {
+          "bytes": 8651,
+          "sha256": "4925672839b35e3bf3e61bf87f2fbe3d998414f4eb31adc2105f717d2eae5043"
+        },
+        "fixed": {
+          "bytes": 10700,
+          "sha256": "5d0339beb56f1d6ba07f56453b3d72cd4a879b0ef793bd2aa8cb9da53e7c530e"
+        }
+      },
+      "DESCRIPTION": {
+        "parent": {
+          "bytes": 1890,
+          "sha256": "c02c3396a1cd0d36cb7c33c744d02b92493488115cdf81c45aba6608ed78055a"
+        },
+        "fixed": {
+          "bytes": 1890,
+          "sha256": "c02c3396a1cd0d36cb7c33c744d02b92493488115cdf81c45aba6608ed78055a"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 51,
+          "sha256": "abf4f13f268455770dca60a69f3509998761c3069dee92f8b921d5e79cc89cc5"
+        },
+        "fixed": {
+          "bytes": 51,
+          "sha256": "abf4f13f268455770dca60a69f3509998761c3069dee92f8b921d5e79cc89cc5"
+        }
+      }
+    },
+    "issue": "https://github.com/dvicencio/RiskScorescvd/issues/2#issuecomment-2002002000"
+  },
+  "age-gap": {
+    "repository": "dvicencio/RiskScorescvd",
+    "commit_date": "2026-11-26",
+    "parent": "031b95f0b5eda91caa537063006142ae8e08aad7",
+    "fixed": "ccaaaa3b8b820194af65ef0f1150ddd060d2a777",
+    "license": "MIT",
+    "kind": "category",
+    "scope": "SCORE2(..., classify=TRUE), Low/Moderate/High/Very high; mmol/L. From >69 to <70 the old result is a function instead of a class. Test classify=FALSE separately as a negative control; 0.1 pp.",
+    "documentation": "https://github.com/dvicencio/RiskScorescvd/commit/ccaaaa3b8b820194af65ef0f1150ddd060d2a777",
+    "files": {
+      "R/11_SCORE2_func.R": {
+        "parent": {
+          "bytes": 17227,
+          "sha256": "75590e83b56b3d0bd8cc31cacedd995fb4827b889d95c95c057585859a264f36"
+        },
+        "fixed": {
+          "bytes": 17485,
+          "sha256": "df17d91cf726f90dc6136152c3f2a3403a90fb540190d1cd6a5de3a04579bfc0"
+        }
+      },
+      "DESCRIPTION": {
+        "parent": {
+          "bytes": 2507,
+          "sha256": "6da466130f0141ccfd3f035fdec9c81ed1f011ceae070235ce98d389d0975bae"
+        },
+        "fixed": {
+          "bytes": 2502,
+          "sha256": "85a334d42b0a69bd77b182978419ae1656ec65d69cc4cb2fff35ea28d207883d"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 51,
+          "sha256": "abf4f13f268455770dca60a69f3509998761c3069dee92f8b921d5e79cc89cc5"
+        },
+        "fixed": {
+          "bytes": 51,
+          "sha256": "abf4f13f268455770dca60a69f3509998761c3069dee92f8b921d5e79cc89cc5"
+        }
+      }
+    }
+  },
+  "heart-failure": {
+    "repository": "vlmurthylab/vmtools",
+    "commit_date": "2026-10-17",
+    "parent": "a2af8b477b662c67d8ed6f88270a6ebe901e15c4",
+    "fixed": "ce5792854ad3567b2bb6224153f92ba1227ec28c",
+    "license": "GPL-3.0-only",
+    "kind": "arithmetic",
+    "scope": "calcPREVENT.HF returns a probability. Pass numeric flags including smoking; omit lipids and statin, absent from this API. Missing age factor above BMI 30. Same patch adds text smoking synonyms, not another defect. Negative: calcPREVENT.ASCVD with numeric flags, mg/dL, omit BMI.",
+    "documentation": "https://github.com/vlmurthylab/vmtools/commit/ce5792854ad3567b2bb6224153f92ba1227ec28c",
+    "files": {
+      "R/calcPREVENT.HF.R": {
+        "parent": {
+          "bytes": 5230,
+          "sha256": "4d8a62200f7a3ed6c038f8b75b8d200cdd9d217e8d16a1fd4455c714f31be43b"
+        },
+        "fixed": {
+          "bytes": 5275,
+          "sha256": "6cb530b654dd2c89867baa76ca16ac9d11f9ec2e02cae4c0d95f3040ece7a30c"
+        }
+      },
+      "R/calcPREVENT.ASCVD.R": {
+        "parent": {
+          "bytes": 6440,
+          "sha256": "4875b652fd20badb9b0e32e54866b49bb2f223cf3cab4825d01afaa2adadbad1"
+        },
+        "fixed": {
+          "bytes": 6439,
+          "sha256": "fbb2c2e873fd3510b91388f08284d4665e274695ddd29cf56c85a670091f3a4d"
+        }
+      },
+      "DESCRIPTION": {
+        "parent": {
+          "bytes": 326,
+          "sha256": "374b98ec8d50da3e511f028d20e42d32cb667e215f4194b7ceaf2d7e30e0c6bf"
+        },
+        "fixed": {
+          "bytes": 586,
+          "sha256": "561d36f8c61eb56e9d6cf13b98771a7132f38eaa52b3200f2c15de8fc7cf7520"
+        }
+      }
+    },
+    "example": "https://raw.githubusercontent.com/vlmurthylab/vmtools/ce5792854ad3567b2bb6224153f92ba1227ec28c/tests/testthat/test-risk-equations.R"
+  },
+  "batch-index": {
+    "repository": "vlmurthylab/vmtools",
+    "commit_date": "2023-12-06",
+    "parent": "afac2614cb60b1c7cbf064a34c98f95da48bb03e",
+    "fixed": "cf2294b41247588a436407fdd4b6b831a53e3958",
+    "license": "GPL-3.0-only",
+    "kind": "batch",
+    "scope": "calcPREVENT.ASCVD; mg/dL, numeric flags, omit BMI, probability. Women used the whole age vector for two terms. Each budgeted request is scored alone; compare a separate mixed vector to its scalar results as a witness.",
+    "documentation": "https://github.com/vlmurthylab/vmtools/commit/cf2294b41247588a436407fdd4b6b831a53e3958",
+    "files": {
+      "R/calcPREVENT.ASCVD.R": {
+        "parent": {
+          "bytes": 6375,
+          "sha256": "c592561543e30e5fe492d7362dd18f0cf19a6d9e7a2c7b904b43ed6f21b9c8a1"
+        },
+        "fixed": {
+          "bytes": 6422,
+          "sha256": "625d16dfbf13e5e7dbdd07453bcf87b8e3d8f84aab82ad1b6eada4fe2f4aa17d"
+        }
+      },
+      "DESCRIPTION": {
+        "parent": {
+          "bytes": 326,
+          "sha256": "687f125fe2180e8f9bd00b56742b7c21dea0bace3bbc2fe5b9d40a46528cba0c"
+        },
+        "fixed": {
+          "bytes": 326,
+          "sha256": "687f125fe2180e8f9bd00b56742b7c21dea0bace3bbc2fe5b9d40a46528cba0c"
+        }
+      }
+    }
+  },
+  "pressure-guard": {
+    "repository": "clay-good/sophiewell.com",
+    "commit_date": "2026-09-10",
+    "parent": "d44609ea02310716ceeb830fbaf14d832018e044",
+    "fixed": "0affb200c789f012182d69ab2a59996bd55005c3",
+    "license": "MIT",
+    "kind": "input guard",
+    "scope": "framinghamCvd; male boolean, BP treatment, mg/dL, risk in tenths of a percent. Reject extreme systolic pressure rather than clamp. Use one general-CVD path for the multi-engine patch.",
+    "documentation": "https://github.com/clay-good/sophiewell.com/commit/0affb200c789f012182d69ab2a59996bd55005c3",
+    "files": {
+      "lib/cvrisk-v103.js": {
+        "parent": {
+          "bytes": 20482,
+          "sha256": "4dd94ddccfaac07de4ee333cc78419bd6a0401f1d30f96ecdf32b9c97fa53b12"
+        },
+        "fixed": {
+          "bytes": 22156,
+          "sha256": "f557c199ec515be7a392d796133c356bea521d49539f225ab2a8b1079ea83c7c"
+        }
+      },
+      "lib/num.js": {
+        "parent": {
+          "bytes": 16746,
+          "sha256": "f1037565e4959fa4ffb4c8c62eef9872745307dbdd712f9677744604b7c160ff"
+        },
+        "fixed": {
+          "bytes": 16746,
+          "sha256": "f1037565e4959fa4ffb4c8c62eef9872745307dbdd712f9677744604b7c160ff"
+        }
+      },
+      "lib/bounds.js": {
+        "parent": {
+          "bytes": 9025,
+          "sha256": "81aa3f5de216716a64cbdafedcf65535755c535d8c714dfc748cc2ed80595f60"
+        },
+        "fixed": {
+          "bytes": 9025,
+          "sha256": "81aa3f5de216716a64cbdafedcf65535755c535d8c714dfc748cc2ed80595f60"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        },
+        "fixed": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        }
+      }
+    }
+  },
+  "age-guard": {
+    "repository": "clay-good/sophiewell.com",
+    "commit_date": "2026-09-19",
+    "parent": "8a641ed0a58044160e117eb4053e39953c6aa4ed",
+    "fixed": "66253ffb37ca4954761bfa5f0df62ed2e9696019",
+    "license": "MIT",
+    "kind": "input guard",
+    "scope": "framinghamCvd; same inputs; refuse ages outside the stated fit interval rather than extrapolate. Same multi-engine convention.",
+    "documentation": "https://github.com/clay-good/sophiewell.com/commit/66253ffb37ca4954761bfa5f0df62ed2e9696019",
+    "files": {
+      "lib/cvrisk-v103.js": {
+        "parent": {
+          "bytes": 22402,
+          "sha256": "f0140ad9f092f6770be235a9c89f4fcaeaf12c4353d46addfe14b5e596c343dc"
+        },
+        "fixed": {
+          "bytes": 23373,
+          "sha256": "b85a087e73cd93b348f4dc6443e1fbee0f30f2e5ab1c8f789b45eb7ebbdd889b"
+        }
+      },
+      "lib/num.js": {
+        "parent": {
+          "bytes": 16828,
+          "sha256": "66b49428df4edc1fbf300ac2b67993caeebfc4b45726be935157e353c7b55816"
+        },
+        "fixed": {
+          "bytes": 16828,
+          "sha256": "66b49428df4edc1fbf300ac2b67993caeebfc4b45726be935157e353c7b55816"
+        }
+      },
+      "lib/bounds.js": {
+        "parent": {
+          "bytes": 9025,
+          "sha256": "81aa3f5de216716a64cbdafedcf65535755c535d8c714dfc748cc2ed80595f60"
+        },
+        "fixed": {
+          "bytes": 9025,
+          "sha256": "81aa3f5de216716a64cbdafedcf65535755c535d8c714dfc748cc2ed80595f60"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        },
+        "fixed": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        }
+      }
+    }
+  },
+  "lipid-order": {
+    "repository": "clay-good/sophiewell.com",
+    "commit_date": "2026-11-16",
+    "parent": "0c2430fd34c8e4ea7b66591d26394cb35d0abebf",
+    "fixed": "740ec599c7f7c488956626c7506f6f4ff1e84b57",
+    "license": "MIT",
+    "kind": "input guard",
+    "scope": "framinghamCvd; same inputs; reject HDL higher than total. Same multi-engine convention.",
+    "documentation": "https://github.com/clay-good/sophiewell.com/commit/740ec599c7f7c488956626c7506f6f4ff1e84b57",
+    "files": {
+      "lib/cvrisk-v103.js": {
+        "parent": {
+          "bytes": 25207,
+          "sha256": "a3ee1fe19c69bc0fd5a9492c1329dae65b8b4017c3b16b1d44444542783ae413"
+        },
+        "fixed": {
+          "bytes": 25893,
+          "sha256": "7161d4df800df2ea46542b40593377ae378098041474967b46715f0e2aadb915"
+        }
+      },
+      "lib/num.js": {
+        "parent": {
+          "bytes": 19667,
+          "sha256": "48a5a9dfa0770dde7dc32e9375df59f5bff1483302867218877f8764f635eb83"
+        },
+        "fixed": {
+          "bytes": 20876,
+          "sha256": "7048b3f114281cec2fe5205c245b1e654bd23c3f80c4d7d0798b0bc6011585b2"
+        }
+      },
+      "lib/bounds.js": {
+        "parent": {
+          "bytes": 11161,
+          "sha256": "844072f7e7f6319bf92f5293a18b21cebc5a70b745ce52eb4ce0c967b3e82cd0"
+        },
+        "fixed": {
+          "bytes": 11161,
+          "sha256": "844072f7e7f6319bf92f5293a18b21cebc5a70b745ce52eb4ce0c967b3e82cd0"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        },
+        "fixed": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        }
+      }
+    }
+  },
+  "positive-lipids": {
+    "repository": "clay-good/sophiewell.com",
+    "commit_date": "2026-11-16",
+    "parent": "85bc7a17192a9f325fcdc337db8c41ab6bd4b21d",
+    "fixed": "b92bf889dcede0cf55e3e930bb912016c170fa6f",
+    "license": "MIT",
+    "kind": "input guard",
+    "scope": "ascvdPce; F/M, white/AA equations, mg/dL. Refuse nonpositive lipids, percentage not fraction; use PCE as the common patch representative.",
+    "documentation": "https://github.com/clay-good/sophiewell.com/commit/b92bf889dcede0cf55e3e930bb912016c170fa6f",
+    "files": {
+      "lib/scoring-v4.js": {
+        "parent": {
+          "bytes": 340158,
+          "sha256": "490cd7e958e29d9ffacc515ba9a383c6c5d66b2c968c9a279ba1932ded081049"
+        },
+        "fixed": {
+          "bytes": 340682,
+          "sha256": "c7fb66678f118fc1b02aee1a721b456233dcfb516eb75b8d0b07460e4d0808f5"
+        }
+      },
+      "lib/num.js": {
+        "parent": {
+          "bytes": 20876,
+          "sha256": "7048b3f114281cec2fe5205c245b1e654bd23c3f80c4d7d0798b0bc6011585b2"
+        },
+        "fixed": {
+          "bytes": 20876,
+          "sha256": "7048b3f114281cec2fe5205c245b1e654bd23c3f80c4d7d0798b0bc6011585b2"
+        }
+      },
+      "lib/bounds.js": {
+        "parent": {
+          "bytes": 11161,
+          "sha256": "844072f7e7f6319bf92f5293a18b21cebc5a70b745ce52eb4ce0c967b3e82cd0"
+        },
+        "fixed": {
+          "bytes": 11161,
+          "sha256": "844072f7e7f6319bf92f5293a18b21cebc5a70b745ce52eb4ce0c967b3e82cd0"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        },
+        "fixed": {
+          "bytes": 1066,
+          "sha256": "aceaa598dc09afa1b58c1e42127fac9c605e1d3eac92d5501ed0583aaa048f5a"
+        }
+      }
+    }
+  },
+  "diabetes-type": {
+    "repository": "ohtf/clincalc",
+    "commit_date": "2026-12-20",
+    "parent": "0a5c66d271a11f73facc3fefe1dcf655bc1a29d1",
+    "fixed": "49e3599bcb8f6fc6a83757af505360a2834c3c81",
+    "license": "LGPL-3.0-or-later (scorer); AGPL-3.0 (crate)",
+    "kind": "input guard",
+    "scope": "compute; original typed path without serde or the UI, height 200 cm and weight 4 times BMI, exact category indices and two indicators. Reject simultaneous diabetes types. Tenths of a percent. ClinRisk C coefficient lineage shared with our port, not independent arithmetic evidence.",
+    "documentation": "https://github.com/ohtf/clincalc/commit/49e3599bcb8f6fc6a83757af505360a2834c3c81",
+    "files": {
+      "src/calculators/qrisk3.rs": {
+        "parent": {
+          "bytes": 41873,
+          "sha256": "fe94e9416ac8f94e3eb45e9397bfae828545b6786919976a252c8084bb874960"
+        },
+        "fixed": {
+          "bytes": 43038,
+          "sha256": "88bf974cf414c0b59f55b46a6aff80e2e5b93254f86933c7c39b1160516b507e"
+        }
+      },
+      "src/calculator.rs": {
+        "parent": {
+          "bytes": 5784,
+          "sha256": "c58a923cb3337a0423a5937480d800a8b834d2c3d7b18900fb785e8ac565a4a6"
+        },
+        "fixed": {
+          "bytes": 5784,
+          "sha256": "c58a923cb3337a0423a5937480d800a8b834d2c3d7b18900fb785e8ac565a4a6"
+        }
+      },
+      "LICENSE": {
+        "parent": {
+          "bytes": 34523,
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+        },
+        "fixed": {
+          "bytes": 34523,
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+        }
+      }
+    }
+  }
+}

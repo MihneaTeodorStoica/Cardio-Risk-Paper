@@ -1,0 +1,98 @@
+name: Development replay and draft paper
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      BLIS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.13'
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7
+        with:
+          enable-cache: false
+      - name: Replay worked examples without site packages
+        run: python -S -m experiments.audit.demo
+      - name: Replay the four Framingham checks and seven individual faults
+        run: python -S -m experiments.audit.lipid_check
+      - name: Read the offline relation panel and check a synthetic population fact
+        run: |
+          python -S -m experiments.audit.relations > "$RUNNER_TEMP/relations.json"
+          python -S -m experiments.audit.relations --demo
+          python -S -m experiments.audit.anchor_check
+          python -S -m experiments.audit.anchor_check --check < experiments/audit/development/relation-example.json
+          python -S -m experiments.audit.rectangles --demo
+          python -S -m experiments.audit.rectangles --check < experiments/audit/development/rectangle-example.json
+          python -S -m experiments.audit.transfer_check
+          python -S -m experiments.audit.probe_check
+          python -S -m experiments.audit.age_bounds
+          python -S -m experiments.audit.domain_bounds
+          python -S -m experiments.audit.pressure_check
+          python -S -m experiments.audit.fingerprint --verify
+          python -S -m experiments.audit.fingerprint Reynolds-Women --refine
+          python -S -m experiments.audit.fingerprint PCE-2013 --refine
+          printf '%s\n' '{"refined":34.8}' | python -S -m experiments.audit.fingerprint PCE-2013 --check
+          printf '%s\n' '{"age":52}' | python -S -m experiments.audit.population_check Framingham-CVD-labs
+      - name: Check a local implementation and replay a missing-calcium failure
+        run: |
+          python -S -m experiments.audit.portcheck Framingham-CVD-labs --intake \
+            --run python -S experiments/audit/framingham_example.py
+          python -S -m experiments.audit.portcheck Framingham-CVD-BMI --demo
+          status=0
+          printf '%s\n' '{"MESA-CHD-CAC/omitted:cac":0}' | \
+            python -S -m experiments.audit.portcheck MESA-CHD-CAC --only missing/omitted:cac --check || status=$?
+          test "$status" = 1
+      - name: Install only the two locked environments
+        run: |
+          uv venv --python 3.13 "$RUNNER_TEMP/study"
+          uv venv --python 3.13 "$RUNNER_TEMP/paper"
+          uv pip sync --require-hashes --only-binary :all: --python "$RUNNER_TEMP/study/bin/python" experiments/public_synthetic/requirements.lock
+          uv pip sync --require-hashes --only-binary :all: --python "$RUNNER_TEMP/paper/bin/python" paper/requirements.lock
+          echo "AUDIT_PAPER_PYTHON=$RUNNER_TEMP/paper/bin/python" >> "$GITHUB_ENV"
+      - name: Check legacy aggregates and development evidence
+        run: |
+          py="$RUNNER_TEMP/study/bin/python"
+          "$py" -m unittest discover -s tests -p 'test_publication_experiment*.py'
+          "$py" -m unittest discover -s tests -p 'test_audit_*.py'
+          "$py" -m experiments.public_synthetic.report verify --root .
+          "$py" -m experiments.audit develop --output "$RUNNER_TEMP/development"
+          diff -ru experiments/audit/development "$RUNNER_TEMP/development"
+          "$py" -m experiments.audit.esc_sensitivity
+          "$py" -m experiments.audit.evidence_scope
+          "$py" -m experiments.audit.probe_plan MESA-CHD-CAC --output "$RUNNER_TEMP/probes"
+          "$py" -m experiments.audit.probe_history --output "$RUNNER_TEMP/selection"
+          cmp experiments/audit/fixtures/probe-new-selection.json "$RUNNER_TEMP/selection/probe-new-selection.json"
+          "$py" -m experiments.audit preflight
+      - name: Exercise smoke only and replay without fitting
+        run: |
+          py="$RUNNER_TEMP/study/bin/python"
+          "$py" -m experiments.audit smoke --output "$RUNNER_TEMP/smoke"
+          "$py" -m experiments.audit verify --bundle "$RUNNER_TEMP/smoke"
+          "$py" -m experiments.audit replay --bundle "$RUNNER_TEMP/smoke" --output "$RUNNER_TEMP/replay"
+          "$py" -m experiments.audit verify --bundle "$RUNNER_TEMP/replay"
+          diff -u "$RUNNER_TEMP/smoke/timing.csv" "$RUNNER_TEMP/replay/timing.csv"
+          for table in secondary-training baseline-training sample-grid sample-means sample-variation sample-training learning-curves learning-efficiency learning-effects interference error-tails age-sweeps; do
+            diff -u "$RUNNER_TEMP/smoke/$table.csv" "$RUNNER_TEMP/replay/$table.csv"
+          done
+      - name: Test article receipts and render the draft
+        run: |
+          "$AUDIT_PAPER_PYTHON" -m unittest discover -s tests -p 'test_publication_artifact*.py'
+          "$AUDIT_PAPER_PYTHON" paper/render.py --format typst --output "$RUNNER_TEMP/typst/protocol.pdf"
+          "$AUDIT_PAPER_PYTHON" paper/render.py --input paper/supplement.md --format typst --output "$RUNNER_TEMP/supplement/supplement.pdf"
+          template="$RUNNER_TEMP/ami-template.dotx"
+          curl -q --fail --silent --show-error --location --proto '=https' --max-time 45 \
+            https://ami.info.umfcluj.ro/public/public/CoverLetter/ami-template.dotx -o "$template"
+          echo "aa026765ea9378abf137b72d9b013bc5ca42bbfc530d779b097619d54455d7e0  $template" | sha256sum --check
+          "$AUDIT_PAPER_PYTHON" -m paper.ami_docx --draft --template "$template" --output "$RUNNER_TEMP/protocol.docx"
+          "$AUDIT_PAPER_PYTHON" -m paper.ami_docx --draft --input paper/supplement.md --template "$template" --output "$RUNNER_TEMP/supplement.docx"

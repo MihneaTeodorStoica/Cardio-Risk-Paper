@@ -1,0 +1,51 @@
+task,source,n,outside_wrapper,step_pp,policy,version,status,misses,ambiguous
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,table2,excluded,1,0
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,four-place,compatible,0,0
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,table2,excluded,1,0
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,four-place,excluded,1,0
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,table2,excluded,1,0
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,four-place,excluded,2,0
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,table2,excluded,2,0
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,four-place,excluded,2,0
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,table2,excluded,6,0
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,four-place,excluded,11,0
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,table2,excluded,9,0
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,four-place,excluded,10,0
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,table2,compatible,0,0
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,four-place,compatible,0,0
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,table2,excluded,1,0
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,four-place,compatible,0,0
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,table2,compatible,0,0
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,four-place,excluded,2,0
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,table2,excluded,1,0
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,four-place,excluded,1,0
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,table2,compatible,0,0
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,four-place,excluded,8,0
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,table2,excluded,4,0
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,four-place,excluded,4,0
+PCE-2013,paper,4,0,0.1,nearest,table-a,excluded,1,0
+PCE-2013,paper,4,0,0.1,nearest,plus,excluded,1,0
+PCE-2013,paper,4,0,0.1,nearest,omnibus,excluded,1,0
+PCE-2013,paper,4,0,0.1,truncate,table-a,excluded,2,0
+PCE-2013,paper,4,0,0.1,truncate,plus,excluded,3,0
+PCE-2013,paper,4,0,0.1,truncate,omnibus,excluded,3,0
+Reynolds-Men,paper,1,0,0.1,nearest,model-b,excluded,1,0
+Reynolds-Men,paper,1,0,0.1,truncate,model-b,compatible,0,0
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,model-b,compatible,0,0
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,model-b,excluded,1,0
+Reynolds-Women,paper,16,2,0.1,nearest,model-b,excluded,2,0
+Reynolds-Women,paper,16,2,0.1,nearest,cook,excluded,16,0
+Reynolds-Women,paper,16,2,0.1,nearest,hybrid,compatible,0,0
+Reynolds-Women,paper,16,2,0.1,nearest,extrapolated,compatible,0,0
+Reynolds-Women,paper,16,2,0.1,truncate,model-b,excluded,2,0
+Reynolds-Women,paper,16,2,0.1,truncate,cook,excluded,16,0
+Reynolds-Women,paper,16,2,0.1,truncate,hybrid,excluded,8,0
+Reynolds-Women,paper,16,2,0.1,truncate,extrapolated,excluded,8,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,model-b,excluded,16,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,cook,compatible,0,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,hybrid,excluded,16,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,extrapolated,excluded,16,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,model-b,excluded,16,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,cook,excluded,8,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,hybrid,excluded,16,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,extrapolated,excluded,16,0

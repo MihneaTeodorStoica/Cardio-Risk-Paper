@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "status": "Exploratory development mathematics and draft secondary design, before evaluating these certificates or running the extended smoke check. Not registration or external validation. Motivated by the earlier finite controls. No model selection, primary changes, new developer panels, training on controls or clinical margins.",
+  "previous_sha256": {
+    "development/age-controls.json": "849b086839e5f63a7a53d0172729e1d5a897855f8faf7bd567a817ca7d919e55",
+    "development/age-minimax.csv": "33d7c2370948341579571a337968e31fdfee44ea7d8b946ee438107f53f066d0"
+  },
+  "domain": {
+    "candidates": ["Framingham-CVD-BMI", "Framingham-CVD-labs", "QRISK3"],
+    "source": "Real equations at decimal literals of the pinned cvd-risk 2.1.2 sources. No certification of floating point, training, clinical use, underlying publications, source correctness or code outside the specified families. Use the existing interior definitions and stored controls to check the source mapping separately.",
+    "sbp": [90, 200, 10],
+    "hdl_chol": [21, 99, 6],
+    "slices": "Pressure in mmHg in all three current candidates. Also HDL in mg/dL for Framingham lipids. Cover both sexes and every integer age. First fix other fields at interior controls. Also cover Framingham boxes: five-year age groups 30-34 through 70-74, both pressure treatment states, both smoking and diabetes states and the entire remaining continuous engineering envelope (include the BMI upper limit only for bounding). Give a pressure interpolation guarantee independent of the intercept for every QRISK3 age and sex, not just at the interior inputs.",
+    "bounds": "Enclose the unrounded percentage and second derivative with outward rounding. On each line find error lower bounds for clipped affine, quadratic and cubic polynomials from equally spaced contrasts. For fixed-sign curvature also give a pointwise lower bound on chord error over the middle half of each interval. Distinguish an error forced somewhere on every line from one forced at every point. Use a single linear interpolant on each stated grid interval as a constructive approximation. Never fit a network for this proof.",
+    "pieces": "For each tolerance compute necessary raw affine pieces for a continuous piecewise affine score before clipping. Use curvature of fixed sign on contiguous blocks and disjoint open intervals, allowing coincident endpoints and checking clipping headroom. Compare with a sufficient number of interpolating segments, separately on each line. These counts are not hidden-unit counts or a sufficient network architecture.",
+    "errors_pp": ["0.000001", "0.01", "0.1", "1"],
+    "display_pp": ["0", "0.1", "1"],
+    "bands": "For every current cut compare a bounded prediction (unrounded or decimal half up) with the unrounded true side. Equality is upper. Do not equate an unresolved interval with an observed crossing. Show the QRISK3 10% result on every closed one-mmHg subinterval of the interior lines using a proven interpolation error, separately for each resolution. These are engineering conditions, not clinical acceptance thresholds."
+  },
+  "alternatives": {
+    "equation_ridge": "Log cumulative hazard except log odds for PREVENT. Clip fractions to [1e-12, 1-1e-12] for link training only and record the count. Use equation-specific transformations, branch indicators and interactions without published slopes, baseline risks, developer evaluations, tests or exact-scorer calls in prediction. Estimate all parameters on the training prefix. Compare in percentage points after the inverse link.",
+    "spline_ridge": "Sex-specific additive cubic splines of continuous and integer inputs normalized by protocol bounds. Truncated cubic powers with interior knots at 1/4, 1/2 and 3/4 of the range. Include flags, categories and missingness. No evaluation-based knots or term selection. Fraction response.",
+    "penalty": "Use training-prefix centering and population scaling on the new designs. Zero standard deviation uses divisor one. Same mean squared loss plus 0.0001 times squared slopes on each response scale, unpenalized intercept. These are structural comparators with more prior information, not nested polynomial expansions.",
+    "replication": "Cross five training streams including the original with every paired initialization in a future eligible run; three streams including the original in smoke. Keep all other partitions fixed and disjoint. Rerun independent and update-matched shared networks and all regressions at every size and the batch-matched sensitivity at full size. Keep the primary analysis, partner subsets, diagnostics and timing on the original schedule. Report each task and family-balanced broad contrasts, sample-specific and seed-specific estimates and separate descriptive variation. Do not pool profiles as independent across fits or treat deterministic fits as replicate seeds."
+  }
+}

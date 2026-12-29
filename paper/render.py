@@ -24,7 +24,7 @@ DIRECTIVE = re.compile(
 )
 RESULT_COMMENT = re.compile(r"<!--\s*result\s*:")
 REPORT_ROOT = Path("tables")
-REPORT_NAMESPACES = {"clinical-v2", "clinical-v3", "public-synthetic"}
+REPORT_NAMESPACES = {"clinical-v2", "clinical-v3", "public-synthetic", "audit-v1", "audit-development"}
 DEFAULT_OUTPUTS = {
     "typst": "manuscript.pdf",
     "arxiv": "manuscript_arXiv.pdf",
@@ -75,7 +75,15 @@ def _report(source: Path, namespace: str, hashes: dict[str, str]) -> dict:
         raise FileNotFoundError(f"Missing report receipt: {index}")
     receipt = index.read_bytes()
     hashes[(directory / filename).as_posix()] = hashlib.sha256(receipt).hexdigest()
-    return json.loads(receipt)
+    report = json.loads(receipt)
+    if namespace == "audit-development":
+        for key, digest in report["source_files_sha256"].items():
+            if _sha256(_within(source.parent, key)) != digest:
+                raise ValueError(f"Development figure source changed: {key}")
+        for key, digest in report["aggregate_files_sha256"].items():
+            if _sha256(_within(folder, key)) != digest:
+                raise ValueError(f"Development figure data changed: {key}")
+    return report
 
 
 def _figure_receipts(namespace: str, report: dict) -> dict[str, str]:

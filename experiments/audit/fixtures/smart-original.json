@@ -1,0 +1,9 @@
+{
+  "source": "smart_gunn",
+  "page": 34,
+  "examples": 13,
+  "missing_duration": [1, 2, 4, 6, 12],
+  "compared": 8,
+  "hscrp_mg_dl": {"compatible": 0, "input_rounding_overlap": 0, "min_signed_pp": -16.031, "max_signed_pp": -6.814},
+  "hscrp_mg_l_sensitivity": {"compatible": 0, "input_rounding_overlap": 0, "min_signed_pp": -6.652, "max_signed_pp": -1.209}
+}

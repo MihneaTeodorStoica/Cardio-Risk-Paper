@@ -1,0 +1,811 @@
+panel,patch,bank,field,role,kind,task,calls,strategy,sets,selection_sha256,prefix,detecting_prefixes,prefixes,probability
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,uniform,850668,10a8f55a044eb3b16d9b81e5f45fb3d2d5c23e73076223c338d3cf302f0189f5,1,0,4253340,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,uniform,850668,10a8f55a044eb3b16d9b81e5f45fb3d2d5c23e73076223c338d3cf302f0189f5,2,0,8506680,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,uniform,850668,10a8f55a044eb3b16d9b81e5f45fb3d2d5c23e73076223c338d3cf302f0189f5,3,0,8506680,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,uniform,850668,10a8f55a044eb3b16d9b81e5f45fb3d2d5c23e73076223c338d3cf302f0189f5,4,0,4253340,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,uniform,850668,10a8f55a044eb3b16d9b81e5f45fb3d2d5c23e73076223c338d3cf302f0189f5,5,0,850668,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,boundary,384,8f0b5eec10454ccabe59928277f82509cb7b4e228d33dea34a52db01ad1f052f,1,0,1920,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,boundary,384,8f0b5eec10454ccabe59928277f82509cb7b4e228d33dea34a52db01ad1f052f,2,0,3840,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,boundary,384,8f0b5eec10454ccabe59928277f82509cb7b4e228d33dea34a52db01ad1f052f,3,0,3840,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,boundary,384,8f0b5eec10454ccabe59928277f82509cb7b4e228d33dea34a52db01ad1f052f,4,0,1920,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,boundary,384,8f0b5eec10454ccabe59928277f82509cb7b4e228d33dea34a52db01ad1f052f,5,0,384,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,flags and units,70448,8f8ab9ff8f8999bd9473136ad47f4de0d87adaeeeee7b0afd53e163dc83c6fee,1,0,352240,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,flags and units,70448,8f8ab9ff8f8999bd9473136ad47f4de0d87adaeeeee7b0afd53e163dc83c6fee,2,0,704480,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,flags and units,70448,8f8ab9ff8f8999bd9473136ad47f4de0d87adaeeeee7b0afd53e163dc83c6fee,3,0,704480,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,flags and units,70448,8f8ab9ff8f8999bd9473136ad47f4de0d87adaeeeee7b0afd53e163dc83c6fee,4,0,352240,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,flags and units,70448,8f8ab9ff8f8999bd9473136ad47f4de0d87adaeeeee7b0afd53e163dc83c6fee,5,0,70448,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,rank,30720,82985bc5144a613cb6b8d2d0a5f1df89f946555735c48de9437a8830db0fc31d,1,0,153600,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,rank,30720,82985bc5144a613cb6b8d2d0a5f1df89f946555735c48de9437a8830db0fc31d,2,0,307200,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,rank,30720,82985bc5144a613cb6b8d2d0a5f1df89f946555735c48de9437a8830db0fc31d,3,0,307200,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,rank,30720,82985bc5144a613cb6b8d2d0a5f1df89f946555735c48de9437a8830db0fc31d,4,0,153600,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,rank,30720,82985bc5144a613cb6b8d2d0a5f1df89f946555735c48de9437a8830db0fc31d,5,0,30720,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,balanced,9216,3a62b041d9437dbfd90ec2126c0762b0aa0450a196f3587feea60b8afdcccbc1,1,0,46080,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,balanced,9216,3a62b041d9437dbfd90ec2126c0762b0aa0450a196f3587feea60b8afdcccbc1,2,0,92160,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,balanced,9216,3a62b041d9437dbfd90ec2126c0762b0aa0450a196f3587feea60b8afdcccbc1,3,0,92160,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,balanced,9216,3a62b041d9437dbfd90ec2126c0762b0aa0450a196f3587feea60b8afdcccbc1,4,0,46080,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,5,balanced,9216,3a62b041d9437dbfd90ec2126c0762b0aa0450a196f3587feea60b8afdcccbc1,5,0,9216,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,uniform,111930,d146d32b3c1bfadbb2de8b67513d65ac0ac8f93df5ad38c08337d3d24cdd36e2,1,0,447720,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,uniform,111930,d146d32b3c1bfadbb2de8b67513d65ac0ac8f93df5ad38c08337d3d24cdd36e2,2,0,671580,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,uniform,111930,d146d32b3c1bfadbb2de8b67513d65ac0ac8f93df5ad38c08337d3d24cdd36e2,3,0,447720,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,uniform,111930,d146d32b3c1bfadbb2de8b67513d65ac0ac8f93df5ad38c08337d3d24cdd36e2,4,0,111930,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,boundary,64,960d1baa58ff8e79c108112ede75909c211a6bd23903fa1aca64a71554d6e713,1,0,256,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,boundary,64,960d1baa58ff8e79c108112ede75909c211a6bd23903fa1aca64a71554d6e713,2,0,384,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,boundary,64,960d1baa58ff8e79c108112ede75909c211a6bd23903fa1aca64a71554d6e713,3,0,256,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,boundary,64,960d1baa58ff8e79c108112ede75909c211a6bd23903fa1aca64a71554d6e713,4,0,64,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,flags and units,3136,9fed1cd84d977ba882ec27a02ea90be69077b1cffa53976f187187ba596b5167,1,0,12544,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,flags and units,3136,9fed1cd84d977ba882ec27a02ea90be69077b1cffa53976f187187ba596b5167,2,0,18816,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,flags and units,3136,9fed1cd84d977ba882ec27a02ea90be69077b1cffa53976f187187ba596b5167,3,0,12544,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,flags and units,3136,9fed1cd84d977ba882ec27a02ea90be69077b1cffa53976f187187ba596b5167,4,0,3136,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,rank,11776,5bb0b8399c944c087c05d00f8db0cb5fc116fb5176d7ad7ea8730b50c14bea7c,1,0,47104,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,rank,11776,5bb0b8399c944c087c05d00f8db0cb5fc116fb5176d7ad7ea8730b50c14bea7c,2,0,70656,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,rank,11776,5bb0b8399c944c087c05d00f8db0cb5fc116fb5176d7ad7ea8730b50c14bea7c,3,0,47104,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,rank,11776,5bb0b8399c944c087c05d00f8db0cb5fc116fb5176d7ad7ea8730b50c14bea7c,4,0,11776,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,balanced,1296,53d75accd4515d7dcd9ece03a1e690e90ff3c63ec51b1e56ca56fdae41bb6d59,1,0,5184,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,balanced,1296,53d75accd4515d7dcd9ece03a1e690e90ff3c63ec51b1e56ca56fdae41bb6d59,2,0,7776,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,balanced,1296,53d75accd4515d7dcd9ece03a1e690e90ff3c63ec51b1e56ca56fdae41bb6d59,3,0,5184,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,4,balanced,1296,53d75accd4515d7dcd9ece03a1e690e90ff3c63ec51b1e56ca56fdae41bb6d59,4,0,1296,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,1,0,6853770,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,2,0,13707540,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,3,0,13707540,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,4,0,6853770,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,5,0,1370754,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,1,0,2560,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,2,0,5120,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,3,0,5120,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,4,0,2560,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,5,0,512,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,1,0,464400,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,2,0,928800,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,3,0,928800,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,4,0,464400,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,5,0,92880,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,1,0,153600,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,2,0,307200,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,3,0,307200,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,4,0,153600,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,5,0,30720,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,1,0,46080,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,2,0,92160,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,3,0,92160,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,4,0,46080,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,5,0,9216,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,1,0,652740,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,2,0,979110,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,3,0,652740,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,4,0,163185,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,1,0,256,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,2,0,384,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,3,0,256,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,4,0,64,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,1,0,14400,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,2,0,21600,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,3,0,14400,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,4,0,3600,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,1,0,47104,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,2,0,70656,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,3,0,47104,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,4,0,11776,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,1,0,5184,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,2,0,7776,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,3,0,5184,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,4,0,1296,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,1,0,6853770,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,2,0,13707540,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,3,0,13707540,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,4,0,6853770,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,5,0,1370754,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,1,0,2560,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,2,0,5120,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,3,0,5120,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,4,0,2560,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,5,0,512,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,1,0,464400,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,2,0,928800,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,3,0,928800,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,4,0,464400,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,5,0,92880,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,1,0,153600,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,2,0,307200,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,3,0,307200,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,4,0,153600,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,5,0,30720,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,1,0,46080,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,2,0,92160,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,3,0,92160,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,4,0,46080,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,5,0,9216,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,1,0,652740,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,2,0,979110,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,3,0,652740,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,4,0,163185,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,1,0,256,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,2,0,384,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,3,0,256,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,4,0,64,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,1,0,14400,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,2,0,21600,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,3,0,14400,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,4,0,3600,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,1,0,47104,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,2,0,70656,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,3,0,47104,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,4,0,11776,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,1,0,5184,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,2,0,7776,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,3,0,5184,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,4,0,1296,0
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,1,3290040,3290040,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,2,6580080,6580080,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,3,6580080,6580080,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,4,3290040,3290040,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,5,658008,658008,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,1,2560,2560,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,2,5120,5120,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,3,5120,5120,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,4,2560,2560,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,5,512,512,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,1,506250,506250,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,2,1012500,1012500,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,3,1012500,1012500,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,4,506250,506250,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,5,101250,101250,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,1,153600,153600,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,2,307200,307200,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,3,307200,307200,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,4,153600,153600,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,5,30720,30720,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,1,46080,46080,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,2,92160,92160,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,3,92160,92160,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,4,46080,46080,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,5,9216,9216,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,1,365560,365560,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,2,548340,548340,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,3,365560,365560,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,4,91390,91390,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,1,256,256,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,2,384,384,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,3,256,256,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,4,64,64,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,1,22500,22500,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,2,33750,33750,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,3,22500,22500,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,4,5625,5625,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,1,47104,47104,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,2,70656,70656,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,3,47104,47104,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,4,11776,11776,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,1,5184,5184,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,2,7776,7776,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,3,5184,5184,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,4,1296,1296,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,1,3290040,3290040,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,2,6580080,6580080,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,3,6580080,6580080,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,4,3290040,3290040,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,5,658008,658008,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,1,2560,2560,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,2,5120,5120,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,3,5120,5120,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,4,2560,2560,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,5,512,512,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,1,506250,506250,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,2,1012500,1012500,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,3,1012500,1012500,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,4,506250,506250,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,5,101250,101250,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,1,153600,153600,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,2,307200,307200,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,3,307200,307200,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,4,153600,153600,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,5,30720,30720,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,1,46080,46080,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,2,92160,92160,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,3,92160,92160,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,4,46080,46080,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,5,9216,9216,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,1,365560,365560,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,2,548340,548340,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,3,365560,365560,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,4,91390,91390,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,1,256,256,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,2,384,384,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,3,256,256,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,4,64,64,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,1,22500,22500,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,2,33750,33750,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,3,22500,22500,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,4,5625,5625,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,1,47104,47104,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,2,70656,70656,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,3,47104,47104,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,4,11776,11776,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,1,5184,5184,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,2,7776,7776,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,3,5184,5184,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,4,1296,1296,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,1,2467530,3290040,3/4
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,2,6200460,6580080,49/52
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,3,6500160,6580080,244/247
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,4,3282480,3290040,9118/9139
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,uniform,658008,a222c87892dc80c20659449f8e483c07c4e79a832e3b42ab9bb9f940aa920c40,5,657756,658008,18271/18278
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,1,2048,2560,4/5
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,2,4992,5120,39/40
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,3,5120,5120,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,4,2560,2560,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,boundary,512,9d67006bd0c9519d59ef703696620c0e865a1b41cb27ec49ac87ae7df07ead17,5,512,512,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,1,399375,506250,71/90
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,2,973125,1012500,173/180
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,3,1006515,1012500,22367/22500
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,4,505935,506250,11243/11250
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,flags and units,101250,1cc7279574e1981d7edaf77bd083c61c8b222d099b6c1738ec4e866f217a7852,5,101250,101250,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,1,131328,153600,171/200
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,2,302688,307200,3153/3200
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,3,306960,307200,1279/1280
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,4,153600,153600,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,rank,30720,7f24a9b5ffd01d430006f6cd927174d1f002510481c1a52f74fcffbede890232,5,30720,30720,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,1,41048,46080,5131/5760
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,2,91656,92160,1273/1280
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,3,92160,92160,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,4,46080,46080,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,5,balanced,9216,1b89a73895e60cc654f710fb16198184f0b75dbce7b0b90056f1e89f7b651619,5,9216,9216,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,1,274170,365560,3/4
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,2,516705,548340,49/52
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,3,361120,365560,244/247
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,uniform,91390,ebbba41d3ad2ed07b3a9bd51c67c7badd6309fccabc134b5365bf48f68bd9e21,4,91180,91390,9118/9139
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,1,224,256,7/8
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,2,384,384,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,3,256,256,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,boundary,64,d590cb7f65921c0845126cb82a1a9fb903590e855a6407a0688be3c94cca8b75,4,64,64,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,1,18000,22500,4/5
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,2,32625,33750,29/30
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,3,22410,22500,249/250
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,flags and units,5625,6915c3c3b8a80dc91044d22399e28ee5150dc734ca279ee3a6fd9645043bc68e,4,5625,5625,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,1,40304,47104,2519/2944
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,2,69588,70656,5799/5888
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,3,47062,47104,23531/23552
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,rank,11776,c2673d9a0c32c8df26e4a499727d6dc80f8f7aa56752ca03434fcf82026476c7,4,11776,11776,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,1,4680,5184,65/72
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,2,7776,7776,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,3,5184,5184,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,4,balanced,1296,eda90f9655ec4f4b1c1d796be6536428afe151bf62179b59d0a0d51c8d106855,4,1296,1296,1
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,1,0,6853770,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,2,0,13707540,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,3,0,13707540,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,4,0,6853770,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,5,0,1370754,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,1,0,2560,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,2,0,5120,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,3,0,5120,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,4,0,2560,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,5,0,512,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,1,0,687000,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,2,0,1374000,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,3,0,1374000,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,4,0,687000,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,5,0,137400,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,1,0,236880,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,2,0,473760,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,3,0,473760,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,4,0,236880,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,5,0,47376,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,1,0,84180,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,2,0,168360,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,3,0,168360,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,4,0,84180,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,5,0,16836,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,1,0,652740,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,2,0,979110,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,3,0,652740,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,4,0,163185,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,1,0,256,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,2,0,384,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,3,0,256,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,4,0,64,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,1,0,22500,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,2,0,33750,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,3,0,22500,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,4,0,5625,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,1,0,65584,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,2,0,98376,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,3,0,65584,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,4,0,16396,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,1,0,8464,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,2,0,12696,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,3,0,8464,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,4,0,2116,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,1,0,6853770,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,2,0,13707540,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,3,0,13707540,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,4,0,6853770,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,5,0,1370754,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,1,0,2560,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,2,0,5120,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,3,0,5120,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,4,0,2560,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,5,0,512,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,1,0,95850,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,2,0,191700,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,3,0,191700,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,4,0,95850,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,5,0,19170,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,1,0,153600,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,2,0,307200,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,3,0,307200,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,4,0,153600,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,5,0,30720,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,1,0,46080,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,2,0,92160,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,3,0,92160,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,4,0,46080,0
+age numeric,age-gap,regions,score,control,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,5,0,9216,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,1,0,652740,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,2,0,979110,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,3,0,652740,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,4,0,163185,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,1,0,256,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,2,0,384,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,3,0,256,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,4,0,64,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,1,0,20164,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,2,0,30246,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,3,0,20164,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,4,0,5041,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,1,0,47104,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,2,0,70656,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,3,0,47104,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,4,0,11776,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,1,0,5184,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,2,0,7776,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,3,0,5184,0
+age numeric,age-gap,regions,score,control,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,4,0,1296,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,uniform,87541245,640ab76c8095cfbface955931f04dc89b01f6de4ffd1031347948762b5f5090e,1,0,437706225,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,uniform,87541245,640ab76c8095cfbface955931f04dc89b01f6de4ffd1031347948762b5f5090e,2,0,875412450,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,uniform,87541245,640ab76c8095cfbface955931f04dc89b01f6de4ffd1031347948762b5f5090e,3,0,875412450,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,uniform,87541245,640ab76c8095cfbface955931f04dc89b01f6de4ffd1031347948762b5f5090e,4,0,437706225,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,uniform,87541245,640ab76c8095cfbface955931f04dc89b01f6de4ffd1031347948762b5f5090e,5,0,87541245,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,boundary,5120,bbba43c5f1bdc98921060abc50c50fddcbcd047b252c8637dad2b2b9c29dc851,1,0,25600,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,boundary,5120,bbba43c5f1bdc98921060abc50c50fddcbcd047b252c8637dad2b2b9c29dc851,2,0,51200,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,boundary,5120,bbba43c5f1bdc98921060abc50c50fddcbcd047b252c8637dad2b2b9c29dc851,3,0,51200,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,boundary,5120,bbba43c5f1bdc98921060abc50c50fddcbcd047b252c8637dad2b2b9c29dc851,4,0,25600,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,boundary,5120,bbba43c5f1bdc98921060abc50c50fddcbcd047b252c8637dad2b2b9c29dc851,5,0,5120,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,flags and units,29760,532e1fd82a33ef4b537c8f496347f7bea793422f467ef29a5df3424dd090145b,1,0,148800,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,flags and units,29760,532e1fd82a33ef4b537c8f496347f7bea793422f467ef29a5df3424dd090145b,2,0,297600,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,flags and units,29760,532e1fd82a33ef4b537c8f496347f7bea793422f467ef29a5df3424dd090145b,3,0,297600,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,flags and units,29760,532e1fd82a33ef4b537c8f496347f7bea793422f467ef29a5df3424dd090145b,4,0,148800,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,flags and units,29760,532e1fd82a33ef4b537c8f496347f7bea793422f467ef29a5df3424dd090145b,5,0,29760,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,rank,76800,015a407fcacbab019c5339636fbcaa9735c2e90afaf05ff4624529013374624f,1,0,384000,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,rank,76800,015a407fcacbab019c5339636fbcaa9735c2e90afaf05ff4624529013374624f,2,0,768000,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,rank,76800,015a407fcacbab019c5339636fbcaa9735c2e90afaf05ff4624529013374624f,3,0,768000,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,rank,76800,015a407fcacbab019c5339636fbcaa9735c2e90afaf05ff4624529013374624f,4,0,384000,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,rank,76800,015a407fcacbab019c5339636fbcaa9735c2e90afaf05ff4624529013374624f,5,0,76800,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,balanced,2304,066f492cdac4ef976f51b733fa1f82e7345e9d7b9d20b9ba83d645404016d9c8,1,0,11520,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,balanced,2304,066f492cdac4ef976f51b733fa1f82e7345e9d7b9d20b9ba83d645404016d9c8,2,0,23040,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,balanced,2304,066f492cdac4ef976f51b733fa1f82e7345e9d7b9d20b9ba83d645404016d9c8,3,0,23040,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,balanced,2304,066f492cdac4ef976f51b733fa1f82e7345e9d7b9d20b9ba83d645404016d9c8,4,0,11520,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,5,balanced,2304,066f492cdac4ef976f51b733fa1f82e7345e9d7b9d20b9ba83d645404016d9c8,5,0,2304,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,uniform,4421275,9d0b0c80785b04a880fb0240c65623f5c2b25304d2e59e34070b1d8293f6db2d,1,0,17685100,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,uniform,4421275,9d0b0c80785b04a880fb0240c65623f5c2b25304d2e59e34070b1d8293f6db2d,2,0,26527650,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,uniform,4421275,9d0b0c80785b04a880fb0240c65623f5c2b25304d2e59e34070b1d8293f6db2d,3,0,17685100,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,uniform,4421275,9d0b0c80785b04a880fb0240c65623f5c2b25304d2e59e34070b1d8293f6db2d,4,0,4421275,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,boundary,256,02ef5dc35b61ab1a2726f1f3ca7ff9680ca661303443d0a9ebd6c2fa719d85c7,1,0,1024,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,boundary,256,02ef5dc35b61ab1a2726f1f3ca7ff9680ca661303443d0a9ebd6c2fa719d85c7,2,0,1536,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,boundary,256,02ef5dc35b61ab1a2726f1f3ca7ff9680ca661303443d0a9ebd6c2fa719d85c7,3,0,1024,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,boundary,256,02ef5dc35b61ab1a2726f1f3ca7ff9680ca661303443d0a9ebd6c2fa719d85c7,4,0,256,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,flags and units,14400,66b37df152c928b7443aebea031f67d7d5ec7af4929dec98fff815d84a6956e7,1,0,57600,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,flags and units,14400,66b37df152c928b7443aebea031f67d7d5ec7af4929dec98fff815d84a6956e7,2,0,86400,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,flags and units,14400,66b37df152c928b7443aebea031f67d7d5ec7af4929dec98fff815d84a6956e7,3,0,57600,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,flags and units,14400,66b37df152c928b7443aebea031f67d7d5ec7af4929dec98fff815d84a6956e7,4,0,14400,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,rank,25920,7b9b5964a848fc8ca0147bd1640bd97619d19f25a10453830b1d52c6fba639c3,1,0,103680,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,rank,25920,7b9b5964a848fc8ca0147bd1640bd97619d19f25a10453830b1d52c6fba639c3,2,0,155520,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,rank,25920,7b9b5964a848fc8ca0147bd1640bd97619d19f25a10453830b1d52c6fba639c3,3,0,103680,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,rank,25920,7b9b5964a848fc8ca0147bd1640bd97619d19f25a10453830b1d52c6fba639c3,4,0,25920,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,balanced,1296,b80df2d63f93a02df3af85f295ca6748394881c9a5f3ff5ad5b50fca62fd2ee0,1,0,5184,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,balanced,1296,b80df2d63f93a02df3af85f295ca6748394881c9a5f3ff5ad5b50fca62fd2ee0,2,0,7776,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,balanced,1296,b80df2d63f93a02df3af85f295ca6748394881c9a5f3ff5ad5b50fca62fd2ee0,3,0,5184,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,4,balanced,1296,b80df2d63f93a02df3af85f295ca6748394881c9a5f3ff5ad5b50fca62fd2ee0,4,0,1296,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,uniform,1086008,8db261f0da6a8a4ed772b1fdee56f65e47c066ad7421a7027e7b2458a637d496,1,2715020,5430040,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,uniform,1086008,8db261f0da6a8a4ed772b1fdee56f65e47c066ad7421a7027e7b2458a637d496,2,8208200,10860080,65/86
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,uniform,1086008,8db261f0da6a8a4ed772b1fdee56f65e47c066ad7421a7027e7b2458a637d496,3,9597280,10860080,38/43
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,uniform,1086008,8db261f0da6a8a4ed772b1fdee56f65e47c066ad7421a7027e7b2458a637d496,4,5137440,5430040,1668/1763
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,uniform,1086008,8db261f0da6a8a4ed772b1fdee56f65e47c066ad7421a7027e7b2458a637d496,5,1059674,1086008,6881/7052
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,boundary,512,6abd1aeb5d74f1d382b5771ea64ec4143c46d98d8974218f01065042943ac755,1,1280,2560,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,boundary,512,6abd1aeb5d74f1d382b5771ea64ec4143c46d98d8974218f01065042943ac755,2,4096,5120,4/5
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,boundary,512,6abd1aeb5d74f1d382b5771ea64ec4143c46d98d8974218f01065042943ac755,3,4864,5120,19/20
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,boundary,512,6abd1aeb5d74f1d382b5771ea64ec4143c46d98d8974218f01065042943ac755,4,2560,2560,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,boundary,512,6abd1aeb5d74f1d382b5771ea64ec4143c46d98d8974218f01065042943ac755,5,512,512,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,flags and units,84360,6d69f8d6e6d87d3e769fd386085594ff96d22f92935745f86412b950ed7cd8b0,1,210900,421800,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,flags and units,84360,6d69f8d6e6d87d3e769fd386085594ff96d22f92935745f86412b950ed7cd8b0,2,674880,843600,4/5
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,flags and units,84360,6d69f8d6e6d87d3e769fd386085594ff96d22f92935745f86412b950ed7cd8b0,3,801420,843600,19/20
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,flags and units,84360,6d69f8d6e6d87d3e769fd386085594ff96d22f92935745f86412b950ed7cd8b0,4,421800,421800,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,flags and units,84360,6d69f8d6e6d87d3e769fd386085594ff96d22f92935745f86412b950ed7cd8b0,5,84360,84360,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,rank,30720,21919b4b96efbd2ac110605005d83ee7e34040df6327ca180ee393cb737eb560,1,76800,153600,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,rank,30720,21919b4b96efbd2ac110605005d83ee7e34040df6327ca180ee393cb737eb560,2,245760,307200,4/5
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,rank,30720,21919b4b96efbd2ac110605005d83ee7e34040df6327ca180ee393cb737eb560,3,291840,307200,19/20
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,rank,30720,21919b4b96efbd2ac110605005d83ee7e34040df6327ca180ee393cb737eb560,4,153600,153600,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,rank,30720,21919b4b96efbd2ac110605005d83ee7e34040df6327ca180ee393cb737eb560,5,30720,30720,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,balanced,9216,b8a9706bd3b3cd687e6ab762c3253e4c786cb7eb09a4d4b8fb44f702895aa5de,1,23040,46080,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,balanced,9216,b8a9706bd3b3cd687e6ab762c3253e4c786cb7eb09a4d4b8fb44f702895aa5de,2,73728,92160,4/5
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,balanced,9216,b8a9706bd3b3cd687e6ab762c3253e4c786cb7eb09a4d4b8fb44f702895aa5de,3,87552,92160,19/20
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,balanced,9216,b8a9706bd3b3cd687e6ab762c3253e4c786cb7eb09a4d4b8fb44f702895aa5de,4,46080,46080,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,5,balanced,9216,b8a9706bd3b3cd687e6ab762c3253e4c786cb7eb09a4d4b8fb44f702895aa5de,5,9216,9216,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,uniform,135751,f0844d8be027d3066f5898f434cb5581c2d24135e8a8c0d0cfe669d6a016bec7,1,271502,543004,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,uniform,135751,f0844d8be027d3066f5898f434cb5581c2d24135e8a8c0d0cfe669d6a016bec7,2,615615,814506,65/86
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,uniform,135751,f0844d8be027d3066f5898f434cb5581c2d24135e8a8c0d0cfe669d6a016bec7,3,479864,543004,38/43
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,uniform,135751,f0844d8be027d3066f5898f434cb5581c2d24135e8a8c0d0cfe669d6a016bec7,4,128436,135751,1668/1763
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,boundary,64,7c7f34f034c1c688d0aeb28eba07920cccb387ccf0fca164ec4977368ad88d11,1,128,256,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,boundary,64,7c7f34f034c1c688d0aeb28eba07920cccb387ccf0fca164ec4977368ad88d11,2,320,384,5/6
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,boundary,64,7c7f34f034c1c688d0aeb28eba07920cccb387ccf0fca164ec4977368ad88d11,3,256,256,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,boundary,64,7c7f34f034c1c688d0aeb28eba07920cccb387ccf0fca164ec4977368ad88d11,4,64,64,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,flags and units,3600,fb480ef594f5253a26c5b1057ba453171c7ae6068db6ef6ca2a7a1eb45406d83,1,7200,14400,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,flags and units,3600,fb480ef594f5253a26c5b1057ba453171c7ae6068db6ef6ca2a7a1eb45406d83,2,18000,21600,5/6
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,flags and units,3600,fb480ef594f5253a26c5b1057ba453171c7ae6068db6ef6ca2a7a1eb45406d83,3,14400,14400,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,flags and units,3600,fb480ef594f5253a26c5b1057ba453171c7ae6068db6ef6ca2a7a1eb45406d83,4,3600,3600,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,rank,11776,8cd48e496149ac57abacd7e42846a31378b94e549353faefe9914c6e8645462d,1,23552,47104,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,rank,11776,8cd48e496149ac57abacd7e42846a31378b94e549353faefe9914c6e8645462d,2,56192,70656,439/552
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,rank,11776,8cd48e496149ac57abacd7e42846a31378b94e549353faefe9914c6e8645462d,3,44416,47104,347/368
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,rank,11776,8cd48e496149ac57abacd7e42846a31378b94e549353faefe9914c6e8645462d,4,11776,11776,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,balanced,1296,c2cd1f68d289ab22fb84ffe655035feb294220c0d7800aed5e538e2ef4671fe4,1,2592,5184,1/2
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,balanced,1296,c2cd1f68d289ab22fb84ffe655035feb294220c0d7800aed5e538e2ef4671fe4,2,6480,7776,5/6
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,balanced,1296,c2cd1f68d289ab22fb84ffe655035feb294220c0d7800aed5e538e2ef4671fe4,3,5184,5184,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,4,balanced,1296,c2cd1f68d289ab22fb84ffe655035feb294220c0d7800aed5e538e2ef4671fe4,4,1296,1296,1
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,1,0,6853770,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,2,0,13707540,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,3,0,13707540,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,4,0,6853770,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,uniform,1370754,a33a2f9e9ad0f59525370aa1a067e5e7fc50c37801e04e939c9b565fd4b599f6,5,0,1370754,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,1,0,2560,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,2,0,5120,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,3,0,5120,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,4,0,2560,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,boundary,512,703f07fd48c61239bf06d8b759eb8d9067a3155568f66112d4c67a1fd742ec40,5,0,512,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,1,0,95850,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,2,0,191700,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,3,0,191700,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,4,0,95850,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,flags and units,19170,b6f1178b177d8577ad96ec5614f9532dd073f668380b0f6834c8b4d891b16739,5,0,19170,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,1,0,153600,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,2,0,307200,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,3,0,307200,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,4,0,153600,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,rank,30720,680dc5f99d3f36cb1e59ce288a5d88939e0af384331dec464fe846dd946dd76a,5,0,30720,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,1,0,46080,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,2,0,92160,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,3,0,92160,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,4,0,46080,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,5,balanced,9216,ae7b1934ea579943b512ed68c77de4e760608099d83623834df99056b3ef345a,5,0,9216,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,1,0,652740,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,2,0,979110,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,3,0,652740,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,uniform,163185,22ab38f10ce95e59bb7477275da930be192e219a1fa2c9518108717cb006ce97,4,0,163185,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,1,0,256,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,2,0,384,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,3,0,256,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,boundary,64,d7f813de8998e7939ef359b64b6e4a5f23b2cc7296c957f14a53d6d7132c6dbf,4,0,64,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,1,0,20164,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,2,0,30246,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,3,0,20164,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,flags and units,5041,65ada4c8f8c9275bab0ece303d6212e45eea0c9686e2eeab19e085b7ae1d6769,4,0,5041,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,1,0,47104,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,2,0,70656,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,3,0,47104,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,rank,11776,5aacd96306b7720aaddf4a27d7cbf6a83ca9c2dc0f31b4c09567c6de68d48021,4,0,11776,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,1,0,5184,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,2,0,7776,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,3,0,5184,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,4,balanced,1296,64710a1ffe4b2582a463caaaabdaea2f53376a349ceaa57b84d6a9871706c16d,4,0,1296,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,1,0,6853770,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,2,0,13707540,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,3,0,13707540,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,4,0,6853770,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,5,0,1370754,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,1,0,2560,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,2,0,5120,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,3,0,5120,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,4,0,2560,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,5,0,512,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,1,0,687000,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,2,0,1374000,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,3,0,1374000,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,4,0,687000,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,5,0,137400,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,1,0,236880,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,2,0,473760,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,3,0,473760,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,4,0,236880,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,5,0,47376,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,1,0,84180,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,2,0,168360,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,3,0,168360,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,4,0,84180,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,5,0,16836,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,1,0,652740,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,2,0,979110,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,3,0,652740,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,4,0,163185,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,1,0,256,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,2,0,384,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,3,0,256,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,4,0,64,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,1,0,22500,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,2,0,33750,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,3,0,22500,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,4,0,5625,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,1,0,65584,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,2,0,98376,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,3,0,65584,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,4,0,16396,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,1,0,8464,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,2,0,12696,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,3,0,8464,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,4,0,2116,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,uniform,26334,51158e90254bbb2e2feff1baa0a29146f9d36c96a0953b936725d3ca105a5c1d,1,0,131670,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,uniform,26334,51158e90254bbb2e2feff1baa0a29146f9d36c96a0953b936725d3ca105a5c1d,2,0,263340,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,uniform,26334,51158e90254bbb2e2feff1baa0a29146f9d36c96a0953b936725d3ca105a5c1d,3,0,263340,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,uniform,26334,51158e90254bbb2e2feff1baa0a29146f9d36c96a0953b936725d3ca105a5c1d,4,0,131670,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,uniform,26334,51158e90254bbb2e2feff1baa0a29146f9d36c96a0953b936725d3ca105a5c1d,5,0,26334,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,boundary,32,e88c7108ce5d3ea1173e026ccd6d23e19613e3a4afaa1b7e70a74c97225effb2,1,0,160,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,boundary,32,e88c7108ce5d3ea1173e026ccd6d23e19613e3a4afaa1b7e70a74c97225effb2,2,0,320,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,boundary,32,e88c7108ce5d3ea1173e026ccd6d23e19613e3a4afaa1b7e70a74c97225effb2,3,0,320,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,boundary,32,e88c7108ce5d3ea1173e026ccd6d23e19613e3a4afaa1b7e70a74c97225effb2,4,0,160,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,boundary,32,e88c7108ce5d3ea1173e026ccd6d23e19613e3a4afaa1b7e70a74c97225effb2,5,0,32,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,flags and units,17868,0e57f3e95b6894bf749f346eee7598177f6ef1024307a12415f831d2b1dce051,1,0,89340,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,flags and units,17868,0e57f3e95b6894bf749f346eee7598177f6ef1024307a12415f831d2b1dce051,2,0,178680,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,flags and units,17868,0e57f3e95b6894bf749f346eee7598177f6ef1024307a12415f831d2b1dce051,3,0,178680,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,flags and units,17868,0e57f3e95b6894bf749f346eee7598177f6ef1024307a12415f831d2b1dce051,4,0,89340,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,flags and units,17868,0e57f3e95b6894bf749f346eee7598177f6ef1024307a12415f831d2b1dce051,5,0,17868,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,rank,13776,27699c6c0680650e7afaa78877be421e69e0775397a1ca28bdf1a4e169b92954,1,0,68880,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,rank,13776,27699c6c0680650e7afaa78877be421e69e0775397a1ca28bdf1a4e169b92954,2,0,137760,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,rank,13776,27699c6c0680650e7afaa78877be421e69e0775397a1ca28bdf1a4e169b92954,3,0,137760,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,rank,13776,27699c6c0680650e7afaa78877be421e69e0775397a1ca28bdf1a4e169b92954,4,0,68880,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,rank,13776,27699c6c0680650e7afaa78877be421e69e0775397a1ca28bdf1a4e169b92954,5,0,13776,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,balanced,10539,dc8b6476309fcb3346aa21d8c7e187500ca2b8f3b9957a455749bc74281824f2,1,0,52695,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,balanced,10539,dc8b6476309fcb3346aa21d8c7e187500ca2b8f3b9957a455749bc74281824f2,2,0,105390,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,balanced,10539,dc8b6476309fcb3346aa21d8c7e187500ca2b8f3b9957a455749bc74281824f2,3,0,105390,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,balanced,10539,dc8b6476309fcb3346aa21d8c7e187500ca2b8f3b9957a455749bc74281824f2,4,0,52695,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,5,balanced,10539,dc8b6476309fcb3346aa21d8c7e187500ca2b8f3b9957a455749bc74281824f2,5,0,10539,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,uniform,7315,e147b601cb96507edf360a0770683f24d045c032c91a602c2ed467d48a8f726f,1,0,29260,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,uniform,7315,e147b601cb96507edf360a0770683f24d045c032c91a602c2ed467d48a8f726f,2,0,43890,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,uniform,7315,e147b601cb96507edf360a0770683f24d045c032c91a602c2ed467d48a8f726f,3,0,29260,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,uniform,7315,e147b601cb96507edf360a0770683f24d045c032c91a602c2ed467d48a8f726f,4,0,7315,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,boundary,48,4fa5f5c414f731356da6910063e88f05cc97e4e4e116370afabd6ce95cf0e846,1,0,192,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,boundary,48,4fa5f5c414f731356da6910063e88f05cc97e4e4e116370afabd6ce95cf0e846,2,0,288,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,boundary,48,4fa5f5c414f731356da6910063e88f05cc97e4e4e116370afabd6ce95cf0e846,3,0,192,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,boundary,48,4fa5f5c414f731356da6910063e88f05cc97e4e4e116370afabd6ce95cf0e846,4,0,48,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,flags and units,4257,cab70909152b43b18988a47bc25cbb966e8caa5efc1c547318ce3e987c5d7c0a,1,0,17028,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,flags and units,4257,cab70909152b43b18988a47bc25cbb966e8caa5efc1c547318ce3e987c5d7c0a,2,0,25542,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,flags and units,4257,cab70909152b43b18988a47bc25cbb966e8caa5efc1c547318ce3e987c5d7c0a,3,0,17028,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,flags and units,4257,cab70909152b43b18988a47bc25cbb966e8caa5efc1c547318ce3e987c5d7c0a,4,0,4257,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,rank,2352,afd26c455bbf5dfffe799fc8deb9336c05c0cf53c571a11ac4c5098657fef5b6,1,0,9408,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,rank,2352,afd26c455bbf5dfffe799fc8deb9336c05c0cf53c571a11ac4c5098657fef5b6,2,0,14112,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,rank,2352,afd26c455bbf5dfffe799fc8deb9336c05c0cf53c571a11ac4c5098657fef5b6,3,0,9408,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,rank,2352,afd26c455bbf5dfffe799fc8deb9336c05c0cf53c571a11ac4c5098657fef5b6,4,0,2352,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,balanced,1694,996e82337c6b3c22ed5b96dca667a7b63b5c1cc6a5ca883c5ffa433b6a545b48,1,0,6776,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,balanced,1694,996e82337c6b3c22ed5b96dca667a7b63b5c1cc6a5ca883c5ffa433b6a545b48,2,0,10164,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,balanced,1694,996e82337c6b3c22ed5b96dca667a7b63b5c1cc6a5ca883c5ffa433b6a545b48,3,0,6776,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,4,balanced,1694,996e82337c6b3c22ed5b96dca667a7b63b5c1cc6a5ca883c5ffa433b6a545b48,4,0,1694,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,1,0,10593800,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,2,0,21187600,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,3,0,21187600,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,4,0,10593800,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,5,0,2118760,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,1,0,3840,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,2,0,7680,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,3,0,7680,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,4,0,3840,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,5,0,768,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,1,0,640560,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,2,0,1281120,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,3,0,1281120,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,4,0,640560,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,5,0,128112,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,1,0,153600,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,2,0,307200,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,3,0,307200,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,4,0,153600,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,5,0,30720,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,1,0,46080,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,2,0,92160,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,3,0,92160,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,4,0,46080,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,5,0,9216,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,1,0,921200,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,2,0,1381800,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,3,0,921200,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,4,0,230300,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,1,0,256,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,2,0,384,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,3,0,256,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,4,0,64,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,1,0,18496,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,2,0,27744,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,3,0,18496,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,4,0,4624,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,1,0,47104,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,2,0,70656,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,3,0,47104,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,4,0,11776,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,1,0,5184,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,2,0,7776,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,3,0,5184,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,4,0,1296,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,1,0,10593800,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,2,0,21187600,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,3,0,21187600,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,4,0,10593800,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,uniform,2118760,81b9fbb7fc2426ad2fb59ee401cba9cd753ee175b9169324793480293f39562d,5,0,2118760,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,1,0,3840,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,2,0,7680,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,3,0,7680,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,4,0,3840,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,boundary,768,3ddeb9de978e570c0e2be5614be58c46879048f7f146502ac59fd5930b6b25ec,5,0,768,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,1,0,640560,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,2,0,1281120,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,3,0,1281120,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,4,0,640560,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,flags and units,128112,5487cb3852fa65cded8d4f5a831eadc513975dfdb28bb44589c00bcc854a666c,5,0,128112,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,1,0,153600,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,2,0,307200,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,3,0,307200,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,4,0,153600,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,rank,30720,4f6019c75bffe5a7b390ac5c306b7a8cb50bff7f022227304e335ef530eee5df,5,0,30720,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,1,0,46080,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,2,0,92160,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,3,0,92160,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,4,0,46080,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,5,balanced,9216,8dc165b435dbb188e717a62a0c841b7798f88ab80b045494aad3dd54124299b7,5,0,9216,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,1,0,921200,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,2,0,1381800,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,3,0,921200,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,uniform,230300,e8430bec6534917bf0277b1431ac4b7fd1f0fdb91ba3c10e39122ae3d2baeafe,4,0,230300,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,1,0,256,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,2,0,384,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,3,0,256,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,boundary,64,09b67ac61c3b3df3761b709e5cf77f529b3ee634e5b6cc7e1066ccba5ac452aa,4,0,64,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,1,0,18496,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,2,0,27744,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,3,0,18496,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,flags and units,4624,cd5bdea5c204267d6908879d8279936eca3b5cc0b4dbc1476826c98ce5eedcdd,4,0,4624,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,1,0,47104,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,2,0,70656,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,3,0,47104,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,rank,11776,7f8cd842f91233913940585ceaf1e844c0d7fd49b4c48d6d71cc72fb211b52a2,4,0,11776,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,1,0,5184,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,2,0,7776,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,3,0,5184,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,4,balanced,1296,242363cd68a17eb2089e4ed7d6cf0286d7fda8891f6097659090cdfca5c0c828,4,0,1296,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,1,0,6853770,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,2,0,13707540,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,3,0,13707540,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,4,0,6853770,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,uniform,1370754,81d27399684ac9812a65c71f1d843903762a61206dce28dd95309e89de795617,5,0,1370754,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,1,0,2560,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,2,0,5120,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,3,0,5120,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,4,0,2560,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,boundary,512,950fbe81df39afb0fe35e8181f39730c501e98147d4ce9f9a9b680f68793f73f,5,0,512,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,1,0,464400,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,2,0,928800,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,3,0,928800,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,4,0,464400,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,flags and units,92880,d78ae1f1d8781bf690e758c268039f0665795b8a47c8d974a30a690614c33344,5,0,92880,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,1,0,153600,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,2,0,307200,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,3,0,307200,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,4,0,153600,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,rank,30720,c03bd903fe76838d36f87c3ffbc7e1c60761972f888b01c6e9946e40c4c1531b,5,0,30720,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,1,0,46080,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,2,0,92160,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,3,0,92160,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,4,0,46080,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,5,balanced,9216,7341c259fc334d1d0d5193e95ed9849c2387cc88547c7bb228e3aab1519cea55,5,0,9216,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,1,0,652740,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,2,0,979110,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,3,0,652740,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,uniform,163185,d3dd6d29cb6141536023d24b39408c4979c3bdfae0b5622cd5abbaded27547b4,4,0,163185,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,1,0,256,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,2,0,384,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,3,0,256,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,boundary,64,4aa93b5b84489f4ac9cc9a58b202a561745efd558904ed963b5f6e48d98a82f0,4,0,64,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,1,0,14400,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,2,0,21600,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,3,0,14400,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,flags and units,3600,9da72a7a2f302364ce49e659b602192c088fd02e7f7dc6a28b2a9d2034b7ad41,4,0,3600,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,1,0,47104,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,2,0,70656,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,3,0,47104,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,rank,11776,5d28895d8389ba39b8688a00fe20aca7cff4072803b81962e8ac833f3de2c04d,4,0,11776,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,1,0,5184,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,2,0,7776,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,3,0,5184,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,4,balanced,1296,adfd2cb05a669b2334859540de4115fdd88828f1810bb4173061e0b02cc1e56a,4,0,1296,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,1,0,6853770,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,2,0,13707540,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,3,0,13707540,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,4,0,6853770,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,uniform,1370754,62c52e658f0c1ca5011823087917bbcc1ef2e963d20c019bb4c1901e8fc51360,5,0,1370754,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,1,0,2560,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,2,0,5120,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,3,0,5120,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,4,0,2560,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,boundary,512,270f65eb2a4aa44e44caffcbf2fe0fde1820a9afda95fafa305ee6ddace102e3,5,0,512,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,1,0,687000,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,2,0,1374000,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,3,0,1374000,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,4,0,687000,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,flags and units,137400,5ebfc8eb4b655470e99839c91f612e54d5944e462f3a94fc66ac07ed02d6a7e8,5,0,137400,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,1,0,236880,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,2,0,473760,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,3,0,473760,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,4,0,236880,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,rank,47376,600933a23622702a34ecaf9d072f2545d75dda50dde780e70af608f8c7595e42,5,0,47376,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,1,0,84180,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,2,0,168360,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,3,0,168360,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,4,0,84180,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,5,balanced,16836,f112deadf5764bdcb9c073fe2372cf9addf764f41fe5cd6fe4efb7e3425d9862,5,0,16836,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,1,0,652740,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,2,0,979110,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,3,0,652740,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,uniform,163185,a11f0d3c7ce7407ec1b898d17f8c4885d8425268561ee25a11fdeb0d3402cf91,4,0,163185,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,1,0,256,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,2,0,384,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,3,0,256,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,boundary,64,d74dc5ed989d39bff02fa859de8f847bbeb371a6955893302ed2de7bb0b6ed93,4,0,64,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,1,0,22500,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,2,0,33750,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,3,0,22500,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,flags and units,5625,5b8337662c158a4c36acf21c6d74725197b3896dc1f643dc594aef303743594f,4,0,5625,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,1,0,65584,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,2,0,98376,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,3,0,65584,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,rank,16396,3e1dc66e72e91a7c237e2bf3166912fc52d8f9212b7c571e9a74e62667cf14ce,4,0,16396,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,1,0,8464,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,2,0,12696,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,3,0,8464,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,4,balanced,2116,d47b6a322058e90c2867ffd4bf71bb47c950b1471246fe8b8727c30209f60aa2,4,0,2116,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,1,0,3290040,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,2,0,6580080,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,3,0,6580080,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,4,0,3290040,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,uniform,658008,1a2380d311d1ab40a04138b23dacb24a40bc56bc97f68f95e91ff014c672d0d7,5,0,658008,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,1,0,2560,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,2,0,5120,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,3,0,5120,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,4,0,2560,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,boundary,512,e4912458843c40e7ef77a1fdb4e41404a52ccbefaf05bbd9a3539960e89d264b,5,0,512,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,1,0,506250,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,2,0,1012500,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,3,0,1012500,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,4,0,506250,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,flags and units,101250,c49edfd6dd1fd162bdf6c32ebe5cc0b2bba46d7f2a854f737455338ea6ed803c,5,0,101250,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,1,0,153600,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,2,0,307200,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,3,0,307200,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,4,0,153600,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,rank,30720,6b86d6381097bf02668b2fe75b99c99be2081c220a1f9e350e570174c6801cfe,5,0,30720,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,1,0,46080,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,2,0,92160,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,3,0,92160,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,4,0,46080,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,5,balanced,9216,d254db9efabb3467cc6f75fd8680818ddd43f9e4eb2a1637eef921a283ac3eac,5,0,9216,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,1,0,365560,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,2,0,548340,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,3,0,365560,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,uniform,91390,4567bedd2c2b26f3134cb7fbf4e61865ca70f08862dd642392b960d64d20f5bb,4,0,91390,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,1,0,256,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,2,0,384,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,3,0,256,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,boundary,64,f037f41a533b8e877625e5ccee754fd86d73fe735944d0c0eb66d61a105710a5,4,0,64,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,1,0,22500,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,2,0,33750,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,3,0,22500,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,flags and units,5625,25fe40e31471e729f815130a5ead7376851cc454e7aad81556d6a84830ee77a4,4,0,5625,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,1,0,47104,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,2,0,70656,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,3,0,47104,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,rank,11776,d3747cf410b147c6642a06d2850d16e23c06ef1f053ed65d3b7431ca7c5e9656,4,0,11776,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,1,0,5184,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,2,0,7776,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,3,0,5184,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,4,balanced,1296,4515e9bbf63fcd88dd868ad783833046b7dfcf6c752eab10d93b014f6710b3d6,4,0,1296,0

@@ -1,0 +1,7 @@
+task,scope,parameters,cells,lines,pairs,shifted_lines,earlier_by_one,max_earlier_mmhg,raw,raw_cells,raw_both_parameters,raw_both_cells,tenth,tenth_cells,tenth_both_parameters,tenth_both_cells,same_tenth,same_tenth_cells,same_tenth_both_parameters,same_tenth_both_cells,retained,retained_cells,retained_both_parameters,retained_both_cells,hidden,hidden_cells,hidden_both_parameters,hidden_both_cells,created,created_cells,created_both_parameters,created_both_cells
+SCORE2,esc_young,printed,512,25280,480320,4027,3190,2,5949,272,5908,272,5909,276,5876,276,3003,151,2970,151,1636,128,1621,128,4313,263,4272,263,4273,267,4244,267
+SCORE2,esc_young,source,512,25280,480320,4033,3196,2,5951,272,5908,272,5909,276,5876,276,3005,151,2970,151,1632,128,1621,128,4319,263,4272,263,4277,267,4244,267
+SCORE2,esc_middle,printed,1024,50560,960640,5834,5820,2,10556,512,10483,512,10517,510,10463,510,2729,244,2692,242,4376,451,4321,447,6180,494,6109,494,6141,489,6067,489
+SCORE2,esc_middle,source,1024,50560,960640,5816,5803,2,10558,512,10483,512,10515,510,10463,510,2726,249,2692,242,4394,452,4321,447,6164,496,6109,494,6121,491,6067,489
+SCORE2-OP,esc_older,printed,1024,50560,960640,1186,1186,1,3168,194,1443,143,3150,193,1448,145,132,32,9,3,1903,192,674,95,1265,187,261,68,1247,184,264,68
+SCORE2-OP,esc_older,source,1024,50560,960640,1206,1206,1,3163,195,1443,143,3144,192,1448,145,129,36,9,3,1888,189,674,95,1275,189,261,68,1256,184,264,68

@@ -1,0 +1,13 @@
+panel,sex,substitution,n,disagreements,max_abs_pp,cases
+PCE numeric,female,printed,23,3,0.2,paired:0:corner:1:low:high;paired:0:corner:1:high:low;paired:0:corner:1:high:high
+PCE numeric,female,Plus,23,4,0.1,paired:0:age:79:-1;paired:0:age:79:+0;paired:0:corner:1:low:high;paired:0:corner:1:high:high
+PCE numeric,female,Plus and Omnibus means,23,0,0.0,
+PCE numeric,male,printed,23,3,0.1,paired:1:interior;paired:1:age:79:-1;paired:1:corner:1:high:high
+PCE numeric,male,Plus,23,4,0.1,paired:1:interior;paired:1:age:79:-1;paired:1:corner:1:high:low;paired:1:corner:1:high:high
+PCE numeric,male,Plus and Omnibus means,23,0,0.0,
+SCORE2-OP centers,female,printed,20,20,7.1,paired:0:interior;paired:0:age:70:+0;paired:0:age:70:+1;paired:0:age:89:-1;paired:0:age:89:+0;paired:0:sbp:90:+0;paired:0:sbp:200:+0;paired:0:smoker:flip;paired:0:total_chol:131:+0;paired:0:total_chol:319:+0;paired:0:hdl_chol:21:+0;paired:0:hdl_chol:99:+0;paired:0:corner:0:low:low;paired:0:corner:0:low:high;paired:0:corner:0:high:low;paired:0:corner:0:high:high;paired:0:corner:1:low:low;paired:0:corner:1:low:high;paired:0:corner:1:high:low;paired:0:corner:1:high:high
+SCORE2-OP centers,female,omit mean,20,0,0.0,
+SCORE2-OP centers,female,omit mean and substitute male lipid terms,20,0,0.0,
+SCORE2-OP centers,male,printed,20,20,5.3,paired:1:interior;paired:1:age:70:+0;paired:1:age:70:+1;paired:1:age:89:-1;paired:1:age:89:+0;paired:1:sbp:90:+0;paired:1:sbp:200:+0;paired:1:smoker:flip;paired:1:total_chol:131:+0;paired:1:total_chol:319:+0;paired:1:hdl_chol:21:+0;paired:1:hdl_chol:99:+0;paired:1:corner:0:low:low;paired:1:corner:0:low:high;paired:1:corner:0:high:low;paired:1:corner:0:high:high;paired:1:corner:1:low:low;paired:1:corner:1:low:high;paired:1:corner:1:high:low;paired:1:corner:1:high:high
+SCORE2-OP centers,male,omit mean,20,16,4.9,paired:1:interior;paired:1:age:70:+0;paired:1:age:89:-1;paired:1:age:89:+0;paired:1:sbp:90:+0;paired:1:sbp:200:+0;paired:1:smoker:flip;paired:1:total_chol:131:+0;paired:1:total_chol:319:+0;paired:1:hdl_chol:99:+0;paired:1:corner:0:low:high;paired:1:corner:0:high:low;paired:1:corner:0:high:high;paired:1:corner:1:low:high;paired:1:corner:1:high:low;paired:1:corner:1:high:high
+SCORE2-OP centers,male,omit mean and substitute male lipid terms,20,0,0.0,

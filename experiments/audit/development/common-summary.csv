@@ -1,0 +1,25 @@
+task,fault,age_center,sbp_center,n,activated,detected,missed,indeterminate,unchanged,baseline_flags
+Framingham-CVD-labs,female age,52,145.0,52,8,8,0,0,44,0
+Framingham-CVD-labs,female pressure,52,145.0,52,8,8,0,0,44,0
+Framingham-CVD-labs,female age by pressure,52,145.0,52,4,4,0,0,48,0
+Framingham-CVD-labs,male age,52,145.0,52,8,8,0,0,44,0
+Framingham-CVD-labs,male pressure,52,145.0,52,8,8,0,0,44,0
+Framingham-CVD-labs,male age by pressure,52,145.0,52,4,3,1,0,48,0
+PREVENT-ASCVD-UACR,female age,54,145.0,12,3,2,1,0,9,0
+PREVENT-ASCVD-UACR,female pressure,54,145.0,12,3,3,0,0,9,0
+PREVENT-ASCVD-UACR,female age by pressure,54,145.0,12,3,1,2,0,9,0
+PREVENT-ASCVD-UACR,male age,54,145.0,12,5,5,0,0,7,0
+PREVENT-ASCVD-UACR,male pressure,54,145.0,12,5,5,0,0,7,0
+PREVENT-ASCVD-UACR,male age by pressure,54,145.0,12,5,3,2,0,7,0
+SCORE2-Diabetes,female age,54,145.0,39,12,12,0,0,27,0
+SCORE2-Diabetes,female pressure,54,145.0,39,12,12,0,0,27,0
+SCORE2-Diabetes,female age by pressure,54,145.0,39,12,12,0,0,27,0
+SCORE2-Diabetes,male age,54,145.0,39,27,27,0,0,12,0
+SCORE2-Diabetes,male pressure,54,145.0,39,27,27,0,0,12,0
+SCORE2-Diabetes,male age by pressure,54,145.0,39,27,27,0,0,12,0
+QRISK3,female age,54,145.0,107,6,6,0,0,101,0
+QRISK3,female pressure,54,145.0,107,4,4,0,0,103,0
+QRISK3,female age by pressure,54,145.0,107,0,0,0,0,107,0
+QRISK3,male age,54,145.0,107,8,8,0,0,99,0
+QRISK3,male pressure,54,145.0,107,4,4,0,0,103,0
+QRISK3,male age by pressure,54,145.0,107,0,0,0,0,107,0

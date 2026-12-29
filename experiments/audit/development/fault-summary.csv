@@ -1,0 +1,33 @@
+fault,stage,check,n,unchanged,detected,missed,indeterminate,baseline_flags
+mmol divisor,existing,paper,2,2,0,0,0,0
+mmol divisor,existing,FHS cached,4,4,0,0,0,0
+mmol divisor,existing,workbook bound,42,42,0,0,0,0
+mmol divisor,existing,unit pair,4,0,4,0,0,0
+shared factor,existing,paper,2,0,0,2,0,0
+shared factor,existing,FHS cached,4,0,4,0,0,0
+shared factor,existing,workbook bound,42,0,42,0,0,0
+shared factor,existing,unit pair,4,0,0,4,0,0
+pressure swap,existing,paper,2,0,2,0,0,0
+pressure swap,existing,FHS cached,4,0,4,0,0,0
+pressure swap,existing,workbook bound,42,0,42,0,0,0
+pressure swap,existing,unit pair,4,0,0,4,0,0
+flag swap,existing,paper,2,0,2,0,0,0
+flag swap,existing,FHS cached,4,4,0,0,0,0
+flag swap,existing,workbook bound,42,38,4,0,0,0
+flag swap,existing,unit pair,4,4,0,0,0,0
+early tenth,existing,paper,2,0,0,2,0,0
+early tenth,existing,FHS cached,4,0,4,0,0,0
+early tenth,existing,workbook bound,42,0,42,0,0,0
+early tenth,existing,unit pair,4,0,0,4,0,0
+exclude 30,existing,paper,2,2,0,0,0,0
+exclude 30,existing,FHS cached,4,0,4,0,0,0
+exclude 30,existing,workbook bound,42,40,2,0,0,0
+exclude 30,existing,unit pair,4,4,0,0,0,0
+exclude 74,existing,paper,2,2,0,0,0,0
+exclude 74,existing,FHS cached,4,4,0,0,0,0
+exclude 74,existing,workbook bound,42,38,4,0,0,0
+exclude 74,existing,unit pair,4,4,0,0,0,0
+absent as zero,existing,routing,1,0,1,0,0,0
+absent as zero,added,routing,9,8,1,0,0,0
+null as zero,existing,routing,1,1,0,0,0,0
+null as zero,added,routing,9,7,2,0,0,0

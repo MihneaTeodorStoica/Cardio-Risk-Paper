@@ -1,0 +1,16 @@
+task,through,sex,terms,old_rank,minimum,old_directions,candidates,independent,inconclusive,best_ties,gain_z,first_best
+Framingham-CVD-labs,boundary,both,6,1,5,boundary:0:high_display,6,1,0,1,10.486114709,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol
+Framingham-CVD-labs,FHS cached,both,6,2,4,boundary:0:high_display;FHS cached:0,15,5,0,1,16.401274768,lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol
+Framingham-CVD-labs,paper,both,6,4,2,boundary:0:high_display;FHS cached:0;paper:0;paper:1,15,10,0,1,49.384959446,lab:0:age+hdl_chol;lab:0:sbp+hdl_chol
+Framingham-CVD-labs,boundary,0,6,1,5,boundary:0:high_display,6,1,0,1,10.486114709,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol
+Framingham-CVD-labs,FHS cached,0,6,2,4,boundary:0:high_display;FHS cached:2,15,5,0,1,16.401274768,lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol
+Framingham-CVD-labs,paper,0,6,3,3,boundary:0:high_display;FHS cached:2;paper:0,20,10,0,1,22.469426813,lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol
+Framingham-CVD-labs,boundary,1,6,1,5,boundary:1:high_display,6,1,0,1,10.486114709,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol
+Framingham-CVD-labs,FHS cached,1,6,2,4,boundary:1:high_display;FHS cached:0,15,5,0,1,16.401274768,lab:1:age+total_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol
+Framingham-CVD-labs,paper,1,6,3,3,boundary:1:high_display;FHS cached:0;paper:1,20,10,0,1,22.538186549,lab:1:age+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol
+Framingham-CVD-BMI,boundary,both,3,1,2,boundary:0:high_display,3,1,0,1,10.486114709,bmi:0:age+bmi;bmi:0:sbp+bmi
+Framingham-CVD-BMI,FHS cached,both,3,2,1,boundary:0:high_display;FHS cached:4,3,2,0,1,14.096446822,bmi:0:sbp+bmi
+Framingham-CVD-BMI,boundary,0,3,1,2,boundary:0:high_display,3,1,0,1,10.486114709,bmi:0:age+bmi;bmi:0:sbp+bmi
+Framingham-CVD-BMI,FHS cached,0,3,2,1,boundary:0:high_display;FHS cached:6,3,2,0,1,14.096446822,bmi:0:sbp+bmi
+Framingham-CVD-BMI,boundary,1,3,1,2,boundary:1:high_display,3,1,0,1,10.486114709,bmi:1:age+bmi;bmi:1:sbp+bmi
+Framingham-CVD-BMI,FHS cached,1,3,2,1,boundary:1:high_display;FHS cached:4,3,2,0,1,14.096446822,bmi:1:sbp+bmi

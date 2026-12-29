@@ -1,0 +1,13 @@
+task,sources,resolution,strategy,n,differences,indeterminate,selected_ids
+PCE-2013,printed vs Estimator Plus,numerical,all,4081,4081,0,
+PCE-2013,printed vs Estimator Plus,numerical,age extremes,4,4,0,0;160;3999;19920
+PCE-2013,printed vs Estimator Plus,simulated 0.1 pp,all,4081,1142,0,
+PCE-2013,printed vs Estimator Plus,simulated 0.1 pp,age extremes,4,0,0,0;160;3999;19920
+SCORE2,article vs guideline,chart labels,all,1536,4,0,
+SCORE2,article vs guideline,chart labels,age extremes,4,0,0,576;584;2231;2239
+SCORE2-OP,article vs guideline,chart labels,all,1024,0,0,
+SCORE2-OP,article vs guideline,chart labels,age extremes,4,0,0,192;200;1975;1983
+MESA-CHD,Table 2 vs MESA Figure 2,published 0.1 pp,all,1,1,0,
+MESA-CHD,Table 2 vs MESA Figure 6,published 0.1 pp,all,2,1,0,
+MESA-CHD-CAC,Table 2 vs MESA Figure 2,published 0.1 pp,all,1,0,0,
+MESA-CHD-CAC,Table 2 vs MESA Figure 6,published 0.1 pp,all,2,0,0,

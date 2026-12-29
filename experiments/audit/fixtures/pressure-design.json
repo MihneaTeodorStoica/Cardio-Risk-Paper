@@ -1,0 +1,12 @@
+{
+  "scope": "Local exploratory follow-up to completed domain certificates. Not a registration or clinical test. No new profiles, source execution, training or changes to the earlier bounds.",
+  "inputs_sha256": {
+    "domain-inputs.json": "c280cbb94eef571711b587001153a2268f8e88893a120358e284ba75799bd7b5",
+    "domain-pressure.csv": "4ade3f2ffb7141b7d29ac094abaf789e9d66e750565ce5668f2cac40149dbbc9",
+    "domain-curves.csv": "3fef029f348d8c1850f6b939f0f0b2fdbc10527d354ecdc923c7bbb8880d5541",
+    "domain-intervals.csv": "5af7e7d1699abb90dc4adfaf2d667851a1519c32c1bac7bd092f75d47e0967c1"
+  },
+  "target": "All 120 QRISK3 interior lines in the earlier decimal equation enclosures. Age 25 to 84 by sex, other fields fixed. Closed continuous pressure domain [90,200] mmHg. No extrapolation to other inputs or machine arithmetic.",
+  "resolution": "Keep the original 10 mmHg chords. Compare the unrounded reference at 10% against that particular approximation, unrounded first, then rounded half up to 0.1 and 1 pp. Equality is upper. Resolve each previously undecided closed 1 mmHg cell separately by monotonicity and adaptive bracketing with outward error control above the old 38-digit arithmetic precision. Provide a strict interior numerical witness for every proved disagreement wherever possible. Distinguish agreement, either crossing direction and any residual uncertainty. Record pressure widths, not frequencies of patients. Preserve all earlier classifications.",
+  "grids": "For each line compare a single equal-spacing grid with piecewise equal spacings on a partition into contiguous blocks with integer mmHg boundaries. Use one common per-cell curvature envelope and the same M h^2/8 interpolation bound for both grids. Minimize total chords over these block certificates by dynamic programming. Compare the original line-specific 10 mmHg error guarantee separately from the four earlier engineering budgets of 1, 0.1, 0.01 and 0.000001 pp. At each common budget also require one grid shared across all lines. Count both endpoints and shared boundaries once per grid. Retain all ties and losses and report constructive knots, not arbitrary optimality, runtime, or a band guarantee."
+}

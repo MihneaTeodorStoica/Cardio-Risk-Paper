@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-25",
+  "design_sha256": "120087dcd47f2e1eb403e02ffcc02203278804e763b53c8dba2c56e89480dd2c",
+  "status": "Exploratory extension after the rank, gain and omission results were known. The two exact minimum-gain layouts and the potential value of tighter checks were known. Recorded before calculating the following bounds. No new profiles, source observations or change to the audit tolerance.",
+  "question": "With the calls held fixed, can the exact minimum-gain layouts give sufficient rather than necessary conditions for numerical agreement at 0.000001 percentage points?",
+  "layouts": "For each variant and sex use high_display, age 74 alone, pressure 200 alone, the three individual flag changes and the low endpoint of each remaining continuous field. Require all structural checks on the full panel, not just calls with an anchor. Do not select a different layout after inspecting these bounds.",
+  "screen_pp": [1e-6, 1e-7, 1e-8],
+  "propagation": "For each screen tolerance put the anchor responses within that tolerance of a reference and include the full workbook receipt uncertainty. Invert the combined-case formula to bound the interior, allowing a separate residual in the high score. Then invert each log interpolation using the bounded interior, a separate residual and the anchored endpoint. Bound each equivalent-unit response relative to the same workbook answer as the interior. Compare each implied interval with the entire reference interval. Include conservative numerical padding. Report bounds, not point estimates or clinical tolerances.",
+  "use": "Demonstrate the 1e-8 screen separately. If a stricter screen is inconclusive, fall back to all reference comparisons at the original 1e-6 criterion. Failure of the screen alone is not disagreement. A relationship alarm is not proof of an absolute error. Never treat a computed implication as an additional observed comparison."
+}

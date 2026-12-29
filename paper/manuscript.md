@@ -1,109 +1,128 @@
 ---
-title: "One Shared Neural Model for 32 Cardiovascular Risk Calculators"
-author: Mihnea-Teodor Stoica
-subtitle: "Liceul Teoretic International de Informatica Bucuresti — Correspondence: stoicamihnea2009@gmail.com"
-date: December 11, 2026
-lang: en
-csl: biomed-central.csl
+title: 'What does a matching score verify? A protocol for auditing 32 cardiovascular risk calculator variants'
+author: Mihnea-Teodor STOICA
+subtitle: 'Protocol draft — no confirmatory results'
+lang: en-US
+csl: nlm-citation-sequence-brackets-year-only-no-issue.csl
 ---
-
-# Abstract {.unnumbered}
-
-We trained one neural network jointly to emulate all 32 named 10-year cardiovascular risk calculators in the study. Given an eligible patient profile and a calculator identifier, the same fitted model estimates that calculator's risk score. It uses one checkpoint across different endpoints and populations, from first-event prevention to recurrent risk in people with established vascular disease. Training targets were frozen calculator outputs, not observed events.
-
-Both broad synthetic panels tested all 32 tasks. In the original panel, equal-task mean absolute error was 0.250 percentage points for the shared model versus 0.752 for separate models, with 1.59 versus 41.03 MiB of checkpoints. The QRISK3 and SMART2 maximum errors were 37.393 and 23.899 percentage points, and base PREVENT-ASCVD bands differed for 29/2,920 eligible NHANES participants. The historical pipeline still called exact calculators, so exact scoring alone was faster and smaller end to end. A separate three-task synthetic experiment found lower mixed-batch P95 for learned routes without exact calls, but discrepancies remained. The result establishes model sharing across the studied tasks, not clinical validity.
 
 # Introduction
 
-Can one fitted model learn the scoring functions for different cardiovascular conditions and patient populations? Exact software can put many equations behind one interface, but each equation still calculates its own score. Here, we train one task-conditioned network across all 32 calculators. The requested calculator is an input to the network, not a selector for separate fitted weights. We test the fidelity of this shared representation against separate learned models and measure its end-to-end cost against exact evaluation.
+A maintainer installs a corrected cardiovascular risk equation. The program still gives the expected score on every published example. Would the previous version have passed the same tests? If so, the examples cannot verify the update.
 
-The tasks cover distinct endpoints and eligibility rules. PREVENT distinguishes first atherosclerotic cardiovascular disease (ASCVD), incident heart failure, and total cardiovascular disease; SCORE2-Diabetes addresses people with type 2 diabetes; SMART2 estimates recurrent ASCVD in people with established vascular disease [@prevent; @smart2]. The same fitted network serves eligible inputs across these settings. It does not choose a calculator, combine scores, or extend any calculator to patients outside its domain. For base 10-year PREVENT-ASCVD, we examine agreement at the unrounded 3%, 5%, and 10% cuts [@dyslipidemia2026]. These are score bands, not treatment assignments.
+An update from 4.99% to 5.01% changes ten-year risk by just 0.02 percentage points (pp). Both values display as 5.0%, yet they fall on opposite sides of a 5% cutoff.
 
-## Related work
+Australian primary care programs included the Framingham predictors but omitted conditions that identify high-risk patients [@skewes]. Studies have compared implementations [@liqrisk; @pelletier] and tested medical calculators against specifications [@rahscores]. PyCVDRisk documents discrepancies in several cardiovascular scores [@pyaudit]. In European cohorts, the SCORE2 chart and online calculation gave different estimates of treatment eligibility [@hagemanchart].
 
-Distillation learns teacher outputs, but the teachers here are fixed software equations rather than trained ensembles [@compression; @distillation]. PyCVDRisk and preventr demonstrate exact comparators with named functions, examples and provenance [@pycvdrisk; @preventr]. Input units, accepted ranges, and rejection behavior must match before a runtime comparison is informative. Shaktah and colleagues illustrate how to report a negative efficiency benchmark and separate external datasets from runnable code [@shaktah; @shaktahrepo]. TabArena illustrates explicit workloads, runtime reporting and a quickstart distinct from a full benchmark [@tabarena; @tabarenarepo]. Neither benchmark supplies a numerical result for this study. Neuen and colleagues measured calibration and discrimination with observed events across cohorts; no such validation is part of this study [@neuen].
+We ask which examples can distinguish a specified update from its predecessor. We then ask how often the implementation agrees with a developer reference on new inputs and how many of 32 variants meet all verification criteria. The study assesses software, not prediction of clinical events [@egeraat].
 
-# Methods
+# Materials and Methods
 
-## Historical reference, models and timing
+## Study design and sources
 
-The reference was the unrounded 10-year percentage returned by hash-matched `cardioscore` for a named task. The source and regional calibration resources were frozen by SHA-256. Unsupported inputs did not receive a risk value. The audit agreed on tested PREVENT variants, including corrected HbA1c terms in the add-on and full equations; that correction did not change the base equation [@preventcorrection; @preventupdate]. **SMART2 target limitation:** the frozen teacher divided systolic blood pressure (SBP) by ten. A reproduction based on Supplementary Table 2 alone did not apply that divisor and disagreed in both audit cases. The main article's Table 2 supports per-10-mm-Hg scaling, but the author calculator required credentials, so direct parity was not established [@smart2]. The historical SMART2 errors below quantify fidelity to frozen software only.
+Our [earlier study](https://github.com/MihneaTeodorStoica/Cardio-Risk-Paper/releases/tag/ami-submission-r4) tested whether one neural network could reproduce calculator outputs. Here we test the calculators themselves. We retained the 32 ten-year variants, not the fitted models or predictions. Each specifies a population, outcome, version and predictors. PREVENT contributes 15 variants: three outcomes and five predictor sets.
 
-We trained the historical shared model on NHANES 2017–March 2020 covariates and synthetic cases. Each training example paired a patient profile and a calculator identifier with that calculator's exact score. The seed-0 model used task and category embeddings and a signed-log basis with a common width-256 backbone, three residual blocks, and one bounded percentage output. The same checkpoint and output are used for every task. Training minimized squared error, with a 150-epoch cap, patience 20, and batch size 2,048. Matched independent models used CatBoost with fixed budgets [@catboost]. The historical checkpoint stayed representative unless a candidate cleared held-out development thresholds for real error, synthetic tails, and band disagreement in at least four of five seeds including seed 0, plus strict median improvement in the band count or worst-task P99. Neither confirmation panel could promote a candidate.
+We compared cvd-risk 2.1.2 [@pycvdrisk] with developer programs, workbooks, archived displays, charts and published examples. We matched inputs and units but kept each source’s answer, version, corrections and precision separate.
 
-The follow-on benchmark compared the exact-only route, the shared representative, and matched independent models. The full route started with request preparation, ran exact eligibility and scoring, and returned results; learned routes additionally prepared features and inferred a prediction. Named batches used base PREVENT-ASCVD at 1, 32 and 1,024; mixed batches of 32 and 1,024 used all tasks in the same lexical order. The Intel Core i9-13980HX (Linux x86-64, Python 3.13.15) ran one thread, with 30 warm calls or three fresh cold starts per condition. A separate cached-kernel boundary excluded routing and preparation; it does not measure service performance. Installed bytes sum regular dependency files and checkpoints in matched fresh environments, excluding common bootstrap, bytecode and caches. No network or disk request transport was timed.
+We screened the first 50 records from each of PubMed and Crossref on December 24, 2026, then followed citations and corrections. This targeted search was not systematic. We used simulation reporting guidance [@morris] and adapted a prediction-model checklist [@tripodai]. We selected the panels after inspecting existing evidence. Those analyses are exploratory. We have not drawn the new inputs.
 
-## Historical confirmation and refits
+## Defining agreement
 
-We used public-use NHANES data under NCHS terms [@nhanesdua] and did not recruit or contact participants. No institutional ethics determination was obtained, and no exemption is claimed. This paper reports aggregate results only.
+A calculator may accept an input despite missing history needed to determine eligibility. We record refusals by the validator, implementation and reference separately. A one-sided refusal is not a numerical error.
 
-NHANES 2013–2014 supplied one row per eligible participant for the primary base PREVENT-ASCVD comparison [@nhanes2013]. Domain limits in source units were age 30–79 years, SBP 90–200 mm Hg, total cholesterol 130–320 and HDL cholesterol 20–100 mg/dL, and body mass index at least 18.5 and below 40 kg/m². NHANES 2021–2023 used oscillometric pressure and did not release medication names, so we limited that comparison to documented prescription nonuse [@nhanes2021]. Unknown medication and disease histories did not count as absence. The two cycles evaluate transfer on observed covariates, not outcomes or national representativeness. We report unweighted disagreement and participant-component percentile intervals (2,000 draws, seed 20261130). Equality at a cut entered the upper band. For a common measured-lab subset, we compared exact base to exact full and then compared emulated full to exact full; social deprivation index used the frozen missing-value policy.
+Unrounded values must agree within 0.000001 pp, an engineering tolerance. For displays, we apply the documented rule or allow half a display unit either side. An undocumented tie is indeterminate. A display tests an update only if it fits the revised calculation and excludes the earlier one. An interval touching a cutoff cannot establish the category. We check chart numbers and colors separately.
 
-Two broad synthetic panels (seeds 20261130 and 20261201) assessed the locked model after selection. The second started with 66,667 candidates per task and excluded prior task-feature and lineage overlap before capping at 10,000 scored cases per task. Neither panel filled shortfalls. We report P99, observed maxima and inclusive error counts at or above 1, 5 and 10 percentage points (pp); pooled summaries within an individual panel weight task rows, not people. Historical and representative predictions were identical, so each contributed once. The panels differ in synthetic inputs and are not pooled. Edge fixtures are outside these denominators.
+## Planned reference audit
 
-Paired follow-on refits used identical held-out validation rows over five seeds. For each of QRISK3 and base PREVENT-ASCVD, the targeted arm replaced two equal strata, each 10% of the task's synthetic training slots rounded down. One comprised unused high-error training cases; the other came from a train-only stream emphasizing QRISK3 extremes or exact PREVENT scores within 0.25 pp of the nearest cut. The pairwise gate required lower QRISK3 P99 without worse real macro-MAE, worst-task synthetic P99 or primary band disagreement, plus the historical-relative absolute gates.
+**Access.** We have executable developer references for six variants. We excluded both Globorisk variants because permission to reuse calibration data remains unresolved. We plan no manual collection.
 
-## Independent three-task synthetic experiment
+**New comparisons.** After authorized publication of the protocol and file hashes, we plan 10,000 synthetic checks per reference: Framingham (body mass index and lipid workbooks), local QRISK3 C code and the SCORE2-Diabetes workbook. Uniform sampling within supported ranges excludes known profiles. Framingham shares inputs, giving 40,000 checks on 30,000 profiles. At a hypothetical mismatch probability of 1 in 10,000 per independent draw, one panel has a 63.2% chance of detecting a mismatch.
 
-A post-study protocol fixed new PCG64 train/test streams (seeds 20261212/20261213), a separate near-cut stream, the selected tasks and analyses before any new outputs. PyCVDRisk 2.1.2 supplied PREVENT base ASCVD, QRISK3 and SMART2 targets, not the historical teacher [@pycvdrisk]. Its SMART2 port also uses SBP per 10 mm Hg; it does not resolve historical numerical parity or validate either implementation clinically. We generated distinct task-defined synthetic inputs, with 16,384 training and 10,000 broad test rows per task. These are engineering envelopes, not clinical support criteria or population priors. For PREVENT, we retained the first up to 1,000 per nearest cut from 100,000 distinct candidates within 0.25 pp of that cut, without filling deficits.
+We will report mismatches per 10,000 pairs for each complete panel, not a pooled rate. We will give attempts, comparable pairs, matches, mismatches, refusals, indeterminate answers and the largest absolute difference when available. We will not replace missing pairs or assign a rate to incomplete panels. We will count fully matched panels out of four.
 
-We fit two-hidden-layer (64, 64) ReLU networks with Adam for 40 epochs, using matched hyperparameters and training-only scaling. The shared model used a task one-hot indicator and task-local feature blocks; each independent model used only its own task's block. Seed 0 was fixed as representative; seeds 1–2 measure fit sensitivity. Each seed used 7,680 updates for the shared fit and 2,560 for each independent fit, with different input widths. NumPy exports matched the fitting library within $10^{-8}$ pp on separately generated fixtures. We report the equally weighted shared-minus-independent task MAE contrast with a 2,000-draw paired within-task percentile interval. Wilson intervals describe broad ≥5 pp and PREVENT band disagreements under the synthetic sampling design; near-cut frequencies and maxima are descriptive.
+**Verification coverage.** The primary count out of 32 requires a fully matched panel and passing controls. Any unresolved conflict, earlier same-version mismatch or indeterminate answer precludes a pass. **At most three variants can pass.** Twenty-six lack an executable reference here and two are excluded. Earlier conflicts rule out SCORE2-Diabetes even if its workbook agrees throughout. Missing evidence is not a numerical failure.
 
-All routes parsed the same ordered synthetic records, rejected unknown tasks and out-of-contract values, and returned ordered results. Exact dispatched once per task batch; learned routes never called it at inference. The same pinned CPU and single thread handled warm timing from deserialized records to ordered results (5 warmups and 30 rounds per workload in each of 10 fresh processes; rotated route order). Paired process-median differences use 2,000 bootstrap draws. Fresh matched environments included NumPy for all arms, PyCVDRisk only for exact, and numeric model files only for learned arms. Training tools and bytecode were excluded. This is a controlled-domain warm comparison, not production or all-32-task evidence.
+Suppose all four panels are complete and earlier evidence and controls stay unchanged. If both Framingham variants and QRISK3 match throughout, the count is three whether SCORE2-Diabetes matches every pair or none (Supplement S1).
 
-AI-assisted tools supported code development, verification, and manuscript drafting. The author takes responsibility for the final work [@agentskills].
+If at least two variants meet the additional eligibility criteria, we will compare shared and independent neural networks (Supplement S5). This measures approximation error, not implementation correctness.
 
-# Results
+# Exploratory checks on existing evidence
 
-## One fitted model covered all 32 tasks
+## What the sources establish
 
-The same fitted model produced scores for every task in both broad synthetic panels: 306,636 scored task rows in the original panel and 306,769 in the frozen confirmation panel. In each panel, 21 tasks reached 10,000 rows. In the original panel, the equal-task mean absolute error (MAE) was **0.250 pp for the shared model versus 0.752 pp for the independent models**. One shared checkpoint occupied **1.59 MiB versus 41.03 MiB** for the separate checkpoints combined, a 25.78-fold difference. NHANES 2013–2014 supported 15 of the 32 tasks, so evidence spanning all 32 comes from synthetic testing.
+**We could compare 31 of 32 variants, but only 15 had an unrounded developer value** (Table 1). All 42,125 unrounded pairs agreed. Globorisk supplied 41,952 and the four planned variants only 155.
 
-## Exact scoring was faster and smaller under the historical contract
+Table 1. Variants with a same-version comparison (Any), an unrounded developer value (Full) or at least one mismatch. Counts overlap. Refusals are separate.
 
-On 1,024 mixed requests, warm P95 was **120.06 ms exact, 151.21 ms shared and 411.03 ms independent**. Exact also had the lowest warm P95 on each smaller or named workload. Both learned routes ran exact scoring before inference. A fast cached kernel did not eliminate that work. Installed totals were 97,631,099 bytes exact, 1,020,600,208 shared and 658,846,956 independent. The shared installation was 10.45 times the exact installation.
+| Family | Outcome | Any | Full | Mismatch | Limitation |
+|:------------------|:------------------------|-------:|-------:|--------------:|:-------------------------|
+| Framingham [@framingham] | First general cardiovascular event | 2 | 2 | 0 | The display hides values above 30%. |
+| Globorisk [@globorisk] | Fatal coronary disease or stroke, nonfatal infarction or stroke | 2 | 2 | 0 | Both programs use the same calibration data. |
+| MESA [@mesachdcac] | First coronary event | 2 | 0 | 1 | Zero calcium cannot test its coefficient. |
+| Pooled Cohort Equations [@pce] | First atherosclerotic event | 1 | 0 | 1 | The example uses an intermediate sum. |
+| PREVENT [@prevent; @preventcorrection] | Atherosclerotic or total cardiovascular disease, or heart failure | 15 | 9 | 0 | Some displays fit both versions. |
+| QRISK3 [@qrisk3] | First coronary event, ischemic stroke or transient ischemic attack | 1 | 1 | 0 | C does not check eligibility. |
+| Reynolds [@reynoldsmen; @reynoldswomen; @reynoldsfix] | First major cardiovascular event | 2 | 0 | 2 | Only two predictors vary in the women’s examples. |
+| SCORE2 [@score2; @score2diabetes; @score2op] | Cardiovascular death, myocardial infarction or stroke | 3 | 1 | 3 | One chart cell represents many inputs. |
+| SMART and SMART2 [@smart; @smart2] | Recurrent vascular event | 1 | 0 | 0 | Only SMART2 could be tested. |
+| WHO [@whocvd2019] | First myocardial infarction or stroke | 2 | 0 | 0 | Charts report integers and colors. |
+| All families | 32 variants | 31 | 15 | 7 | Original SMART unavailable. |
 
-![Historical warm full-route P95 and installed bytes by route. Exact led all workloads.](tables/clinical-v3/historical-engineering.svg){width=98%}
+MESA: Multi-Ethnic Study of Atherosclerosis; PREVENT: Predicting Risk of Cardiovascular Disease Events; SCORE2: Systematic Coronary Risk Evaluation 2; SMART: Second Manifestations of Arterial Disease; WHO: World Health Organization.
 
-## Averages did not capture QRISK3 and SMART2 tails
+**Seven variants had mismatches; six conflicts remain.** The Pooled Cohort equation gives 5.38442%, or 5.4%. The printed intermediate sum of 60.69 gives the reported 5.3% [@pce]. We retained this mismatch. Evidence was partial for 25 variants and unavailable for one (Table S1).
 
-| Panel / task | Scored n | P99 / max, pp | ≥5 pp: count (%) | ≥10 pp: count (%) |
-|:--|--:|--:|--:|--:|
-| Original QRISK3 | 9,450 | 4.664 / 37.393 | 76 (0.804) | 13 (0.138) |
-| Original SMART2 | 9,469 | 3.048 / 23.899 | 23 (0.243) | 6 (0.063) |
-| Follow-on QRISK3 | 9,464 | 4.406 / 35.077 | 57 (0.602) | 12 (0.127) |
-| Follow-on SMART2 | 9,418 | 2.866 / 30.994 | 16 (0.170) | 6 (0.064) |
+Six variants matched separate calculations but missed reported answers on the same inputs (Table S2). PyCVDRisk had identified five conflicts [@pyaudit].
 
-![Historical per-task P99 and observed maximum absolute error, on the same scale in both panels. Circles show P99, crosses show observed maxima; QRISK3 and SMART2 are highlighted.](tables/clinical-v3/historical-tails.svg){width=98%}
+The printed Reynolds equation for women matched 14 of 16 examples to the nearest tenth [@reynoldswomen]. With the archived coefficients, survival of 0.989057 matched none [@pyaudit]. The published ten-year value of 0.98634 and a constant-hazard extrapolation both matched all 16. The displays cannot distinguish them (Supplement S3).
 
-On 1,024 common-support train-pool cases and 51 coverage cases, the frozen QRISK3 teacher matched a tagged PyCVDRisk port within $9.95\times 10^{-14}$ pp. Shared ClinRisk coefficient lineage and partial input coverage make this a software check, not an independent derivation or evidence of emulator fidelity. SMART2's follow-on maximum exceeded its original maximum despite lower P99; neither maximum establishes a population worst case.
+**The panels will not retest these discrepancies.** Six unselected variants accounted for 184 of 188 mismatches. The other four involved SCORE2-Diabetes prose and archived displays, not the workbook. All 39 recalculations matched, yet one graphic shows 7.6% where the text says 7.9% [@score2diabetes].
 
-## PREVENT equation changes and emulation differed
+## Which examples can verify an update?
 
-Among 2,920 published-domain NHANES 2013–2014 participants (2,916 components), 29 (0.99%; 95% CI 0.65–1.37%) changed band, all upward. Their exact scores were within 0.25 pp of the crossed cut. The prescription-nonuse comparison in 2021–2023 had 7/1,039 disagreements (0.67%; 95% CI 0.19–1.15%), all upward. Of 2,908 primary participants with both measured labs, changing the exact equation from base to full moved 284/2,908 bands (9.77%); emulating full relative to exact full moved 27/2,908 (0.93%). The follow-on broad synthetic PREVENT comparison had 110/10,000 disagreements (1.10%; 66 upward, 44 downward). These denominators describe different eligibility and sampling rules, not replications in a common population.
+We reversed the correction of two glycated hemoglobin (HbA1c) terms in PREVENT [@preventcorrection; @preventupdate]. Ten female profiles without deprivation data each supplied three outcomes. **All 30 archived answers fit the correction, but 13 also fit the earlier calculation.**
 
-## Targeted refits did not qualify
+In case 18, both heart failure estimates round to 1.5%. For total cardiovascular disease, 4.046% rounds to the archived 4.0%, but the earlier 4.068% rounds to 4.1%. Eight of ten profiles distinguished the versions on at least one outcome.
 
-No clinical-v2 candidate met its promotion rule. The follow-on targeted arm lowered QRISK3 P99 in two of five pairs but passed the full rule in zero. Its median band disagreement and worst-task P99 were both higher than the historical model's. Neither analysis changed the representative checkpoint.
+Complete inputs could not detect a PooledCohort update allowing missing body mass index for two outcomes [@pooledbmi]. Agreement also cannot establish eligibility. Python and C agreed on six QRISK3 controls with type 1 diabetes, a use excluded by UK guidance [@nice238].
 
-## Restricted-domain synthetic comparison
+With five paired calls per entry point, generated tests exposed nine of 12 changes known during design, versus three with the original tests. All six gains required new inputs. Both strategies exposed the same two of four later changes (Supplement S2).
 
-<!-- result: public-synthetic/summary.md -->
+## Does rounding preserve the risk category?
 
-# Discussion
+Four percentages differed between the SCORE2 and SCORE2-OP charts and the European guideline [@score2; @score2op; @escprevention]. All 2,560 colors agreed. Only the guideline reversed the order of eight SCORE2 profile pairs between regions. Increasing regional transformations and monotone rounding preserve a common ranking at fixed inputs (Supplement S1).
 
-The central result is that separate fitted models were not necessary to represent the 32 scoring tasks. One checkpoint covered the full task set, with lower mean error across tasks than the independent learned baselines in the original broad panel. This does not imply lower error for every task or patient, or a smaller complete installation than exact scoring. The historical route still depended on the exact calculators for eligibility and scores. With a narrower contract that directly checked synthetic inputs, both learned routes saved space and usually time. That separate three-task result shows how the cost ranking can change when exact calls are removed; it does not establish that the 32-task route can dispense with them.
+Two adjacent guideline cells for nonsmoking women aged 40–44 in high-risk countries show 2%, one green and one orange. Figure 1A uses the orange cell at age 42 with total and high-density lipoprotein (HDL) cholesterol of 5.9 and 1.4 mmol/L. At 170 mmHg, 2.478% displays as 2.5% and changes band.
 
-Wide tails can persist even when average error is low. A smaller P99 did not ensure a smaller observed maximum on SMART2, and cross-port QRISK3 agreement did not explain away the emulator's large errors. Base-to-full PREVENT changes were more frequent than emulation errors on the matched lab subset; holding the equation fixed is essential for interpreting approximation error. A new experiment should demonstrate a prespecified fidelity requirement along with any full-route advantage, including near-cut and supported-input checks.
+We evaluated each whole year of age, integer pressure and tenth of a mmol/L of non-HDL cholesterol on the grid, fixing HDL by sex. We assigned equality to the upper band and paired crossings by cell, cutoff and pressure step before and after rounding half up to tenths.
 
-## Limitations
+![A. Arrows mark the step across 2.5%. We show unrounded scores to three decimals. B. Each bar counts 1 mmHg crossings in SCORE2 and SCORE2-OP. “One rule only” means no matching crossing in that cell at fixed age and cholesterol.](tables/audit-development/threshold.svg){width=100%}
 
-The original and public synthetic references share equation lineage in some tasks but are not interchangeable. Main-article support for the SMART2 SBP scale does not establish parity with the author calculator. The synthetic panels are stress tests, not empirical populations; the near-cut set is enriched. The survey supports transfer of numerical fidelity across limited samples, not calibration, discrimination, clinical utility, subgroup safety or treatment decisions. We did not open an additional NHANES cycle or acquire endpoint data. CRIC would require institutional and data-use authorization, endpoint and compute approvals, and attention to its overlap with original PREVENT validation. Mortality linkage is not an ASCVD endpoint substitute. Neither external clinical or statistical expert review nor formal reporting-checklist compliance is claimed. TRIPOD+AI and PROBAST+AI informed adapted traceability and applicability checks; clinical event-outcome items do not apply to software imitation [@tripodai; @probastai].
+Table 2. Inputs in a higher band after rounding to one decimal, by cutoff crossed. None moved down or skipped a band.
 
-# Conclusions
+| Age (years) | Cutoffs (%) | Inputs | Lower cut | Upper cut | Higher, n (%) |
+|:-----------|:-----------|------------:|------------:|------------:|----------------:|
+| 40–49 | 2.5, 7.5 | 505,600 | 4,091 | 1,404 | 5,495 (1.087) |
+| 50–69 | 5, 10 | 1,011,200 | 3,576 | 2,926 | 6,502 (0.643) |
+| 70–89 | 7.5, 15 | 1,011,200 | 327 | 999 | 1,326 (0.131) |
+| All ages | By age | 2,528,000 | 7,994 | 5,329 | 13,323 (0.527) |
 
-One jointly trained model emulated all 32 studied calculators across their different endpoints and eligible patient populations. Compared with separate learned models, it used much less checkpoint storage and had lower average error in the original broad synthetic panel. Coverage across tasks is not clinical validation: large errors and band disagreements remained, and exact scoring was faster and smaller under the historical contract. The model is not for patient care or live clinical use.
+**Rounding changed the band for 0.527% of inputs** (Table 2), compared with 2.974% for whole percentages and 0.052% for hundredths (Table S3). Of 19,673 unrounded crossings, 11,758 (59.8%) did not recur on the same step (Figure 1B). At 2, 5 and 10 mmHg this fell to 32.4%, 13.1% and 6.7%: wider intervals can contain both crossings. Neither measure estimates a patient frequency.
 
-## Code and data availability {.unnumbered}
+Each cutoff is a multiple of 0.1 pp. Rounding to tenths can therefore raise a category but cannot lower one. Similar totals can conceal different crossing points (Supplements S3 and S4).
 
-The [companion repository](https://github.com/MihneaTeodorStoica/Cardio-Risk-Paper) contains the manuscript source, aggregate tables, and code for the separate three-task synthetic experiment. The [historical aggregate ledger](https://github.com/MihneaTeodorStoica/Cardio-Risk-Paper/blob/main/paper/tables/historical-ledger.csv) records coverage, errors, band disagreements, refits, timing, and footprint. The historical 32-task checkpoint, exact teacher and calibrations, original prepared inputs and their provenance, and individual-level NHANES data and predictions are not included. The aggregate record does not support full historical replay.
+# Limitations {.unnumbered}
+
+The four panels cannot estimate error prevalence across calculators. Shared code can hide errors. Displays cannot identify a build. We inferred some chart inputs. Counts depend on precision and pressure spacing. Variants and steps are dependent. We knew the first 12 changes and read later patches to adapt calls. Four later changes cannot estimate detection rates. We tested functions, not applications, clinical validity, safety, fairness or treatment eligibility. No clinical error limit is established.
+
+# Ethics Statement {.unnumbered}
+
+We used public examples and synthetic inputs, separate from the earlier National Health and Nutrition Examination Survey analysis [@nhanesdua]. We claim no approval or exemption. No recruitment or public involvement is recorded.
+
+# Data Availability Statement {.unnumbered}
+
+The [protocol tag](https://github.com/MihneaTeodorStoica/Cardio-Risk-Paper/tree/audit-protocol-v1) contains the methods, development comparisons and replay code. Numerical evidence is for noncommercial verification with source notices. Some answers are omitted and workbooks remain external (Supplement S6). No prospective dataset or registration exists.
+
+# Acknowledgments {.unnumbered}
+
+OpenAI Codex (gpt-6.3-astra, December 24–29, 2026) assisted with design, searches, programming, analysis, tests, critical review, figure design, drafting, editing and formatting. Scientific Agent Skills provided procedural guidance [@agentskills], not independent review. Human verification and final declarations are pending.

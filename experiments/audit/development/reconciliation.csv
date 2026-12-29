@@ -1,0 +1,10 @@
+task,scope,calculation,n,over_tolerance,max_abs_pp,article_misses,guideline_misses,different_cells,article_scales_only,article_scales_and_slopes,guideline_scales_and_slopes
+MESA-CHD,Figures 2 and 6 and 29 age-eligible inputs,printed Table 2 equation,32,0,1.4210854715202004e-14,,,,,,
+MESA-CHD-CAC,Figures 2 and 6 and 29 age-eligible inputs,printed Table 2 equation,32,0,1.9539925233402755e-14,,,,,,
+Reynolds-Men,worked examples,printed Model B equation,1,0,0.0,,,,,,
+Reynolds-Women,worked examples,printed Model B equation,16,0,3.907985046680551e-14,,,,,,
+SCORE2,male,printed equation at inferred inputs,768,0,1.4210854715202004e-14,2,3,1,True,True,False
+SCORE2,female,printed equation at inferred inputs,768,0,2.1316282072803006e-14,1,4,3,True,True,False
+SCORE2-OP,male,printed equation at inferred inputs,512,0,2.1316282072803006e-14,98,98,0,False,True,True
+SCORE2-OP,female,printed equation at inferred inputs,512,0,2.1316282072803006e-14,74,74,0,False,True,True
+SCORE2-Diabetes,known inputs,Appendix 2 B13 (LibreOffice),39,0,5.1514348342607263e-14,,,,,,

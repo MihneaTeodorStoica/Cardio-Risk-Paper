@@ -1,0 +1,26 @@
+{
+  "before": {
+    "probe-before.json": "0b5e555f1ee10f063466fd6de6a9ee3f7b759f0c336c08605965b4fa65878985",
+    "probe-design.json": "42c99d3215f41aa5fc5b3542cc66f9380f2a57be847afff7a20a9ff45676922c",
+    "probe-exclusions.json": "e67303e25ce90c2d9e94a695d11f8a47707126785cb828efd9134537e0a1f08a",
+    "probe-known-selection.json": "9a7d01f38d93574a013db9d5f0cd9e1d1e50216fd6e1bbf32deca93772da2878",
+    "probe-known.json": "b731de5b1217a0672cb45bc8afbeb44486199051d10d791fac9f5ccbbdb3c80d"
+  },
+  "before_utc": "2026-12-28T08:02:06Z",
+  "closed_utc": "2026-12-28T08:12:12+00:00",
+  "date": "2026-12-28",
+  "deviations": "No post-selection change to generated inputs, translations, native drivers, comparisons, failure definitions or search decisions. Node emitted its experimental TypeScript-stripping warning. The optional native runs are separate from routine offline analysis.",
+  "first_search_utc": "2026-12-28T08:02:33+00:00",
+  "new": {
+    "probe-new-selection.json": "2274998323ebfab8d2a683cbd1c8559237e11d8940aa620aa0ff2e52e4110b71",
+    "probe-new.json": "34d4713c34fb3e4c6af6640900ca4509d2517d65da4d0588ca06104cbeac808c",
+    "probe-screen.json": "3c63b2d212216f9eceb75c81aab004a6732e145f898a77afb677de5ad6e34e84",
+    "probe-sources.json": "ec5b755206ad951a0fc6a1f793dc2eb89f076d04958f165e0b6428e534c5ea97",
+    "probe-translation.json": "93174cda4665cafe7aebb07de21173b00291e43f3faf5f1f32a75eef3338085e"
+  },
+  "new_completed_utc": "2026-12-28T08:16:33Z",
+  "new_run_utc": "2026-12-28T08:16:30Z",
+  "new_selection_utc": "2026-12-28T08:16:22Z",
+  "post_hoc": "After examining the good default Framingham and French SCORE2 agreement and residual discrepancies on both Spanish SCORE2 branches, check whether aligning cholesterol conversion to mg/dL divided by 38.67 instead of multiplying by 0.02586 explains the latter. Only pre-existing inputs and the local port. Does not change a hit, endpoint, or earlier result. Keep differences from the original convention visible.",
+  "scope": "Local UTC sequence, not a third-party timestamp, registration, blinding or independent review. Earlier known-patch results were available during design. No diagnostic case enters a detection bank by hand."
+}

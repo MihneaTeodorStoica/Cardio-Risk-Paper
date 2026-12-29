@@ -1,0 +1,2313 @@
+{
+  "id": "audit-protocol-v1",
+  "status": "frozen",
+  "freeze_utc": "2026-12-29T12:30:22Z",
+  "amendments": [
+    {
+      "date": "2026-12-24",
+      "stage": "draft; exploratory after inspecting development discrepancies",
+      "reason": "Separate equation arithmetic from publication, precision and form differences on known Reynolds and SCORE2 inputs.",
+      "change": "Retain strict comparisons. Add original chart crosswalk, joint rounding sensitivity, worked examples and recalculated Appendix 2. Cached SAS arithmetic is not an executed developer program. No changed tolerance, eligibility, roster or scoring rule."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; exploratory source replay",
+      "reason": "Check that stored examples reproduce when the original developer materials execute.",
+      "change": "Recalculate FHS and historical NIH S12 examples and existing controls; rerun the Globorisk authors' R 1.0.2 code at ten years. Separate publication ages, older stress probes and missing calibration. Retain the pre-correction HbA1c version and compare it with a labeled reconstruction. Do not duplicate cases, promote evidence to prospective status or change the roster, gates or tolerance."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; exploratory after inspecting published cases",
+      "reason": "Resolve MESA row labels and separate printed arithmetic from rounded displays. Check original SMART provenance without introducing a scoring route. Distinguish publication rights from software licenses.",
+      "change": "Compare Table 2 on Figure 2 and 29 age-eligible input-only cases per MESA variant. Keep the unversioned API separate; do not score age 85 as an official rejection. Check SMART literature only on stated durations; no imputation or fitted correction. Require documented domain, synthetic score release, training and weight release review before learning. No approvals, new panels or tolerance changes."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; exploratory comparisons of existing cases",
+      "reason": "Distinguish changes in input limits and displayed bands from changes in PREVENT terms or WHO regional calibration.",
+      "change": "Replay preventr 0.12.0–0.12.2 with explicit models. Separate strict, default missing-value and high-precision internal paths; keep wrapper stress rows apart. Trace WHO equations and calibration to the authors' Stata files. Compare a double translation, a float-storage sensitivity and the original labels and colors, not native Stata. No new profiles, primary observations, tolerance changes or eligibility decisions."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; development controls and design audit",
+      "reason": "Five codes had no Globorisk baseline hazards. FHS displays text above 30%. Executable availability is not permission. Alternating sex in a fixed region order can confound the two.",
+      "change": "Require hazards and means. Retain all six incomplete codes as stress probes. Check five executable routes under separate authorization and bind observations to profiles. Reverse starting sex on repeated even-length region cycles. Add hypothetical power and precision calculations, not clinical limits. No study draws, approvals, sample size or tolerance changes."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; independent methodology and source review",
+      "reason": "The author will conduct a descriptive software study without recruiting reviewers. Local execution does not settle rights to redistribute results or fit a shared model.",
+      "change": "Retain the existing budgets and document their attainable precision before testing. Exclude clinical decisions and manual collection. Separate local generation, reference pairs, public labels, training and joint release. No permissions granted or panels opened."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; exploratory after inspecting six conflicts",
+      "reason": "A rule compatible with one published display need not apply to a second publication or software version.",
+      "change": "Compare MESA Figure 6 separately; invert display intervals for MESA and Reynolds. On known SCORE2 inputs vary the predictor and regional scales separately using a translation of the authors' programs. Keep alternative display rules and all six conflicts outside adjudication changes. No fitted corrections or new service calls."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; scientific self-review, not independent review",
+      "reason": "Matches alone undercount comparisons. Opposing task effects can cancel in the aggregate. Partial input hashes allow stale development evidence.",
+      "change": "Separate new attempts, comparable pairs, matches, disagreements, indeterminate results and rejections. Show task-specific paired estimates alongside both fixed-weight summaries on the same resamples. Bind development to all scientific inputs before use. No new analyses on study profiles or changes to the primary question, budgets, thresholds or rights."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; author decisions on proposed uses",
+      "reason": "The author reviewed the evidence and conditions for the two 2008 Framingham workbooks and local ClinRisk 2017 code. The FHS site also publishes the BMI centering constants.",
+      "change": "Record separate decisions for the reference audit and for modeling with new local labels on these three tasks. Proposed public access is for research verification with attribution and notices, subject to inspection and separate release approval. No third-party grant, clinical approval, protocol freeze, roster selection, collection, fit or publication."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; author exclusion for audit-v1",
+      "reviewer": "Mihnea-Teodor Stoica",
+      "reason": "The package supports local calculation. The terms for releasing country-linked pairs and labels, training and distributing weights remain unresolved. This is a scope decision, not a finding of disagreement or a third-party prohibition.",
+      "change": "Exclude Globorisk-lab and Globorisk-office from new reference and modeling panels. Retain both in the 32-task inventory and preserve the development comparisons. Reconsider only through a documented amendment and separate review of each use."
+    },
+    {
+      "date": "2026-12-24",
+      "stage": "draft; author decisions on separate uses",
+      "reviewer": "Mihnea-Teodor Stoica",
+      "reason": "The SCORE2-Diabetes paper supplies a calculator for precise estimates. Its other observations still conflict. The printed PCE and measured-CAC MESA equations support local calculation but not an independent unrounded check.",
+      "change": "Select SCORE2-Diabetes Appendix 2 for noncommercial reference checks only. Record conditional local modeling decisions only for PCE-2013 and MESA-CHD-CAC. Require a positive calcium input in the latter's independent unrounded evidence. No new service, training on comparator answers, change of tolerance, freeze, collection, fit or publication."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; post hoc development checks",
+      "reason": "A separate implementation can match the printed PCE while the developer products use other constants. A positive measured calcium input tests a term that vanishes at zero. Rounded examples cannot identify the original build or the Reynolds time horizon.",
+      "change": "Separate the Cook arithmetic, Estimator Plus fixtures and Omnibus centering on the same known PCE profiles. Recalculate Omnibus on four published cases only. Keep secondary MESA displays separate, including the age rejection, and bound the calcium term at fixed other inputs. Add an eight-to-ten-year Reynolds sensitivity. No change to authority, eligibility, cutoffs, approvals or study panels."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; internal pre-freeze review",
+      "reason": "A task can match every fresh workbook pair and still conflict with prior observations. Two Framingham projections of one profile are not independent samples. The available tasks cannot supply the primary band analysis.",
+      "change": "Report selection, attempts, completeness, agreement on new panels and the combined count separately. Record the largest unrounded absolute discrepancy. Enforce the control requirement for equivalent units and check immutable reference files and notices. No new permission, endpoint substitution, change in tolerance, sample size, roster or study access."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; exploratory attribution and fault challenges",
+      "reason": "The pinned package already reports discrepancies and coefficient mutations. Unit agreement can conceal a common conversion error. An absent calcium key and an explicit null can follow different paths.",
+      "change": "Map the development evidence to the verification index, ten matching reports and cross-port report at the same revision. On the fixed Framingham lipid cases test one-sided and common conversion errors, two coefficient swaps, premature rounding and exclusion of either age endpoint. On MESA requests test absent and null calcium separately. Distinguish the existing omission assertion from added checks, require a clean comparison before crediting detection, and retain misses and unchanged outputs. These post hoc challenges are not developer observations. Do not feed them into coverage, qualification, sampling or training. No change to eligibility, tolerance, decisions, planned panels or locks."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; exploratory reference selection and worked examples",
+      "reason": "An implementation can reproduce a printed equation or developer workbook while disagreeing with a published example or recorded display. Reference sources cover different tasks and inputs.",
+      "change": "Reclassify the fixed development inventory under seven separate source views. Keep printed arithmetic, workbooks, captured displays, paper examples, charts, developer code and other ports distinct. Use the existing version, precision and conflict rules. Report lack of a comparison separately from partial evidence. Compare available unrounded calculations and published or displayed outputs on the same inputs. Replay selected examples offline for noncommercial review. No new observations, change to primary criteria, authorization, eligibility, planned panels or fitting."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; post hoc Framingham test reduction and fault separation",
+      "reason": "Checks that detect all selected faults may still give the same alarms for different faults. Removing a workbook comparison need not remove a test of input acceptance.",
+      "change": "Find every minimum set covering the detectable single faults among the seven existing lipid challenges. Compare the original 52 checks with restricted source pools and separate acceptance-only alternatives at ages 30 and 74. Compare alarm patterns, directions including refusals, and signed discrepancies logged to tenths and hundredths after comparison. Include the clean state. Replay one four-check set with a cached value and an age-74 acceptance test. These are exploratory analyses of the same observations, not estimates of general detection or diagnostic accuracy. No new fault, profile, reference, authorization or change to qualification, thresholds or study access."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; exploratory challenge transfer",
+      "reason": "A set chosen to detect seven faults may miss other defects or give the same alarm for another cause.",
+      "change": "Record fixtures/challenge-design.json before executing the additional faults. Reuse earlier inputs and comparisons. Evaluate the unchanged portable Framingham checks and prior minimum sets on eleven new single faults. Separately compare age extremes by sex with each full source pool on six challenges across three other tasks. Preserve misses and signature collisions. No tuning, registration, independent test set or change to primary evidence."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; exploratory population and intake audit",
+      "reason": "A valid numerical response may not meet the population, cohort or guideline conditions of the named task.",
+      "change": "Trace rules to named sources across all 32 tasks. Distinguish population from input constraints and study or product contrasts. Reuse standard-unit controls and add isolated intake probes for uncovered boundaries. Record raw and wrapper responses, including in-range refusals, unavailable routes and missing information. Do not send new cases to developer software or count these probes as reference observations. Clarify inventory descriptions only. No change to sampling, eligibility for training, gates, thresholds or authorizations."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; exploratory verification strategies and population predicates",
+      "reason": "The number of assertions need not equal the number of distinct calculator calls. Structural constraints need no reference scores. Paired errors can interact. A missing population fact is not a negative answer.",
+      "change": "Record fixtures/verification-design.json locally before running this analysis on known controls. Count all feasible call sets by cost, access and strategy; test relationships and paired changes; distinguish numerical offset, lost alarms and score-band changes. Translate only the reviewed population rules into a three-state specification. Single-fault results were already known. No new prospective cases, reference observations, changes to clinical limits, sampling, qualification, learning or publication gates."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; exploratory numerical reference requirements",
+      "reason": "Detecting known mistakes does not imply that other scores are determined. Display precision and the allowed residual of each check can change the answer.",
+      "change": "Record fixtures/anchor-design.json before the additional calculations on known Framingham controls. Distinguish single-anchor detection, identification with exact equalities, and implications at the existing tolerance. Seek counterexamples and test all continuous two-input products on retained cases only. Compare the lipid and BMI equations separately. No new profiles, eligibility decisions or prospective observations."
+    },
+    {
+      "date": "2026-12-25",
+      "stage": "draft; post hoc tighter checks on fixed inputs",
+      "reason": "The minimum-gain layouts and the single-omission results were already known. We asked if a stricter screen could recover the smaller layouts without weakening the original criterion.",
+      "change": "Record fixtures/anchor-sensitivity.json before propagating the intervals. Include workbook uncertainty and the residual of each relationship. Retain all calls. If the screen is inconclusive, make all numerical comparisons at the original tolerance. This offline experiment changes no prospective agreement test, sampling rule, access decision, threshold or gate."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; exploratory Framingham interaction checks",
+      "reason": "The original checks missed combinations of centered log products. The minimum number of additional exact comparisons need not suffice with displayed answers.",
+      "change": "Record fixtures/extension-design.json before computing the new results. Add two-low combinations as reserved development controls only. Bound the exact rank and propagate interval uncertainty separately. Recheck the rectangle inputs in the two pinned workbooks. Do not change the original denominator, tolerance, roles or publication gates."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; retrospective historical software changes",
+      "reason": "Changes introduced by the investigators need not resemble actual updates. A specification correction and a software input fix require different evidence.",
+      "change": "Use the same local design to compare fixed strategies on the preventr correction and its negative controls, and on the two PooledCohort revisions surrounding the BMI fix. Exercise only existing development examples and missing-argument representations in public third-party code. Keep PCE, SCORE2 and MESA as separate version or unresolved source comparisons. No AHA execution, prospective evidence or learning permission."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; post hoc direct-comparison sensitivity",
+      "reason": "After observing the interaction layouts and the rectangle results, we asked whether the exact minimum guarantees agreement on unused joint corners at finite precision.",
+      "change": "Record fixtures/extension-sensitivity.json before enumerating feasible perturbations. Fix the selected minimum-gain layouts. Compare unrounded workbook checks with the two printed lipid examples at their original precision. No new inputs or changes to the study criteria."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; exploratory finite-precision sufficiency and necessity",
+      "reason": "The smallest designs for exact responses can leave discrepancies at untested joint inputs. The first sensitivity did not find any such discrepancy for the boundary-only designs.",
+      "change": "Record fixtures/finite-menu.json after that sensitivity and before this analysis. Propagate a passed direct check to other isolated product rows and test omissions with all earlier cases retained. Count new numerical checks on this finite menu only."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; exploratory risk bands on existing pairs",
+      "reason": "A numerical difference need not put an input in a different band. A display can conceal a difference or create one.",
+      "change": "Record fixtures/band-transfer-design.json before computing the new contrasts. Separate numerical versions, categories and uncertain displays. Report both directions, distances on the observed inputs and sufficient displacement bounds. No new cut, treatment decision or limit."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; exploratory transfer between calculators",
+      "reason": "Selection by input coverage worked on some Framingham challenges. The same selection rule may fail on different software or different types of change.",
+      "change": "Use the same local design for exact four- and five-call comparisons on fixed development inputs. Retain the prior challenges, six common simulated changes and the preventr release series separately. All target suites are retrospective. Do not select by the result or modify the prospective study."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; post hoc disagreement intervals and detection ceilings",
+      "reason": "The number of crossing IDs could stay constant while their identities changed. Five QRISK3 calls missed all the simulated pressure errors. These observations alone cannot distinguish equation bounds from sampled distances or input selection from missing test cases.",
+      "change": "Record fixtures/band-transfer-followup.json with all initial result hashes. Bound cut preimages under specified PCE and PREVENT arithmetic. Separate the available alarms from the maximum at fixed cost and the range among tied sets. Do not select by outcomes, add cases or treat these bounds as clinical margins."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; proposed secondary approximation analyses and retrospective shape checks",
+      "reason": "A full-roster mean can hide opposing effects of individual partners, sparse failures and clipping. A comparison with separate networks alone cannot establish that neural approximations are needed.",
+      "change": "Before fitting, specify all task subsets, nested prefixes, two deterministic polynomial baselines, paired broad contrasts and fixed-input age sweeps. Derive finite error bounds from existing implementation controls without fitting. Smoke checks only until both publication gates. No change to eligibility, primary comparisons, clinical scope or author decisions."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; post hoc sharpness check on archived age controls",
+      "reason": "The two-line quadratic bounds exceeded the separate-line bounds on 27 tasks. A lower bound alone cannot establish the smallest attainable worst error or the cost of sharing the leading coefficient.",
+      "change": "Keep all first witnesses and planned models. Test whether the bound itself is feasible by eliminating lower-order terms in exact rational inequalities. Compare clipped and raw optima with a common or sex-specific leading coefficient. Return no model or estimated coefficients. No observations, sample-size decisions or changes to fitting."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; development-motivated curvature sensitivity",
+      "reason": "On fixed historical controls a common age-squared coefficient raised the attainable maximum-error minimum for 27 of 29 tasks with both sexes. This does not establish a benefit on unseen profiles.",
+      "change": "Retain both original regressions. For tasks covering both sexes add one centered and scaled age-squared by signed sex product. Compare each nested expansion with its predecessor at each size and every conventional approximation with both matched networks. This is a secondary test motivated by known controls. It does not alter any primary comparison, eligibility or training decision."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; exploratory historical software benchmark",
+      "reason": "The previous BMI defect and HbA1c correction were known when tests were designed. Deliberately introduced changes need not resemble defects in other public implementations.",
+      "change": "Record fixtures/repair-design.json before the targeted history search. Pin parent and fixed scoring paths, separate unaffected branches, preserve misses, score each distinct patch once and keep diagnostic examples outside the selection results. Bind API arguments and all tied selections in fixtures/repair-selection.json before execution. This is a local retrospective screen, not independent review or prospective registration."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; exploratory rank and coverage comparison",
+      "reason": "The earlier QRISK3 pool lacked joint age and pressure variation. Maximum categorical coverage also omitted the available pressure probes.",
+      "change": "At four and five calls compare the prespecified maximin of normalized state coverage and sex-specific centered age, pressure and product rank against uniform, endpoint, state and rank selection. Use the same four challenge pools and keep a separate QRISK3 extension of eight corners. Reserve new valid synthetic profiles before any future sampling. No change to eligibility, fitting or the primary reference ledger."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; post hoc explanation of residual discrepancies",
+      "reason": "The two revisions agreed on the numeric PCE control but not always with the comparison port. The repaired SCORE2-OP centering path still differed on every test.",
+      "change": "Bind the initial observations in fixtures/repair-diagnostic.json. Apply only the source-specific constants, mean offsets and lipid coefficients to the same inputs. Report residuals at the returned precision without revising any selected set, alarm, control or patch weight."
+    },
+    {
+      "date": "2026-12-27",
+      "stage": "draft; exploratory approximation bounds and sample sensitivity",
+      "reason": "Finite age controls neither bound errors between inputs nor separate model structure, initialization and the selected training sample.",
+      "change": "Record fixtures/domain-design.json before evaluation. Bound the stated real equations on continuous pressure and HDL intervals using contrasts and derivatives through order four. Add equation-informed and spline regression and cross training streams with fit seeds on fixed broad inputs. Smoke only until publication gates. No change to approvals, primary analysis, calibration or clinical limits."
+    },
+    {
+      "date": "2026-12-28",
+      "stage": "draft; post hoc assessment of what the existing comparisons distinguish",
+      "reason": "A task can have a mismatch without an unresolved conflict. An archived answer may fit both versions. Selection cannot affect detection if all or none of the available requests change the response.",
+      "change": "Recount the original comparisons by source and validator acceptance without changing adjudication. Check all four PCE intermediate sums. Compare each affected archived PREVENT display with both HbA1c assignments and distinguish strict R refusals. Bound the opportunity for selection within each existing repair menu and identify the first generated alarm. The inputs and outcomes were already known. No new observations, change to any selection, access decision, threshold, roster or primary endpoint."
+    },
+    {
+      "date": "2026-12-28",
+      "stage": "draft; post hoc analysis of grouped European chart inputs",
+      "reason": "A rounded percentage, the printed color and the band of the unrounded calculation can differ. Agreement at an inferred midpoint does not establish agreement throughout a cell.",
+      "change": "Read the colors in both original Figure 3 charts and the 2021 guideline independently of the integers. Compare both with bands at the previously inferred midpoints. Holding the assumed HDL fixed, vary completed age, integer pressure and non-HDL across the eight corners of the printed inclusive ranges. Repeat with translated European defaults. For any disagreement between guideline number and color, illustrate a 1 mmHg step from the pressure midpoint at the middle completed age. Exploratory after inspection of the figures and calculations. No change to adjudication, input permissions, clinical limits or prospective analyses."
+    },
+    {
+      "date": "2026-12-28",
+      "stage": "draft; exploratory pressure-step calculation within published chart cells",
+      "reason": "The original midpoints use fractional ages. At fixed HDL the largest female lipid corner also exceeds the validator limit. A count of all group ranges is not a count restricted to supported measurements. Similar totals before and after rounding need not refer to the same pressure steps.",
+      "change": "For each existing European chart cell examine the mathematical grid of completed ages, non-HDL tenths in mmol/L and integer pressures inside its printed range, retaining validator-accepted values only. At each fixed age and lipid value find the adjacent pressures at which the continuous equation and its half-up one-decimal version change bands. Pair within the same cell, age, lipids, pressure step and cutoff. Repeat with the translated program parameters. This analysis followed inspection of the examples and corners. It adds no reference cases, clinical decision rules, sampled panels or tests of treatment eligibility."
+    },
+    {
+      "date": "2026-12-28",
+      "stage": "draft; post hoc sensitivity and single-input categories for European equations",
+      "reason": "The earlier analysis counted adjacent pairs with an unrounded crossing. It did not estimate the fraction of individual inputs in different categories or separate pressure spacing from chart boundaries.",
+      "change": "For the printed and translated SCORE2 and SCORE2-OP equations, compare each supported grid input once before and after decimal half-up rounding to whole percentages, tenths and hundredths. Count both directions and the full category table. Pair crossings of each cutoff over every 1, 2, 5 and 10 mmHg interval, separately by start offset and overall, within each cell and over 100 to 179 mmHg with the cells joined. Compare first crossing pressures only when observed. Repeat at non-HDL bin midpoints and at HDL offsets of -0.4, -0.2, 0, 0.2 and 0.4 mmol/L with common non-HDL support, adding the same offset to total cholesterol. Match locations across coefficients and HDL assumptions. These finite equation checks followed the original finding. No new reference calls, samples, study endpoints, roster decisions or clinical limits."
+    },
+    {
+      "date": "2026-12-28",
+      "stage": "draft; post hoc explanations for the six source conflicts",
+      "reason": "A match under one alternative does not establish that the same rule explains every reported value, or that a historical program used it.",
+      "change": "Use the known examples only. Test MESA and Reynolds contrasts after eliminating a common offset. Check regional order, coefficient precision, numerical storage and intermediate rounding on the European charts. Intersect possible display thresholds within and across the diabetes sources, keeping repeated inputs and refusals identifiable. Illustrate the previously measured category and crossing differences. These hypotheses follow inspection of the discrepancies. No inferred parameter or rule replaces a reference; no status, rights, study panel or scoring rule changes."
+    },
+    {
+      "date": "2026-12-28",
+      "stage": "draft; reporting clarification before prospective comparisons",
+      "reason": "The fixed inventory count measures verification coverage. It can be identical under different numerical results because an earlier conflict can prevent a pass regardless of the new panel.",
+      "change": "Cross-tabulate existing comparisons by executable availability, selection and earlier barriers. This is a post hoc description of the development evidence. For future reporting retain all selected panels, including those with an earlier barrier. Show numerical outcomes by variant before the combined count. A refusal or indeterminate answer is not a determinate pair. No change to the primary criterion, sources, sample sizes, author decisions, learning rules or clinical limits."
+    },
+    {
+      "date": "2026-12-28",
+      "stage": "draft; analysis and reproducibility specification before any new observations",
+      "reason": "A complete panel with no mismatches has a different interpretation from an incomplete panel with no observed mismatches. Hashing a workbook alone does not test its calculation engine.",
+      "change": "Specify the finite inventory and per-panel summaries, the all-match interpretation and the handling of missing answers. Separate hypothetical detection probabilities from inference. Retain the conditional learning analysis and the existing rules, uses, sample sizes and seeds. Provide an optional offline recalculation of fixed controls before any freeze. This is not a freeze, an approval or a new study result."
+    },
+    {
+      "date": "2026-12-29",
+      "stage": "draft; reference selection reaffirmed and Reynolds source interpretation clarified",
+      "reason": "The author retained all four planned comparisons. For women the published Reynolds Model B specifies the ten-year baseline. Reproducing the rounded examples is a separate question.",
+      "change": "Retain the Framingham BMI and lipid workbooks, local QRISK3 C and SCORE2-Diabetes Appendix 2 under their existing conditions. The last remains comparison only. Distinguish the published ten-year survival of 0.98634 from the archived program value of 0.989057. The constant-hazard conversion and higher-precision reconstructions are sensitivities, not replacements for the published equation. Neither Reynolds variant gains a panel or a pass. No change to numerical results, display rules, eligibility, sample sizes, training or permissions. No freeze, collection or release authorized."
+    },
+    {
+      "date": "2026-12-29",
+      "stage": "draft; minimize the archived answers in the release candidate",
+      "reason": "The historical ledger included captured answers that readers do not need to count disagreements. The version table repeated display values and individual ACC outputs.",
+      "change": "Check the original analysis ledger against its existing digest before omitting archived answers and residuals from the shared ledger. Retain case IDs, local calculations, statuses and source pins. Record ACC crossing directions and the outcome of the two-step form check without reprinting those reference values. No changes to the evidence used for comparison, prior design digests, estimands, selection, sample sizes, author decisions or permissions. No collection, training, freeze or publication authorized."
+    },
+    {
+      "date": "2026-12-29",
+      "stage": "public protocol freeze",
+      "reviewer": "Mihnea-Teodor Stoica",
+      "reviewed_archive_sha256": "e67ddaeda8f57584845872f56230cb0b63c3f9f6edbd7ce61d2119acf51abf76",
+      "reason": "Fix the reviewed methods, source versions, exclusions and analysis before any new study observations.",
+      "change": "The author approved publication on audit-v1 under tag audit-protocol-v1. The project's included numerical development evidence may be downloaded, copied and rerun for noncommercial research verification with attribution, change records and applicable notices. The four reference selections and all task-specific conditions remain unchanged. No authorization for collection, fitting, future paired-output deposits, model release or journal submission."
+    }
+  ],
+  "scope": "independent software study",
+  "decisions": "Author-led design and documented source decisions. No external review claimed or required. Keep the 32-task denominator. Describe implementation agreement, paired approximation errors and band movements only. No claims of clinical safety, acceptability, patient benefit or treatment suitability.",
+  "question": "For how many of the 32 fixed calculator variants is an authorized same-version comparison possible, and how many meet the combined agreement criterion?",
+  "known": "All published examples, upstream caches and both historical studies are development evidence. No retrospective limit selection.",
+  "distribution_amendment": {
+    "date": "2026-12-29",
+    "scope": "Development export only. Exclude both readings of one unversioned MESA service response on the already published Figure 2 input. No redistribution basis established. Retain the published examples and separate archive. Recompute exploratory contrasts. No change to same-version criteria, sampling or authorizations.",
+    "provenance": "Previous identifies a dated design dependency. Current identifies the exact replacement used for replay. The code changes check those dependencies; the source registry drops the service entry. Age controls change only their parent ledger digest. Do not relabel an earlier design or use these identities as current file hashes.",
+    "replacements": {
+      "probe_plan.py": {
+        "previous": "647978f531d8f9ceada239241d903297677da9dd2cc4e2e36dd8066a852b3378",
+        "current": "5cda78cb1e156876568b5389ceee1b70ba58e4cb2f23f6aca381729da0d510c6"
+      },
+      "transfer.py": {
+        "previous": "98de800a5b90781e387e12f8c68266924e71db05e0114cca266024884a09e0cf",
+        "current": "821c8dd63ec49edf75951b6f83b0eb2c2d825514215e687d67c406dc5bc64055"
+      },
+      "interactions.py": {
+        "previous": "c673f423c2d0029e9d1d7e886ae07ac7d5cef3c360f289c3ceaccbb9159cf108",
+        "current": "db8957f8df49b88004b835020b7e991070e93d72efdaccca9072fb5c1236c07d"
+      },
+      "sources.json": {
+        "previous": "281bb98d8de734b20ffdbe7ab49bcf2714f4741b4d5062ef44d5ec55a57789d7",
+        "current": "6288430fc9fe0e3802407dcb8f465b3c7bf470ab47e1fed160af2e0dc3f2c2f2"
+      },
+      "development/comparisons.csv": {
+        "previous": "aca5c905e605cdb83f75f2893f9759c1040f5171c7d301fdfcd8092ee7e5ec27",
+        "current": "05207880546dd61011c52a77deb1ba6a890ad2138fff1268259f563dd4310910"
+      },
+      "development/display-bounds.csv": {
+        "previous": "79b579fcf41b2ad40669289c8508857f4820eaf3c6e3d88393b89bff7767fabb",
+        "current": "36ece1f9a30778b52b6db01d3df06f1535f56843f5d2660003da503c6aabf488"
+      },
+      "development/age-controls.json": {
+        "previous": "849b086839e5f63a7a53d0172729e1d5a897855f8faf7bd567a817ca7d919e55",
+        "current": "9d536f0c910e71dc16ffd3fb45ecd5d718bbdde8d9cdc2f5ca7e5a959580bd34"
+      }
+    }
+  },
+  "archived_answers": {
+    "sources": ["AHA ZIP blank", "U-Prevent Diabetes", "U-Prevent 1", "U-Prevent 2", "S12 old labels", "Cook SAS"],
+    "fixed_controls": ["FHS cached", "ClinRisk 2017 C", "Appendix 2 cached", "Appendix 2 recalculated"],
+    "projection": "Omit recorded answers and numeric residuals from both groups in the development ledger. Keep local scores for the fixed controls and the 30 PREVENT correction checks. Only constructed sensitivities retain numerical pairs in versions.csv. These are software checks, not training labels or a release authorization.",
+    "ledger_sha256": "87a4313cce8e7df50b0c8bcf8345b91530b4c9530ef6133917067d805e5cc812",
+    "versions_sha256": "fbebe968c5df24f748cef8afb100244047b5e823870f4f51c125d85b87a277c3"
+  },
+  "families": [
+    "Framingham",
+    "Globorisk",
+    "MESA",
+    "PCE",
+    "PREVENT",
+    "QRISK3",
+    "Reynolds",
+    "SCORE2",
+    "SMART",
+    "WHO"
+  ],
+  "fields": {
+    "sbp": {
+      "kind": "continuous",
+      "unit": "mmHg",
+      "low": 90,
+      "high": 200,
+      "upper_open": false
+    },
+    "total_chol": {
+      "kind": "continuous",
+      "unit": "mg/dL",
+      "low": 131,
+      "high": 319,
+      "upper_open": false
+    },
+    "hdl_chol": {
+      "kind": "continuous",
+      "unit": "mg/dL",
+      "low": 21,
+      "high": 99,
+      "upper_open": false
+    },
+    "bmi": {
+      "kind": "continuous",
+      "unit": "kg/m²",
+      "low": 18.5,
+      "high": 40,
+      "upper_open": true
+    },
+    "egfr": {
+      "kind": "continuous",
+      "unit": "mL/min/1.73m²",
+      "low": 15,
+      "high": 150,
+      "upper_open": false
+    },
+    "hscrp": {
+      "kind": "continuous",
+      "unit": "mg/L",
+      "low": 0.2,
+      "high": 20,
+      "upper_open": false,
+      "distribution": "log-uniform"
+    },
+    "hba1c": {
+      "kind": "continuous",
+      "unit": "%",
+      "low": 3,
+      "high": 15,
+      "upper_open": false
+    },
+    "uacr": {
+      "kind": "continuous",
+      "unit": "mg/g",
+      "low": 0.1,
+      "high": 25000,
+      "upper_open": false,
+      "distribution": "log-uniform"
+    },
+    "cac": {
+      "kind": "continuous",
+      "unit": "Agatston",
+      "low": 0,
+      "high": 1000,
+      "upper_open": false
+    },
+    "chol_hdl_ratio": {
+      "kind": "continuous",
+      "unit": "ratio",
+      "low": 2,
+      "high": 9,
+      "upper_open": false
+    },
+    "sbp_sd": {
+      "kind": "continuous",
+      "unit": "mmHg",
+      "low": 3,
+      "high": 25,
+      "upper_open": false
+    },
+    "townsend": {
+      "kind": "continuous",
+      "unit": "Townsend index",
+      "low": -5,
+      "high": 8,
+      "upper_open": false
+    },
+    "non_hdl_chol": {
+      "kind": "continuous",
+      "unit": "mmol/L",
+      "low": 1,
+      "high": 7,
+      "upper_open": false
+    },
+    "years_since_diagnosis": {
+      "kind": "continuous",
+      "unit": "years",
+      "low": 0,
+      "high": 20,
+      "upper_open": false,
+      "ceiling": "min(20, age-30)"
+    },
+    "age": {
+      "kind": "integer",
+      "unit": "years",
+      "low": 30,
+      "high": 79,
+      "upper_open": false
+    },
+    "age_at_diabetes_diagnosis": {
+      "kind": "integer",
+      "unit": "years",
+      "low": 30,
+      "high": 69,
+      "upper_open": false,
+      "ceiling": "age"
+    },
+    "sdi": {
+      "kind": "integer",
+      "unit": "decile",
+      "low": 1,
+      "high": 10,
+      "upper_open": false
+    },
+    "sex": {
+      "kind": "category",
+      "unit": "code",
+      "labels": [
+        "female",
+        "male"
+      ]
+    },
+    "country": {
+      "kind": "category",
+      "unit": "code",
+      "missing_hazards": ["AND", "DMA", "MHL", "PSE", "TWN"],
+      "missing_means": ["SSD"],
+      "labels": [
+        "AFG", "AGO", "ALB", "ARE", "ARG", "ARM", "ATG", "AUS", "AUT", "AZE",
+        "BDI", "BEL", "BEN", "BFA", "BGD", "BGR", "BHR", "BHS", "BIH", "BLR",
+        "BLZ", "BOL", "BRA", "BRB", "BRN", "BTN", "BWA", "CAF", "CAN", "CHE",
+        "CHL", "CHN", "CIV", "CMR", "COD", "COG", "COL", "COM", "CPV", "CRI",
+        "CUB", "CYP", "CZE", "DEU", "DJI", "DNK", "DOM", "DZA", "ECU", "EGY",
+        "ERI", "ESP", "EST", "ETH", "FIN", "FJI", "FRA", "FSM", "GAB", "GBR",
+        "GEO", "GHA", "GIN", "GMB", "GNB", "GNQ", "GRC", "GRD", "GTM", "GUY",
+        "HND", "HRV", "HTI", "HUN", "IDN", "IND", "IRL", "IRN", "IRQ", "ISL",
+        "ISR", "ITA", "JAM", "JOR", "JPN", "KAZ", "KEN", "KGZ", "KHM", "KIR",
+        "KOR", "KWT", "LAO", "LBN", "LBR", "LBY", "LCA", "LKA", "LSO",
+        "LTU", "LUX", "LVA", "MAR", "MDA", "MDG", "MDV", "MEX", "MKD", "MLI",
+        "MLT", "MMR", "MNE", "MNG", "MOZ", "MRT", "MUS", "MWI", "MYS", "NAM",
+        "NER", "NGA", "NIC", "NLD", "NOR", "NPL", "NZL", "OMN", "PAK", "PAN",
+        "PER", "PHL", "PNG", "POL", "PRK", "PRT", "PRY", "QAT", "ROU", "RUS",
+        "RWA", "SAU", "SDN", "SEN", "SGP", "SLB", "SLE", "SLV", "SOM", "SRB",
+        "STP", "SUR", "SVK", "SVN", "SWE", "SWZ", "SYC", "SYR", "TCD", "TGO",
+        "THA", "TJK", "TKM", "TLS", "TON", "TTO", "TUN", "TUR", "TZA", "UGA",
+        "UKR", "URY", "USA", "UZB", "VCT", "VEN", "VNM", "VUT", "WSM", "YEM",
+        "ZAF", "ZMB", "ZWE"
+      ]
+    },
+    "race": {
+      "kind": "category",
+      "unit": "code",
+      "labels": [
+        "white",
+        "chinese",
+        "african_american",
+        "hispanic"
+      ]
+    },
+    "region": {
+      "kind": "category",
+      "unit": "code",
+      "labels": [
+        "low",
+        "moderate",
+        "high",
+        "very_high"
+      ]
+    },
+    "ethnicity": {
+      "kind": "category",
+      "unit": "code",
+      "labels": [
+        "white_or_not_stated",
+        "indian",
+        "pakistani",
+        "bangladeshi",
+        "other_asian",
+        "black_caribbean",
+        "black_african",
+        "chinese",
+        "other"
+      ]
+    },
+    "smoking": {
+      "kind": "category",
+      "unit": "code",
+      "labels": [
+        "non",
+        "ex",
+        "light",
+        "moderate",
+        "heavy"
+      ]
+    },
+    "bp_treated": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "smoker": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "diabetes": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "lipid_meds": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "bp_meds": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "statin": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "parental_history": {
+      "kind": "flag",
+      "unit": "0/1",
+      "definition": "parental MI before 60 (Reynolds)"
+    },
+    "cad": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "cerebrovascular": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "pad": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "aaa": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "antithrombotic": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "af": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "atypical_antipsychotics": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "corticosteroids": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "erectile_dysfunction": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "migraine": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "rheumatoid_arthritis": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "ckd": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "severe_mental_illness": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "sle": {
+      "kind": "flag",
+      "unit": "0/1"
+    },
+    "family_history": {
+      "kind": "flag",
+      "unit": "0/1",
+      "definition": "first-degree CHD before 60 (QRISK3)"
+    }
+  },
+  "tasks": {
+    "Framingham-CVD-BMI": {
+      "family_index": 0,
+      "stratum": "common",
+      "implementation": "framingham",
+      "endpoint": "general_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "bmi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 74
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "model": "bmi"
+      },
+      "rules": [],
+      "bands": []
+    },
+    "Framingham-CVD-labs": {
+      "family_index": 0,
+      "stratum": "common",
+      "implementation": "framingham",
+      "endpoint": "general_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 74
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "model": "lab"
+      },
+      "rules": [],
+      "bands": []
+    },
+    "Globorisk-lab": {
+      "family_index": 1,
+      "stratum": "common",
+      "implementation": "globorisk",
+      "endpoint": "fatal_nonfatal_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "country",
+        "total_chol",
+        "diabetes"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 74
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "version": "lab",
+        "year": 2015,
+        "horizon": 10,
+        "lac": false
+      },
+      "rules": [],
+      "bands": []
+    },
+    "Globorisk-office": {
+      "family_index": 1,
+      "stratum": "common",
+      "implementation": "globorisk",
+      "endpoint": "fatal_nonfatal_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "country",
+        "bmi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 74
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "version": "office",
+        "year": 2015,
+        "horizon": 10,
+        "lac": false
+      },
+      "rules": [],
+      "bands": []
+    },
+    "MESA-CHD": {
+      "family_index": 2,
+      "stratum": "common",
+      "implementation": "mesa_chd",
+      "endpoint": "chd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "total_chol",
+        "hdl_chol",
+        "diabetes",
+        "race",
+        "lipid_meds",
+        "bp_meds",
+        "family_history"
+      ],
+      "overrides": {
+        "age": {
+          "low": 45,
+          "high": 84
+        },
+        "family_history": {
+          "definition": "MESA family history of heart attack"
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {},
+      "rules": [],
+      "bands": []
+    },
+    "MESA-CHD-CAC": {
+      "family_index": 2,
+      "stratum": "common",
+      "implementation": "mesa_chd",
+      "endpoint": "chd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "total_chol",
+        "hdl_chol",
+        "diabetes",
+        "race",
+        "lipid_meds",
+        "bp_meds",
+        "family_history",
+        "cac"
+      ],
+      "overrides": {
+        "age": {
+          "low": 45,
+          "high": 84
+        },
+        "family_history": {
+          "definition": "MESA family history of heart attack"
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {},
+      "rules": [],
+      "bands": []
+    },
+    "PCE-2013": {
+      "family_index": 3,
+      "stratum": "common",
+      "implementation": "pce",
+      "endpoint": "hard_ascvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "race"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 79
+        },
+        "race": {
+          "labels": [
+            "white",
+            "african_american",
+            "other"
+          ],
+          "mapping": "other uses White equation"
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {},
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-ASCVD": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "ascvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "model": "base",
+        "outcome": "ascvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": [
+        "prevent"
+      ]
+    },
+    "PREVENT-ASCVD-HbA1c": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "ascvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "hba1c"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "hba1c"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "hba1c",
+        "outcome": "ascvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": [
+        "prevent"
+      ]
+    },
+    "PREVENT-ASCVD-SDI": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "ascvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "sdi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "sdi"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "sdi",
+        "outcome": "ascvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": [
+        "prevent"
+      ]
+    },
+    "PREVENT-ASCVD-UACR": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "ascvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "uacr"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "uacr"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "uacr",
+        "outcome": "ascvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": [
+        "prevent"
+      ]
+    },
+    "PREVENT-ASCVD-full": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "ascvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "hba1c",
+        "sdi",
+        "uacr"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "hba1c",
+        "sdi",
+        "uacr"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "full",
+        "outcome": "ascvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": [
+        "prevent"
+      ]
+    },
+    "PREVENT-CVD": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "total_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "model": "base",
+        "outcome": "total_cvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-CVD-HbA1c": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "total_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "hba1c"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "hba1c"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "hba1c",
+        "outcome": "total_cvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-CVD-SDI": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "total_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "sdi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "sdi"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "sdi",
+        "outcome": "total_cvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-CVD-UACR": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "total_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "uacr"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "uacr"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "uacr",
+        "outcome": "total_cvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-CVD-full": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "total_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "hba1c",
+        "sdi",
+        "uacr"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "hba1c",
+        "sdi",
+        "uacr"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "full",
+        "outcome": "total_cvd",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-HF": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "heart_failure",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "model": "base",
+        "outcome": "heart_failure",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-HF-HbA1c": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "heart_failure",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "hba1c"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "hba1c"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "hba1c",
+        "outcome": "heart_failure",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-HF-SDI": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "heart_failure",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "sdi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "sdi"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "sdi",
+        "outcome": "heart_failure",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-HF-UACR": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "heart_failure",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "uacr"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "uacr"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "uacr",
+        "outcome": "heart_failure",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "PREVENT-HF-full": {
+      "family_index": 4,
+      "stratum": "common",
+      "implementation": "prevent",
+      "endpoint": "heart_failure",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "bp_treated",
+        "total_chol",
+        "hdl_chol",
+        "statin",
+        "egfr",
+        "bmi",
+        "hba1c",
+        "sdi",
+        "uacr"
+      ],
+      "overrides": {
+        "age": {
+          "low": 30,
+          "high": 79
+        }
+      },
+      "optional": [
+        "hba1c",
+        "sdi",
+        "uacr"
+      ],
+      "fixed": {},
+      "options": {
+        "model": "full",
+        "outcome": "heart_failure",
+        "years": 10
+      },
+      "rules": [],
+      "bands": []
+    },
+    "QRISK3": {
+      "family_index": 5,
+      "stratum": "common",
+      "implementation": "qrisk3",
+      "endpoint": "cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "bmi",
+        "chol_hdl_ratio",
+        "sbp",
+        "sbp_sd",
+        "townsend",
+        "ethnicity",
+        "smoking",
+        "diabetes",
+        "af",
+        "atypical_antipsychotics",
+        "corticosteroids",
+        "erectile_dysfunction",
+        "migraine",
+        "rheumatoid_arthritis",
+        "ckd",
+        "severe_mental_illness",
+        "sle",
+        "bp_treated",
+        "family_history"
+      ],
+      "overrides": {
+        "age": {
+          "low": 25,
+          "high": 84
+        },
+        "bmi": {
+          "high": 45,
+          "upper_open": false
+        },
+        "diabetes": {
+          "kind": "category",
+          "unit": "code",
+          "labels": [
+            "none",
+            "type1",
+            "type2"
+          ]
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {},
+      "rules": [
+        "female_ed_zero"
+      ],
+      "bands": [
+        "qrisk"
+      ]
+    },
+    "Reynolds-Men": {
+      "family_index": 6,
+      "stratum": "men",
+      "implementation": "reynolds",
+      "endpoint": "major_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "total_chol",
+        "hdl_chol",
+        "hscrp",
+        "parental_history",
+        "diabetes"
+      ],
+      "overrides": {
+        "age": {
+          "low": 50,
+          "high": 79
+        }
+      },
+      "optional": [],
+      "fixed": {
+        "sex": 1,
+        "diabetes": 0
+      },
+      "options": {},
+      "rules": [],
+      "bands": []
+    },
+    "Reynolds-Women": {
+      "family_index": 6,
+      "stratum": "women",
+      "implementation": "reynolds",
+      "endpoint": "major_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "total_chol",
+        "hdl_chol",
+        "hscrp",
+        "parental_history",
+        "diabetes",
+        "hba1c"
+      ],
+      "overrides": {
+        "age": {
+          "low": 45,
+          "high": 79
+        }
+      },
+      "optional": [
+        "hba1c"
+      ],
+      "fixed": {
+        "sex": 0
+      },
+      "options": {},
+      "rules": [
+        "hba1c_iff_diabetes"
+      ],
+      "bands": []
+    },
+    "SCORE2": {
+      "family_index": 7,
+      "stratum": "common",
+      "implementation": "score2",
+      "endpoint": "cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "total_chol",
+        "hdl_chol",
+        "region",
+        "diabetes"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 69
+        }
+      },
+      "optional": [],
+      "fixed": {
+        "diabetes": 0
+      },
+      "options": {},
+      "rules": [],
+      "bands": [
+        "esc_young",
+        "esc_middle"
+      ]
+    },
+    "SCORE2-Diabetes": {
+      "family_index": 7,
+      "stratum": "type2",
+      "implementation": "score2_diabetes",
+      "endpoint": "cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "total_chol",
+        "hdl_chol",
+        "region",
+        "diabetes",
+        "egfr",
+        "age_at_diabetes_diagnosis",
+        "hba1c"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 69
+        },
+        "egfr": {
+          "low": 60,
+          "high": 120
+        },
+        "hba1c": {
+          "unit": "mmol/mol",
+          "low": 9.269785745518144,
+          "high": 140.44599912549188
+        }
+      },
+      "optional": [],
+      "fixed": {
+        "diabetes": 1
+      },
+      "options": {},
+      "rules": [
+        "diagnosis_by_age"
+      ],
+      "bands": []
+    },
+    "SCORE2-OP": {
+      "family_index": 7,
+      "stratum": "older",
+      "implementation": "score2_op",
+      "endpoint": "cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "total_chol",
+        "hdl_chol",
+        "region",
+        "diabetes"
+      ],
+      "overrides": {
+        "age": {
+          "low": 70,
+          "high": 89
+        }
+      },
+      "optional": [],
+      "fixed": {
+        "diabetes": 0
+      },
+      "options": {},
+      "rules": [],
+      "bands": [
+        "esc_older"
+      ]
+    },
+    "SMART": {
+      "family_index": 8,
+      "stratum": "unavailable",
+      "implementation": null,
+      "endpoint": "recurrent_ascvd",
+      "horizon_years": 10,
+      "fields": [],
+      "overrides": {},
+      "optional": [],
+      "fixed": {},
+      "options": {},
+      "rules": [],
+      "bands": []
+    },
+    "SMART2": {
+      "family_index": 8,
+      "stratum": "common",
+      "implementation": "smart2",
+      "endpoint": "recurrent_ascvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "diabetes",
+        "non_hdl_chol",
+        "egfr",
+        "hscrp",
+        "years_since_diagnosis",
+        "region",
+        "antithrombotic",
+        "cad",
+        "cerebrovascular",
+        "pad",
+        "aaa"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 80
+        },
+        "region": {
+          "labels": [
+            "europe_low",
+            "europe_moderate",
+            "europe_high",
+            "europe_very_high"
+          ]
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "horizon": 10
+      },
+      "rules": [
+        "nonempty_disease",
+        "duration_by_age"
+      ],
+      "bands": []
+    },
+    "WHO-2019-lab": {
+      "family_index": 9,
+      "stratum": "common",
+      "implementation": "who2019",
+      "endpoint": "fatal_nonfatal_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "region",
+        "total_chol",
+        "diabetes"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 74
+        },
+        "region": {
+          "labels": [
+            "north_africa_middle_east",
+            "central_subsaharan_africa",
+            "eastern_subsaharan_africa",
+            "southern_subsaharan_africa",
+            "western_subsaharan_africa",
+            "southern_latin_america",
+            "high_income_north_america",
+            "caribbean",
+            "andean_latin_america",
+            "central_latin_america",
+            "tropical_latin_america",
+            "east_asia",
+            "south_asia",
+            "southeast_asia",
+            "central_asia",
+            "high_income_asia_pacific",
+            "western_europe",
+            "central_europe",
+            "eastern_europe",
+            "oceania",
+            "australasia"
+          ]
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "version": "lab",
+        "recalibration": "region",
+        "year": 2017
+      },
+      "rules": [],
+      "bands": [
+        "who"
+      ]
+    },
+    "WHO-2019-nonlab": {
+      "family_index": 9,
+      "stratum": "common",
+      "implementation": "who2019",
+      "endpoint": "fatal_nonfatal_cvd",
+      "horizon_years": 10,
+      "fields": [
+        "age",
+        "sex",
+        "sbp",
+        "smoker",
+        "region",
+        "bmi"
+      ],
+      "overrides": {
+        "age": {
+          "low": 40,
+          "high": 74
+        },
+        "region": {
+          "labels": [
+            "north_africa_middle_east",
+            "central_subsaharan_africa",
+            "eastern_subsaharan_africa",
+            "southern_subsaharan_africa",
+            "western_subsaharan_africa",
+            "southern_latin_america",
+            "high_income_north_america",
+            "caribbean",
+            "andean_latin_america",
+            "central_latin_america",
+            "tropical_latin_america",
+            "east_asia",
+            "south_asia",
+            "southeast_asia",
+            "central_asia",
+            "high_income_asia_pacific",
+            "western_europe",
+            "central_europe",
+            "eastern_europe",
+            "oceania",
+            "australasia"
+          ]
+        }
+      },
+      "optional": [],
+      "fixed": {},
+      "options": {
+        "version": "nonlab",
+        "recalibration": "region",
+        "year": 2017
+      },
+      "rules": [],
+      "bands": [
+        "who"
+      ]
+    }
+  },
+  "units": {
+    "cholesterol_mg_dl_to_mmol_l": 0.02586,
+    "cholesterol_source": "cvd-risk 2.1.2 prevent/prevent.py MG_PER_MMOL",
+    "ifcc_to_ngsp": [
+      0.09148,
+      2.152
+    ],
+    "source": "https://ngsp.org/ifccngsp.asp"
+  },
+  "domain": "Study envelopes in entered units, closed unless upper_open. Whole ages. Intersect publication and software domains in tasks.csv. No prior CVD except SMART family. Type 2 diabetes without severe organ damage for SCORE2-Diabetes. Do not infer clinical plausibility from support.",
+  "rules": {
+    "female_ed_zero": "ED is zero for female sex",
+    "nonempty_disease": [
+      "cad",
+      "cerebrovascular",
+      "pad",
+      "aaa"
+    ],
+    "duration_by_age": "0 to min(20, age-30)",
+    "diagnosis_by_age": "integer 30 through age",
+    "hba1c_iff_diabetes": "only diabetic women require HbA1c",
+    "lipids": "HDL below total"
+  },
+  "agreement": {
+    "tolerance_pp": 1e-06,
+    "eligibility": "compare separately; C wrapper is not developer rejection",
+    "display": "reported rounding else half-increment interval; ties and cuts touching interval indeterminate",
+    "chart": "integer category only; inferred midpoint, not continuous agreement",
+    "priority": [
+      "conflicted",
+      "full precision",
+      "display",
+      "chart",
+      "published example",
+      "independent port",
+      "none"
+    ],
+    "primary": "Count out of 32. Require a complete matching new same-version developer panel plus passing controls, no unresolved conflicts, no same-version numerical or display discrepancy and no indeterminate result. Known cases cannot earn a pass. Inaccessibility is not disagreement.",
+    "new_panel": "Keep every selected panel in the denominator when counting fully matched panels. Report attempted panels, panels with determinate pairs, complete panels with mismatches, incomplete or pending panels and fully matched panels. By variant show attempted and planned checks, comparable pairs, matches, mismatches, refusals, indeterminate answers, maximum absolute unrounded difference and combined status. Comparable means a determinate match or mismatch. Incomplete panels cannot earn agreement. Missing required executable output stops collection. A match cannot erase an earlier contradiction.",
+    "estimands": {
+      "inventory": "Count the variants meeting the combined criterion out of all 32. Report the other statuses and their reasons. This is a fixed inventory, not a random sample of calculators: no confidence interval, hypothesis test or estimate of error prevalence across calculators.",
+      "panel": "For each complete executable panel separately, report k/n, where k is the number of absolute differences strictly above tolerance and n is the planned number of determinate pairs. Report the maximum absolute difference in pp without rounding across the decision boundary. Keep every discrepancy and its paired inputs. Report the number of fully matched panels over all planned panels even if none match.",
+      "missing": "For an incomplete panel report available counts and the maximum if defined, but no complete-panel fraction. Separate refusals and indeterminate answers. Do not impute, replace an answer, add draws after inspecting results, or treat a missing answer as agreement or disagreement. A missing required engine answer or failed integrity check stops the run, not a partial publication.",
+      "interpretation": "If k is zero say no mismatch was observed on these inputs at this tolerance. Do not claim equivalence, validate other sources or infer patient risk. Use 1-(1-p)^n only for a hypothetical constant mismatch probability p on independent draws from one generator; never pool panels or fit seeds. No clinical gate or simultaneous inference.",
+      "hierarchy": "The combined count is primary. Numerical agreement by reference explains that count. Known examples and searches remain exploratory. Approximation is a separate secondary analysis under the reviewed roster. No selection of reference, input distribution, stopping point, endpoint or learning arm from the new outcomes."
+    },
+    "numerical_basis": "Absolute difference at most 0.000001 percentage points, inclusive, on each full-precision pair. This is 1e-8 on the probability scale, far below a 0.1-point display step. It is an engineering check, not a clinical tolerance or proof of identical code.",
+    "dependence": "Count each variant once in the fixed denominator. For panel sizes report task comparisons and underlying profiles separately. Related variants in a common stratum share the same draws. Do not pool profiles or fit seeds as independent replicates or infer a rate over other calculators."
+  },
+  "bands": {
+    "prevent": {
+      "year": 2026,
+      "source": "https://professional.heart.org/en/science-news/-/media/731B2098BB23427F9EA8EDDF98E08145.ashx",
+      "ages": [
+        30,
+        79
+      ],
+      "cuts": [
+        3,
+        5,
+        10
+      ],
+      "exclusions": "ASCVD only; no known CVD. Not treatment eligibility: diabetes, CKD, HIV, prior disease, subclinical disease and LDL-C may require other pathways."
+    },
+    "qrisk": {
+      "year": 2023,
+      "source": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "ages": [
+        25,
+        84
+      ],
+      "cuts": [
+        10
+      ],
+      "exclusions": "Exclude established CVD. Type 1 diabetes, CKD with eGFR <60 or albuminuria, familial lipid disorders and other high-risk pathways must not use this band as a treatment rule."
+    },
+    "esc_young": {
+      "year": 2021,
+      "source": "https://doi.org/10.1093/eurheartj/ehab484",
+      "ages": [
+        40,
+        49
+      ],
+      "cuts": [
+        2.5,
+        7.5
+      ],
+      "exclusions": "Apparently healthy; no prior ASCVD, diabetes, CKD or genetic lipid/BP disorder. Not SCORE2-Diabetes."
+    },
+    "esc_middle": {
+      "year": 2021,
+      "source": "https://doi.org/10.1093/eurheartj/ehab484",
+      "ages": [
+        50,
+        69
+      ],
+      "cuts": [
+        5,
+        10
+      ],
+      "exclusions": "Apparently healthy; no prior ASCVD, diabetes, CKD or genetic lipid/BP disorder. Not SCORE2-Diabetes."
+    },
+    "esc_older": {
+      "year": 2021,
+      "source": "https://doi.org/10.1093/eurheartj/ehab484",
+      "ages": [
+        70,
+        89
+      ],
+      "cuts": [
+        7.5,
+        15
+      ],
+      "exclusions": "Apparently healthy; no prior ASCVD, diabetes, CKD or genetic lipid/BP disorder. Not SCORE2-Diabetes."
+    },
+    "who": {
+      "year": 2019,
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7025029.1/mmc2.pdf",
+      "ages": [
+        40,
+        74
+      ],
+      "cuts": [
+        5,
+        10,
+        20,
+        30
+      ],
+      "exclusions": "No prior CVD; regional chart classes only, not treatment rules."
+    }
+  },
+  "primary_band": "PREVENT-ASCVD",
+  "band_rules": "Unrounded >= cut; one change by ordered indices per broad row. Near by stratum, original side and assigned cut. Half-up decimal to 0.1 pp independently for rounding diagnostic.",
+  "clinical": {
+    "source": "limits.csv",
+    "alpha": 0.05,
+    "method": "Out of scope. All limits remain not established. The alpha is for hypothetical design calculations only; no clinical pass, safety or acceptability decision."
+  },
+  "design_audit": {
+    "precision_basis": "Pre-data justification of the existing broad budget, not an optimal sample size. Per full task and fixed fit, target at most 0.5 pp Monte Carlo standard error and 1 pp pointwise 95% Wilson half-width for a binary rate under independent sampling. Use actual denominators for strata. No guarantee for MAE, tails, retraining or simultaneous statements.",
+    "max_mcse_pp": 0.5,
+    "max_wilson_half_width_pp": 1.0,
+    "interpretation": "Planning scenarios only. Neither clinical limits nor evidence. Exact power for one bound and dependence-robust lower bounds, not independent fits.",
+    "candidate_limits": [0.0005, 0.001, 0.005, 0.01],
+    "alternative_fraction": 0.5,
+    "target_power": 0.8,
+    "detection_rates": [0.0001, 0.001, 0.01],
+    "slice_yields": [0.004, 0.005, 0.006]
+  },
+  "reference": {
+    "seed": 73000,
+    "n": 10000,
+    "executable": {
+      "Framingham-CVD-BMI": "FHS 2008 BMI workbook",
+      "Framingham-CVD-labs": "FHS 2008 lipids workbook",
+      "Globorisk-lab": "Globorisk 1.0.2 R lab",
+      "Globorisk-office": "Globorisk 1.0.2 R office",
+      "QRISK3": "ClinRisk 2017 C",
+      "SCORE2-Diabetes": "SCORE2-Diabetes 2023 Appendix 2 workbook"
+    },
+    "panel_exclusions": {
+      "Globorisk-lab": "author exclusion (calibration reuse unresolved)",
+      "Globorisk-office": "author exclusion (calibration reuse unresolved)"
+    },
+    "executable_authorizations": {
+      "Framingham-CVD-BMI": {
+        "approved": true,
+        "source": "FHS 2008 BMI workbook",
+        "permission": "FHS Risk Score Policy permits public calculator use without specific permission or licensing fees. Use the pinned gencardio_bmi.xls locally; no endorsement.",
+        "score_generation": "Use cvd-risk 2.1.2 Framingham BMI locally. The FHS office equation publishes both centering constants also found in the workbook.",
+        "reference_pairs": "Share original synthetic inputs and numerical answers from both implementations, including verification and worst-case probes. Exclude workbook material, examples and branding.",
+        "release_terms": "After separate release approval, allow download, copying and reruns of project numbers for research verification with attribution to the study and FHS and retained notices. No FHS endorsement or broader grant.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      },
+      "Framingham-CVD-labs": {
+        "approved": true,
+        "source": "FHS 2008 lipids workbook",
+        "permission": "FHS Risk Score Policy permits public calculator use without specific permission or licensing fees. Use the pinned gencardio_lipids.xls locally; no endorsement.",
+        "score_generation": "Use cvd-risk 2.1.2 Framingham lab locally with the published 2008 general CVD lipid equation, not an ASCVD score.",
+        "reference_pairs": "Share original synthetic inputs and numerical answers from both implementations, including verification and worst-case probes. Exclude workbook material, examples and branding.",
+        "release_terms": "After separate release approval, allow download, copying and reruns of project numbers for research verification with attribution to the study and FHS and retained notices. No FHS endorsement or broader grant.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      },
+      "QRISK3": {
+        "approved": true,
+        "source": "ClinRisk 2017 C",
+        "permission": "Run the pinned unmodified ClinRisk QRISK3-2017 C locally under LGPL-3.0-or-later with the MIT harness. No website access.",
+        "score_generation": "Use the local cvd-risk 2.1.2 QRISK3 port under LGPL-3.0-or-later. Retain the ClinRisk disclaimer with scores.",
+        "reference_pairs": "Share original synthetic inputs and numerical answers from both implementations, including verification and worst-case probes. Check output content under GPLv3 section 2 as incorporated by LGPLv3. No code or binaries.",
+        "release_terms": "After separate release approval, allow download, copying and reruns of project numbers for research verification with attribution and notices. Keep the ClinRisk disclaimer with scores and show it or a prominent adjacent link at display. No broader grant.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      },
+      "SCORE2-Diabetes": {
+        "approved": true,
+        "source": "SCORE2-Diabetes 2023 Appendix 2 workbook",
+        "permission": "After public freeze, run the authors' pinned Appendix 2 locally for 10,000 synthetic checks in a noncommercial software audit. The article directs readers to this calculator; observe CC BY-NC 4.0 for covered material. No service access or workbook distribution.",
+        "score_generation": "Compute the paired local number with cvd-risk 2.1.2 score2_diabetes under MIT. No training, predictions, weights or post-fit probes.",
+        "reference_pairs": "Only project synthetic inputs and the two numerical answers: local score and recalculated calculator!B13 in percent. Exclude workbook content, source examples and web answers.",
+        "release_terms": "Only after separate review and approval, for noncommercial research verification. Keep SCORE2-Diabetes.md with the pairs: credit the SCORE2-Diabetes Working Group and the ESC Cardiovascular Risk Collaboration, doi:10.1093/eurheartj/ehad260, article license https://creativecommons.org/licenses/by-nc/4.0/ and changes. No further restrictions on licensed material.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      }
+    },
+    "executable_rule": "Capability is not authorization. For each task record approved true, exact source, permission to run it, score_generation for the local port, reference_pairs for sharing inputs and both answers (include post-fit probes only for tasks also selected for modeling), release_terms, reviewer and ISO date. Reviewer identifies the responsible human, who may be the author. Resolve any hold in distribution.csv first. Smoke remains a disjoint QRISK3 C software test.",
+    "manual_n": 20,
+    "manual_authorizations": {},
+    "cleared_outputs": {
+      "Framingham-CVD-BMI": {
+        "approved": true,
+        "domain": "FHS 2008 ten-year general CVD, BMI variant. Ages 30–74, assumed free of CVD at baseline; complete inputs within the study bounds.",
+        "score_generation": "Use only local cvd-risk 2.1.2 BMI scores. Cite the FHS office equation and BMI workbook for the centering constants.",
+        "synthetic_scores": "Share new synthetic profiles, local numerical labels and predictions with attribution. Exclude source examples and workbook material.",
+        "training": "Train only on fresh synthetic profiles labeled by the local BMI implementation, never on workbook answers.",
+        "trained_weights": "Inspect individual and shared numeric parameters before release. Exclude FHS workbook content and third-party code. No FHS endorsement.",
+        "release_terms": "Subject to inspection and separate release approval, allow download, copying and reruns of original data and weights for research verification with study and FHS attribution and notices. No broader grant.",
+        "joint_terms": "After inspection and separate release approval, permit download, copying and reruns of original numerical weights for research verification with attribution and all applicable notices. No third-party code, workbooks, implied endorsement or broader grant. Keep the ClinRisk disclaimer with QRISK3 scores and prominent at display.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      },
+      "Framingham-CVD-labs": {
+        "approved": true,
+        "domain": "FHS 2008 ten-year general CVD, lipid variant. Ages 30–74, assumed free of CVD at baseline; complete inputs within the study bounds.",
+        "score_generation": "Use only local cvd-risk 2.1.2 lipid scores. Cite the FHS primary equation and 2008 general CVD publication.",
+        "synthetic_scores": "Share new synthetic profiles, local numerical labels and predictions with attribution. Exclude source examples and workbook material.",
+        "training": "Train only on fresh synthetic profiles labeled by the local lipid implementation, never on workbook answers.",
+        "trained_weights": "Inspect individual and shared numeric parameters before release. Exclude FHS workbook content and third-party code. No FHS endorsement.",
+        "release_terms": "Subject to inspection and separate release approval, allow download, copying and reruns of original data and weights for research verification with study and FHS attribution and notices. No broader grant.",
+        "joint_terms": "After inspection and separate release approval, permit download, copying and reruns of original numerical weights for research verification with attribution and all applicable notices. No third-party code, workbooks, implied endorsement or broader grant. Keep the ClinRisk disclaimer with QRISK3 scores and prominent at display.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      },
+      "MESA-CHD-CAC": {
+        "approved": true,
+        "domain": "McClelland 2015 Table 2 with measured coronary calcium. Ten-year CHD in adults 45–84 without clinical heart disease. Require all inputs, including CAC in Agatston units; zero is measured, not missing. No race-free or no-CAC substitution.",
+        "score_generation": "Only local MIT cvd-risk 2.1.2 mesa_chd with the printed with-CAC coefficients and survival. No service, API or figure inputs.",
+        "synthetic_scores": "Share only original synthetic inputs, local labels and predictions. Exclude published examples, screenshots, tables and service responses.",
+        "training": "Only fresh local labels after an independent same-version unrounded match with positive CAC. Never use comparator labels.",
+        "trained_weights": "Inspect independent and shared numerical weights for copied source material. No code, tables, screenshots or API material.",
+        "release_terms": "After inspection and separate release approval, permit download, copying and reruns of project numbers and weights for research verification with study, McClelland et al. (doi:10.1016/j.jacc.2015.08.035) and port attribution and notices. No endorsement or broader grant.",
+        "joint_terms": "After inspection and separate release approval, permit download, copying and reruns of original numerical weights for research verification with attribution and all applicable notices. No third-party code, workbooks, implied endorsement or broader grant. Keep the ClinRisk disclaimer with QRISK3 scores and prominent at display.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      },
+      "PCE-2013": {
+        "approved": true,
+        "domain": "Goff 2013 Appendix 7 Tables A/B, printed precision. Ten-year hard ASCVD in US adults 40–79 without clinical ASCVD. Use sex-specific Black and White equations; other maps to White as a software convention, not a validated additional population.",
+        "score_generation": "Only local MIT cvd-risk 2.1.2 pce with the published coefficients, means and survival. Neither higher-precision ACC product terms nor revised PCE.",
+        "synthetic_scores": "Share only original synthetic inputs, local labels and predictions. Exclude published examples, screenshots, tables and ACC product answers.",
+        "training": "Only fresh local labels after an independent same-version unrounded match at the printed constants. Never use comparator labels.",
+        "trained_weights": "Inspect independent and shared numerical weights for copied source material. No code, tables, screenshots or ACC product content.",
+        "release_terms": "After inspection and separate release approval, permit download, copying and reruns of project numbers and weights for research verification with study, Goff et al. (doi:10.1161/01.cir.0000437741.48606.98) and port attribution and notices. Source: National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services. No endorsement or broader grant.",
+        "joint_terms": "After inspection and separate release approval, permit download, copying and reruns of original numerical weights for research verification with attribution and all applicable notices. No third-party code, workbooks, implied endorsement or broader grant. Keep the ClinRisk disclaimer with QRISK3 scores and prominent at display.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      },
+      "QRISK3": {
+        "approved": true,
+        "domain": "ClinRisk QRISK3-2017 model C, ten-year UK primary prevention. Ages 25–84, assumed no prior CVD or baseline statin use; complete inputs including SBP variability. No website or imputation.",
+        "score_generation": "Use only local cvd-risk 2.1.2 QRISK3 scores under LGPL-3.0-or-later. Preserve the ClinRisk disclaimer.",
+        "synthetic_scores": "Share new synthetic profiles, local numerical labels and predictions. Keep the disclaimer with scores and show it or a prominent adjacent link at display.",
+        "training": "Train only on fresh synthetic profiles labeled by the local Python port, never on C comparator or website answers.",
+        "trained_weights": "Inspect individual and shared numeric parameters for covered implementation material under the LGPLv3 and GPLv3 output rule. Exclude code, binaries and copied calculator content.",
+        "release_terms": "Subject to inspection and separate release approval, allow download, copying and reruns of original data and weights for research verification with study and ClinRisk attribution, notices and disclaimer. No broader grant.",
+        "joint_terms": "After inspection and separate release approval, permit download, copying and reruns of original numerical weights for research verification with attribution and all applicable notices. No third-party code, workbooks, implied endorsement or broader grant. Keep the ClinRisk disclaimer with QRISK3 scores and prominent at display.",
+        "reviewer": "Mihnea-Teodor Stoica",
+        "date": "2026-12-24"
+      }
+    },
+    "clearance_rule": "No grant follows from distribution.csv. For each cleared_outputs entry require approved true, domain, score_generation, synthetic_scores for public redistribution, training, trained_weights, release_terms for data and model, common joint_terms for the shared artifact, reviewer and ISO date. Resolve holds first; assess all contributing tasks together.",
+    "manual": "Not planned. No manual authorizations in this independent study. The 20-case design is retained for sensitivity calculations only. Any future amendment must require permission and two independent blinded operators, never duplicate self-entry or automated forms.",
+    "cohort": "Rerunnable unrounded implementation, documented domain, distributable outputs and an unrounded same-version match with developer code or a developer workbook. Exclude unresolved conflicts. Known displays do not establish parity. MESA-CHD-CAC requires a match with positive measured CAC; zero alone does not test the calcium term. PCE-2013 requires the printed constants, not the ACC product.",
+    "reference_batches": "Pinned known cases and controls, then separately authorized executable comparisons. No new manual panels or website testing. Keep missing or insufficient evidence partial.",
+    "minimum_tasks": 2
+  },
+  "sampling": {
+    "engine": "PCG64 SeedSequence([partition seed, fixed family index]); strata in registry order; fields by first occurrence across compatible variants, before projection",
+    "batch": 1024,
+    "attempt_factor": 10,
+    "flag_probability": 0.5,
+    "missing_probability": 0.1,
+    "near_width_pp": 0.25,
+    "per_side": 500,
+    "nearest": "minimum absolute distance, lower cut for ties; first per side; no refill",
+    "deduplication": "Reject known and audit profiles, shared fingerprint and normalized variant duplicates across partitions. Reject clinically inconsistent fields into stress only."
+  },
+  "fit": {
+    "arms": [
+      "independent",
+      "shared_update",
+      "shared_batch"
+    ],
+    "hidden": [
+      64,
+      64
+    ],
+    "batch": 256,
+    "learning_rate": 0.001,
+    "alpha": 0,
+    "activation": "relu",
+    "solver": "adam",
+    "loss": "squared_error",
+    "parity_pp": 1e-08,
+    "permutation": "PCG64 [seed,epoch,registry_index]; shared_batch task order [seed,epoch,step,32]",
+    "encoding": "First occurrence by definition, unit and ordered labels. Task indicators first. Observed training mean and population SD; zero standardized missing with mask. Inapplicable zero."
+  },
+  "secondary": {
+    "scope": "Descriptive. Use the same roster, neural design width and fit seeds. Keep held-out partitions fixed. Never select, tune, refit on evaluation data or replace a primary analysis. No formal rate gates. With fewer than two tasks do not fit.",
+    "age_controls": {
+      "comparisons_sha256": "05207880546dd61011c52a77deb1ba6a890ad2138fff1268259f563dd4310910",
+      "source": "Existing constructed interior and accepted age boundary controls only. Use actual_pp as stored, not developer answers. No new scores or fits. One line per sex; non-age inputs fixed.",
+      "contrast": "On each line take all divided differences of order d+1. For two lines also subtract every pair of order d differences. Orient the contrast on scores nonnegative, normalize by the weight L1 norm and cap by the distance to zero at positive weights or to 100 at negative weights. Take the largest bound; first in sex, age combination and then paired-line order breaks ties.",
+      "interpretation": "Lower bound on maximum absolute error in pp after clipping any total-degree d polynomial of the encoded inputs, in real arithmetic. For piecewise affine raw predictions count disjoint open age intervals on which the within-line d=1 bound exceeds software tolerance. These require internal slope changes for a match, not a particular network size."
+    },
+    "age_feasibility": {
+      "initial_sha256": {
+        "age-controls.json": "9d536f0c910e71dc16ffd3fb45ecd5d718bbdde8d9cdc2f5ca7e5a959580bd34",
+        "approximation-bounds.csv": "936603d9f08b43ebf80465cff17bd173e21c3ac764d5910f47be4594d2eefc71",
+        "age-breaks.csv": "d22a6431b5a8c2f94c760a71ed659c0939a84817b9c367c5959a47714392f2f3"
+      },
+      "comparison": "For d=1 and 2, test the strongest witness for a shared versus separate leading age coefficient, with and without clipping. At error e, omit a lower bound if the clipped interval includes 0 and an upper bound if it includes 100. Eliminate each line's lower-order coefficients; intersect leading-coefficient intervals only for shared models. A feasible witness bound is the finite minimax error. Otherwise report only a lower bound. Original SMART unavailable."
+    },
+    "domain_design": "fixtures/domain-design.json",
+    "samples": {
+      "smoke": [73107, 73108],
+      "run": [73007, 73008, 73009, 73010],
+      "rule": "After the original partitions draw additional equal-sized training streams with shared overlap checks. Cross every sample with every fit seed, keeping initialization and permutation schedules fixed. Compare independent and shared_update at all sizes, shared_batch at full size and regressions once per sample and size. Do not repeat subsets, sweeps, developer comparisons, timing or resampling on extra streams.",
+      "estimand": "Broad clipped MAE and paired differences on common IDs by task, equally weighted family and equally weighted task. Report the crossed grid, sample means, seed means, finite-grid standard deviations of those means and root mean square interaction. No extra seeds for deterministic fits, no new interval estimates and no pooling fits as independent observations."
+    },
+    "subsets": "Every nonempty subset at full n using shared_update, reusing independent singletons and the full shared fit. Same full-roster layout, task preprocessing and permutations, optimizer steps and per-task exposure. Joint batch and task weights change. No post-selection.",
+    "allocation": "For each target and broad ID use clipped absolute error. Add one partner to each context of other tasks. Average equally over context sizes then uniformly within size (exact Shapley). Check the sum equals shared_update minus independent error for every ID and seed. Also compare partners at equal two-task batch size.",
+    "curves": {
+      "run": [256, 1024, 4096, 16384],
+      "smoke": [64, 128, 256],
+      "rule": "First n accepted paired training rows, prefix-only scaling. Keep primary update counts and task exposure for independent and shared_update. New PCG64 permutation each pass. For smoke below one batch repeat the entire permutation equally within a batch. Reuse full fits. Fixed broad panel across all sizes.",
+      "comparison": "Report each fit and changes from the preceding size. First tested size at which seed-mean broad MAE matches or improves on full independent MAE at this and all larger sizes. No interpolation, medical target, or inferred sample-size requirement."
+    },
+    "baselines": {
+      "arms": ["linear_ridge", "quadratic_ridge", "sex_curvature_ridge", "equation_ridge", "spline_ridge"],
+      "ridge": 0.0001,
+      "stationarity": 1e-09,
+      "design": "One deterministic fit per task, sample, size and arm. Polynomial designs use the same encoding and training scalers without task and inapplicable columns. Degree two adds squares of numeric fields and products between different fields. No redundant indicator squares or within-field products. Fraction target, unpenalized intercept, mean squared residual plus ridge times sum of squared slopes. Cholesky solver. Check normalized normal equations and independent NumPy inference.",
+      "curvature": "For tasks not restricted to one sex add exactly one column to the quadratic design: squared standardized age times (male indicator minus female indicator). This is not a full cubic. Retain the same penalty. Compare each expansion to the preceding design and all baselines to the separate and update-matched shared networks at the same size. No new tuning or selection.",
+      "structural": "Equation terms and log cumulative hazard (log odds for PREVENT). Clip training fractions to [1e-12, 1-1e-12] only on this link and record counts. No source coefficients, baseline risks or scorer calls at inference. For splines use sex-specific additive truncated cubic bases with knots at quarters of the numeric protocol range and explicit missing and category indicators, on the fraction scale. Center and scale both designs by training-prefix population moments. Same penalty on each response scale. Neither arm is nested in the polynomial sequence.",
+      "evaluation": "Compare once per fit on identical broad rows. Include full-size baseline band diagnostics on both broad and selected near inputs. No artificial fit seeds for deterministic baselines."
+    },
+    "tails": "For every full-size primary network fit and baseline, separately select largest absolute raw and clipped errors on broad profiles, ties lowest ID. Report mean, top ceil(n/100) share of total absolute error, signed extrema and clipping. Vary only age through every permitted integer, excluding invalid combinations. Store the complete valid traces and largest absolute differences, ties youngest age. Local implementation, no new developer calls. Never pool with broad or enriched estimates; not global bounds.",
+    "uncertainty": "For paired broad effects average signed differences in absolute errors across fits before the same stratum-specific resampling of IDs as the main contrast. Conditional pointwise percentile intervals, not simultaneous inference. Negative means the named addition or alternative reduces error. Use all fits, no model selection."
+  },
+  "analysis": "The primary audit count is defined under agreement. Conditional on at least two eligible tasks, the main learning contrast is shared_update minus independent MAE in pp on broad profiles. Average seeds then tasks within family then represented families, also equal-task. Report every task contrast alongside these averages for each paired seed and the paired mean under both training budgets. Paired percentile bootstrap by underlying ID within stratum, conditional on fixed fits. A single represented family supports only a within-family comparison. Descriptive enriched samples. No replacement primary band if unavailable. Timing uses first fit seed, rotated exact/shared_update/independent, process medians.",
+  "timing": "Validated deserialized records to ordered results, same warm CPU and thread limits. Report training cost separately. No deployment claim.",
+  "platform": "CPython 3.13, Linux x86-64",
+  "smoke": {
+    "seeds": {
+      "train": 73101,
+      "broad": 73102,
+      "near": 73103,
+      "parity": 73104,
+      "bootstrap": 73105,
+      "timing": 73106
+    },
+    "n": {
+      "train": 256,
+      "broad": 64,
+      "near": 256,
+      "parity": 32
+    },
+    "epochs": 2,
+    "fit_seeds": [
+      101,
+      102
+    ],
+    "draws": 32,
+    "benchmark": {
+      "processes": 1,
+      "warmups": 1,
+      "rounds": 3,
+      "workloads": [
+        [
+          "named",
+          1
+        ],
+        [
+          "named",
+          32
+        ],
+        [
+          "mixed",
+          32
+        ]
+      ]
+    },
+    "roster": [
+      "PREVENT-ASCVD",
+      "PREVENT-ASCVD-full",
+      "QRISK3",
+      "SMART2"
+    ]
+  },
+  "run": {
+    "seeds": {
+      "train": 73001,
+      "broad": 73002,
+      "near": 73003,
+      "parity": 73004,
+      "bootstrap": 73005,
+      "timing": 73006
+    },
+    "n": {
+      "train": 16384,
+      "broad": 10000,
+      "near": 100000,
+      "parity": 32
+    },
+    "epochs": 40,
+    "fit_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "draws": 2000,
+    "benchmark": {
+      "processes": 10,
+      "warmups": 5,
+      "rounds": 30,
+      "workloads": [
+        [
+          "named",
+          1
+        ],
+        [
+          "named",
+          32
+        ],
+        [
+          "named",
+          1024
+        ],
+        [
+          "mixed",
+          32
+        ],
+        [
+          "mixed",
+          1024
+        ]
+      ]
+    }
+  }
+}

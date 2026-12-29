@@ -1,0 +1,109 @@
+cohort,repository,patch,panel,menu,calls,available,alarms,opportunity,selected,uniform,first_generated_alarm
+new,abusuraihsakhri/framingham-risk-calculator,general-model,Framingham default,generated,4,16,16,forced,1,1,up
+new,abusuraihsakhri/framingham-risk-calculator,general-model,Framingham default,generated,5,16,16,forced,1,1,up
+new,abusuraihsakhri/framingham-risk-calculator,general-model,Framingham default,original,4,46,46,forced,1,1,
+new,abusuraihsakhri/framingham-risk-calculator,general-model,Framingham default,original,5,46,46,forced,1,1,
+new,abusuraihsakhri/framingham-risk-calculator,general-model,Framingham default,valid,4,16,16,forced,1,1,up
+new,abusuraihsakhri/framingham-risk-calculator,general-model,Framingham default,valid,5,16,16,forced,1,1,up
+new,nerdocs/medimetry,hdl-table,Framingham table,generated,4,16,0,impossible,0,0,
+new,nerdocs/medimetry,hdl-table,Framingham table,generated,5,16,0,impossible,0,0,
+new,nerdocs/medimetry,hdl-table,Framingham table,original,4,46,1,choice matters,0,2/23,
+new,nerdocs/medimetry,hdl-table,Framingham table,original,5,46,1,choice matters,0,5/46,
+new,nerdocs/medimetry,hdl-table,Framingham table,valid,4,16,0,impossible,0,0,
+new,nerdocs/medimetry,hdl-table,Framingham table,valid,5,16,0,impossible,0,0,
+known,vlmurthylab/vmtools,heart-failure,HF interaction,generated,4,16,4,choice matters,1,265/364,down
+known,vlmurthylab/vmtools,heart-failure,HF interaction,generated,5,16,4,choice matters,1,149/182,down
+known,vlmurthylab/vmtools,heart-failure,HF interaction,original,4,42,0,impossible,0,0,
+known,vlmurthylab/vmtools,heart-failure,HF interaction,original,5,42,0,impossible,0,0,
+known,vlmurthylab/vmtools,heart-failure,HF interaction,valid,4,16,4,choice matters,1,265/364,down
+known,vlmurthylab/vmtools,heart-failure,HF interaction,valid,5,16,4,choice matters,1,149/182,down
+known,Aabyyss/PulseIQ-,category-cut,PCE bands,generated,4,16,2,choice matters,1,9/20,changed label
+known,Aabyyss/PulseIQ-,category-cut,PCE bands,generated,5,16,2,choice matters,1,13/24,changed label
+known,Aabyyss/PulseIQ-,category-cut,PCE bands,original,4,46,0,impossible,0,0,
+known,Aabyyss/PulseIQ-,category-cut,PCE bands,original,5,46,0,impossible,0,0,
+known,Aabyyss/PulseIQ-,category-cut,PCE bands,valid,4,16,2,choice matters,1,9/20,changed label
+known,Aabyyss/PulseIQ-,category-cut,PCE bands,valid,5,16,2,choice matters,1,13/24,changed label
+new,xino00/Calculadora_Lipidos,score-access,SCORE2 access,generated,4,16,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2 access,generated,5,16,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2 access,original,4,46,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2 access,original,5,46,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2 access,valid,4,16,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2 access,valid,5,16,0,impossible,0,0,
+new,djibe/recommandations-medicales,age-products,SCORE2 products,generated,4,16,16,forced,1,1,up
+new,djibe/recommandations-medicales,age-products,SCORE2 products,generated,5,16,16,forced,1,1,up
+new,djibe/recommandations-medicales,age-products,SCORE2 products,original,4,40,40,forced,1,1,
+new,djibe/recommandations-medicales,age-products,SCORE2 products,original,5,40,40,forced,1,1,
+new,djibe/recommandations-medicales,age-products,SCORE2 products,valid,4,16,16,forced,1,1,up
+new,djibe/recommandations-medicales,age-products,SCORE2 products,valid,5,16,16,forced,1,1,up
+known,laurapiro17/medikquantis,unit-steps,SCORE2 steps,generated,4,16,16,forced,1,1,down
+known,laurapiro17/medikquantis,unit-steps,SCORE2 steps,generated,5,16,16,forced,1,1,down
+known,laurapiro17/medikquantis,unit-steps,SCORE2 steps,original,4,40,40,forced,1,1,
+known,laurapiro17/medikquantis,unit-steps,SCORE2 steps,original,5,40,40,forced,1,1,
+known,laurapiro17/medikquantis,unit-steps,SCORE2 steps,valid,4,16,16,forced,1,1,down
+known,laurapiro17/medikquantis,unit-steps,SCORE2 steps,valid,5,16,16,forced,1,1,down
+new,xino00/Calculadora_Lipidos,score-access,SCORE2-OP access,generated,4,16,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2-OP access,generated,5,16,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2-OP access,original,4,46,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2-OP access,original,5,46,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2-OP access,valid,4,16,0,impossible,0,0,
+new,xino00/Calculadora_Lipidos,score-access,SCORE2-OP access,valid,5,16,0,impossible,0,0,
+known,laurapiro17/medikquantis,unit-steps,SCORE2-OP centers,generated,4,16,16,forced,1,1,down
+known,laurapiro17/medikquantis,unit-steps,SCORE2-OP centers,generated,5,16,16,forced,1,1,down
+known,laurapiro17/medikquantis,unit-steps,SCORE2-OP centers,original,4,40,40,forced,1,1,
+known,laurapiro17/medikquantis,unit-steps,SCORE2-OP centers,original,5,40,40,forced,1,1,
+known,laurapiro17/medikquantis,unit-steps,SCORE2-OP centers,valid,4,16,16,forced,1,1,down
+known,laurapiro17/medikquantis,unit-steps,SCORE2-OP centers,valid,5,16,16,forced,1,1,down
+known,dvicencio/RiskScorescvd,low-region,SCORE2-OP scales,generated,4,16,13,forced,1,1,up
+known,dvicencio/RiskScorescvd,low-region,SCORE2-OP scales,generated,5,16,13,forced,1,1,up
+known,dvicencio/RiskScorescvd,low-region,SCORE2-OP scales,original,4,40,30,choice matters,1,9118/9139,
+known,dvicencio/RiskScorescvd,low-region,SCORE2-OP scales,original,5,40,30,choice matters,1,18271/18278,
+known,dvicencio/RiskScorescvd,low-region,SCORE2-OP scales,valid,4,16,13,forced,1,1,up
+known,dvicencio/RiskScorescvd,low-region,SCORE2-OP scales,valid,5,16,13,forced,1,1,up
+known,clay-good/sophiewell.com,age-guard,age guard,generated,4,16,2,choice matters,1,9/20,lost
+known,clay-good/sophiewell.com,age-guard,age guard,generated,5,16,2,choice matters,1,13/24,lost
+known,clay-good/sophiewell.com,age-guard,age guard,original,4,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,age-guard,age guard,original,5,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,age-guard,age guard,valid,4,16,0,impossible,0,0,
+known,clay-good/sophiewell.com,age-guard,age guard,valid,5,16,0,impossible,0,0,
+known,ohtf/clincalc,diabetes-type,diabetes type,generated,4,16,2,choice matters,1,9/20,lost
+known,ohtf/clincalc,diabetes-type,diabetes type,generated,5,16,2,choice matters,1,13/24,lost
+known,ohtf/clincalc,diabetes-type,diabetes type,original,4,103,0,impossible,0,0,
+known,ohtf/clincalc,diabetes-type,diabetes type,original,5,103,0,impossible,0,0,
+known,ohtf/clincalc,diabetes-type,diabetes type,valid,4,16,0,impossible,0,0,
+known,ohtf/clincalc,diabetes-type,diabetes type,valid,5,16,0,impossible,0,0,
+known,cyhuang76/alice-gamma-net,female-terms,female terms,generated,4,16,7,choice matters,1,121/130,up
+known,cyhuang76/alice-gamma-net,female-terms,female terms,generated,5,16,7,choice matters,1,101/104,up
+known,cyhuang76/alice-gamma-net,female-terms,female terms,original,4,44,22,choice matters,1,1668/1763,
+known,cyhuang76/alice-gamma-net,female-terms,female terms,original,5,44,22,choice matters,1,6881/7052,
+known,cyhuang76/alice-gamma-net,female-terms,female terms,valid,4,16,7,choice matters,1,121/130,up
+known,cyhuang76/alice-gamma-net,female-terms,female terms,valid,5,16,7,choice matters,1,101/104,up
+known,dvicencio/RiskScorescvd,age-gap,fractional age,generated,4,16,2,choice matters,1,9/20,changed label
+known,dvicencio/RiskScorescvd,age-gap,fractional age,generated,5,16,2,choice matters,1,13/24,changed label
+known,dvicencio/RiskScorescvd,age-gap,fractional age,original,4,46,0,impossible,0,0,
+known,dvicencio/RiskScorescvd,age-gap,fractional age,original,5,46,0,impossible,0,0,
+known,dvicencio/RiskScorescvd,age-gap,fractional age,valid,4,16,0,impossible,0,0,
+known,dvicencio/RiskScorescvd,age-gap,fractional age,valid,5,16,0,impossible,0,0,
+known,clay-good/sophiewell.com,lipid-order,lipid order,generated,4,16,1,choice matters,1,1/4,lost
+known,clay-good/sophiewell.com,lipid-order,lipid order,generated,5,16,1,choice matters,1,5/16,lost
+known,clay-good/sophiewell.com,lipid-order,lipid order,original,4,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,lipid-order,lipid order,original,5,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,lipid-order,lipid order,valid,4,16,0,impossible,0,0,
+known,clay-good/sophiewell.com,lipid-order,lipid order,valid,5,16,0,impossible,0,0,
+known,vlmurthylab/vmtools,batch-index,mixed ages,generated,4,16,0,impossible,0,0,
+known,vlmurthylab/vmtools,batch-index,mixed ages,generated,5,16,0,impossible,0,0,
+known,vlmurthylab/vmtools,batch-index,mixed ages,original,4,50,0,impossible,0,0,
+known,vlmurthylab/vmtools,batch-index,mixed ages,original,5,50,0,impossible,0,0,
+known,vlmurthylab/vmtools,batch-index,mixed ages,valid,4,16,0,impossible,0,0,
+known,vlmurthylab/vmtools,batch-index,mixed ages,valid,5,16,0,impossible,0,0,
+known,clay-good/sophiewell.com,positive-lipids,positive lipids,generated,4,16,1,choice matters,0,1/4,
+known,clay-good/sophiewell.com,positive-lipids,positive lipids,generated,5,16,1,choice matters,0,5/16,
+known,clay-good/sophiewell.com,positive-lipids,positive lipids,original,4,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,positive-lipids,positive lipids,original,5,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,positive-lipids,positive lipids,valid,4,16,0,impossible,0,0,
+known,clay-good/sophiewell.com,positive-lipids,positive lipids,valid,5,16,0,impossible,0,0,
+known,clay-good/sophiewell.com,pressure-guard,pressure guard,generated,4,16,1,choice matters,0,1/4,
+known,clay-good/sophiewell.com,pressure-guard,pressure guard,generated,5,16,1,choice matters,0,5/16,
+known,clay-good/sophiewell.com,pressure-guard,pressure guard,original,4,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,pressure-guard,pressure guard,original,5,46,0,impossible,0,0,
+known,clay-good/sophiewell.com,pressure-guard,pressure guard,valid,4,16,0,impossible,0,0,
+known,clay-good/sophiewell.com,pressure-guard,pressure guard,valid,5,16,0,impossible,0,0,

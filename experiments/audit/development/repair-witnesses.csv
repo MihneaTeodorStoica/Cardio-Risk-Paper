@@ -1,0 +1,18 @@
+patch,witness,input_sha256,parent,fixed,target,criterion,parent_matches,fixed_matches
+age-gap,0,3498f0bb32fb3d995dda2bd382bc487238426a189aa2aaf44bfb110ac6842599,function,Moderate risk,class label,class rather than function at age 69.5,0,1
+age-guard,0,c42735e715a7aa91c9e9e3a1574de2706f4298aad18acecbd27bc5171bce72af,26.7,,refusal,reject input outside documented contract,0,1
+batch-index,0,4ad4b155ee7a2c4896d53cb4f7f65ac9451369dbe1f85daf950097f5654ad9fa,15.610335319871698,15.610335319871698,15.610335319871698,scalar fixed result for same profile,1,1
+batch-index,1,ad4b24a87bd4f163fbb93c69e51ec52fce5a2398d0ef384a6fab53b00f23c3bb,3.433950835180735,4.15376404650062,4.15376404650062,scalar fixed result for same profile,0,1
+category-cut,0,e09be1d5329b21e0d48ccf64d5617f1dd0a511da244b9cb28b5b469a8cb52bec,low,borderline,borderline,category at supplied cut,0,1
+category-cut,1,4bd6ee7a952f4a9e4a244c82e658937ee84246b07ec8562fac95a1f9e387aabb,borderline,intermediate,intermediate,category at supplied cut,0,1
+category-cut,2,33168bbc0d9b379ef9f67536b7ce978d8ba5bc45fb7f10a67456d84b50a119c2,intermediate,high,high,category at supplied cut,0,1
+diabetes-type,0,3894c576edc22ae270cb02982c60aaea7b25650079a97e22a9a732dda787b820,45.8,,refusal,reject input outside documented contract,0,1
+female-terms,0,df7e6ec44db15ec6549ae13cf1df8b59ba7966eda150cc14fd2858e1f012b8c4,0.0,2.1,2.1,Goff worked example (white female),0,1
+heart-failure,0,7ee0625a005bc3f5fbbe8ec8275e1d274278d7589774b5479170b57b7fa25756,8.013114728510093,8.056096777914261,8.1,vmtools example rounded to 0.1 pp,0,1
+heart-failure,1,118592255b94e3162aee5b116d20b9638074e33a0481ebe3906808251f17b8e5,10.68825311132917,10.591096013400056,10.6,vmtools example rounded to 0.1 pp,0,1
+lipid-order,0,3141ed2042fe5e2dad12dbcfc2844baf7f86d1df329858b0be6abe3ee15891f8,0.5,,refusal,reject input outside documented contract,0,1
+low-region,0,1cb4600300978bcb08475901127d0ab7079127c13d533586f333517b1d952679,14.0,15.0,15,issue 2 confirmed example,0,1
+low-region,1,3c7871888712a79225c49ed91de227ba877dc46819b065a8b8eb100ec54cbe40,19.0,19.0,19,issue 2 confirmed example,1,1
+positive-lipids,0,3ac74ce6c96bc43d2106010e9bc83e88d07f76787793425dcc52d6e51a8261aa,NaN with band: High (>=20%),,refusal,reject input outside documented contract,0,1
+pressure-guard,0,ffbf1da71b880caf537954b21fbf1ba1daa7100177073309e52aece5c8ecb858,43.4,,refusal,reject input outside documented contract,0,1
+unit-steps,0,c87a6a2815722d5d5da48db4dcd61833818219dd6136d1da248a2b3b62d603a2,99.6,10.9,10.9,local SCORE2 equation at 0.1 pp,0,1

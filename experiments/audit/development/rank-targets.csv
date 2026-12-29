@@ -1,0 +1,491 @@
+pool,calls,strategy,sets,task,series,resolution,fault,detected_sets,missed_sets
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,cap at 30,349840,1429674
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,female bp_treated,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,female diabetes,349840,1429674
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,female smoker,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,fraction as percent,1779514,0
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,male bp_treated,642164,1137350
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,male diabetes,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,male smoker,349840,1429674
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,reverse sex,1779514,0
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,round hdl_chol,34734,1744780
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,round total_chol,34734,1744780
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,female age,1083312,696202
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,female age by pressure,642164,1137350
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,female pressure,1083312,696202
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,male age,1083312,696202
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,male age by pressure,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,male pressure,1083312,696202
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,cap at 30,6990,11284
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,female bp_treated,6470,11804
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,female diabetes,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,female smoker,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,fraction as percent,18274,0
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,male bp_treated,6470,11804
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,male diabetes,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,male smoker,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,reverse sex,18274,0
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,round hdl_chol,0,18274
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,round total_chol,0,18274
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,female age,13687,4587
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,female age by pressure,9083,9191
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,female pressure,13687,4587
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,male age,13687,4587
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,male age by pressure,9083,9191
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,male pressure,13687,4587
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,cap at 30,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,female bp_treated,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,female diabetes,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,female smoker,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,fraction as percent,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,male bp_treated,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,male diabetes,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,male smoker,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,reverse sex,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,round hdl_chol,37,37
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,round total_chol,37,37
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,female age,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,female age by pressure,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,female pressure,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,male age,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,male age by pressure,72,2
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,male pressure,74,0
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,cap at 30,5772,5040
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,female bp_treated,5458,5354
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,female diabetes,3304,7508
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,female smoker,5980,4832
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,fraction as percent,10812,0
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,male bp_treated,7420,3392
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,male diabetes,5724,5088
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,male smoker,3392,7420
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,reverse sex,10812,0
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,round hdl_chol,0,10812
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,previous,,round total_chol,0,10812
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,common,,female age,10812,0
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,common,,female age by pressure,9244,1568
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,common,,female pressure,10812,0
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,common,,male age,10812,0
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,common,,male age by pressure,7420,3392
+Framingham-CVD-labs,5,rank,10812,Framingham-CVD-labs,common,,male pressure,10812,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,cap at 30,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,female bp_treated,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,female diabetes,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,female smoker,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,fraction as percent,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,male bp_treated,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,male diabetes,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,male smoker,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,reverse sex,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,round hdl_chol,0,747
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,previous,,round total_chol,0,747
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,common,,female age,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,common,,female age by pressure,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,common,,female pressure,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,common,,male age,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,common,,male age by pressure,747,0
+Framingham-CVD-labs,5,balanced,747,Framingham-CVD-labs,common,,male pressure,747,0
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,cap at 30,31763,167239
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,female bp_treated,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,female diabetes,31763,167239
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,female smoker,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,fraction as percent,199002,0
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,male bp_treated,59549,139453
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,male diabetes,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,male smoker,31763,167239
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,reverse sex,199002,0
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,round hdl_chol,2259,196743
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,round total_chol,2259,196743
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,female age,104566,94436
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,female age by pressure,59549,139453
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,female pressure,104566,94436
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,male age,104566,94436
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,male age by pressure,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,male pressure,104566,94436
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,cap at 30,1889,4004
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,female bp_treated,1772,4121
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,female diabetes,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,female smoker,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,fraction as percent,5893,0
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,male bp_treated,1772,4121
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,male diabetes,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,male smoker,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,reverse sex,5893,0
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,round hdl_chol,0,5893
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,round total_chol,0,5893
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,female age,3902,1991
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,female age by pressure,2526,3367
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,female pressure,3902,1991
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,male age,3902,1991
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,male age by pressure,2526,3367
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,male pressure,3902,1991
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,cap at 30,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,female bp_treated,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,female diabetes,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,female smoker,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,fraction as percent,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,male bp_treated,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,male diabetes,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,male smoker,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,reverse sex,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,round hdl_chol,0,342
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,round total_chol,0,342
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,female age,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,female age by pressure,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,female pressure,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,male age,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,male age by pressure,324,18
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,male pressure,342,0
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,cap at 30,2173,3084
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,female bp_treated,2048,3209
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,female diabetes,1185,4072
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,female smoker,2197,3060
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,fraction as percent,5257,0
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,male bp_treated,2839,2418
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,male diabetes,2117,3140
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,male smoker,1193,4064
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,reverse sex,5257,0
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,round hdl_chol,0,5257
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,previous,,round total_chol,0,5257
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,common,,female age,4865,392
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,common,,female age by pressure,3625,1632
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,common,,female pressure,4865,392
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,common,,male age,4833,424
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,common,,male age by pressure,2839,2418
+Framingham-CVD-labs,4,rank,5257,Framingham-CVD-labs,common,,male pressure,4833,424
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,cap at 30,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,female bp_treated,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,female diabetes,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,female smoker,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,fraction as percent,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,male bp_treated,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,male diabetes,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,male smoker,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,reverse sex,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,round hdl_chol,0,81
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,previous,,round total_chol,0,81
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,common,,female age,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,common,,female age by pressure,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,common,,female pressure,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,common,,male age,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,common,,male age by pressure,81,0
+Framingham-CVD-labs,4,balanced,81,Framingham-CVD-labs,common,,male pressure,81,0
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,previous,,erase UACR,792,0
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,previous,,require UACR,736,56
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,female age,540,252
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,female age by pressure,330,462
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,female pressure,666,126
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,male age,771,21
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,male age by pressure,666,126
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,male pressure,771,21
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,previous,,erase UACR,792,0
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,previous,,require UACR,736,56
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,female age,540,252
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,female age by pressure,330,462
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,female pressure,666,126
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,male age,771,21
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,male age by pressure,666,126
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,male pressure,771,21
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,previous,,erase UACR,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,previous,,require UACR,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,female age,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,female age by pressure,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,female pressure,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,male age,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,male age by pressure,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,male pressure,12,0
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,previous,,erase UACR,20,0
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,previous,,require UACR,0,20
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,common,,female age,20,0
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,common,,female age by pressure,20,0
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,common,,female pressure,20,0
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,common,,male age,20,0
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,common,,male age by pressure,20,0
+PREVENT-ASCVD-UACR,5,rank,20,PREVENT-ASCVD-UACR,common,,male pressure,20,0
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,previous,,erase UACR,6,0
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,previous,,require UACR,0,6
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,common,,female age,6,0
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,common,,female age by pressure,6,0
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,common,,female pressure,6,0
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,common,,male age,6,0
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,common,,male age by pressure,6,0
+PREVENT-ASCVD-UACR,5,balanced,6,PREVENT-ASCVD-UACR,common,,male pressure,6,0
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,previous,,erase UACR,494,1
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,previous,,require UACR,425,70
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,female age,285,210
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,female age by pressure,165,330
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,female pressure,369,126
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,male age,460,35
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,male age by pressure,369,126
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,male pressure,460,35
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,previous,,erase UACR,494,1
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,previous,,require UACR,425,70
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,female age,285,210
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,female age by pressure,165,330
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,female pressure,369,126
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,male age,460,35
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,male age by pressure,369,126
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,male pressure,460,35
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,previous,,erase UACR,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,previous,,require UACR,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,female age,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,female age by pressure,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,female pressure,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,male age,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,male age by pressure,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,male pressure,1,0
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,previous,,erase UACR,50,0
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,previous,,require UACR,0,50
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,common,,female age,40,10
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,common,,female age by pressure,30,20
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,common,,female pressure,50,0
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,common,,male age,50,0
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,common,,male age by pressure,48,2
+PREVENT-ASCVD-UACR,4,rank,50,PREVENT-ASCVD-UACR,common,,male pressure,50,0
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,previous,,erase UACR,8,0
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,previous,,require UACR,0,8
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,common,,female age,8,0
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,common,,female age by pressure,8,0
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,common,,female pressure,8,0
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,common,,male age,8,0
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,common,,male age by pressure,8,0
+PREVENT-ASCVD-UACR,4,balanced,8,PREVENT-ASCVD-UACR,common,,male pressure,8,0
+QRISK3,5,uniform,106308566,QRISK3,previous,,reverse diabetes types,41862542,64446024
+QRISK3,5,uniform,106308566,QRISK3,previous,,reverse smoking,106308566,0
+QRISK3,5,uniform,106308566,QRISK3,common,,female age,27099821,79208745
+QRISK3,5,uniform,106308566,QRISK3,common,,female age by pressure,0,106308566
+QRISK3,5,uniform,106308566,QRISK3,common,,female pressure,18767321,87541245
+QRISK3,5,uniform,106308566,QRISK3,common,,male age,34785422,71523144
+QRISK3,5,uniform,106308566,QRISK3,common,,male age by pressure,0,106308566
+QRISK3,5,uniform,106308566,QRISK3,common,,male pressure,18767321,87541245
+QRISK3,5,boundary,17664,QRISK3,previous,,reverse diabetes types,17664,0
+QRISK3,5,boundary,17664,QRISK3,previous,,reverse smoking,17664,0
+QRISK3,5,boundary,17664,QRISK3,common,,female age,11264,6400
+QRISK3,5,boundary,17664,QRISK3,common,,female age by pressure,0,17664
+QRISK3,5,boundary,17664,QRISK3,common,,female pressure,5120,12544
+QRISK3,5,boundary,17664,QRISK3,common,,male age,17664,0
+QRISK3,5,boundary,17664,QRISK3,common,,male age by pressure,0,17664
+QRISK3,5,boundary,17664,QRISK3,common,,male pressure,5120,12544
+QRISK3,5,flags and units,22656,QRISK3,previous,,reverse diabetes types,22656,0
+QRISK3,5,flags and units,22656,QRISK3,previous,,reverse smoking,22656,0
+QRISK3,5,flags and units,22656,QRISK3,common,,female age,11472,11184
+QRISK3,5,flags and units,22656,QRISK3,common,,female age by pressure,0,22656
+QRISK3,5,flags and units,22656,QRISK3,common,,female pressure,0,22656
+QRISK3,5,flags and units,22656,QRISK3,common,,male age,22656,0
+QRISK3,5,flags and units,22656,QRISK3,common,,male age by pressure,0,22656
+QRISK3,5,flags and units,22656,QRISK3,common,,male pressure,0,22656
+QRISK3,5,rank,95232,QRISK3,previous,,reverse diabetes types,62208,33024
+QRISK3,5,rank,95232,QRISK3,previous,,reverse smoking,95232,0
+QRISK3,5,rank,95232,QRISK3,common,,female age,72192,23040
+QRISK3,5,rank,95232,QRISK3,common,,female age by pressure,0,95232
+QRISK3,5,rank,95232,QRISK3,common,,female pressure,95232,0
+QRISK3,5,rank,95232,QRISK3,common,,male age,95232,0
+QRISK3,5,rank,95232,QRISK3,common,,male age by pressure,0,95232
+QRISK3,5,rank,95232,QRISK3,common,,male pressure,95232,0
+QRISK3,5,balanced,9216,QRISK3,previous,,reverse diabetes types,9216,0
+QRISK3,5,balanced,9216,QRISK3,previous,,reverse smoking,9216,0
+QRISK3,5,balanced,9216,QRISK3,common,,female age,4672,4544
+QRISK3,5,balanced,9216,QRISK3,common,,female age by pressure,0,9216
+QRISK3,5,balanced,9216,QRISK3,common,,female pressure,9216,0
+QRISK3,5,balanced,9216,QRISK3,common,,male age,9216,0
+QRISK3,5,balanced,9216,QRISK3,common,,male age by pressure,0,9216
+QRISK3,5,balanced,9216,QRISK3,common,,male pressure,9216,0
+QRISK3,4,uniform,5160610,QRISK3,previous,,reverse diabetes types,1695770,3464840
+QRISK3,4,uniform,5160610,QRISK3,previous,,reverse smoking,5160609,1
+QRISK3,4,uniform,5160610,QRISK3,common,,female age,1077685,4082925
+QRISK3,4,uniform,5160610,QRISK3,common,,female age by pressure,0,5160610
+QRISK3,4,uniform,5160610,QRISK3,common,,female pressure,739335,4421275
+QRISK3,4,uniform,5160610,QRISK3,common,,male age,1396234,3764376
+QRISK3,4,uniform,5160610,QRISK3,common,,male age by pressure,0,5160610
+QRISK3,4,uniform,5160610,QRISK3,common,,male pressure,739335,4421275
+QRISK3,4,boundary,3008,QRISK3,previous,,reverse diabetes types,3008,0
+QRISK3,4,boundary,3008,QRISK3,previous,,reverse smoking,3008,0
+QRISK3,4,boundary,3008,QRISK3,common,,female age,1792,1216
+QRISK3,4,boundary,3008,QRISK3,common,,female age by pressure,0,3008
+QRISK3,4,boundary,3008,QRISK3,common,,female pressure,592,2416
+QRISK3,4,boundary,3008,QRISK3,common,,male age,3008,0
+QRISK3,4,boundary,3008,QRISK3,common,,male age by pressure,0,3008
+QRISK3,4,boundary,3008,QRISK3,common,,male pressure,592,2416
+QRISK3,4,flags and units,576,QRISK3,previous,,reverse diabetes types,576,0
+QRISK3,4,flags and units,576,QRISK3,previous,,reverse smoking,576,0
+QRISK3,4,flags and units,576,QRISK3,common,,female age,288,288
+QRISK3,4,flags and units,576,QRISK3,common,,female age by pressure,0,576
+QRISK3,4,flags and units,576,QRISK3,common,,female pressure,0,576
+QRISK3,4,flags and units,576,QRISK3,common,,male age,576,0
+QRISK3,4,flags and units,576,QRISK3,common,,male age by pressure,0,576
+QRISK3,4,flags and units,576,QRISK3,common,,male pressure,0,576
+QRISK3,4,rank,1024,QRISK3,previous,,reverse diabetes types,640,384
+QRISK3,4,rank,1024,QRISK3,previous,,reverse smoking,1024,0
+QRISK3,4,rank,1024,QRISK3,common,,female age,768,256
+QRISK3,4,rank,1024,QRISK3,common,,female age by pressure,0,1024
+QRISK3,4,rank,1024,QRISK3,common,,female pressure,1024,0
+QRISK3,4,rank,1024,QRISK3,common,,male age,1024,0
+QRISK3,4,rank,1024,QRISK3,common,,male age by pressure,0,1024
+QRISK3,4,rank,1024,QRISK3,common,,male pressure,1024,0
+QRISK3,4,balanced,256,QRISK3,previous,,reverse diabetes types,256,0
+QRISK3,4,balanced,256,QRISK3,previous,,reverse smoking,256,0
+QRISK3,4,balanced,256,QRISK3,common,,female age,128,128
+QRISK3,4,balanced,256,QRISK3,common,,female age by pressure,0,256
+QRISK3,4,balanced,256,QRISK3,common,,female pressure,256,0
+QRISK3,4,balanced,256,QRISK3,common,,male age,256,0
+QRISK3,4,balanced,256,QRISK3,common,,male age by pressure,0,256
+QRISK3,4,balanced,256,QRISK3,common,,male pressure,256,0
+QRISK3 + corners,5,uniform,153476148,QRISK3,previous,,reverse diabetes types,56915502,96560646
+QRISK3 + corners,5,uniform,153476148,QRISK3,previous,,reverse smoking,153476148,0
+QRISK3 + corners,5,uniform,153476148,QRISK3,common,,female age,56915502,96560646
+QRISK3 + corners,5,uniform,153476148,QRISK3,common,,female age by pressure,25311441,128164707
+QRISK3 + corners,5,uniform,153476148,QRISK3,common,,female pressure,47167582,106308566
+QRISK3 + corners,5,uniform,153476148,QRISK3,common,,male age,65934903,87541245
+QRISK3 + corners,5,uniform,153476148,QRISK3,common,,male age by pressure,25311441,128164707
+QRISK3 + corners,5,uniform,153476148,QRISK3,common,,male pressure,47167582,106308566
+QRISK3 + corners,5,boundary,1088,QRISK3,previous,,reverse diabetes types,1088,0
+QRISK3 + corners,5,boundary,1088,QRISK3,previous,,reverse smoking,1088,0
+QRISK3 + corners,5,boundary,1088,QRISK3,common,,female age,1088,0
+QRISK3 + corners,5,boundary,1088,QRISK3,common,,female age by pressure,1088,0
+QRISK3 + corners,5,boundary,1088,QRISK3,common,,female pressure,1088,0
+QRISK3 + corners,5,boundary,1088,QRISK3,common,,male age,1088,0
+QRISK3 + corners,5,boundary,1088,QRISK3,common,,male age by pressure,1088,0
+QRISK3 + corners,5,boundary,1088,QRISK3,common,,male pressure,1088,0
+QRISK3 + corners,5,flags and units,22656,QRISK3,previous,,reverse diabetes types,22656,0
+QRISK3 + corners,5,flags and units,22656,QRISK3,previous,,reverse smoking,22656,0
+QRISK3 + corners,5,flags and units,22656,QRISK3,common,,female age,11472,11184
+QRISK3 + corners,5,flags and units,22656,QRISK3,common,,female age by pressure,0,22656
+QRISK3 + corners,5,flags and units,22656,QRISK3,common,,female pressure,0,22656
+QRISK3 + corners,5,flags and units,22656,QRISK3,common,,male age,22656,0
+QRISK3 + corners,5,flags and units,22656,QRISK3,common,,male age by pressure,0,22656
+QRISK3 + corners,5,flags and units,22656,QRISK3,common,,male pressure,0,22656
+QRISK3 + corners,5,rank,30960,QRISK3,previous,,reverse diabetes types,16400,14560
+QRISK3 + corners,5,rank,30960,QRISK3,previous,,reverse smoking,30960,0
+QRISK3 + corners,5,rank,30960,QRISK3,common,,female age,29520,1440
+QRISK3 + corners,5,rank,30960,QRISK3,common,,female age by pressure,25200,5760
+QRISK3 + corners,5,rank,30960,QRISK3,common,,female pressure,30960,0
+QRISK3 + corners,5,rank,30960,QRISK3,common,,male age,30960,0
+QRISK3 + corners,5,rank,30960,QRISK3,common,,male age by pressure,25200,5760
+QRISK3 + corners,5,rank,30960,QRISK3,common,,male pressure,30960,0
+QRISK3 + corners,5,balanced,5120,QRISK3,previous,,reverse diabetes types,5120,0
+QRISK3 + corners,5,balanced,5120,QRISK3,previous,,reverse smoking,5120,0
+QRISK3 + corners,5,balanced,5120,QRISK3,common,,female age,4480,640
+QRISK3 + corners,5,balanced,5120,QRISK3,common,,female age by pressure,3840,1280
+QRISK3 + corners,5,balanced,5120,QRISK3,common,,female pressure,5120,0
+QRISK3 + corners,5,balanced,5120,QRISK3,common,,male age,5120,0
+QRISK3 + corners,5,balanced,5120,QRISK3,common,,male age by pressure,3840,1280
+QRISK3 + corners,5,balanced,5120,QRISK3,common,,male pressure,5120,0
+QRISK3 + corners,4,uniform,6913340,QRISK3,previous,,reverse diabetes types,2133110,4780230
+QRISK3 + corners,4,uniform,6913340,QRISK3,previous,,reverse smoking,6913339,1
+QRISK3 + corners,4,uniform,6913340,QRISK3,common,,female age,2133110,4780230
+QRISK3 + corners,4,uniform,6913340,QRISK3,common,,female age by pressure,924335,5989005
+QRISK3 + corners,4,uniform,6913340,QRISK3,common,,female pressure,1752730,5160610
+QRISK3 + corners,4,uniform,6913340,QRISK3,common,,male age,2492065,4421275
+QRISK3 + corners,4,uniform,6913340,QRISK3,common,,male age by pressure,924335,5989005
+QRISK3 + corners,4,uniform,6913340,QRISK3,common,,male pressure,1752730,5160610
+QRISK3 + corners,4,boundary,64,QRISK3,previous,,reverse diabetes types,64,0
+QRISK3 + corners,4,boundary,64,QRISK3,previous,,reverse smoking,64,0
+QRISK3 + corners,4,boundary,64,QRISK3,common,,female age,64,0
+QRISK3 + corners,4,boundary,64,QRISK3,common,,female age by pressure,64,0
+QRISK3 + corners,4,boundary,64,QRISK3,common,,female pressure,64,0
+QRISK3 + corners,4,boundary,64,QRISK3,common,,male age,64,0
+QRISK3 + corners,4,boundary,64,QRISK3,common,,male age by pressure,64,0
+QRISK3 + corners,4,boundary,64,QRISK3,common,,male pressure,64,0
+QRISK3 + corners,4,flags and units,576,QRISK3,previous,,reverse diabetes types,576,0
+QRISK3 + corners,4,flags and units,576,QRISK3,previous,,reverse smoking,576,0
+QRISK3 + corners,4,flags and units,576,QRISK3,common,,female age,288,288
+QRISK3 + corners,4,flags and units,576,QRISK3,common,,female age by pressure,0,576
+QRISK3 + corners,4,flags and units,576,QRISK3,common,,female pressure,0,576
+QRISK3 + corners,4,flags and units,576,QRISK3,common,,male age,576,0
+QRISK3 + corners,4,flags and units,576,QRISK3,common,,male age by pressure,0,576
+QRISK3 + corners,4,flags and units,576,QRISK3,common,,male pressure,0,576
+QRISK3 + corners,4,rank,13156,QRISK3,previous,,reverse diabetes types,6296,6860
+QRISK3 + corners,4,rank,13156,QRISK3,previous,,reverse smoking,13156,0
+QRISK3 + corners,4,rank,13156,QRISK3,common,,female age,11388,1768
+QRISK3 + corners,4,rank,13156,QRISK3,common,,female age by pressure,8244,4912
+QRISK3 + corners,4,rank,13156,QRISK3,common,,female pressure,11716,1440
+QRISK3 + corners,4,rank,13156,QRISK3,common,,male age,12436,720
+QRISK3 + corners,4,rank,13156,QRISK3,common,,male age by pressure,8244,4912
+QRISK3 + corners,4,rank,13156,QRISK3,common,,male pressure,11716,1440
+QRISK3 + corners,4,balanced,1024,QRISK3,previous,,reverse diabetes types,1024,0
+QRISK3 + corners,4,balanced,1024,QRISK3,previous,,reverse smoking,1024,0
+QRISK3 + corners,4,balanced,1024,QRISK3,common,,female age,768,256
+QRISK3 + corners,4,balanced,1024,QRISK3,common,,female age by pressure,512,512
+QRISK3 + corners,4,balanced,1024,QRISK3,common,,female pressure,1024,0
+QRISK3 + corners,4,balanced,1024,QRISK3,common,,male age,1024,0
+QRISK3 + corners,4,balanced,1024,QRISK3,common,,male age by pressure,512,512
+QRISK3 + corners,4,balanced,1024,QRISK3,common,,male pressure,1024,0
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,previous,,low region,575751,6
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,previous,,omit age by pressure,571389,4368
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,female age,495027,80730
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,female age by pressure,495027,80730
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,female pressure,495027,80730
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,male age,574965,792
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,male age by pressure,574965,792
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,male pressure,574965,792
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,previous,,low region,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,previous,,omit age by pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,female age,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,female age by pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,female pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,male age,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,male age by pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,male pressure,512,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,previous,,low region,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,previous,,omit age by pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,female age,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,female age by pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,female pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,male age,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,male age by pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,male pressure,7256,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,previous,,low region,44736,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,previous,,omit age by pressure,44736,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,common,,female age,44736,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,common,,female age by pressure,44736,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,common,,female pressure,44736,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,common,,male age,44736,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,common,,male age by pressure,44736,0
+SCORE2-Diabetes,5,rank,44736,SCORE2-Diabetes,common,,male pressure,44736,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,previous,,low region,1146,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,previous,,omit age by pressure,1146,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,common,,female age,1146,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,common,,female age by pressure,1146,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,common,,female pressure,1146,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,common,,male age,1146,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,common,,male age by pressure,1146,0
+SCORE2-Diabetes,5,balanced,1146,SCORE2-Diabetes,common,,male pressure,1146,0
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,previous,,low region,82236,15
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,previous,,omit age by pressure,80431,1820
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,female age,64701,17550
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,female age by pressure,64701,17550
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,female pressure,64701,17550
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,male age,81756,495
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,male age by pressure,81756,495
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,male pressure,81756,495
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,previous,,low region,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,previous,,omit age by pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,female age,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,female age by pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,female pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,male age,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,male age by pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,male pressure,16,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,previous,,low region,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,previous,,omit age by pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,female age,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,female age by pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,female pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,male age,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,male age by pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,male pressure,2082,0
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,previous,,low region,20814,4
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,previous,,omit age by pressure,20818,0
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,common,,female age,20818,0
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,common,,female age by pressure,20818,0
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,common,,female pressure,20818,0
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,common,,male age,20818,0
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,common,,male age by pressure,20818,0
+SCORE2-Diabetes,4,rank,20818,SCORE2-Diabetes,common,,male pressure,20818,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,previous,,low region,921,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,previous,,omit age by pressure,921,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,common,,female age,921,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,common,,female age by pressure,921,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,common,,female pressure,921,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,common,,male age,921,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,common,,male age by pressure,921,0
+SCORE2-Diabetes,4,balanced,921,SCORE2-Diabetes,common,,male pressure,921,0

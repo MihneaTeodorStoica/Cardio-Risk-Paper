@@ -1,0 +1,5 @@
+SCORE2-Diabetes Working Group and the ESC Cardiovascular Risk Collaboration. [SCORE2-Diabetes: 10-year cardiovascular risk estimation in type 2 diabetes in Europe](https://doi.org/10.1093/eurheartj/ehad260). *European Heart Journal*, 2023. © The Author(s) 2023. Published by Oxford University Press on behalf of the European Society of Cardiology. Article: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). [Original Appendix 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC10361012.1/appendix_2.xlsx).
+
+Changes: we replace input values in temporary copies, clear cached formula results and recalculate B13 in LibreOffice Calc. We do not change the equations. The comparison pairs the percentage with a separate local implementation. The authors did not provide or endorse our synthetic profiles or analysis.
+
+Noncommercial verification only. Retain this credit, the license link and the change notice with the numerical pairs. Do not include the workbook in the project release. The study does not authorize service use, model training or weight distribution. Nothing here restricts rights already granted under the article license.

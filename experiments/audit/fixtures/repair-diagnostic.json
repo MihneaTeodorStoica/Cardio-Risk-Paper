@@ -1,0 +1,21 @@
+{
+  "stage": "Post hoc diagnostic, after inspecting all paired and simulated results. No selection, counting or credit changes.",
+  "utc": "2026-12-27T14:09:36+00:00",
+  "local_chronology_utc": {
+    "design": "2026-12-27T13:41Z",
+    "first_search": "2026-12-27T13:42:09Z",
+    "screen_closed": "2026-12-27T13:54:00+00:00",
+    "selection_saved": "2026-12-27T14:05:14Z",
+    "start_native_replay": "2026-12-27T14:05:26Z"
+  },
+  "previous_sha256": {
+    "fixtures/repair-selection.json": "77c6c8e1c40790d48222786f1ce53b731434f4c4cd10aae46c80634ee3aa8514",
+    "fixtures/repair-replay.json": "36f0979a8aa98eb7ba5068492d1256147282482ab89b375d8094ddd2ba7478e4",
+    "development/repair-validation.csv": "c5cfbcae16d7a8c101248d594a8dfc7a7287c628e5e132b2a397c095eed65e1a",
+    "development/repair-summary.csv": "0b4b86c95a98dc1209daa56045a4f531ba11755de29fe6b8969b68ae25ff5ee7",
+    "development/rank-summary.csv": "f905587f43681866af324aa502bc68d17b70f551fc8f1c3094585810c47ba848"
+  },
+  "observed": "After the paired run, 40 of 40 newer SCORE2-OP answers disagreed at tenths with the tested equation port. Six unchanged numeric PCE pairs disagreed with the port at tenths. No other validation row had a neither result.",
+  "check": "Use the existing synthetic inputs only. For the older branch omit the sex-specific mean subtraction and then also use the three different male lipid terms read from the pinned formula. For PCE first substitute the Estimator Plus constants and then the Omnibus means. Compare these cumulative transformations with the returned values at tenths. Report both sexes, including any remaining discrepancies. The comparison explains printed arithmetic relative to a version, not clinical validity or a definitive implementation audit.",
+  "corrections": "After the native replay two implementation checks changed: an explicitly supplied all-zero triple now behaves like the empty direction already used for actual inputs; no-hit costs stay rational instead of formatting an integer as a float. Neither changed any chosen set, API argument or paired answer. An independent Gaussian-elimination test was corrected to read the current reduced row."
+}

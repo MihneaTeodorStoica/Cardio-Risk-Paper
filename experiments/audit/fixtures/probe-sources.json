@@ -1,0 +1,232 @@
+{
+  "age-products": {
+    "attribution": "Jean-Baptiste Fron, RecoMédicales, SCORE2 et SCORE2-OP (2026)",
+    "commit_date": "2026-02-19",
+    "documentation": "https://github.com/djibe/recommandations-medicales/commit/839352777516cfbe4a5433dd4f09d7ba67cbb4c8",
+    "files": {
+      "LICENSE.md": {
+        "fixed": {
+          "bytes": 17661,
+          "sha256": "044a33cc85df318362f5792394d547e4c0972e716d72328e3546ba993aff02b8"
+        },
+        "parent": {
+          "bytes": 17661,
+          "sha256": "044a33cc85df318362f5792394d547e4c0972e716d72328e3546ba993aff02b8"
+        }
+      },
+      "content/scores/score2.md": {
+        "fixed": {
+          "bytes": 1505,
+          "sha256": "9021046a4f72ef5c5bf8e5c21368dfffb3b9de7d352839c492329275723d0a62"
+        },
+        "parent": {
+          "bytes": 1185,
+          "sha256": "9ee29ac556ef10d72889d0e484a2aa66dd14bff9d56aff1645ef8ab641f6eee4"
+        }
+      },
+      "layouts/shortcodes/scores/score2-calc.html": {
+        "fixed": {
+          "bytes": 12115,
+          "sha256": "a4fb5c8e11016298a30070d6d670e3e5d32061c4d7f7321ddbddebad2109cdc8"
+        },
+        "parent": {
+          "bytes": 10493,
+          "sha256": "de380752ccf0d326f848e64da38d063581c604c9535b591a8fae6644f85dd9ea"
+        }
+      }
+    },
+    "fixed": "839352777516cfbe4a5433dd4f09d7ba67cbb4c8",
+    "kind": "arithmetic",
+    "license": "CC-BY-NC-4.0",
+    "parent": "040f3b2aeddf9d75dd8f1287fc7d137ab89fef5a",
+    "patch_sha256": "6b76474ce854cb78ed62f0b73a68228ff38b5b326ddb5f7425d0c184a543dd88",
+    "repository": "djibe/recommandations-medicales",
+    "repository_snapshot": {
+      "fork": false,
+      "mirror": false,
+      "sha256": "b557fcfcc62fa626e3bdbce4f0ba9d02ca05aeed94d4fffa652be7cd385d7dd5",
+      "utc": "2026-12-28T08:09:19+00:00"
+    },
+    "scope": "Eligible: common low-region SCORE2 numerical function formerly used four hard-coded interaction products; now input-dependent. Use original age branch 40–69 only, not the newly enabled older UI, slider events, guidelines or treatment advice. Rounding changed too."
+  },
+  "general-model": {
+    "attribution": "Copyright (c) 2026 Dr. Abu Suraih",
+    "commit_date": "2026-10-13",
+    "documentation": "https://github.com/abusuraihsakhri/framingham-risk-calculator/commit/c09c0170b038ab53c67976b0a2ea6536dc3c553d",
+    "files": {
+      "LICENSE": {
+        "fixed": {
+          "bytes": 1071,
+          "sha256": "ca26cae16929aa5c4fada8fc228a3cc20b63eaf7b06e7a809e7eb1973366118f"
+        },
+        "parent": {
+          "bytes": 1071,
+          "sha256": "ca26cae16929aa5c4fada8fc228a3cc20b63eaf7b06e7a809e7eb1973366118f"
+        }
+      },
+      "framingham.py": {
+        "fixed": {
+          "bytes": 10168,
+          "sha256": "02026245de7a5a9ee26af5900e398c938c38b4a6ab96b6fc4b2272148c0d21ce"
+        },
+        "parent": {
+          "bytes": 13011,
+          "sha256": "6ba6b9104e8f249e94aa1e83918b7aa983d16ca43366135890ab48d03f50f22f"
+        }
+      }
+    },
+    "fixed": "c09c0170b038ab53c67976b0a2ea6536dc3c553d",
+    "kind": "model replacement",
+    "license": "MIT",
+    "parent": "427de213235ee3e4d476a6ffc33db24097c278c4",
+    "patch_sha256": "5044463705ddb997696869865a7356d6ccc8c45d8dea2bad00901b4d3475c33c",
+    "repository": "abusuraihsakhri/framingham-risk-calculator",
+    "repository_snapshot": {
+      "fork": false,
+      "mirror": false,
+      "sha256": "f917071823127e7ad2883841952d5e2efc2a6cec0be2fb61c3f56d13e01b86a9",
+      "utc": "2026-12-28T08:09:20+00:00"
+    },
+    "scope": "Eligible: same named general CVD outcome and Python API. The default percent switches from an incorrect point score to a continuous equation and hardens checks. Treat as one bundled replacement; no attribution of a change to any one coefficient. Compare point-specific witnesses separately."
+  },
+  "hdl-table": {
+    "attribution": "Christian Gonzalez (2025)",
+    "commit_date": "2026-09-17",
+    "documentation": "https://github.com/nerdocs/medimetry/commit/d9cd170b0bcf8d3c5e01c605385c4e79779cddad",
+    "files": {
+      "LICENSE": {
+        "fixed": {
+          "bytes": 1107,
+          "sha256": "d37a59dbcec35a20af74f3e24db4737dee9d22a8f71dccd3a5d18842d82cf032"
+        },
+        "parent": {
+          "bytes": 1107,
+          "sha256": "d37a59dbcec35a20af74f3e24db4737dee9d22a8f71dccd3a5d18842d82cf032"
+        }
+      },
+      "src/medimetry/__init__.py": {
+        "fixed": {
+          "bytes": 481,
+          "sha256": "e90d286999291906375bc2f97ccd928140a7642a7d9beb5469b57cbd2726d408"
+        },
+        "parent": {
+          "bytes": 144,
+          "sha256": "4b5876d421d1efa9edc22d03e8abbadbb59123e2d9b9a95ef7850dd2f15f110f"
+        }
+      },
+      "src/medimetry/cardiovasc.py": {
+        "fixed": {
+          "bytes": 10036,
+          "sha256": "3ef50e6242764e44a5791a8d5c65c73d16d86e2e96b704e9b63f77e793b1e64f"
+        },
+        "parent": {
+          "bytes": 10055,
+          "sha256": "a7aa6cd356340ccd96dba33f348e8a6185ce06fdd32af5c742bd99c0b4a37fc3"
+        }
+      },
+      "src/medimetry/constants.py": {
+        "fixed": {
+          "bytes": 347,
+          "sha256": "a53ac8a3d35ec57b0047a79b7abfebaa9f563b6cf18cf2cc3df1cde78d415aef"
+        },
+        "parent": {
+          "bytes": 347,
+          "sha256": "a53ac8a3d35ec57b0047a79b7abfebaa9f563b6cf18cf2cc3df1cde78d415aef"
+        }
+      }
+    },
+    "fixed": "d9cd170b0bcf8d3c5e01c605385c4e79779cddad",
+    "kind": "point table",
+    "license": "MIT",
+    "parent": "93ef1984de0310fdcea222ae741d54e101c6f074",
+    "patch_sha256": "0309169ffc61401e0852218ba51e2deff7bd7ba3fe5ae5875aae048a4d570b90",
+    "repository": "nerdocs/medimetry",
+    "repository_snapshot": {
+      "fork": false,
+      "mirror": false,
+      "sha256": "54281e22fc13182843c55dcb3643a9317c1d6564e7da73f1bce23e5178d042a0",
+      "utc": "2026-12-28T08:09:18+00:00"
+    },
+    "scope": "Eligible: retained general-CVD percentage table and predictors in both versions despite conflicting old ATP III citation and CHD README. Explicit HDL band and male 15-point repairs; separate below-1 sentinel difference. This is a point variant, not the continuous local port."
+  },
+  "score-access": {
+    "attribution": "xino00 (2026)",
+    "commit_date": "2026-12-02",
+    "documentation": "https://github.com/xino00/Calculadora_Lipidos/commit/29cfd58ca98796540c0930c1800348974ad9d224",
+    "files": {
+      "LICENSE": {
+        "fixed": {
+          "bytes": 1063,
+          "sha256": "95109c67218ab7c9876f5d48c1627caf5bfd8d1f489e7249c7758f117c26a948"
+        },
+        "parent": {
+          "bytes": 1063,
+          "sha256": "95109c67218ab7c9876f5d48c1627caf5bfd8d1f489e7249c7758f117c26a948"
+        }
+      },
+      "src/clinical/format.ts": {
+        "fixed": {
+          "bytes": 2085,
+          "sha256": "aefa79fd25d501503df76bdc2de9cf2d1756f88dfd0d0d4025093c6108af1b9f"
+        },
+        "parent": {
+          "bytes": 1800,
+          "sha256": "3d83d3c60eead45e5ac102bf90e02a4881596fab1f7f6e84528854918914a1b9"
+        }
+      },
+      "src/clinical/risk.ts": {
+        "fixed": {
+          "bytes": 13449,
+          "sha256": "e5d8ea6a0072c6fd5c3500bc61852864ca92c98f75673e4c911ccfd1652f502f"
+        },
+        "parent": {
+          "bytes": 12275,
+          "sha256": "b0884a6a6582e97c54f329db6c510298b133c899c9a92fdeb9f557501529b0ff"
+        }
+      },
+      "src/clinical/score2.ts": {
+        "fixed": {
+          "bytes": 5246,
+          "sha256": "7dc3f88967e18f046ab04902f5d67fd6faee4e0fe90ad60a2d0471e9dfe01b9f"
+        },
+        "parent": {
+          "bytes": 4869,
+          "sha256": "557974cd7399d1c6bfb6daa3b84d87a6d337f11cfb6aa3afd614286aa19dc56c"
+        }
+      },
+      "src/clinical/targets.ts": {
+        "fixed": {
+          "bytes": 2361,
+          "sha256": "0407faf45e2a287c7ef7f52649b95694af52bf0e46f57a2aa123b2aade25a4c0"
+        },
+        "parent": {
+          "bytes": 1894,
+          "sha256": "71ad6c03f8ef61963f2c0dc819d428e4bc277692409e8e2599d4b6f004d2b310"
+        }
+      },
+      "src/clinical/types.ts": {
+        "fixed": {
+          "bytes": 3664,
+          "sha256": "521eed095af74c6f4c327a436d68fad03bec712a7f9b4855582fa12534786416"
+        },
+        "parent": {
+          "bytes": 3536,
+          "sha256": "0ed68062a32d54101dfde9a1fe612d0ba37724a65299a8c4e414197fcd4360f0"
+        }
+      }
+    },
+    "fixed": "29cfd58ca98796540c0930c1800348974ad9d224",
+    "kind": "input guard",
+    "license": "MIT",
+    "parent": "fce11f4788a910d4c3bbf188835f9aab339c22b1",
+    "patch_sha256": "48e5206c0b45680e6944dc8863ae4f753bd7437392d046adb52e096e846857b7",
+    "repository": "xino00/Calculadora_Lipidos",
+    "repository_snapshot": {
+      "fork": false,
+      "mirror": false,
+      "sha256": "063b36a4d390eacf8f6ba9165b0193e642e3fd0de67e7a748f82a60aab169937",
+      "utc": "2026-12-28T08:09:20+00:00"
+    },
+    "scope": "Eligible: native SCORE2 calculation suppressed by high-risk flag. Region, sex and ordinary background unchanged. Added history is absent from generator; separate witness only. Exclude manual-score display and medication recommendation changes."
+  }
+}

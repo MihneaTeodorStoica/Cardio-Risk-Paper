@@ -1,0 +1,13 @@
+sex,race,age,wrapper,n,cook_over_tolerance,cook_max_abs_pp,printed_to_plus_up,printed_to_plus_down,printed_to_omnibus_up,printed_to_omnibus_down,plus_to_omnibus_up,plus_to_omnibus_down
+female,african_american,fractional,rejected,3947,0,1.5631940186722204e-12,0,8,0,7,1,0
+female,african_american,whole,accepted,1089,0,1.5489831639570184e-12,0,4,0,4,0,0
+female,african_american,whole,rejected,13,0,6.359357485052897e-13,0,0,0,0,0,0
+female,white,fractional,rejected,4007,0,8.419931418757187e-13,0,0,0,0,0,0
+female,white,whole,accepted,978,0,6.465938895416912e-13,0,0,0,0,0,0
+female,white,whole,rejected,16,0,1.6697754290362354e-13,0,0,0,0,0,0
+male,african_american,fractional,rejected,3945,0,1.4921397450962104e-13,0,0,0,3,0,3
+male,african_american,whole,accepted,1014,0,1.4210854715202004e-13,0,0,0,0,0,0
+male,african_american,whole,rejected,19,0,9.947598300641403e-14,0,0,0,0,0,0
+male,white,fractional,rejected,3953,0,1.4210854715202004e-12,0,0,0,1,0,1
+male,white,whole,accepted,1000,0,1.0302869668521453e-12,0,0,0,0,0,0
+male,white,whole,rejected,19,0,5.115907697472721e-13,0,0,0,0,0,0

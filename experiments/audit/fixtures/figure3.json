@@ -1,0 +1,18 @@
+{
+  "order": "One unsigned byte per integer percent, in esc2021_charts.csv order filtered by variant. Differences are keyed by region, sex, smoker, age, SBP and non-HDL bands.",
+  "SCORE2": {
+    "source": "score2_figure3",
+    "sha256": "e67a0507ffa2182b4f19f574f3ef094b0407b7d1826291b5bc41448a15f78dc9",
+    "article_guideline": {
+      "low female 1 55-59 120-139 4.0-4.9": [5, 6],
+      "moderate female 1 60-64 120-139 4.0-4.9": [8, 9],
+      "high male 0 60-64 160-179 4.0-4.9": [14, 13],
+      "high female 0 40-44 160-179 4.0-4.9": [3, 2]
+    }
+  },
+  "SCORE2-OP": {
+    "source": "op_figure3",
+    "sha256": "e887b6b8de85fa9ad0f0e625dce3d79501ddef2cf58ca1c2db43575e435605ad",
+    "article_guideline": {}
+  }
+}

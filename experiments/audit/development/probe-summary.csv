@@ -1,0 +1,851 @@
+panel,cohort,repository,patch,kind,role,field,task,menu,n,changed,both_unscored,gained,lost,calls,strategy,sets,detecting,detection,mean_calls,first_if_detected,hit_min,hit_max
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,4,uniform,1820,1820,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,4,boundary,1,1,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,4,flags and units,4,4,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,4,rank,15,15,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,4,balanced,1,1,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,5,uniform,4368,4368,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,5,boundary,12,12,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,5,flags and units,48,48,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,5,rank,6,6,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,5,balanced,2,2,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,4,ordered,1,1,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,generated,16,16,0,0,5,5,ordered,1,1,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,4,uniform,163185,163185,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,4,boundary,64,64,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,4,flags and units,5625,5625,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,4,rank,16396,16396,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,4,balanced,2116,2116,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,5,uniform,1370754,1370754,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,5,boundary,512,512,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,5,flags and units,137400,137400,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,5,rank,47376,47376,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,original,46,46,0,0,0,5,balanced,16836,16836,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,4,uniform,1820,1820,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,4,boundary,1,1,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,4,flags and units,25,25,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,4,rank,641,641,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,4,balanced,16,16,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,5,uniform,4368,4368,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,5,boundary,14,14,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,5,flags and units,320,320,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,5,rank,760,760,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,5,balanced,88,88,1,1,1,5,5
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,4,ordered,1,1,1,1,1,4,4
+Framingham default,new,abusuraihsakhri/framingham-risk-calculator,general-model,model replacement,repair,score,Framingham-CVD-labs,valid,16,16,0,0,0,5,ordered,1,1,1,1,1,5,5
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,4,uniform,1820,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,4,boundary,1,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,4,flags and units,4,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,4,rank,15,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,4,balanced,1,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,5,uniform,4368,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,5,boundary,12,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,5,flags and units,48,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,5,rank,6,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,5,balanced,2,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,4,ordered,1,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,generated,16,0,4,0,0,5,ordered,1,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,4,uniform,163185,14190,2/23,89/23,5/2,0,1
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,4,boundary,64,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,4,flags and units,5625,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,4,rank,16396,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,4,balanced,2116,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,5,uniform,1370754,148995,5/46,110/23,3,0,1
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,5,boundary,512,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,5,flags and units,137400,6450,43/916,2247/458,3,0,1
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,5,rank,47376,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,original,46,1,0,0,0,5,balanced,16836,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,flags and units,25,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,rank,641,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,balanced,16,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,flags and units,320,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,rank,760,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,balanced,88,0,0,5,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+Framingham table,new,nerdocs/medimetry,hdl-table,point table,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,4,uniform,1820,1325,265/364,377/140,2921/1325,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,4,boundary,4,4,1,5/3,5/3,2,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,4,flags and units,9,5,5/9,83/27,7/3,0,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,4,rank,641,537,537/641,1542/641,1126/537,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,4,balanced,4,3,3/4,8/3,20/9,0,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,5,uniform,4368,3576,149/182,1349/455,1873/745,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,5,boundary,60,60,1,31/15,31/15,1,3
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,5,flags and units,174,138,23/29,89/29,59/23,0,3
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,5,rank,760,696,87/95,2407/950,669/290,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,5,balanced,52,48,12/13,133/52,113/48,0,3
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,4,ordered,1,1,1,1,1,2,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,generated,16,4,0,0,0,5,ordered,1,1,1,1,1,2,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,4,uniform,111930,0,0,4,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,4,boundary,64,0,0,4,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,4,flags and units,3136,0,0,4,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,4,rank,11776,0,0,4,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,5,uniform,850668,0,0,5,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,5,boundary,384,0,0,5,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,5,flags and units,70448,0,0,5,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,5,rank,30720,0,0,5,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,original,42,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,4,uniform,1820,1325,265/364,377/140,2921/1325,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,4,boundary,4,4,1,5/3,5/3,2,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,4,flags and units,9,5,5/9,83/27,7/3,0,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,4,rank,641,537,537/641,1542/641,1126/537,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,4,balanced,4,3,3/4,8/3,20/9,0,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,5,uniform,4368,3576,149/182,1349/455,1873/745,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,5,boundary,60,60,1,31/15,31/15,1,3
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,5,flags and units,174,138,23/29,89/29,59/23,0,3
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,5,rank,760,696,87/95,2407/950,669/290,0,4
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,5,balanced,52,48,12/13,133/52,113/48,0,3
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,4,ordered,1,1,1,1,1,2,2
+HF interaction,known,vlmurthylab/vmtools,heart-failure,arithmetic,repair,score,PREVENT-HF,valid,16,4,0,0,0,5,ordered,1,1,1,1,1,2,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,4,uniform,1820,819,9/20,197/60,65/27,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,4,boundary,1,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,4,flags and units,24,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,4,rank,94,75,75/94,1481/564,41/18,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,4,balanced,5,2,2/5,17/5,5/2,0,1
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,5,uniform,4368,2366,13/24,23/6,37/13,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,5,boundary,2,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,5,flags and units,38,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,5,rank,66,61,61/66,181/66,156/61,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,5,balanced,2,1,1/2,4,3,0,1
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,4,ordered,1,1,1,2,2,1,1
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,generated,16,2,0,0,0,5,ordered,1,1,1,2,2,2,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,4,flags and units,3600,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,5,flags and units,92880,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,4,uniform,1820,819,9/20,197/60,65/27,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,4,boundary,1,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,4,flags and units,24,0,0,4,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,4,rank,94,75,75/94,1481/564,41/18,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,4,balanced,5,2,2/5,17/5,5/2,0,1
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,5,uniform,4368,2366,13/24,23/6,37/13,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,5,boundary,2,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,5,flags and units,38,0,0,5,,0,0
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,5,rank,66,61,61/66,181/66,156/61,0,2
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,5,balanced,2,1,1/2,4,3,0,1
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,4,ordered,1,1,1,2,2,1,1
+PCE bands,known,Aabyyss/PulseIQ-,category-cut,category,repair,band,PCE-2013,valid,16,2,0,0,0,5,ordered,1,1,1,2,2,2,2
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,4,rank,94,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,4,balanced,5,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,5,boundary,2,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,5,flags and units,38,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,5,rank,66,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,5,balanced,2,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,4,flags and units,3600,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,5,flags and units,92880,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,4,rank,94,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,4,balanced,5,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,5,boundary,2,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,5,flags and units,38,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,5,rank,66,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,5,balanced,2,0,0,5,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+PCE numeric,known,Aabyyss/PulseIQ-,category-cut,category,control,score,PCE-2013,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,4,boundary,1,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,4,flags and units,3,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,4,rank,34,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,4,balanced,3,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,5,boundary,12,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,5,flags and units,33,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,5,rank,18,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,5,balanced,6,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,generated,16,0,7,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,4,flags and units,5041,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,5,flags and units,19170,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,4,flags and units,35,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,4,rank,370,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,5,flags and units,337,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,5,rank,406,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,5,balanced,63,0,0,5,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2 access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,uniform,1820,1820,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,boundary,2,2,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,flags and units,216,216,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,rank,583,583,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,balanced,80,80,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,uniform,4368,4368,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,boundary,11,11,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,flags and units,1296,1296,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,rank,735,735,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,balanced,312,312,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,ordered,1,1,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,ordered,1,1,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,uniform,91390,91390,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,boundary,64,64,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,flags and units,5625,5625,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,rank,11776,11776,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,balanced,1296,1296,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,uniform,658008,658008,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,boundary,512,512,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,flags and units,101250,101250,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,rank,30720,30720,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,balanced,9216,9216,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,uniform,1820,1820,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,boundary,2,2,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,flags and units,216,216,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,rank,583,583,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,balanced,80,80,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,uniform,4368,4368,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,boundary,11,11,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,flags and units,1296,1296,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,rank,735,735,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,balanced,312,312,1,1,1,5,5
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,ordered,1,1,1,1,1,4,4
+SCORE2 products,new,djibe/recommandations-medicales,age-products,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,ordered,1,1,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,uniform,1820,1820,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,boundary,2,2,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,flags and units,216,216,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,rank,583,583,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,balanced,80,80,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,uniform,4368,4368,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,boundary,11,11,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,flags and units,1296,1296,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,rank,735,735,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,balanced,312,312,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,4,ordered,1,1,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,generated,16,16,0,0,0,5,ordered,1,1,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,uniform,91390,91390,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,boundary,64,64,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,flags and units,5625,5625,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,rank,11776,11776,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,4,balanced,1296,1296,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,uniform,658008,658008,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,boundary,512,512,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,flags and units,101250,101250,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,rank,30720,30720,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,original,40,40,0,0,0,5,balanced,9216,9216,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,uniform,1820,1820,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,boundary,2,2,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,flags and units,216,216,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,rank,583,583,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,balanced,80,80,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,uniform,4368,4368,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,boundary,11,11,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,flags and units,1296,1296,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,rank,735,735,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,balanced,312,312,1,1,1,5,5
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,4,ordered,1,1,1,1,1,4,4
+SCORE2 steps,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2,valid,16,16,0,0,0,5,ordered,1,1,1,1,1,5,5
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,4,flags and units,35,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,4,rank,370,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,5,flags and units,337,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,5,rank,406,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,5,balanced,63,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,4,flags and units,5041,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,5,flags and units,19170,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,4,flags and units,35,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,4,rank,370,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,5,flags and units,337,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,5,rank,406,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,5,balanced,63,0,0,5,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2 underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,4,boundary,1,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,4,flags and units,4,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,4,rank,15,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,4,balanced,2,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,5,boundary,12,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,5,flags and units,46,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,5,rank,6,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,5,balanced,3,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,generated,16,0,8,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,4,flags and units,5041,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,5,flags and units,19170,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,4,boundary,2,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,4,flags and units,49,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,4,rank,185,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,4,balanced,6,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,5,boundary,3,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,5,flags and units,490,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,5,rank,147,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,5,balanced,29,0,0,5,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2-OP access,new,xino00/Calculadora_Lipidos,score-access,input guard,repair,score,SCORE2-OP,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,4,uniform,1820,1820,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,4,boundary,4,4,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,4,flags and units,256,256,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,4,rank,798,798,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,4,balanced,144,144,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,5,uniform,4368,4368,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,5,boundary,16,16,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,5,flags and units,1536,1536,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,5,rank,1106,1106,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,5,balanced,564,564,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,4,ordered,1,1,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,generated,16,16,0,0,0,5,ordered,1,1,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,4,uniform,91390,91390,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,4,boundary,64,64,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,4,flags and units,5625,5625,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,4,rank,11776,11776,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,4,balanced,1296,1296,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,5,uniform,658008,658008,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,5,boundary,512,512,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,5,flags and units,101250,101250,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,5,rank,30720,30720,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,original,40,40,0,0,0,5,balanced,9216,9216,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,4,uniform,1820,1820,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,4,boundary,4,4,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,4,flags and units,256,256,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,4,rank,798,798,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,4,balanced,144,144,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,5,uniform,4368,4368,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,5,boundary,16,16,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,5,flags and units,1536,1536,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,5,rank,1106,1106,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,5,balanced,564,564,1,1,1,5,5
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,4,ordered,1,1,1,1,1,4,4
+SCORE2-OP centers,known,laurapiro17/medikquantis,unit-steps,arithmetic,repair,score,SCORE2-OP,valid,16,16,0,0,0,5,ordered,1,1,1,1,1,5,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,4,uniform,1820,1820,1,17/14,17/14,1,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,4,boundary,4,4,1,9/8,9/8,3,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,4,flags and units,256,256,1,29/24,29/24,2,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,4,rank,798,798,1,1699/1368,1699/1368,1,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,4,balanced,144,144,1,181/144,181/144,2,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,5,uniform,4368,4368,1,17/14,17/14,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,5,boundary,16,16,1,91/80,91/80,4,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,5,flags and units,1536,1536,1,1163/960,1163/960,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,5,rank,1106,1106,1,981/790,981/790,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,5,balanced,564,564,1,59/47,59/47,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,4,ordered,1,1,1,1,1,3,3
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,generated,16,13,0,0,0,5,ordered,1,1,1,1,1,4,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,4,uniform,91390,91180,9118/9139,326/247,5989/4559,0,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,4,boundary,64,64,1,9/8,9/8,3,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,4,flags and units,5625,5625,1,464/375,464/375,1,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,4,rank,11776,11776,1,27329/23552,27329/23552,1,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,4,balanced,1296,1296,1,79/72,79/72,3,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,5,uniform,658008,657756,18271/18278,12083/9139,24131/18271,0,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,5,boundary,512,512,1,49/40,49/40,3,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,5,flags and units,101250,101250,1,2356/1875,2356/1875,1,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,5,rank,30720,30720,1,7427/6400,7427/6400,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,original,40,30,0,0,0,5,balanced,9216,9216,1,12841/11520,12841/11520,3,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,4,uniform,1820,1820,1,17/14,17/14,1,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,4,boundary,4,4,1,9/8,9/8,3,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,4,flags and units,256,256,1,29/24,29/24,2,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,4,rank,798,798,1,1699/1368,1699/1368,1,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,4,balanced,144,144,1,181/144,181/144,2,4
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,5,uniform,4368,4368,1,17/14,17/14,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,5,boundary,16,16,1,91/80,91/80,4,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,5,flags and units,1536,1536,1,1163/960,1163/960,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,5,rank,1106,1106,1,981/790,981/790,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,5,balanced,564,564,1,59/47,59/47,2,5
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,4,ordered,1,1,1,1,1,3,3
+SCORE2-OP scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,repair,score,SCORE2-OP,valid,16,13,0,0,0,5,ordered,1,1,1,1,1,4,4
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,4,boundary,2,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,4,flags and units,49,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,4,rank,185,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,4,balanced,6,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,5,boundary,3,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,5,flags and units,490,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,5,rank,147,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,5,balanced,29,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,4,flags and units,5041,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,5,flags and units,19170,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,4,boundary,2,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,4,flags and units,49,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,4,rank,185,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,4,balanced,6,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,5,boundary,3,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,5,flags and units,490,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,5,rank,147,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,5,balanced,29,0,0,5,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+SCORE2-OP underlying,new,xino00/Calculadora_Lipidos,score-access,input guard,control,score,SCORE2-OP,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,4,uniform,1820,819,9/20,197/60,65/27,0,2
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,4,boundary,1,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,4,flags and units,4,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,4,rank,15,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,4,balanced,1,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,5,uniform,4368,2366,13/24,23/6,37/13,0,2
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,5,boundary,12,2,1/6,14/3,3,0,1
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,5,flags and units,48,8,1/6,14/3,3,0,1
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,5,rank,6,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,5,balanced,2,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,4,ordered,1,1,1,4,4,1,1
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,2,5,0,2,5,ordered,1,1,1,4,4,1,1
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,flags and units,5625,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,rank,16396,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,balanced,2116,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,flags and units,137400,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,rank,47376,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,balanced,16836,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,flags and units,25,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,rank,641,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,balanced,16,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,flags and units,320,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,rank,760,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,balanced,88,0,0,5,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+age guard,known,clay-good/sophiewell.com,age-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,4,rank,175,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,4,balanced,8,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,5,boundary,13,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,5,flags and units,230,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,5,rank,160,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,5,balanced,32,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,4,flags and units,5041,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,5,flags and units,19170,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,4,flags and units,35,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,4,rank,370,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,5,flags and units,337,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,5,rank,406,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,5,balanced,63,0,0,5,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+age numeric,known,dvicencio/RiskScorescvd,age-gap,category,control,score,SCORE2,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,4,uniform,1820,819,9/20,197/60,65/27,0,2
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,4,boundary,6,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,4,flags and units,6,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,4,rank,426,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,4,balanced,6,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,5,uniform,4368,2366,13/24,23/6,37/13,0,2
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,5,boundary,75,12,4/25,117/25,3,0,1
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,5,flags and units,81,12,4/27,127/27,3,0,1
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,5,rank,450,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,5,balanced,40,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,4,ordered,1,1,1,2,2,2,2
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,generated,16,2,0,0,2,5,ordered,1,1,1,2,2,2,2
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,4,uniform,4421275,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,4,boundary,256,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,4,flags and units,14400,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,4,rank,25920,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,5,uniform,87541245,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,5,boundary,5120,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,5,flags and units,29760,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,5,rank,76800,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,original,103,0,0,0,0,5,balanced,2304,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,4,boundary,9,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,4,flags and units,12,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,4,rank,613,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,4,balanced,9,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,5,boundary,111,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,5,flags and units,18,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,5,rank,716,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,5,balanced,69,0,0,5,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+diabetes type,known,ohtf/clincalc,diabetes-type,input guard,repair,score,QRISK3,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,4,uniform,1820,1694,121/130,161/80,1805/968,0,4
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,4,boundary,1,1,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,4,flags and units,10,10,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,4,rank,226,226,1,845/452,845/452,1,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,4,balanced,5,5,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,5,uniform,4368,4242,101/104,433/208,403/202,0,5
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,5,boundary,1,1,1,3/2,3/2,3,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,5,flags and units,149,149,1,521/298,521/298,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,5,rank,196,196,1,51/28,51/28,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,5,balanced,1,1,1,3/2,3/2,3,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,4,ordered,1,1,1,1,1,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,generated,16,7,0,0,0,5,ordered,1,1,1,1,1,3,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,4,uniform,135751,128436,1668/1763,80/43,725/417,0,4
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,4,boundary,64,64,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,4,flags and units,3600,3600,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,4,rank,11776,11776,1,1945/1104,1945/1104,1,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,4,balanced,1296,1296,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,5,uniform,1086008,1059674,6881/7052,3375/1763,12645/6881,0,5
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,5,boundary,512,512,1,7/4,7/4,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,5,flags and units,84360,84360,1,7/4,7/4,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,5,rank,30720,30720,1,7/4,7/4,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,original,44,22,0,0,0,5,balanced,9216,9216,1,7/4,7/4,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,4,uniform,1820,1694,121/130,161/80,1805/968,0,4
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,4,boundary,1,1,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,4,flags and units,10,10,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,4,rank,226,226,1,845/452,845/452,1,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,4,balanced,5,5,1,5/3,5/3,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,5,uniform,4368,4242,101/104,433/208,403/202,0,5
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,5,boundary,1,1,1,3/2,3/2,3,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,5,flags and units,149,149,1,521/298,521/298,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,5,rank,196,196,1,51/28,51/28,2,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,5,balanced,1,1,1,3/2,3/2,3,3
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,4,ordered,1,1,1,1,1,2,2
+female terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,repair,score,PCE-2013,valid,16,7,0,0,0,5,ordered,1,1,1,1,1,3,3
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,4,uniform,1820,819,9/20,197/60,65/27,0,2
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,4,boundary,1,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,4,flags and units,24,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,4,rank,175,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,4,balanced,8,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,5,uniform,4368,2366,13/24,23/6,37/13,0,2
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,5,boundary,13,2,2/13,61/13,3,0,1
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,5,flags and units,230,48,24/115,527/115,3,0,1
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,5,rank,160,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,5,balanced,32,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,4,ordered,1,1,1,2,2,2,2
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,generated,16,2,0,0,0,5,ordered,1,1,1,2,2,2,2
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,4,flags and units,5041,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,5,flags and units,19170,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,4,flags and units,35,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,4,rank,370,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,5,flags and units,337,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,5,rank,406,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,5,balanced,63,0,0,5,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+fractional age,known,dvicencio/RiskScorescvd,age-gap,category,repair,band,SCORE2,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,4,uniform,1820,455,1/4,29/8,5/2,0,1
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,4,boundary,1,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,4,flags and units,4,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,4,rank,15,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,4,balanced,1,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,5,uniform,4368,1365,5/16,35/8,3,0,1
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,5,boundary,12,1,1/12,29/6,3,0,1
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,5,flags and units,48,4,1/12,29/6,3,0,1
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,5,rank,6,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,5,balanced,2,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,4,ordered,1,1,1,2,2,1,1
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,generated,16,1,7,0,1,5,ordered,1,1,1,2,2,1,1
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,flags and units,5625,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,rank,16396,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,balanced,2116,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,flags and units,137400,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,rank,47376,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,balanced,16836,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,flags and units,25,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,rank,641,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,balanced,16,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,flags and units,320,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,rank,760,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,balanced,88,0,0,5,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+lipid order,known,clay-good/sophiewell.com,lipid-order,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,4,boundary,91,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,4,flags and units,626,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,4,rank,1069,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,4,balanced,288,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,5,boundary,516,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,5,flags and units,2155,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,5,rank,3431,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,5,balanced,1560,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,4,uniform,7315,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,4,boundary,48,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,4,flags and units,4257,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,4,rank,2352,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,4,balanced,1694,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,5,uniform,26334,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,5,boundary,32,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,5,flags and units,17868,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,5,rank,13776,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,original,22,0,0,0,0,5,balanced,10539,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,4,boundary,91,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,4,flags and units,626,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,4,rank,1069,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,4,balanced,288,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,5,boundary,516,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,5,flags and units,2155,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,5,rank,3431,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,5,balanced,1560,0,0,5,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+male terms,known,cyhuang76/alice-gamma-net,female-terms,arithmetic,control,score,PCE-2013,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,boundary,4,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,rank,249,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,boundary,52,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,flags and units,304,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,rank,204,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,balanced,39,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,4,uniform,230300,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,4,boundary,64,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,4,flags and units,4624,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,4,rank,11776,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,5,uniform,2118760,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,5,boundary,768,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,5,flags and units,128112,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,5,rank,30720,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,original,50,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,boundary,4,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,rank,249,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,boundary,52,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,flags and units,304,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,rank,204,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,balanced,39,0,0,5,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+mixed ages,known,vlmurthylab/vmtools,batch-index,batch,repair,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,boundary,4,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,rank,249,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,boundary,52,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,flags and units,304,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,rank,204,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,balanced,39,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,4,uniform,230300,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,4,boundary,64,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,4,flags and units,4624,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,4,rank,11776,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,5,uniform,2118760,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,5,boundary,768,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,5,flags and units,128112,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,5,rank,30720,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,original,50,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,boundary,4,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,rank,249,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,balanced,12,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,boundary,52,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,flags and units,304,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,rank,204,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,balanced,39,0,0,5,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+numeric smoking,known,vlmurthylab/vmtools,heart-failure,arithmetic,control,score,PREVENT-ASCVD,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,4,uniform,1820,455,1/4,29/8,5/2,0,1
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,4,boundary,1,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,4,flags and units,2,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,4,rank,15,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,4,balanced,6,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,5,uniform,4368,1365,5/16,35/8,3,0,1
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,5,boundary,12,1,1/12,29/6,3,0,1
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,5,flags and units,1,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,5,rank,6,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,5,balanced,2,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,4,ordered,1,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,generated,16,1,7,0,1,5,ordered,1,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,4,flags and units,3600,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,4,rank,11776,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,5,flags and units,92880,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,5,rank,30720,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,original,46,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,4,flags and units,24,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,4,rank,94,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,4,balanced,5,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,5,boundary,2,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,5,flags and units,38,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,5,rank,66,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,5,balanced,2,0,0,5,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+positive lipids,known,clay-good/sophiewell.com,positive-lipids,input guard,repair,score,PCE-2013,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,4,uniform,1820,455,1/4,29/8,5/2,0,1
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,4,boundary,1,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,4,flags and units,4,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,4,rank,15,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,4,balanced,1,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,5,uniform,4368,1365,5/16,35/8,3,0,1
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,5,boundary,12,1,1/12,29/6,3,0,1
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,5,flags and units,48,4,1/12,29/6,3,0,1
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,5,rank,6,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,5,balanced,2,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,4,ordered,1,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,generated,16,1,4,0,1,5,ordered,1,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,uniform,163185,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,boundary,64,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,flags and units,5625,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,rank,16396,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,4,balanced,2116,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,uniform,1370754,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,boundary,512,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,flags and units,137400,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,rank,47376,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,original,46,0,0,0,0,5,balanced,16836,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,boundary,1,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,flags and units,25,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,rank,641,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,balanced,16,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,boundary,14,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,flags and units,320,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,rank,760,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,balanced,88,0,0,5,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+pressure guard,known,clay-good/sophiewell.com,pressure-guard,input guard,repair,score,Framingham-CVD-labs,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,4,boundary,2,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,4,flags and units,216,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,4,rank,583,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,4,balanced,80,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,5,boundary,11,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,5,flags and units,1296,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,5,rank,735,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,5,balanced,312,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,generated,16,0,0,0,0,5,ordered,1,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,4,uniform,91390,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,4,boundary,64,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,4,flags and units,5625,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,4,rank,11776,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,4,balanced,1296,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,5,uniform,658008,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,5,boundary,512,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,5,flags and units,101250,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,5,rank,30720,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,original,40,0,0,0,0,5,balanced,9216,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,4,uniform,1820,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,4,boundary,2,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,4,flags and units,216,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,4,rank,583,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,4,balanced,80,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,5,uniform,4368,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,5,boundary,11,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,5,flags and units,1296,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,5,rank,735,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,5,balanced,312,0,0,5,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,4,ordered,1,0,0,4,,0,0
+younger scales,known,dvicencio/RiskScorescvd,low-region,arithmetic,control,score,SCORE2,valid,16,0,0,0,0,5,ordered,1,0,0,5,,0,0

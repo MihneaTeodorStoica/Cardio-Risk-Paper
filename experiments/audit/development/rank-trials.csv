@@ -1,0 +1,65 @@
+series,task,fault,check,case,clean,challenged,result
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,0:corner:0:low:low,agree,disagree,detected
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,0:corner:0:low:high,agree,disagree,detected
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,0:corner:0:high:low,agree,disagree,detected
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,0:corner:0:high:high,agree,disagree,detected
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,1:corner:0:low:low,agree,disagree,detected
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,1:corner:0:low:high,agree,disagree,detected
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,1:corner:0:high:low,agree,disagree,detected
+previous,QRISK3,reverse smoking,ClinRisk 2017 C,1:corner:0:high:high,agree,disagree,detected
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,0:corner:0:low:low,agree,agree,unchanged
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,0:corner:0:low:high,agree,agree,unchanged
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,0:corner:0:high:low,agree,agree,unchanged
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,0:corner:0:high:high,agree,agree,unchanged
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,1:corner:0:low:low,agree,agree,unchanged
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,1:corner:0:low:high,agree,agree,unchanged
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,1:corner:0:high:low,agree,agree,unchanged
+previous,QRISK3,reverse diabetes types,ClinRisk 2017 C,1:corner:0:high:high,agree,agree,unchanged
+common,QRISK3,female age,ClinRisk 2017 C,0:corner:0:low:low,agree,disagree,detected
+common,QRISK3,female age,ClinRisk 2017 C,0:corner:0:low:high,agree,disagree,detected
+common,QRISK3,female age,ClinRisk 2017 C,0:corner:0:high:low,agree,disagree,detected
+common,QRISK3,female age,ClinRisk 2017 C,0:corner:0:high:high,agree,disagree,detected
+common,QRISK3,female age,ClinRisk 2017 C,1:corner:0:low:low,agree,agree,unchanged
+common,QRISK3,female age,ClinRisk 2017 C,1:corner:0:low:high,agree,agree,unchanged
+common,QRISK3,female age,ClinRisk 2017 C,1:corner:0:high:low,agree,agree,unchanged
+common,QRISK3,female age,ClinRisk 2017 C,1:corner:0:high:high,agree,agree,unchanged
+common,QRISK3,female pressure,ClinRisk 2017 C,0:corner:0:low:low,agree,disagree,detected
+common,QRISK3,female pressure,ClinRisk 2017 C,0:corner:0:low:high,agree,disagree,detected
+common,QRISK3,female pressure,ClinRisk 2017 C,0:corner:0:high:low,agree,disagree,detected
+common,QRISK3,female pressure,ClinRisk 2017 C,0:corner:0:high:high,agree,disagree,detected
+common,QRISK3,female pressure,ClinRisk 2017 C,1:corner:0:low:low,agree,agree,unchanged
+common,QRISK3,female pressure,ClinRisk 2017 C,1:corner:0:low:high,agree,agree,unchanged
+common,QRISK3,female pressure,ClinRisk 2017 C,1:corner:0:high:low,agree,agree,unchanged
+common,QRISK3,female pressure,ClinRisk 2017 C,1:corner:0:high:high,agree,agree,unchanged
+common,QRISK3,female age by pressure,ClinRisk 2017 C,0:corner:0:low:low,agree,disagree,detected
+common,QRISK3,female age by pressure,ClinRisk 2017 C,0:corner:0:low:high,agree,disagree,detected
+common,QRISK3,female age by pressure,ClinRisk 2017 C,0:corner:0:high:low,agree,disagree,detected
+common,QRISK3,female age by pressure,ClinRisk 2017 C,0:corner:0:high:high,agree,disagree,detected
+common,QRISK3,female age by pressure,ClinRisk 2017 C,1:corner:0:low:low,agree,agree,unchanged
+common,QRISK3,female age by pressure,ClinRisk 2017 C,1:corner:0:low:high,agree,agree,unchanged
+common,QRISK3,female age by pressure,ClinRisk 2017 C,1:corner:0:high:low,agree,agree,unchanged
+common,QRISK3,female age by pressure,ClinRisk 2017 C,1:corner:0:high:high,agree,agree,unchanged
+common,QRISK3,male age,ClinRisk 2017 C,0:corner:0:low:low,agree,agree,unchanged
+common,QRISK3,male age,ClinRisk 2017 C,0:corner:0:low:high,agree,agree,unchanged
+common,QRISK3,male age,ClinRisk 2017 C,0:corner:0:high:low,agree,agree,unchanged
+common,QRISK3,male age,ClinRisk 2017 C,0:corner:0:high:high,agree,agree,unchanged
+common,QRISK3,male age,ClinRisk 2017 C,1:corner:0:low:low,agree,disagree,detected
+common,QRISK3,male age,ClinRisk 2017 C,1:corner:0:low:high,agree,disagree,detected
+common,QRISK3,male age,ClinRisk 2017 C,1:corner:0:high:low,agree,disagree,detected
+common,QRISK3,male age,ClinRisk 2017 C,1:corner:0:high:high,agree,disagree,detected
+common,QRISK3,male pressure,ClinRisk 2017 C,0:corner:0:low:low,agree,agree,unchanged
+common,QRISK3,male pressure,ClinRisk 2017 C,0:corner:0:low:high,agree,agree,unchanged
+common,QRISK3,male pressure,ClinRisk 2017 C,0:corner:0:high:low,agree,agree,unchanged
+common,QRISK3,male pressure,ClinRisk 2017 C,0:corner:0:high:high,agree,agree,unchanged
+common,QRISK3,male pressure,ClinRisk 2017 C,1:corner:0:low:low,agree,disagree,detected
+common,QRISK3,male pressure,ClinRisk 2017 C,1:corner:0:low:high,agree,disagree,detected
+common,QRISK3,male pressure,ClinRisk 2017 C,1:corner:0:high:low,agree,disagree,detected
+common,QRISK3,male pressure,ClinRisk 2017 C,1:corner:0:high:high,agree,disagree,detected
+common,QRISK3,male age by pressure,ClinRisk 2017 C,0:corner:0:low:low,agree,agree,unchanged
+common,QRISK3,male age by pressure,ClinRisk 2017 C,0:corner:0:low:high,agree,agree,unchanged
+common,QRISK3,male age by pressure,ClinRisk 2017 C,0:corner:0:high:low,agree,agree,unchanged
+common,QRISK3,male age by pressure,ClinRisk 2017 C,0:corner:0:high:high,agree,agree,unchanged
+common,QRISK3,male age by pressure,ClinRisk 2017 C,1:corner:0:low:low,agree,disagree,detected
+common,QRISK3,male age by pressure,ClinRisk 2017 C,1:corner:0:low:high,agree,disagree,detected
+common,QRISK3,male age by pressure,ClinRisk 2017 C,1:corner:0:high:low,agree,disagree,detected
+common,QRISK3,male age by pressure,ClinRisk 2017 C,1:corner:0:high:high,agree,disagree,detected

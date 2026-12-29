@@ -1,0 +1,225 @@
+task,view,all_sources,view_only,checked,matched,disagreements,indeterminate,implementation_rejected,reference_rejected,both_rejected,other_version,other_version_failures,unsupported,sources
+Framingham-CVD-BMI,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-BMI,workbook,partial,partial,4,4,0,0,0,0,0,0,0,0,FHS cached
+Framingham-CVD-BMI,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-BMI,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-BMI,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-BMI,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-BMI,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-labs,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-labs,workbook,partial,partial,4,4,0,0,0,0,0,0,0,0,FHS cached
+Framingham-CVD-labs,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-labs,paper,partial,partial,2,2,0,0,0,0,0,0,0,0,paper
+Framingham-CVD-labs,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-labs,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Framingham-CVD-labs,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-lab,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-lab,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-lab,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-lab,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-lab,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-lab,developer code,partial,partial,20976,20976,0,0,0,0,103,0,0,0,Globorisk R 1.0.2
+Globorisk-lab,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-office,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-office,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-office,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-office,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-office,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Globorisk-office,developer code,partial,partial,20976,20976,0,0,0,0,103,0,0,0,Globorisk R 1.0.2
+Globorisk-office,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD,printed equation,conflicted,partial,32,32,0,0,0,0,0,0,0,0,printed Table 2 equation
+MESA-CHD,workbook,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD,display,conflicted,no comparison,0,0,0,0,0,0,0,12,7,0,MESA archived displays
+MESA-CHD,paper,conflicted,conflicted,1,0,1,0,0,0,0,2,1,0,MESA Figure 2;MESA Figure 6
+MESA-CHD,chart,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD,developer code,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD,independent port,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD-CAC,printed equation,partial,partial,32,32,0,0,0,0,0,0,0,0,printed Table 2 equation
+MESA-CHD-CAC,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD-CAC,display,partial,no comparison,0,0,0,0,0,0,0,12,1,0,MESA archived displays
+MESA-CHD-CAC,paper,partial,partial,1,1,0,0,0,0,0,2,0,0,MESA Figure 2;MESA Figure 6
+MESA-CHD-CAC,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD-CAC,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+MESA-CHD-CAC,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PCE-2013,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PCE-2013,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PCE-2013,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PCE-2013,paper,partial,partial,4,3,1,0,0,0,0,0,0,0,paper
+PCE-2013,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PCE-2013,developer code,partial,no comparison,0,0,0,0,0,0,0,20000,20000,0,ACC constants
+PCE-2013,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-ASCVD,display,partial,partial,18,18,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-ASCVD,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-HbA1c,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-HbA1c,workbook,partial,no comparison,0,0,0,0,0,0,0,2,2,0,S12 old labels
+PREVENT-ASCVD-HbA1c,display,partial,partial,5,5,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-ASCVD-HbA1c,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-HbA1c,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-HbA1c,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-HbA1c,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-SDI,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-SDI,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-ASCVD-SDI,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-SDI,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-SDI,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-SDI,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-SDI,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-UACR,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-UACR,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-ASCVD-UACR,display,partial,partial,6,6,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-ASCVD-UACR,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-UACR,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-UACR,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-UACR,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-full,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-full,workbook,partial,no comparison,0,0,0,0,0,0,0,2,2,0,S12 old labels
+PREVENT-ASCVD-full,display,partial,partial,5,5,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-ASCVD-full,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-full,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-full,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-ASCVD-full,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-CVD,display,partial,partial,18,18,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-CVD,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-HbA1c,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-HbA1c,workbook,partial,no comparison,0,0,0,0,0,0,0,2,2,0,S12 old labels
+PREVENT-CVD-HbA1c,display,partial,partial,5,5,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-CVD-HbA1c,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-HbA1c,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-HbA1c,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-HbA1c,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-SDI,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-SDI,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-CVD-SDI,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-SDI,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-SDI,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-SDI,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-SDI,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-UACR,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-UACR,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-CVD-UACR,display,partial,partial,6,6,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-CVD-UACR,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-UACR,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-UACR,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-UACR,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-full,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-full,workbook,partial,no comparison,0,0,0,0,0,0,0,2,2,0,S12 old labels
+PREVENT-CVD-full,display,partial,partial,5,5,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-CVD-full,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-full,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-full,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-CVD-full,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-HF,display,partial,partial,18,18,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-HF,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-HbA1c,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-HbA1c,workbook,partial,no comparison,0,0,0,0,0,0,0,2,2,0,S12 old labels
+PREVENT-HF-HbA1c,display,partial,partial,5,5,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-HF-HbA1c,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-HbA1c,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-HbA1c,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-HbA1c,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-SDI,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-SDI,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-HF-SDI,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-SDI,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-SDI,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-SDI,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-SDI,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-UACR,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-UACR,workbook,partial,partial,2,2,0,0,0,0,0,0,0,0,S12 old labels
+PREVENT-HF-UACR,display,partial,partial,6,6,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-HF-UACR,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-UACR,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-UACR,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-UACR,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-full,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-full,workbook,partial,no comparison,0,0,0,0,0,0,0,2,2,0,S12 old labels
+PREVENT-HF-full,display,partial,partial,5,5,0,0,0,0,0,0,0,0,AHA ZIP blank
+PREVENT-HF-full,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-full,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-full,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+PREVENT-HF-full,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+QRISK3,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+QRISK3,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+QRISK3,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+QRISK3,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+QRISK3,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+QRISK3,developer code,partial,partial,107,107,0,0,0,0,0,0,0,0,ClinRisk 2017 C
+QRISK3,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Men,printed equation,conflicted,partial,1,1,0,0,0,0,0,0,0,0,printed Model B equation
+Reynolds-Men,workbook,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Men,display,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Men,paper,conflicted,conflicted,1,0,1,0,0,0,0,0,0,0,paper
+Reynolds-Men,chart,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Men,developer code,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Men,independent port,conflicted,partial,1,1,0,0,0,0,0,0,0,0,Cook SAS
+Reynolds-Women,printed equation,conflicted,partial,16,16,0,0,0,0,0,0,0,0,printed Model B equation
+Reynolds-Women,workbook,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Women,display,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Women,paper,conflicted,conflicted,16,14,2,0,0,0,0,0,0,0,paper
+Reynolds-Women,chart,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Women,developer code,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+Reynolds-Women,independent port,conflicted,no comparison,0,0,0,0,0,0,0,16,16,0,Cook SAS
+SCORE2,printed equation,conflicted,partial,1536,1536,0,0,0,0,0,0,0,0,printed equation at inferred inputs
+SCORE2,workbook,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2,display,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2,paper,conflicted,partial,4,4,0,0,0,0,0,0,0,0,paper
+SCORE2,chart,conflicted,conflicted,1536,1529,7,0,0,0,0,0,0,0,ESC chart
+SCORE2,developer code,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2,independent port,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-Diabetes,printed equation,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-Diabetes,workbook,conflicted,partial,40,40,0,0,0,0,0,0,0,0,Appendix 2 cached;Appendix 2 recalculated
+SCORE2-Diabetes,display,conflicted,conflicted,22,19,3,0,0,10,0,0,0,0,U-Prevent Diabetes
+SCORE2-Diabetes,paper,conflicted,conflicted,24,23,1,0,0,0,0,0,0,0,graphical abstract;paper
+SCORE2-Diabetes,chart,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-Diabetes,developer code,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-Diabetes,independent port,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-OP,printed equation,conflicted,partial,1024,1024,0,0,0,0,0,0,0,0,printed equation at inferred inputs
+SCORE2-OP,workbook,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-OP,display,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-OP,paper,conflicted,no comparison,0,0,0,0,0,0,0,2,2,0,Methods Table 3
+SCORE2-OP,chart,conflicted,conflicted,1024,852,172,0,0,0,0,0,0,0,ESC chart
+SCORE2-OP,developer code,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SCORE2-OP,independent port,conflicted,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART,printed equation,unavailable,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART,workbook,unavailable,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART,display,unavailable,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART,paper,unavailable,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART,chart,unavailable,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART,developer code,unavailable,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART,independent port,unavailable,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART2,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART2,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART2,display,partial,partial,50,50,0,0,0,0,0,0,0,2,U-Prevent 1;U-Prevent 2
+SMART2,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART2,chart,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART2,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+SMART2,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-lab,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-lab,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-lab,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-lab,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-lab,chart,partial,partial,29400,29400,0,0,0,0,0,0,0,0,WHO chart
+WHO-2019-lab,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-lab,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-nonlab,printed equation,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-nonlab,workbook,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-nonlab,display,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-nonlab,paper,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-nonlab,chart,partial,partial,14700,14700,0,0,0,0,0,0,0,0,WHO chart
+WHO-2019-nonlab,developer code,partial,no comparison,0,0,0,0,0,0,0,0,0,0,
+WHO-2019-nonlab,independent port,partial,no comparison,0,0,0,0,0,0,0,0,0,0,

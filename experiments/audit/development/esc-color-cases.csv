@@ -1,0 +1,3 @@
+task,case,parameters,region,sex,smoker,age,hdl_mmol_l,non_hdl_mmol_l,sbp,article_integer,guideline_integer,number_band,color_band,midpoint_pp,minus_one_mmhg_pp,first_pp,plus_one_mmhg_pp
+SCORE2,1857,printed,high,female,0,42,1.4,4.5,170,3,2,0,1,2.5733730330099167,2.430721108296237,2.477592347972104,2.5253556506389603
+SCORE2,1857,source,high,female,0,42,1.4,4.5,170,3,2,0,1,2.57335909916482,2.430708973270278,2.477579628425439,2.525342328839426

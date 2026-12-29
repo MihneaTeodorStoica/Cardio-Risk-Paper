@@ -1,0 +1,6 @@
+step_pp,accepted,table-a_over_tolerance,table-a_different_bin,plus_over_tolerance,plus_different_bin,omnibus_over_tolerance,omnibus_different_bin,table-a_vs_plus,table-a_vs_omnibus,plus_vs_omnibus,all_different,plus_unique
+1,4081,0,0,0,0,0,0,226,237,131,0,60
+0.1,4081,0,0,0,0,0,0,1142,1583,1334,313,603
+0.01,4081,0,0,0,0,0,0,3051,3669,3724,2828,2967
+0.0001,4081,0,0,0,0,0,0,4081,4081,4081,4081,4081
+0.000001,4081,0,0,0,0,0,0,4081,4081,4081,4081,4081

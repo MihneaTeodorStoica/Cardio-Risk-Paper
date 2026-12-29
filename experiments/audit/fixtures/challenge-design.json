@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-25",
+  "status": "Local development design written before executing these challenges. Earlier inputs, results and the seven fault patterns were known. Not registered, external, blinded or confirmatory.",
+  "basis": "One operation at a time. Use both sex branches for each Framingham binary predictor, both lipids for input precision, plus coding and output conventions. Other tasks exercise mechanisms not shared by the lipid model. Never select cases from the new challenge results.",
+  "previous_sha256": {
+    "comparisons.csv": "aca5c905e605cdb83f75f2893f9759c1040f5171c7d301fdfcd8092ee7e5ec27",
+    "fault-cases.csv": "cca9c0b2030def6c8237561baff896b854c4f9aa8452b72ff347ffe8b5910305",
+    "fault-probes.json": "fa525d45f6e3ac079e38d0e59b20eb72a93a973a32859834957d3ada820b6d0d",
+    "fault-suites.csv": "6855e80edd99ccc24b7f8517acb7eb8ba146263150b27fa69f7503736feba381",
+    "lipid_check.py": "2a76200a8b4168488096710847abd35a2ea32d8431ec6a2678513ff0718727e8",
+    "faults.py": "f18a46c49cb2f5048668ec16e263ad81f0c78ab9f20db19babd00a59fedad37e"
+  },
+  "comparisons": "Keep the previous precision and refusal rules. Only a new alarm after a clean pass is detection. Change both calls of a unit pair. Separate no change, change without alarm, indeterminate and prior failure. Do not silently drop faults not exercised by the full set.",
+  "primary": "Apply the unchanged portable Framingham checks and the original 52 to the same eleven new single faults. Count each fault once per set. For the portable checks retain the four-symbol pattern and whether it matches clean, collides with one of the seven old signatures or matches none. No refitting or assignment of a true cause from a matching pattern.",
+  "sensitivity": "For every previous minimum set in the all and cache and acceptance pools, report the number of these eleven faults detected. No new search, tuning or winner selection.",
+  "other_tasks": "Not tests of the Framingham set. For each task take the youngest and oldest check for each sex in the specified source pool. Sort by age then original ledger position, take first and last. Contrast these four checks with the entire task pool. Keep task and source denominators separate. Retain the single workbook case outside the study wrapper as a raw comparison. No prevalence or accuracy claim.",
+  "panels": {
+    "Framingham-CVD-labs": {
+      "sources": {"paper": 2, "FHS cached": 4, "workbook bound": 42, "unit pair": 4},
+      "faults": {
+        "reverse sex": "Exchange female and male labels before scoring.",
+        "female smoker": "Set smoking to zero only in the female equation.",
+        "male smoker": "Set smoking to zero only in the male equation.",
+        "female diabetes": "Set diabetes to zero only in the female equation.",
+        "male diabetes": "Set diabetes to zero only in the male equation.",
+        "female bp_treated": "Use untreated pressure only in the female equation.",
+        "male bp_treated": "Use untreated pressure only in the male equation.",
+        "round total_chol": "Round incoming total cholesterol to one decimal, half up, only when supplied in mmol/L.",
+        "round hdl_chol": "Round incoming HDL to one decimal, half up, only when supplied in mmol/L.",
+        "cap at 30": "Return min(score, 30) percentage points instead of the underlying score, as if the display bound were an exact cap.",
+        "fraction as percent": "Return a fraction where the caller expects a percentage."
+      }
+    },
+    "SCORE2-Diabetes": {
+      "sources": {"Appendix 2 recalculated": 39},
+      "faults": {
+        "low region": "Apply the low-risk regional calibration to all inputs, preserving sex and predictors.",
+        "omit age by pressure": "Delete only age_sbp times (age-60)/5 times (sbp-120)/20 on the linear-predictor scale, before regional calibration."
+      }
+    },
+    "QRISK3": {
+      "sources": {"ClinRisk 2017 C": 107},
+      "faults": {
+        "reverse smoking": "Reverse the five smoking labels in their declared order, including interactions.",
+        "reverse diabetes types": "Exchange the type 1 and type 2 labels but retain none."
+      }
+    },
+    "PREVENT-ASCVD-UACR": {
+      "sources": {"S12 old labels": 2, "AHA ZIP blank": 6, "optional acceptance": 4},
+      "acceptance": "Use the four existing sex-by-diabetes :absent: controls. A valid score is required; no missing-UACR numerical reference is assumed. The UACR-only equation is unaffected by the HbA1c correction.",
+      "faults": {
+        "erase UACR": "Treat measured UACR as missing in the same model.",
+        "require UACR": "Refuse a missing UACR even though the same model has a missingness term."
+      }
+    }
+  }
+}

@@ -1,0 +1,641 @@
+policy,checks,detected,missed
+all,paper:0;FHS cached:0;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;FHS cached:0;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;FHS cached:0;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;FHS cached:0;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;FHS cached:0;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:0;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;FHS cached:0;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;FHS cached:0;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;FHS cached:0;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;FHS cached:1;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,8,male smoker;male diabetes;round hdl_chol
+all,paper:0;FHS cached:1;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,8,male smoker;male diabetes;round hdl_chol
+all,paper:0;FHS cached:1;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,8,male smoker;male diabetes;round total_chol
+all,paper:0;FHS cached:1;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,8,male smoker;male diabetes;round total_chol
+all,paper:0;FHS cached:1;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:1;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;FHS cached:1;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;FHS cached:1;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;FHS cached:1;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;FHS cached:2;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;FHS cached:2;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;FHS cached:2;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;FHS cached:2;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;FHS cached:2;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:2;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;FHS cached:2;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;FHS cached:2;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;FHS cached:2;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;FHS cached:3;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;FHS cached:3;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;FHS cached:3;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;FHS cached:3;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;FHS cached:3;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,paper:0;FHS cached:3;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,9,female diabetes;round hdl_chol
+all,paper:0;FHS cached:3;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,9,female diabetes;round hdl_chol
+all,paper:0;FHS cached:3;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,9,female diabetes;round total_chol
+all,paper:0;FHS cached:3;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,9,female diabetes;round total_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:0;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,paper:1;FHS cached:0;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:0;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:0;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:0;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:0;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:0;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;FHS cached:0;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;FHS cached:0;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;FHS cached:0;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;FHS cached:1;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:1;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:1;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:1;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:1;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:1;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;FHS cached:1;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;FHS cached:1;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;FHS cached:1;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;FHS cached:2;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:2;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:2;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:2;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:2;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;FHS cached:2;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;FHS cached:2;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;FHS cached:2;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;FHS cached:2;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;FHS cached:3;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:3;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;FHS cached:3;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:3;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;FHS cached:3;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30
+all,paper:1;FHS cached:3;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,8,female smoker;female diabetes;round hdl_chol
+all,paper:1;FHS cached:3;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,8,female smoker;female diabetes;round hdl_chol
+all,paper:1;FHS cached:3;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,8,female smoker;female diabetes;round total_chol
+all,paper:1;FHS cached:3;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,8,female smoker;female diabetes;round total_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;workbook bound:0:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:total_chol,9,male smoker;round hdl_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:0:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:0:high_display;unit pair:1:equivalent:hdl_chol,9,male smoker;round total_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,paper:1;workbook bound:1:age:30:+0;workbook bound:1:high_display;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,8,male smoker;male diabetes;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,8,male smoker;male diabetes;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,8,male smoker;male diabetes;round total_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,8,male smoker;male diabetes;round total_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,8,male smoker;male diabetes;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,8,male smoker;male diabetes;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,male smoker;male diabetes;round total_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,male smoker;male diabetes;round total_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,9,male diabetes;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,9,male diabetes;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,9,male diabetes;round total_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,9,male diabetes;round total_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,9,male smoker;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,9,male smoker;round hdl_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,9,male smoker;round total_chol
+all,FHS cached:1;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,9,male smoker;round total_chol
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:1;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:2;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round hdl_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;male bp_treated;round total_chol;cap at 30
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,9,female diabetes;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,9,female diabetes;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,9,female diabetes;round total_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,9,female diabetes;round total_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,9,female smoker;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,9,female smoker;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,9,female smoker;round total_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,9,female smoker;round total_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,8,female smoker;female diabetes;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,8,female smoker;female diabetes;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,8,female smoker;female diabetes;round total_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,8,female smoker;female diabetes;round total_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,8,female smoker;female diabetes;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,8,female smoker;female diabetes;round hdl_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,female smoker;female diabetes;round total_chol
+all,FHS cached:3;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,female smoker;female diabetes;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,workbook bound:0:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,7,male smoker;male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,male smoker;male diabetes;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,8,male diabetes;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,8,male diabetes;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,8,male smoker;male bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:0:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,male smoker;male bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:age:74:+0;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,4,female smoker;male smoker;female diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:total_chol,8,female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:0:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:smoker:flip;unit pair:1:equivalent:hdl_chol,8,female diabetes;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:total_chol,8,female smoker;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:0:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:0:diabetes:flip;unit pair:1:equivalent:hdl_chol,8,female smoker;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:smoker:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:total_chol,7,female smoker;female diabetes;female bp_treated;round hdl_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:0:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+all,workbook bound:1:age:30:+0;workbook bound:1:high_display;workbook bound:1:diabetes:flip;unit pair:1:equivalent:hdl_chol,7,female smoker;female diabetes;female bp_treated;round total_chol
+cache and acceptance,paper:0;FHS cached:0;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:0;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:0;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:0;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:0;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:0;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:0;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:0;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:1;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:2;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,4,male smoker;female diabetes;male diabetes;female bp_treated;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:0;FHS cached:3;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,male smoker;female diabetes;male diabetes;male bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:0;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:1;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:2;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,5,female smoker;male smoker;female diabetes;female bp_treated;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:0:age:74:+0;unit pair:0:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:0:age:74:+0;unit pair:1:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:0:age:74:+0;unit pair:0:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:0:age:74:+0;unit pair:1:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:1:age:74:+0;unit pair:0:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:1:age:74:+0;unit pair:1:equivalent:total_chol,6,female smoker;male smoker;female diabetes;round hdl_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:1:age:74:+0;unit pair:0:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30
+cache and acceptance,paper:1;FHS cached:3;acceptance:1:age:74:+0;unit pair:1:equivalent:hdl_chol,6,female smoker;male smoker;female diabetes;round total_chol;cap at 30

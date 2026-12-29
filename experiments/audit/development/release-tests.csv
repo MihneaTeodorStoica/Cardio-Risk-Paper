@@ -1,0 +1,241 @@
+task,comparison,resolution,strategy,calls,both_refused,paired,changes,exercised,flagged_branches,cases
+PREVENT-ASCVD,correction,internal,all,88,10,78,0,4,0,
+PREVENT-ASCVD,correction,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD,correction,public,all,88,10,78,0,4,0,
+PREVENT-ASCVD,correction,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD,post,internal,all,88,10,78,0,4,0,
+PREVENT-ASCVD,post,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD,post,public,all,88,10,78,0,4,0,
+PREVENT-ASCVD,post,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-HbA1c,correction,internal,all,87,14,73,67,4,4,
+PREVENT-ASCVD-HbA1c,correction,internal,age extremes,4,0,4,4,2,2,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-HbA1c,correction,internal,measured,4,0,4,4,4,4,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-HbA1c,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-HbA1c,correction,public,all,87,14,73,65,4,4,
+PREVENT-ASCVD-HbA1c,correction,public,age extremes,4,0,4,4,2,2,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-HbA1c,correction,public,measured,4,0,4,4,4,4,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-HbA1c,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-HbA1c,post,internal,all,87,14,73,0,4,0,
+PREVENT-ASCVD-HbA1c,post,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-HbA1c,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-HbA1c,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-HbA1c,post,public,all,87,14,73,0,4,0,
+PREVENT-ASCVD-HbA1c,post,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-HbA1c,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-HbA1c,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-SDI,correction,internal,all,116,10,106,0,4,0,
+PREVENT-ASCVD-SDI,correction,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-SDI,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-SDI,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-SDI,correction,public,all,116,10,106,0,4,0,
+PREVENT-ASCVD-SDI,correction,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-SDI,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-SDI,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-SDI,post,internal,all,116,10,106,0,4,0,
+PREVENT-ASCVD-SDI,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-SDI,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-SDI,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-SDI,post,public,all,116,10,106,0,4,0,
+PREVENT-ASCVD-SDI,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-SDI,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-SDI,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-UACR,correction,internal,all,86,10,76,0,4,0,
+PREVENT-ASCVD-UACR,correction,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-UACR,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-UACR,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-UACR,correction,public,all,86,10,76,0,4,0,
+PREVENT-ASCVD-UACR,correction,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-UACR,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-UACR,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-UACR,post,internal,all,86,10,76,0,4,0,
+PREVENT-ASCVD-UACR,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-UACR,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-UACR,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-UACR,post,public,all,86,10,76,0,4,0,
+PREVENT-ASCVD-UACR,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-UACR,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-ASCVD-UACR,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-full,correction,internal,all,143,15,128,122,4,4,
+PREVENT-ASCVD-full,correction,internal,age extremes,4,0,4,4,2,2,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-full,correction,internal,measured,4,0,4,4,4,4,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-full,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-full,correction,public,all,143,15,128,119,4,4,
+PREVENT-ASCVD-full,correction,public,age extremes,4,0,4,4,2,2,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-full,correction,public,measured,4,0,4,4,4,4,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-full,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-full,post,internal,all,143,15,128,0,4,0,
+PREVENT-ASCVD-full,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-full,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-full,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-ASCVD-full,post,public,all,143,15,128,0,4,0,
+PREVENT-ASCVD-full,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-ASCVD-full,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-ASCVD-full,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD,correction,internal,all,88,10,78,0,4,0,
+PREVENT-CVD,correction,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD,correction,public,all,88,10,78,0,4,0,
+PREVENT-CVD,correction,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD,post,internal,all,88,10,78,0,4,0,
+PREVENT-CVD,post,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD,post,public,all,88,10,78,0,4,0,
+PREVENT-CVD,post,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-HbA1c,correction,internal,all,87,14,73,67,4,4,
+PREVENT-CVD-HbA1c,correction,internal,age extremes,4,0,4,4,2,2,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-HbA1c,correction,internal,measured,4,0,4,4,4,4,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-HbA1c,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-HbA1c,correction,public,all,87,14,73,58,4,4,
+PREVENT-CVD-HbA1c,correction,public,age extremes,4,0,4,3,2,2,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-HbA1c,correction,public,measured,4,0,4,4,4,4,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-HbA1c,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-HbA1c,post,internal,all,87,14,73,0,4,0,
+PREVENT-CVD-HbA1c,post,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-HbA1c,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-HbA1c,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-HbA1c,post,public,all,87,14,73,0,4,0,
+PREVENT-CVD-HbA1c,post,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-HbA1c,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-HbA1c,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-SDI,correction,internal,all,116,10,106,0,4,0,
+PREVENT-CVD-SDI,correction,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-SDI,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-SDI,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-SDI,correction,public,all,116,10,106,0,4,0,
+PREVENT-CVD-SDI,correction,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-SDI,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-SDI,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-SDI,post,internal,all,116,10,106,0,4,0,
+PREVENT-CVD-SDI,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-SDI,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-SDI,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-SDI,post,public,all,116,10,106,0,4,0,
+PREVENT-CVD-SDI,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-SDI,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-SDI,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-UACR,correction,internal,all,86,10,76,0,4,0,
+PREVENT-CVD-UACR,correction,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-UACR,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-UACR,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-UACR,correction,public,all,86,10,76,0,4,0,
+PREVENT-CVD-UACR,correction,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-UACR,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-UACR,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-UACR,post,internal,all,86,10,76,0,4,0,
+PREVENT-CVD-UACR,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-UACR,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-UACR,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-UACR,post,public,all,86,10,76,0,4,0,
+PREVENT-CVD-UACR,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-UACR,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-CVD-UACR,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-full,correction,internal,all,143,15,128,122,4,4,
+PREVENT-CVD-full,correction,internal,age extremes,4,0,4,4,2,2,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-full,correction,internal,measured,4,0,4,4,4,4,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-full,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-full,correction,public,all,143,15,128,120,4,4,
+PREVENT-CVD-full,correction,public,age extremes,4,0,4,4,2,2,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-full,correction,public,measured,4,0,4,4,4,4,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-full,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-full,post,internal,all,143,15,128,0,4,0,
+PREVENT-CVD-full,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-full,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-full,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-CVD-full,post,public,all,143,15,128,0,4,0,
+PREVENT-CVD-full,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-CVD-full,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-CVD-full,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF,correction,internal,all,88,10,78,0,4,0,
+PREVENT-HF,correction,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF,correction,public,all,88,10,78,0,4,0,
+PREVENT-HF,correction,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF,post,internal,all,88,10,78,0,4,0,
+PREVENT-HF,post,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF,post,public,all,88,10,78,0,4,0,
+PREVENT-HF,post,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:1;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-HbA1c,correction,internal,all,87,14,73,67,4,4,
+PREVENT-HF-HbA1c,correction,internal,age extremes,4,0,4,4,2,2,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-HbA1c,correction,internal,measured,4,0,4,4,4,4,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-HbA1c,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-HbA1c,correction,public,all,87,14,73,41,4,4,
+PREVENT-HF-HbA1c,correction,public,age extremes,4,0,4,3,2,2,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-HbA1c,correction,public,measured,4,0,4,3,4,3,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-HbA1c,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-HbA1c,post,internal,all,87,14,73,0,4,0,
+PREVENT-HF-HbA1c,post,internal,age extremes,4,0,4,0,2,0,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-HbA1c,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-HbA1c,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-HbA1c,post,public,all,87,14,73,0,4,0,
+PREVENT-HF-HbA1c,post,public,age extremes,4,0,4,0,2,0,AHA ZIP blank:31;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-HbA1c,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-HbA1c,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-SDI,correction,internal,all,116,10,106,0,4,0,
+PREVENT-HF-SDI,correction,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-SDI,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-SDI,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-SDI,correction,public,all,116,10,106,0,4,0,
+PREVENT-HF-SDI,correction,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-SDI,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-SDI,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-SDI,post,internal,all,116,10,106,0,4,0,
+PREVENT-HF-SDI,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-SDI,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-SDI,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-SDI,post,public,all,116,10,106,0,4,0,
+PREVENT-HF-SDI,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-SDI,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-SDI,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-UACR,correction,internal,all,86,10,76,0,4,0,
+PREVENT-HF-UACR,correction,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-UACR,correction,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-UACR,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-UACR,correction,public,all,86,10,76,0,4,0,
+PREVENT-HF-UACR,correction,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-UACR,correction,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-UACR,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-UACR,post,internal,all,86,10,76,0,4,0,
+PREVENT-HF-UACR,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-UACR,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-UACR,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-UACR,post,public,all,86,10,76,0,4,0,
+PREVENT-HF-UACR,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-UACR,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:None;boundary:0:addon:1:None;boundary:1:addon:0:None;boundary:1:addon:1:None
+PREVENT-HF-UACR,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-full,correction,internal,all,143,15,128,122,4,4,
+PREVENT-HF-full,correction,internal,age extremes,4,0,4,4,2,2,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-full,correction,internal,measured,4,0,4,4,4,4,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-full,correction,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-full,correction,public,all,143,15,128,119,4,4,
+PREVENT-HF-full,correction,public,age extremes,4,0,4,3,2,2,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-full,correction,public,measured,4,0,4,4,4,4,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-full,correction,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-full,post,internal,all,143,15,128,0,4,0,
+PREVENT-HF-full,post,internal,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-full,post,internal,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-full,post,internal,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1
+PREVENT-HF-full,post,public,all,143,15,128,0,4,0,
+PREVENT-HF-full,post,public,age extremes,4,0,4,0,2,0,boundary:0:age:30:+0;boundary:0:age:79:+0;boundary:1:age:30:+0;boundary:1:age:79:+0
+PREVENT-HF-full,post,public,measured,4,0,4,0,4,0,boundary:0:addon:0:5;boundary:0:addon:1:5;boundary:1:addon:0:5;boundary:1:addon:1:5
+PREVENT-HF-full,post,public,absent,4,0,4,0,4,0,boundary:0:absent:0;boundary:0:absent:1;boundary:1:absent:0;boundary:1:absent:1

@@ -1,0 +1,588 @@
+{
+  "design_sha256": "f811f8a8d4ade6564741b95fb0e565f99800798b0e35cc2d50a9e95f251f2c49",
+  "screen_closed_utc": "2026-12-27T13:54:00+00:00",
+  "scope": "Targeted retrospective screen before computing any new paired outputs. The input rule predates the search. Summaries, patches, documentation and some published examples were visible. No prospective registration, independent reviewer or author contact. The date describes this screen, not release dates or deployment.",
+  "methods": [
+    "CRAN DESCRIPTION and repository links, GitHub default-branch commit titles/messages and issue/PR titles. First 100 per page, second commit page if full. Followed promising fixes and issues; did not read every diff. The CRAN mirror and additional QRISK repositories count separately.",
+    "Web searches (10 and 9 returned links) for other public histories. GitHub commit search: first page of up to 50 entries per query in default relevance order. Screened for relevant equations, fixes, availability and reuse terms. Some queries include unrelated material. No sampling frame or exhaustive discovery claim. A query receipt binds the returned page; live searches drift.",
+    "Checked tag/version-independent parents, implementation diffs and explicit terms. Use isolated original public scoring functions, not integrations that require websites, a database or patient records. No downloads of restricted calculators for execution. No inference of clinical correctness from a patch message. Omit third-party code and bundled test sets from redistribution.",
+    "Unit: one patch, even for multiple entry points. Single-row API; a mixed batch is checked only as a separate witness. For multi-engine guards select the first directly affected inventory task with the same pure numeric path (laboratory Framingham, otherwise PCE). In the two age branches of the same SCORE2 formula give each branch half a patch. For vmtools use native 0/1 smoking, isolating the interaction; do not score text synonyms as another patch. The 2024 low-region repair follows a table over a conflicting example; also report results without it.",
+    "Keep controls and input guards separate. Prespecified negative contrasts: unchanged male equation (female-terms), identical numeric score (category-cut), under-70 Low branch (low-region), numeric score instead of class (age-gap), and same-patch numeric-flag ASCVD (heart-failure). Controls compare distinct source revisions. No profile chosen by paired equality.",
+    "Independent corroboration: compare original fixed results with the existing equation port at returned precision where comparable; also check published examples, exact category or input contracts and batch/scalar consistency. Preserve disagreements. Only the Rust QRISK3 path explicitly shares the audited ClinRisk implementation lineage; all share the respective published equations. Absence of other copying is not established."
+  ],
+  "history": {
+    "vcastro/CVrisk": {
+      "tip": "d6b93e96be8c7bcfc3459223f8da3340509f2fc5",
+      "commits": 92,
+      "issue_and_pull_titles": 20
+    },
+    "bcjaeger/PooledCohort": {
+      "tip": "c1d9c5d3c8ff08f44c96e94464fb00e1a83e7e64",
+      "commits": 22,
+      "issue_and_pull_titles": 5
+    },
+    "martingmayer/preventr": {
+      "tip": "31e742cdd569eff26d65acfd9b136057633123da",
+      "commits": 15,
+      "issue_and_pull_titles": 2
+    },
+    "cran/QRISK3": {
+      "tip": "f895997c302c6d9f417e82eb7060094f7e47d9f0",
+      "commits": 4,
+      "issue_and_pull_titles": 0
+    },
+    "dvicencio/RiskScorescvd": {
+      "tip": "239e9179af0fc2266d68bad2753383ec90753b42",
+      "commits": 181,
+      "issue_and_pull_titles": 27
+    },
+    "cran/WHOriskCalculator": {
+      "tip": "a84380da1a25a81d12f85295cfbaaa7ddf9afba3",
+      "commits": 2,
+      "issue_and_pull_titles": 0
+    },
+    "m-aljasem/PyCVDRisk": {
+      "tip": "eb9332580f23195b11fd491f5666498302aa0037",
+      "commits": 174,
+      "issue_and_pull_titles": 0
+    },
+    "YanLiUK/QRISK3": {
+      "tip": "23ac04dc3beaa9e8816dc328291858c1f0ce4224",
+      "commits": 14,
+      "issue_and_pull_titles": 0
+    },
+    "sisuhealthgroup/qrisk3": {
+      "tip": "019ded12978a570b4be21957e838fa954d6389b2",
+      "commits": 50,
+      "issue_and_pull_titles": 15
+    },
+    "resplab/qrisk3pexa": {
+      "tip": "3509bd1a4a03bceb927db21fbc15fa45ddcf5cbb",
+      "commits": 5,
+      "issue_and_pull_titles": 0
+    },
+    "csainsbury/preside": {
+      "tip": "0bb1f77e0bdb3e7bb0aec484f5c15fe4c324cae6",
+      "commits": 1,
+      "issue_and_pull_titles": 0
+    }
+  },
+  "web_queries": [
+    "site:github.com \"fix\" (\"ASCVD\" OR \"Pooled Cohort Equations\" OR \"Framingham risk\") coefficient calculation bug ten year risk calculator corrected sex HDL SBP implementation",
+    "QRISK3 implementation calculation bug fix github code wrong risk sex coefficient bug correction QRISK3 R software package"
+  ],
+  "commit_queries": [
+    {
+      "query": "\"ASCVD\" \"coefficient\" fix",
+      "total": 12,
+      "screened": 12,
+      "sha256": "406c91af92d3e2e737ffbf9da19cad2ea7fb2ca8e15324b5c3adc70f12213a71"
+    },
+    {
+      "query": "\"QRISK3\" fix calculation",
+      "total": 0,
+      "screened": 0,
+      "sha256": "08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2"
+    },
+    {
+      "query": "\"SCORE2\" fix calculation",
+      "total": 185,
+      "screened": 50,
+      "sha256": "06313620356b835d4ebd1f54ea139a4903b743049a99f2f072f2378777a585b1"
+    },
+    {
+      "query": "\"Framingham\" fix \"risk\" coefficient",
+      "total": 10,
+      "screened": 10,
+      "sha256": "fc1f3185cc0f83dc17ea99005e5fcdb253cf93775e78a83efaf1674239c6c19e"
+    },
+    {
+      "query": "\"PREVENT\" \"ASCVD\" fix equation",
+      "total": 14,
+      "screened": 14,
+      "sha256": "73d93fb8f1fd0bd899a731ee0ac1fdfc58cc15ff5e4421610621f8fb85971bf6"
+    },
+    {
+      "query": "\"ASCVD\" fix \"pooled cohort\"",
+      "total": 24,
+      "screened": 24,
+      "sha256": "a539593f4e2261a4348071c974637542a024c1f1b7dbfbc20ae3d67d3f743626"
+    },
+    {
+      "query": "\"Framingham\" \"fix\" \"cholesterol\"",
+      "total": 23,
+      "screened": 23,
+      "sha256": "c6abf4b30fa52e6f33fe9887925efb60de933b20229cb0c822fdb31e4112d65d"
+    },
+    {
+      "query": "\"Framingham\" \"fix\" \"female\" risk",
+      "total": 9,
+      "screened": 9,
+      "sha256": "3a16365b5b4f37bf5d7e83cfe459e70abd4ceaa6a5155b1faa2dfb8fe4f412fb"
+    },
+    {
+      "query": "\"ASCVD\" \"PCE\" \"correct\"",
+      "total": 10,
+      "screened": 10,
+      "sha256": "8aa8e630a394e1dad5111301c61184db001a80949cdcc599634deeb1e4a67f0f"
+    },
+    {
+      "query": "\"ASCVD\" \"fix\" \"formula\"",
+      "total": 20,
+      "screened": 20,
+      "sha256": "10c4eb91ad4c25353ec0a3aa79990e36ab303f34d4af76cb08a2a62b96467993"
+    },
+    {
+      "query": "\"QRISK3\" \"fix\"",
+      "total": 25,
+      "screened": 25,
+      "sha256": "fe7301355b4d45877f5405edfc9a28cedb7b00fa25b56631b6a59d08e4164428"
+    },
+    {
+      "query": "\"SCORE2\" \"fix\" \"coefficients\"",
+      "total": 11,
+      "screened": 11,
+      "sha256": "79bf28514bdc2bc4404622c86cf060e4dc17dea08115f42676fc09d4233747d6"
+    },
+    {
+      "query": "\"PREVENT\" \"coefficients\" \"AHA\" fix",
+      "total": 6,
+      "screened": 6,
+      "sha256": "082167f11f3af3d449312a1d270f11ecdf93e4281df4cdae72acd16df80b777f"
+    },
+    {
+      "query": "\"Pooled Cohort\" \"female\" fix",
+      "total": 5,
+      "screened": 5,
+      "sha256": "0b95a56176b30846241fb5163d2c22b0cb9befa61633ee1c6fe736adbe3b943a"
+    },
+    {
+      "query": "\"ASCVD\" fix committer-date:<2025-01-01",
+      "total": 19,
+      "screened": 19,
+      "sha256": "81111eb2de581ac46b5b57d944246186ee14fcf6d863b14a896657acfecf5aca"
+    },
+    {
+      "query": "\"Framingham\" \"risk\" fix committer-date:<2025-01-01",
+      "total": 5,
+      "screened": 5,
+      "sha256": "b413701b772f6472f2a18d81e4bd0e608fb358e92e2e2f5ad5a64e002c828600"
+    },
+    {
+      "query": "\"QRISK\" fix committer-date:<2025-01-01",
+      "total": 11,
+      "screened": 11,
+      "sha256": "0bd8c7fb56159f23ac4679f5e7ebe6bfcc21d988df20f38b455967e24b8f0930"
+    },
+    {
+      "query": "\"PREVENT\" \"heart failure\" fix BMI risk",
+      "total": 4,
+      "screened": 4,
+      "sha256": "452197fe1d472fd0b4b8ca0cd6a7cd6bc695d726113c772e6392252d08291aaa"
+    },
+    {
+      "query": "\"SCORE2\" \"calibration\" fix risk",
+      "total": 4,
+      "screened": 4,
+      "sha256": "f1b3c608a40ebe0a44572c9ae269aee722773c0b227c5c03a0beb9ee1a66459e"
+    },
+    {
+      "query": "\"pooled cohort\" \"equations\" fix committer-date:<2026-01-01",
+      "total": 0,
+      "screened": 0,
+      "sha256": "08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2"
+    }
+  ],
+  "acquisition_exceptions": "GitHub REST commit detail returned 403 for five leads (public quota); direct public patch and pinned raw URLs resolved them. Mirror QRISK3 README.md returned 404; traced YanLiUK via published package links. License-name probes and missing example paths are listed including alternate paths that were subsequently resolved. No retained scoring pair lacks either source.",
+  "failed_requests": {
+    "https://api.github.com/repos/Aabyyss/PulseIQ-/commits/76296c51deeb1886f1c910f20583818efd40610b": 403,
+    "https://api.github.com/repos/clay-good/sophiewell.com/commits/0affb200c789f012182d69ab2a59996bd55005c3": 403,
+    "https://api.github.com/repos/clay-good/sophiewell.com/commits/66253ffb37ca4954761bfa5f0df62ed2e9696019": 403,
+    "https://api.github.com/repos/cyhuang76/alice-gamma-net/commits/5b05f58476ac94cd4b9ff3b4396a6873133e2315": 403,
+    "https://api.github.com/repos/dvicencio/RiskScorescvd/commits/55660d2fa6a19c23bab024deeb45edc581c06a38": 403,
+    "https://raw.githubusercontent.com/DGruen89/estimateCVRisk/b9a6c5998250e762e9c0fa2508f501531f2a8c50/COPYING": 404,
+    "https://raw.githubusercontent.com/DavidPatShuiFong/dMeasure/5cba29f5d0551ce28259f1476621165a323cc8b5/COPYING": 404,
+    "https://raw.githubusercontent.com/DavidPatShuiFong/dMeasure/5cba29f5d0551ce28259f1476621165a323cc8b5/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/Koromix/rygel/0c4e9a04b1b49e6f42a01632734a8d12beb0f27b/COPYING": 404,
+    "https://raw.githubusercontent.com/Koromix/rygel/0c4e9a04b1b49e6f42a01632734a8d12beb0f27b/DESCRIPTION": 404,
+    "https://raw.githubusercontent.com/Koromix/rygel/0c4e9a04b1b49e6f42a01632734a8d12beb0f27b/LICENSE": 404,
+    "https://raw.githubusercontent.com/Koromix/rygel/0c4e9a04b1b49e6f42a01632734a8d12beb0f27b/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/LinuxForHealth/health-analytics/854e4e2e0a9f8febf2b858c4352d1bef2178d1c7/COPYING": 404,
+    "https://raw.githubusercontent.com/LinuxForHealth/health-analytics/854e4e2e0a9f8febf2b858c4352d1bef2178d1c7/DESCRIPTION": 404,
+    "https://raw.githubusercontent.com/LinuxForHealth/health-analytics/854e4e2e0a9f8febf2b858c4352d1bef2178d1c7/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/Lusnaker0730/MEDCALCEHR/55ae7adc1daf95e1187b3fadd0865297aa4ccae6/COPYING": 404,
+    "https://raw.githubusercontent.com/Lusnaker0730/MEDCALCEHR/55ae7adc1daf95e1187b3fadd0865297aa4ccae6/LICENSE": 404,
+    "https://raw.githubusercontent.com/Lusnaker0730/MEDCALCEHR/55ae7adc1daf95e1187b3fadd0865297aa4ccae6/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/Lusnaker0730/MEDCALCEHR/55ae7adc1daf95e1187b3fadd0865297aa4ccae6/LICENSE.rst": 404,
+    "https://raw.githubusercontent.com/Lusnaker0730/MEDCALCEHR/55ae7adc1daf95e1187b3fadd0865297aa4ccae6/LICENSE.txt": 404,
+    "https://raw.githubusercontent.com/Sampagani/work_doc/c4db365185cca00fd6b2e3b5970cfc37842a1b76/LICENSE": 404,
+    "https://raw.githubusercontent.com/carlos-emr/carlos/eee0f098f814d57e542db4714dbf081c40d0ceb7/COPYING": 404,
+    "https://raw.githubusercontent.com/carlos-emr/carlos/eee0f098f814d57e542db4714dbf081c40d0ceb7/LICENSE": 404,
+    "https://raw.githubusercontent.com/carlos-emr/carlos/eee0f098f814d57e542db4714dbf081c40d0ceb7/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/carlos-emr/carlos/eee0f098f814d57e542db4714dbf081c40d0ceb7/LICENSE.rst": 404,
+    "https://raw.githubusercontent.com/carlos-emr/carlos/eee0f098f814d57e542db4714dbf081c40d0ceb7/LICENSE.txt": 404,
+    "https://raw.githubusercontent.com/dhes/nosh-ml/5899cf7f6d08265017bbf95b254f430484e182b3/COPYING": 404,
+    "https://raw.githubusercontent.com/dhes/nosh-ml/5899cf7f6d08265017bbf95b254f430484e182b3/DESCRIPTION": 404,
+    "https://raw.githubusercontent.com/dhes/nosh-ml/5899cf7f6d08265017bbf95b254f430484e182b3/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/edeszarka/health_assistant/8acb4a307d1e82d993f84c6deb8213fb26cb8712/LICENSE": 404,
+    "https://raw.githubusercontent.com/ffiacco/cardiac-risk-app/4c61d2fa84293364a8a79bc6e315137138579f43/COPYING": 404,
+    "https://raw.githubusercontent.com/ffiacco/cardiac-risk-app/4c61d2fa84293364a8a79bc6e315137138579f43/DESCRIPTION": 404,
+    "https://raw.githubusercontent.com/ffiacco/cardiac-risk-app/4c61d2fa84293364a8a79bc6e315137138579f43/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/gdl-lang/common-clinical-models/fd25ea3004366a1b9dd022968421540a49c9bba4/COPYING": 404,
+    "https://raw.githubusercontent.com/gdl-lang/common-clinical-models/fd25ea3004366a1b9dd022968421540a49c9bba4/DESCRIPTION": 404,
+    "https://raw.githubusercontent.com/gdl-lang/common-clinical-models/fd25ea3004366a1b9dd022968421540a49c9bba4/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/hmaziz/IHI_Project/f8c7954b927074f285b4c681bc36557308b4dc95/COPYING": 404,
+    "https://raw.githubusercontent.com/hmaziz/IHI_Project/f8c7954b927074f285b4c681bc36557308b4dc95/LICENSE": 404,
+    "https://raw.githubusercontent.com/hmaziz/IHI_Project/f8c7954b927074f285b4c681bc36557308b4dc95/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/hmaziz/IHI_Project/f8c7954b927074f285b4c681bc36557308b4dc95/LICENSE.rst": 404,
+    "https://raw.githubusercontent.com/hmaziz/IHI_Project/f8c7954b927074f285b4c681bc36557308b4dc95/LICENSE.txt": 404,
+    "https://raw.githubusercontent.com/jfosch/framingham-calculator/994a4035884b28c913e3da57dcbb5d0e94ed1fc3/COPYING": 404,
+    "https://raw.githubusercontent.com/jfosch/framingham-calculator/994a4035884b28c913e3da57dcbb5d0e94ed1fc3/LICENSE": 404,
+    "https://raw.githubusercontent.com/jfosch/framingham-calculator/994a4035884b28c913e3da57dcbb5d0e94ed1fc3/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/jfosch/framingham-calculator/994a4035884b28c913e3da57dcbb5d0e94ed1fc3/LICENSE.rst": 404,
+    "https://raw.githubusercontent.com/jfosch/framingham-calculator/994a4035884b28c913e3da57dcbb5d0e94ed1fc3/LICENSE.txt": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/4c513bc649b4f227570145f7c5289ad290c0cf39/COPYING": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/4c513bc649b4f227570145f7c5289ad290c0cf39/DESCRIPTION": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/4c513bc649b4f227570145f7c5289ad290c0cf39/LICENSE": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/4c513bc649b4f227570145f7c5289ad290c0cf39/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/f8c98345e4e1489ef50963600fa5131fadd938af/COPYING": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/f8c98345e4e1489ef50963600fa5131fadd938af/DESCRIPTION": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/f8c98345e4e1489ef50963600fa5131fadd938af/LICENSE": 404,
+    "https://raw.githubusercontent.com/lu7766lu7766/wewatch-api/f8c98345e4e1489ef50963600fa5131fadd938af/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/ngohuy04022000/End-course-medical/cbd18e52b130dc3053a0a30fcedd00a3d4190633/COPYING": 404,
+    "https://raw.githubusercontent.com/ngohuy04022000/End-course-medical/cbd18e52b130dc3053a0a30fcedd00a3d4190633/LICENSE": 404,
+    "https://raw.githubusercontent.com/ngohuy04022000/End-course-medical/cbd18e52b130dc3053a0a30fcedd00a3d4190633/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/ngohuy04022000/End-course-medical/cbd18e52b130dc3053a0a30fcedd00a3d4190633/LICENSE.rst": 404,
+    "https://raw.githubusercontent.com/ngohuy04022000/End-course-medical/cbd18e52b130dc3053a0a30fcedd00a3d4190633/LICENSE.txt": 404,
+    "https://raw.githubusercontent.com/nirajsamani077/gp-ref/5ed2f039d8fca01813000dad54f300acc3e12d9e/COPYING": 404,
+    "https://raw.githubusercontent.com/nirajsamani077/gp-ref/5ed2f039d8fca01813000dad54f300acc3e12d9e/LICENSE": 404,
+    "https://raw.githubusercontent.com/nirajsamani077/gp-ref/5ed2f039d8fca01813000dad54f300acc3e12d9e/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/nirajsamani077/gp-ref/5ed2f039d8fca01813000dad54f300acc3e12d9e/LICENSE.rst": 404,
+    "https://raw.githubusercontent.com/nirajsamani077/gp-ref/5ed2f039d8fca01813000dad54f300acc3e12d9e/LICENSE.txt": 404,
+    "https://raw.githubusercontent.com/srdc/smart-on-fhir-cds/933e673642452bceace1dad01ce6006b58d068e9/LICENSE": 404,
+    "https://raw.githubusercontent.com/srdc/smart-on-fhir-cds/d59f6cfb47427b71d22cc5e16bcbc4a7ef91a502/COPYING": 404,
+    "https://raw.githubusercontent.com/srdc/smart-on-fhir-cds/d59f6cfb47427b71d22cc5e16bcbc4a7ef91a502/LICENSE": 404,
+    "https://raw.githubusercontent.com/srdc/smart-on-fhir-cds/d59f6cfb47427b71d22cc5e16bcbc4a7ef91a502/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/srdc/smart-on-fhir-cds/d59f6cfb47427b71d22cc5e16bcbc4a7ef91a502/LICENSE.rst": 404,
+    "https://raw.githubusercontent.com/srdc/smart-on-fhir-cds/d59f6cfb47427b71d22cc5e16bcbc4a7ef91a502/LICENSE.txt": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/9d67d91f0d1c3659db5583f9556bcaa71a9de11e/COPYING": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/9d67d91f0d1c3659db5583f9556bcaa71a9de11e/LICENSE": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/9d67d91f0d1c3659db5583f9556bcaa71a9de11e/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/a2af8b477b662c67d8ed6f88270a6ebe901e15c4/LICENSE": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/a2af8b477b662c67d8ed6f88270a6ebe901e15c4/tests/testthat/test-PREVENT.R": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/afac2614cb60b1c7cbf064a34c98f95da48bb03e/LICENSE": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/ce5792854ad3567b2bb6224153f92ba1227ec28c/LICENSE": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/ce5792854ad3567b2bb6224153f92ba1227ec28c/LICENSE.md": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/ce5792854ad3567b2bb6224153f92ba1227ec28c/tests/testthat/test-PREVENT.R": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/cf2294b41247588a436407fdd4b6b831a53e3958/COPYING": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/cf2294b41247588a436407fdd4b6b831a53e3958/LICENSE": 404,
+    "https://raw.githubusercontent.com/vlmurthylab/vmtools/cf2294b41247588a436407fdd4b6b831a53e3958/LICENSE.md": 404
+  },
+  "decisions": {
+    "previously examined": "PooledCohort BMI, preventr HbA1c correction, previous coefficient/version checks and injected challenges do not count. PooledCohort #4 was not an identified implementation error; preventr #2 concerns a label.",
+    "other starting repositories": "CVrisk #6: deliberate display limit; #5: no identified scoring repair. c3f1f6c/eb873a1/04447db/f9348c2: transient delegated wrapper, argument and data-frame plumbing. #8 explicitly unmerged. QRISK3 and WHOriskCalculator mirror versions, YanLiUK/QRISK3, sisuhealthgroup/qrisk3, resplab/qrisk3pexa and csainsbury/preside did not yield another documented eligible pair in this screen.",
+    "RiskScorescvd": "#15 and #17 are announced breaking changes to eligibility, #18 a new vector API, #21 a warning/error policy for missing required fields, #27 no paired repair and outside inventory; 03c135a CKD add-on outside inventory; dafda86 data-frame field plumbing. #2 and the classification gap included.",
+    "PyCVDRisk": "Audited lineage. Historic 39124f6 replaces simplified WHO logic with a different chart; 3c1fe01 replaces simplified Globorisk and requires external serialized data. Other model rewrites, changed charts, calibration releases, references and previously examined author corrections are not isolated new implementation defects.",
+    "duplicate or distinct endpoint": "9d67d91 and cf2294b share the same parent and ASCVD change. Count once. Gamma ATP-III CHD age table, 8acb4a3/aef5b19 point tables, 4c61d2f pre-QRISK3, lifetime ASCVD and CQL/GDL warnings are not the studied numeric rule. 25b7ee9 introduces a calculator rather than repairing an earlier implementation. Yadlowsky corrected tables are not the 2013 equation.",
+    "unsupported": "OrionHealth 7525913 (also 5142aaa/5f04128) Dart unavailable, broader formula replacement and clipping. ToolUniverse 5c4ebef adds a previously unsupported argument, not a change for documented callers. nosh-ml 5899cf7 depends on external records and controller plumbing; 854e4e2 deployment/configuration only. b9a6c59 validation and API edits, no isolated documented scoring defect.",
+    "permissions": "screenbc 695ea18 prohibits project use. No established permission at inspection for goemed-synthetic-slm 0aa8233, integrum_v2 0c58e7f, ascvd_calculator 8e39584, IHI_Project f8c7954, framingham-calculator 994a403, rygel 0c4e9a0, Piri/gp-ref 5ed2f03, smart-on-fhir-cds d59f6cf/933e673 and mirrors, wewatch-api 4c513bc/e9a9d17/f8c9834, carlos eee0f09, work_doc c4db365 or the notebook change cbd18e5. Missing a conventional license path is not a legal determination."
+  },
+  "leads": {
+    "03c135a": {
+      "repo": "dvicencio/RiskScorescvd",
+      "commit": "03c135a9a0904fbbd2baefe5ddf14a57abc145f9"
+    },
+    "07d8fb4": {
+      "repo": "adishshah29-eng/Aarogyadrishti-AI",
+      "commit": "07d8fb4cdd545a197695f812551039153e248275"
+    },
+    "09a4694": {
+      "repo": "emdmed/medical-protocol",
+      "commit": "09a4694d9af46edf7d0871733fedd6d190a901c2"
+    },
+    "0aa8233": {
+      "repo": "Deepak-Badri/goemed-synthetic-slm",
+      "commit": "0aa8233cb880fabcdadd098482a5169468307fce"
+    },
+    "0affb20": {
+      "repo": "clay-good/sophiewell.com",
+      "commit": "0affb200c789f012182d69ab2a59996bd55005c3"
+    },
+    "0c4e9a0": {
+      "repo": "Koromix/rygel",
+      "commit": "0c4e9a04b1b49e6f42a01632734a8d12beb0f27b"
+    },
+    "0c58e7f": {
+      "repo": "ADMG-md/integrum_v2",
+      "commit": "0c58e7f36ab86f6f0d33a1b6bfc7cdcfac9fe219"
+    },
+    "0de6339": {
+      "repo": "srdc/stage-fhir-repository",
+      "commit": "0de6339af6f1fee6bcd8f963721544930fa8a0d9"
+    },
+    "0eadaa4": {
+      "repo": "pstephenphilip-ship-it/Piri-MBBS",
+      "commit": "0eadaa4d8edd421964cb76069b4a9ff3e2d98541"
+    },
+    "10e1aa7": {
+      "repo": "clay-good/sophiewell.com",
+      "commit": "10e1aa7910259524958ef317d9d7129d8320459d"
+    },
+    "25b7ee9": {
+      "repo": "lebeker/1M_kg_health_webapp",
+      "commit": "25b7ee9a8ab80b6b79e33a9d7f0806d8e6b18947"
+    },
+    "25c1c06": {
+      "repo": "venkatcurl/health-patterns",
+      "commit": "25c1c067695c6e8505efd9240c9d8a894c18ad63"
+    },
+    "2a42d87": {
+      "repo": "MarGoNeiro/medassist",
+      "commit": "2a42d8727576f72c7469f7c89e6ae6ce6729b21d"
+    },
+    "2eee8e4": {
+      "repo": "LinuxForHealth/health-analytics",
+      "commit": "2eee8e46a166e5e783290e941f3c5295fc6ff901"
+    },
+    "307c409": {
+      "repo": "gdl-lang/common-clinical-models",
+      "commit": "307c409bfcbb455555159b7c110dd961538d7664"
+    },
+    "39124f6": {
+      "repo": "m-aljasem/PyCVDRisk",
+      "commit": "39124f64cdbc3a7fdc8ff114103eeb5f33b610c7"
+    },
+    "3c1fe01": {
+      "repo": "m-aljasem/PyCVDRisk",
+      "commit": "3c1fe0138c05f427a7554fe397858772017abca2"
+    },
+    "460c7c5": {
+      "repo": "srdc/stage-fhir-repository",
+      "commit": "460c7c54185b89f155a9e44b07def7926196d271"
+    },
+    "487caec": {
+      "repo": "T-Damer/MiniMed",
+      "commit": "487caecbde4fc0cfc2dd6d42a14c07fa0d78e1fe"
+    },
+    "49e3599": {
+      "repo": "ohtf/clincalc",
+      "commit": "49e3599bcb8f6fc6a83757af505360a2834c3c81"
+    },
+    "4c513bc": {
+      "repo": "lu7766lu7766/wewatch-api",
+      "commit": "4c513bc649b4f227570145f7c5289ad290c0cf39"
+    },
+    "4c61d2f": {
+      "repo": "ffiacco/cardiac-risk-app",
+      "commit": "4c61d2fa84293364a8a79bc6e315137138579f43"
+    },
+    "5142aaa": {
+      "repo": "gaoypChina/OrionHealth",
+      "commit": "5142aaaf9ce64a76d043350591c4a130988a6cb3"
+    },
+    "55660d2": {
+      "repo": "dvicencio/RiskScorescvd",
+      "commit": "55660d2fa6a19c23bab024deeb45edc581c06a38"
+    },
+    "55ae7ad": {
+      "repo": "Lusnaker0730/MEDCALCEHR",
+      "commit": "55ae7adc1daf95e1187b3fadd0865297aa4ccae6"
+    },
+    "5899cf7": {
+      "repo": "dhes/nosh-ml",
+      "commit": "5899cf7f6d08265017bbf95b254f430484e182b3"
+    },
+    "5b05f58": {
+      "repo": "cyhuang76/alice-gamma-net",
+      "commit": "5b05f58476ac94cd4b9ff3b4396a6873133e2315"
+    },
+    "5c4ebef": {
+      "repo": "mims-harvard/ToolUniverse",
+      "commit": "5c4ebefb34fece8d4f3bf2c7e0c31f0280b67844"
+    },
+    "5cba29f": {
+      "repo": "DavidPatShuiFong/dMeasure",
+      "commit": "5cba29f5d0551ce28259f1476621165a323cc8b5"
+    },
+    "5ed2f03": {
+      "repo": "nirajsamani077/gp-ref",
+      "commit": "5ed2f039d8fca01813000dad54f300acc3e12d9e"
+    },
+    "5f04128": {
+      "repo": "gaoypChina/OrionHealth",
+      "commit": "5f04128d7c6a8f0c9a73a28148b8ac3bfa778f90"
+    },
+    "66253ff": {
+      "repo": "clay-good/sophiewell.com",
+      "commit": "66253ffb37ca4954761bfa5f0df62ed2e9696019"
+    },
+    "695ea18": {
+      "repo": "gustavogarci/screenbc",
+      "commit": "695ea18cd094560eaa65f907e32369ba2b69e64c"
+    },
+    "737864e": {
+      "repo": "vgos89/neurowiki",
+      "commit": "737864ebd0e86a0fd5adbf64d21d7a1dc6978333"
+    },
+    "740ec59": {
+      "repo": "clay-good/sophiewell.com",
+      "commit": "740ec599c7f7c488956626c7506f6f4ff1e84b57"
+    },
+    "7525913": {
+      "repo": "gaoypChina/OrionHealth",
+      "commit": "7525913147ac4250cb7a4afb9b428809786d1eca"
+    },
+    "76296c5": {
+      "repo": "Aabyyss/PulseIQ-",
+      "commit": "76296c51deeb1886f1c910f20583818efd40610b"
+    },
+    "854e4e2": {
+      "repo": "LinuxForHealth/health-analytics",
+      "commit": "854e4e2e0a9f8febf2b858c4352d1bef2178d1c7"
+    },
+    "8acb4a3": {
+      "repo": "edeszarka/health_assistant",
+      "commit": "8acb4a307d1e82d993f84c6deb8213fb26cb8712"
+    },
+    "8e39584": {
+      "repo": "RonApplePAC/ascvd_calculator",
+      "commit": "8e395849972008e2bafaa0c11887dd78df18d4f7"
+    },
+    "933e673": {
+      "repo": "srdc/smart-on-fhir-cds",
+      "commit": "933e673642452bceace1dad01ce6006b58d068e9"
+    },
+    "967cf45": {
+      "repo": "vgos89/neurowiki",
+      "commit": "967cf45282df358cf4f2c90ae894376420db514d"
+    },
+    "994a403": {
+      "repo": "jfosch/framingham-calculator",
+      "commit": "994a4035884b28c913e3da57dcbb5d0e94ed1fc3"
+    },
+    "9b45ec7": {
+      "repo": "laurapiro17/medikquantis",
+      "commit": "9b45ec720c856fccb87f448d64e12ece5f3b407a"
+    },
+    "9d67d91": {
+      "repo": "vlmurthylab/vmtools",
+      "commit": "9d67d91f0d1c3659db5583f9556bcaa71a9de11e"
+    },
+    "a5458c0": {
+      "repo": "Toepatella/sa-cvd-recal",
+      "commit": "a5458c0e74b72757e08804d095063160263585ba"
+    },
+    "a5670c9": {
+      "repo": "srdc/smart-on-fhir-cds",
+      "commit": "a5670c91859e7c44f078032e1722764189304a5c"
+    },
+    "a692125": {
+      "repo": "ACC-Style/Bristol",
+      "commit": "a69212566d582ce6a18ed1ce2959ed9ef7d0040b"
+    },
+    "aef4250": {
+      "repo": "ohtf/clincalc",
+      "commit": "aef4250551bd4bc9efa92762b7d9122e3e0ce78f"
+    },
+    "aef5b19": {
+      "repo": "AJ-EN/CardiacAI",
+      "commit": "aef5b19309dda1a5af2e5ae051150ffc8c4a9697"
+    },
+    "af5a541": {
+      "repo": "UTSGJohnsonSong/cardiotrace",
+      "commit": "af5a541d9176db1cabfb15ce32cbb1cecf27b94f"
+    },
+    "b92bf88": {
+      "repo": "clay-good/sophiewell.com",
+      "commit": "b92bf889dcede0cf55e3e930bb912016c170fa6f"
+    },
+    "b9a6c59": {
+      "repo": "DGruen89/estimateCVRisk",
+      "commit": "b9a6c5998250e762e9c0fa2508f501531f2a8c50"
+    },
+    "bf48fe3": {
+      "repo": "Mulyantofauzan/mcu-management",
+      "commit": "bf48fe3e8cf9852f1b337e9f5f8e3b697e565ab8"
+    },
+    "c4db365": {
+      "repo": "Sampagani/work_doc",
+      "commit": "c4db365185cca00fd6b2e3b5970cfc37842a1b76"
+    },
+    "c860181": {
+      "repo": "edeszarka/health_assistant",
+      "commit": "c8601812bdcf2187581280d2e82ee0fd87d2b651"
+    },
+    "c99d444": {
+      "repo": "pstephenphilip-ship-it/Piri-MBBS",
+      "commit": "c99d444c4d6d5fea463139d96e4905711f5186bb"
+    },
+    "cbd18e5": {
+      "repo": "ngohuy04022000/End-course-medical",
+      "commit": "cbd18e52b130dc3053a0a30fcedd00a3d4190633"
+    },
+    "ccaaaa3": {
+      "repo": "dvicencio/RiskScorescvd",
+      "commit": "ccaaaa3b8b820194af65ef0f1150ddd060d2a777"
+    },
+    "ce57928": {
+      "repo": "vlmurthylab/vmtools",
+      "commit": "ce5792854ad3567b2bb6224153f92ba1227ec28c"
+    },
+    "ceecb4c": {
+      "repo": "i-oladele/caldoc",
+      "commit": "ceecb4c0f765f1b68260886ec02e633408af0d23"
+    },
+    "cf2294b": {
+      "repo": "vlmurthylab/vmtools",
+      "commit": "cf2294b41247588a436407fdd4b6b831a53e3958"
+    },
+    "d01acdc": {
+      "repo": "srdc/stage-fhir-repository",
+      "commit": "d01acdcd0e2216832cc4917bc15eb801ee3fe926"
+    },
+    "d19ed9b": {
+      "repo": "edeszarka/health_assistant",
+      "commit": "d19ed9bcb27e8764b69b392889ca811bd4b38232"
+    },
+    "d59f6cf": {
+      "repo": "srdc/smart-on-fhir-cds",
+      "commit": "d59f6cfb47427b71d22cc5e16bcbc4a7ef91a502"
+    },
+    "e9493a1": {
+      "repo": "rizkyazhar486/Panacea",
+      "commit": "e9493a1c7a1db962d2b470734ecf74664c5f5876"
+    },
+    "e9a9d17": {
+      "repo": "lu7766lu7766/wewatch-api",
+      "commit": "e9a9d176837947289761f36653236db5af908127"
+    },
+    "eb4c1ef": {
+      "repo": "hipaasynth-svg/HipAAsynth",
+      "commit": "eb4c1ef8454b025235242ff23ea35835b8e38f70"
+    },
+    "ee54eb8": {
+      "repo": "Lusnaker0730/MEDCALCEHR",
+      "commit": "ee54eb834da2d319b9cd1c0b84c8075831e98030"
+    },
+    "eee0f09": {
+      "repo": "carlos-emr/carlos",
+      "commit": "eee0f098f814d57e542db4714dbf081c40d0ceb7"
+    },
+    "f17e9fd": {
+      "repo": "lynnlangit/precision-medicine-mcp",
+      "commit": "f17e9fd8be6697af3e738894fa679b8193407c1a"
+    },
+    "f8c7954": {
+      "repo": "hmaziz/IHI_Project",
+      "commit": "f8c7954b927074f285b4c681bc36557308b4dc95"
+    },
+    "f8c9834": {
+      "repo": "lu7766lu7766/wewatch-api",
+      "commit": "f8c98345e4e1489ef50963600fa5131fadd938af"
+    },
+    "fd25ea3": {
+      "repo": "gdl-lang/common-clinical-models",
+      "commit": "fd25ea3004366a1b9dd022968421540a49c9bba4"
+    }
+  }
+}

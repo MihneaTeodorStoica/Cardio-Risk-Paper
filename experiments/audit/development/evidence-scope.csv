@@ -1,0 +1,33 @@
+task,status,strongest,all,all_misses,no_forms,no_forms_misses,no_forms_or_charts,no_forms_or_charts_misses,unrounded_developer,unrounded_developer_misses,validator,validator_misses,implementation_refused,reference_refused,both_refused,validator_accepted_refusals,planned
+Framingham-CVD-BMI,partial,full precision,4,0,4,0,4,0,4,0,4,0,0,0,0,0,10000
+Framingham-CVD-labs,partial,full precision,6,0,6,0,6,0,4,0,6,0,0,0,0,0,10000
+Globorisk-lab,partial,full precision,20976,0,20976,0,20976,0,20976,0,339,0,0,0,103,0,0
+Globorisk-office,partial,full precision,20976,0,20976,0,20976,0,20976,0,318,0,0,0,103,0,0
+MESA-CHD,conflicted,published example,33,1,33,1,33,1,0,0,32,1,0,0,0,0,0
+MESA-CHD-CAC,partial,published example,33,0,33,0,33,0,0,0,32,0,0,0,0,0,0
+PCE-2013,partial,published example,4,1,4,1,4,1,0,0,4,1,0,0,0,0,0
+PREVENT-ASCVD,partial,full precision,20,0,2,0,2,0,2,0,20,0,0,0,0,0,0
+PREVENT-ASCVD-HbA1c,partial,display,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0
+PREVENT-ASCVD-SDI,partial,full precision,2,0,2,0,2,0,2,0,2,0,0,0,0,0,0
+PREVENT-ASCVD-UACR,partial,full precision,8,0,2,0,2,0,2,0,8,0,0,0,0,0,0
+PREVENT-ASCVD-full,partial,display,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0
+PREVENT-CVD,partial,full precision,20,0,2,0,2,0,2,0,20,0,0,0,0,0,0
+PREVENT-CVD-HbA1c,partial,display,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0
+PREVENT-CVD-SDI,partial,full precision,2,0,2,0,2,0,2,0,2,0,0,0,0,0,0
+PREVENT-CVD-UACR,partial,full precision,8,0,2,0,2,0,2,0,8,0,0,0,0,0,0
+PREVENT-CVD-full,partial,display,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0
+PREVENT-HF,partial,full precision,20,0,2,0,2,0,2,0,20,0,0,0,0,0,0
+PREVENT-HF-HbA1c,partial,display,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0
+PREVENT-HF-SDI,partial,full precision,2,0,2,0,2,0,2,0,2,0,0,0,0,0,0
+PREVENT-HF-UACR,partial,full precision,8,0,2,0,2,0,2,0,8,0,0,0,0,0,0
+PREVENT-HF-full,partial,display,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0
+QRISK3,partial,full precision,107,0,107,0,107,0,107,0,107,0,0,0,0,0,10000
+Reynolds-Men,conflicted,published example,2,1,2,1,2,1,0,0,2,1,0,0,0,0,0
+Reynolds-Women,conflicted,published example,16,2,16,2,16,2,0,0,14,2,0,0,0,0,0
+SCORE2,conflicted,chart,1540,7,1540,7,4,0,0,0,4,0,0,0,0,0,0
+SCORE2-Diabetes,conflicted,full precision,86,4,64,1,64,1,40,0,84,4,0,10,0,7,10000
+SCORE2-OP,conflicted,chart,1024,172,1024,172,0,0,0,0,0,0,0,0,0,0,0
+SMART,unavailable,none,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SMART2,partial,display,50,0,0,0,0,0,0,0,47,0,0,0,0,0,0
+WHO-2019-lab,partial,chart,29400,0,29400,0,0,0,0,0,0,0,0,0,0,0,0
+WHO-2019-nonlab,partial,chart,14700,0,14700,0,0,0,0,0,0,0,0,0,0,0,0

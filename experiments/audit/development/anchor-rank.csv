@@ -1,0 +1,16 @@
+task,through,sex,calls,terms,rank
+Framingham-CVD-labs,boundary,both,46,6,1
+Framingham-CVD-labs,boundary,0,23,6,1
+Framingham-CVD-labs,boundary,1,23,6,1
+Framingham-CVD-labs,FHS cached,both,50,6,2
+Framingham-CVD-labs,FHS cached,0,25,6,2
+Framingham-CVD-labs,FHS cached,1,25,6,2
+Framingham-CVD-labs,paper,both,52,6,4
+Framingham-CVD-labs,paper,0,26,6,3
+Framingham-CVD-labs,paper,1,26,6,3
+Framingham-CVD-BMI,boundary,both,32,3,1
+Framingham-CVD-BMI,boundary,0,16,3,1
+Framingham-CVD-BMI,boundary,1,16,3,1
+Framingham-CVD-BMI,FHS cached,both,36,3,2
+Framingham-CVD-BMI,FHS cached,0,18,3,2
+Framingham-CVD-BMI,FHS cached,1,18,3,2

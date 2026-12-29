@@ -1,0 +1,20 @@
+state,calls,original_alarms,relations,alarms,blocked,unresolved,acceptance,units,direction,relative,shape,combined
+clean,30,0,60,0,0,0,0,0,0,0,0,0
+exclude 30,30,2,60,2,4,0,2,0,0,0,0,0
+exclude 74,30,4,60,4,6,0,4,0,0,0,0,0
+round total_chol,30,2,60,2,0,0,0,2,0,0,0,0
+round hdl_chol,30,2,60,2,0,0,0,2,0,0,0,0
+mmol divisor,30,4,60,4,0,0,0,4,0,0,0,0
+shared factor,30,26,60,0,0,0,0,0,0,0,0,0
+reverse sex,30,26,60,2,0,0,0,0,0,2,0,0
+pressure swap,30,26,60,2,0,0,0,0,2,0,0,0
+flag swap,30,4,60,2,0,0,0,0,0,2,0,0
+female smoker,30,2,60,1,0,0,0,0,1,0,0,0
+male smoker,30,2,60,2,0,0,0,0,1,1,0,0
+female diabetes,30,2,60,2,0,0,0,0,1,1,0,0
+male diabetes,30,2,60,1,0,0,0,0,1,0,0,0
+female bp_treated,30,2,60,1,0,0,0,0,1,0,0,0
+male bp_treated,30,2,60,1,0,0,0,0,1,0,0,0
+cap at 30,30,2,60,2,0,0,0,0,0,0,0,2
+early tenth,30,26,60,10,0,0,0,0,0,0,8,2
+fraction as percent,30,26,60,10,0,0,0,0,0,0,8,2

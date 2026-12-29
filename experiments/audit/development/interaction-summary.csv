@@ -1,0 +1,162 @@
+task,fault_a,fault_b,checks,full,pattern,original_match,lead,portable,structural,retained,new,lost_one,lost_both,quiet,unresolved,cancelled,partial,opposed,other,refusal,order_changed,verdict_changed
+Framingham-CVD-labs,exclude 30,exclude 74,52,retained,..RR,unmatched,unmatched,retained,retained,10,0,0,0,42,0,0,0,0,42,10,0,0
+Framingham-CVD-labs,exclude 30,round total_chol,52,retained,-.R.,unmatched,unmatched,retained,retained,8,0,0,0,44,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,round hdl_chol,52,retained,..R.,exclude 30,constituent,retained,retained,8,0,0,0,44,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,mmol divisor,52,retained,-.R.,unmatched,unmatched,retained,retained,10,0,0,0,42,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,shared factor,52,retained,..R.,exclude 30,constituent,retained,retained,46,0,0,0,6,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,reverse sex,52,retained,.-R.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,pressure swap,52,retained,.-R.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,flag swap,52,retained,.+R.,unmatched,unmatched,retained,retained,12,0,0,0,40,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,female smoker,52,retained,..R.,exclude 30,constituent,retained,retained,9,0,0,0,43,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,male smoker,52,retained,..R.,exclude 30,constituent,retained,retained,8,0,0,0,44,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,female diabetes,52,retained,..R.,exclude 30,constituent,retained,retained,8,0,0,0,44,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,male diabetes,52,retained,.-R.,unmatched,unmatched,retained,retained,9,0,0,0,43,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,female bp_treated,52,retained,..R.,exclude 30,constituent,retained,retained,8,0,0,0,44,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,male bp_treated,52,retained,.-R.,unmatched,unmatched,retained,retained,9,0,0,0,43,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,cap at 30,52,retained,..R.,exclude 30,constituent,retained,retained,8,0,0,0,44,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,early tenth,52,retained,..R.,exclude 30,constituent,retained,retained,46,0,0,0,6,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 30,fraction as percent,52,retained,.-R.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,46,6,0,0
+Framingham-CVD-labs,exclude 74,round total_chol,52,retained,-..R,unmatched,unmatched,retained,retained,6,0,0,0,46,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,round hdl_chol,52,retained,...R,exclude 74,constituent,retained,retained,6,0,0,0,46,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,mmol divisor,52,retained,-..R,unmatched,unmatched,retained,retained,8,0,0,0,44,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,shared factor,52,retained,..+R,unmatched,unmatched,retained,retained,46,0,0,0,6,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,reverse sex,52,retained,.-+R,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,pressure swap,52,retained,.-+R,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,flag swap,52,retained,.+.R,unmatched,unmatched,retained,retained,10,0,0,0,42,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,female smoker,52,retained,...R,exclude 74,constituent,retained,retained,6,0,0,0,46,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,male smoker,52,retained,...R,exclude 74,constituent,retained,retained,5,0,0,0,47,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,female diabetes,52,retained,...R,exclude 74,constituent,retained,retained,5,0,0,0,47,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,male diabetes,52,retained,.-.R,unmatched,unmatched,retained,retained,6,0,0,0,46,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,female bp_treated,52,retained,...R,exclude 74,constituent,retained,retained,6,0,0,0,46,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,male bp_treated,52,retained,.-.R,unmatched,unmatched,retained,retained,7,0,0,0,45,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,cap at 30,52,retained,...R,exclude 74,constituent,retained,retained,4,0,0,0,48,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,early tenth,52,retained,..-R,unmatched,unmatched,retained,retained,46,0,0,0,6,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,exclude 74,fraction as percent,52,retained,.--R,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,48,4,0,0
+Framingham-CVD-labs,round total_chol,round hdl_chol,52,retained,-...,mmol divisor,other,retained,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,mmol divisor,52,retained,-...,mmol divisor,constituent,retained,retained,4,0,0,0,48,0,0,0,0,52,0,2,0
+Framingham-CVD-labs,round total_chol,shared factor,52,retained,-.+.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,1,1,50,0,2,0
+Framingham-CVD-labs,round total_chol,reverse sex,52,retained,--+.,unmatched,unmatched,retained,retained,50,0,0,0,2,0,0,0,1,51,0,0,0
+Framingham-CVD-labs,round total_chol,pressure swap,52,retained,--+.,unmatched,unmatched,retained,retained,50,0,0,0,2,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,round total_chol,flag swap,52,retained,-+..,unmatched,unmatched,retained,retained,8,0,0,0,44,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,female smoker,52,retained,-...,mmol divisor,other,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,male smoker,52,retained,-...,mmol divisor,other,retained,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,female diabetes,52,retained,-...,mmol divisor,other,retained,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,male diabetes,52,retained,--..,unmatched,unmatched,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,female bp_treated,52,retained,-...,mmol divisor,other,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,male bp_treated,52,retained,--..,unmatched,unmatched,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,cap at 30,52,retained,-...,mmol divisor,other,retained,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round total_chol,early tenth,52,retained,-.-.,unmatched,unmatched,retained,retained,47,0,1,0,4,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,round total_chol,fraction as percent,52,retained,---.,unmatched,unmatched,retained,retained,50,0,0,0,2,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,mmol divisor,52,retained,-...,mmol divisor,constituent,retained,retained,4,0,0,0,48,0,0,0,2,50,0,2,0
+Framingham-CVD-labs,round hdl_chol,shared factor,52,retained,..+.,shared factor,constituent,retained,retained,48,0,0,0,4,0,0,0,2,50,0,2,0
+Framingham-CVD-labs,round hdl_chol,reverse sex,52,retained,.-+.,pressure swap,other,retained,retained,50,0,0,0,2,0,0,0,1,51,0,0,0
+Framingham-CVD-labs,round hdl_chol,pressure swap,52,retained,.-+.,pressure swap,constituent,retained,retained,50,0,0,0,2,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,round hdl_chol,flag swap,52,retained,.+..,flag swap,constituent,retained,retained,8,0,0,0,44,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,female smoker,52,retained,....,clean,clean,quiet,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,male smoker,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,female diabetes,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,male diabetes,52,retained,.-..,unmatched,unmatched,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,female bp_treated,52,retained,....,clean,clean,quiet,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,male bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,cap at 30,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,round hdl_chol,early tenth,52,retained,..-.,early tenth,constituent,retained,retained,48,0,0,0,4,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,round hdl_chol,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,50,0,0,0,2,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,shared factor,52,retained,-.+.,unmatched,unmatched,retained,retained,50,0,0,0,2,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,mmol divisor,reverse sex,52,retained,--+.,unmatched,unmatched,retained,retained,52,0,0,0,0,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,mmol divisor,pressure swap,52,retained,--+.,unmatched,unmatched,retained,retained,52,0,0,0,0,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,mmol divisor,flag swap,52,retained,-+..,unmatched,unmatched,retained,retained,10,0,0,0,42,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,female smoker,52,retained,-...,mmol divisor,constituent,retained,retained,7,0,0,0,45,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,male smoker,52,retained,-...,mmol divisor,constituent,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,female diabetes,52,retained,-...,mmol divisor,constituent,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,male diabetes,52,retained,--..,unmatched,unmatched,retained,retained,7,0,0,0,45,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,female bp_treated,52,retained,-...,mmol divisor,constituent,retained,retained,7,0,0,0,45,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,male bp_treated,52,retained,--..,unmatched,unmatched,retained,retained,8,0,0,0,44,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,cap at 30,52,retained,-...,mmol divisor,constituent,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,mmol divisor,early tenth,52,retained,-.-.,unmatched,unmatched,retained,retained,48,0,2,0,2,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,mmol divisor,fraction as percent,52,retained,---.,unmatched,unmatched,retained,retained,52,0,0,0,0,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,shared factor,reverse sex,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,26,26,0,0,0
+Framingham-CVD-labs,shared factor,pressure swap,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,0,7,45,0,0,0
+Framingham-CVD-labs,shared factor,flag swap,52,retained,.++.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,shared factor,female smoker,52,retained,..+.,shared factor,constituent,retained,retained,47,0,0,0,5,0,0,0,3,49,0,0,0
+Framingham-CVD-labs,shared factor,male smoker,52,retained,..+.,shared factor,constituent,retained,retained,46,0,0,0,6,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,shared factor,female diabetes,52,retained,..+.,shared factor,constituent,retained,retained,46,0,0,0,6,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,shared factor,male diabetes,52,retained,.-+.,pressure swap,other,retained,retained,47,0,0,0,5,0,0,0,3,49,0,0,0
+Framingham-CVD-labs,shared factor,female bp_treated,52,retained,..+.,shared factor,constituent,retained,retained,46,0,0,0,6,0,0,0,3,49,0,0,0
+Framingham-CVD-labs,shared factor,male bp_treated,52,retained,.-+.,pressure swap,other,retained,retained,47,0,0,0,5,0,0,0,4,48,0,0,0
+Framingham-CVD-labs,shared factor,cap at 30,52,retained,..+.,shared factor,constituent,retained,retained,46,0,0,0,6,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,shared factor,early tenth,52,retained,..-.,early tenth,constituent,retained,retained,46,0,0,0,6,0,0,0,20,32,0,0,0
+Framingham-CVD-labs,shared factor,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,52,0,0,0,0
+Framingham-CVD-labs,reverse sex,pressure swap,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,19,6,27,0,0,0
+Framingham-CVD-labs,reverse sex,flag swap,52,retained,.-+.,pressure swap,other,retained,lost both,48,0,0,0,4,0,0,0,3,49,0,0,0
+Framingham-CVD-labs,reverse sex,female smoker,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,3,49,0,5,0
+Framingham-CVD-labs,reverse sex,male smoker,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,0,52,0,5,0
+Framingham-CVD-labs,reverse sex,female diabetes,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,2,50,0,5,0
+Framingham-CVD-labs,reverse sex,male diabetes,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,0,52,0,5,0
+Framingham-CVD-labs,reverse sex,female bp_treated,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,3,49,0,7,0
+Framingham-CVD-labs,reverse sex,male bp_treated,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,0,52,0,7,0
+Framingham-CVD-labs,reverse sex,cap at 30,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,1,51,0,0,0
+Framingham-CVD-labs,reverse sex,early tenth,52,retained,.-+.,pressure swap,other,retained,retained,48,0,0,0,4,0,0,0,32,20,0,0,0
+Framingham-CVD-labs,reverse sex,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,3,23,26,0,0,0
+Framingham-CVD-labs,pressure swap,flag swap,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,1,2,49,0,0,0
+Framingham-CVD-labs,pressure swap,female smoker,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,2,0,50,0,0,0
+Framingham-CVD-labs,pressure swap,male smoker,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,1,0,51,0,0,0
+Framingham-CVD-labs,pressure swap,female diabetes,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,1,0,51,0,0,0
+Framingham-CVD-labs,pressure swap,male diabetes,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,1,0,51,0,0,0
+Framingham-CVD-labs,pressure swap,female bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,27,0,21,0,4,0,0,0,0,52,0,26,26
+Framingham-CVD-labs,pressure swap,male bp_treated,52,retained,.-+.,pressure swap,constituent,retained,retained,28,0,20,0,4,0,0,0,0,52,0,26,26
+Framingham-CVD-labs,pressure swap,cap at 30,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,pressure swap,early tenth,52,retained,.-+.,pressure swap,constituent,retained,retained,48,0,0,0,4,0,0,0,19,33,0,0,0
+Framingham-CVD-labs,pressure swap,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,45,7,0,0,0
+Framingham-CVD-labs,flag swap,female smoker,52,retained,.+..,flag swap,constituent,retained,retained,7,0,0,0,45,0,0,0,2,50,0,4,0
+Framingham-CVD-labs,flag swap,male smoker,52,retained,.-..,unmatched,unmatched,retained,retained,7,0,0,0,45,0,0,0,0,52,0,4,0
+Framingham-CVD-labs,flag swap,female diabetes,52,retained,.+..,flag swap,constituent,retained,retained,7,0,0,0,45,0,0,0,0,52,0,4,0
+Framingham-CVD-labs,flag swap,male diabetes,52,retained,.+..,flag swap,constituent,retained,retained,7,0,0,0,45,0,0,0,2,50,0,4,0
+Framingham-CVD-labs,flag swap,female bp_treated,52,retained,.+..,flag swap,constituent,retained,retained,9,0,0,0,43,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,flag swap,male bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,9,0,0,0,43,0,0,0,1,51,0,0,0
+Framingham-CVD-labs,flag swap,cap at 30,52,retained,.+..,flag swap,constituent,retained,retained,8,0,0,0,44,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,flag swap,early tenth,52,retained,.+-.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,3,49,0,0,0
+Framingham-CVD-labs,flag swap,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,4,48,0,0,0
+Framingham-CVD-labs,female smoker,male smoker,52,retained,....,clean,clean,quiet,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female smoker,female diabetes,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female smoker,male diabetes,52,retained,.-..,unmatched,unmatched,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female smoker,female bp_treated,52,retained,....,clean,clean,quiet,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female smoker,male bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,7,0,0,0,45,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female smoker,cap at 30,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female smoker,early tenth,52,retained,..-.,early tenth,constituent,retained,retained,47,0,0,0,5,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,female smoker,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male smoker,female diabetes,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male smoker,male diabetes,52,retained,.-..,unmatched,unmatched,retained,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male smoker,female bp_treated,52,retained,....,clean,clean,quiet,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male smoker,male bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male smoker,cap at 30,52,retained,....,clean,clean,quiet,retained,3,0,0,0,49,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male smoker,early tenth,52,retained,..-.,early tenth,constituent,retained,retained,46,0,0,0,6,0,0,0,1,51,0,0,0
+Framingham-CVD-labs,male smoker,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female diabetes,male diabetes,52,retained,.-..,unmatched,unmatched,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female diabetes,female bp_treated,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female diabetes,male bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female diabetes,cap at 30,52,retained,....,clean,clean,quiet,retained,3,0,0,0,49,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female diabetes,early tenth,52,retained,..-.,early tenth,constituent,retained,retained,46,0,0,0,6,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female diabetes,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male diabetes,female bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,6,0,0,0,46,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male diabetes,male bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male diabetes,cap at 30,52,retained,.-..,unmatched,unmatched,retained,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male diabetes,early tenth,52,retained,.--.,unmatched,unmatched,retained,retained,47,0,0,0,5,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male diabetes,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female bp_treated,male bp_treated,52,retained,.-..,unmatched,unmatched,retained,retained,7,0,0,0,45,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female bp_treated,cap at 30,52,retained,....,clean,clean,quiet,retained,4,0,0,0,48,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,female bp_treated,early tenth,52,retained,..-.,early tenth,constituent,retained,retained,46,0,0,0,6,0,0,0,1,51,0,0,0
+Framingham-CVD-labs,female bp_treated,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male bp_treated,cap at 30,52,retained,.-..,unmatched,unmatched,retained,retained,5,0,0,0,47,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,male bp_treated,early tenth,52,retained,.--.,unmatched,unmatched,retained,retained,47,0,0,0,5,0,0,0,2,50,0,0,0
+Framingham-CVD-labs,male bp_treated,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,cap at 30,early tenth,52,retained,..-.,early tenth,constituent,retained,retained,46,0,0,0,6,0,0,0,0,52,0,0,0
+Framingham-CVD-labs,cap at 30,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,0,52,0,2,0
+Framingham-CVD-labs,early tenth,fraction as percent,52,retained,.--.,unmatched,unmatched,retained,retained,48,0,0,0,4,0,0,0,32,20,0,52,0
+SCORE2-Diabetes,low region,omit age by pressure,39,retained,,,,,,35,0,0,0,4,0,0,0,4,35,0,,
+QRISK3,reverse smoking,reverse diabetes types,107,retained,,,,,,103,0,0,0,4,0,0,3,2,102,0,,
+QRISK3,reverse smoking,early tenth,107,retained,,,,,,105,0,0,0,2,0,0,0,53,54,0,,
+QRISK3,reverse smoking,fraction as percent,107,retained,,,,,,107,0,0,0,0,0,0,4,89,14,0,,
+QRISK3,reverse diabetes types,early tenth,107,retained,,,,,,105,0,0,0,2,0,0,0,4,103,0,,
+QRISK3,reverse diabetes types,fraction as percent,107,retained,,,,,,107,0,0,0,0,0,0,0,5,102,0,,
+QRISK3,early tenth,fraction as percent,107,retained,,,,,,107,0,0,0,0,0,0,0,52,55,0,,
+PREVENT-ASCVD-UACR,require UACR,erase UACR,12,retained,,,,,,12,0,0,0,0,0,0,0,0,8,4,8,0

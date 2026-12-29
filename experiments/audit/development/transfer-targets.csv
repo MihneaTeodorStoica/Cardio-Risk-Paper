@@ -1,0 +1,943 @@
+pool,calls,strategy,sets,task,series,resolution,fault,detected_sets,missed_sets
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,cap at 30,349840,1429674
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,female bp_treated,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,female diabetes,349840,1429674
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,female smoker,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,fraction as percent,1779514,0
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,male bp_treated,642164,1137350
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,male diabetes,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,male smoker,349840,1429674
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,reverse sex,1779514,0
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,round hdl_chol,34734,1744780
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,round total_chol,34734,1744780
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,female age,1083312,696202
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,female age by pressure,642164,1137350
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,female pressure,1083312,696202
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,male age,1083312,696202
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,male age by pressure,502711,1276803
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,male pressure,1083312,696202
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,cap at 30,31763,167239
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,female bp_treated,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,female diabetes,31763,167239
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,female smoker,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,fraction as percent,199002,0
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,male bp_treated,59549,139453
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,male diabetes,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,male smoker,31763,167239
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,reverse sex,199002,0
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,round hdl_chol,2259,196743
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,round total_chol,2259,196743
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,female age,104566,94436
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,female age by pressure,59549,139453
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,female pressure,104566,94436
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,male age,104566,94436
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,male age by pressure,46131,152871
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,male pressure,104566,94436
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,cap at 30,6990,11284
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,female bp_treated,6470,11804
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,female diabetes,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,female smoker,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,fraction as percent,18274,0
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,male bp_treated,6470,11804
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,male diabetes,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,male smoker,3857,14417
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,reverse sex,18274,0
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,round hdl_chol,0,18274
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,round total_chol,0,18274
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,female age,13687,4587
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,female age by pressure,9083,9191
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,female pressure,13687,4587
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,male age,13687,4587
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,male age by pressure,9083,9191
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,male pressure,13687,4587
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,cap at 30,1889,4004
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,female bp_treated,1772,4121
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,female diabetes,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,female smoker,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,fraction as percent,5893,0
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,male bp_treated,1772,4121
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,male diabetes,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,male smoker,1018,4875
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,reverse sex,5893,0
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,round hdl_chol,0,5893
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,round total_chol,0,5893
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,female age,3902,1991
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,female age by pressure,2526,3367
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,female pressure,3902,1991
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,male age,3902,1991
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,male age by pressure,2526,3367
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,male pressure,3902,1991
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,cap at 30,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,female bp_treated,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,female diabetes,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,female smoker,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,fraction as percent,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,male bp_treated,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,male diabetes,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,male smoker,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,reverse sex,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,round hdl_chol,37,37
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,round total_chol,37,37
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,female age,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,female age by pressure,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,female pressure,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,male age,74,0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,male age by pressure,72,2
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,male pressure,74,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,cap at 30,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,female bp_treated,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,female diabetes,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,female smoker,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,fraction as percent,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,male bp_treated,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,male diabetes,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,male smoker,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,reverse sex,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,round hdl_chol,0,342
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,round total_chol,0,342
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,female age,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,female age by pressure,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,female pressure,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,male age,342,0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,male age by pressure,324,18
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,male pressure,342,0
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,previous,,erase UACR,792,0
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,previous,,require UACR,736,56
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,female age,540,252
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,female age by pressure,330,462
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,female pressure,666,126
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,male age,771,21
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,male age by pressure,666,126
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,male pressure,771,21
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,previous,,erase UACR,494,1
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,previous,,require UACR,425,70
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,female age,285,210
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,female age by pressure,165,330
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,female pressure,369,126
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,male age,460,35
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,male age by pressure,369,126
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,male pressure,460,35
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,previous,,erase UACR,792,0
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,previous,,require UACR,736,56
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,female age,540,252
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,female age by pressure,330,462
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,female pressure,666,126
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,male age,771,21
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,male age by pressure,666,126
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,male pressure,771,21
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,previous,,erase UACR,494,1
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,previous,,require UACR,425,70
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,female age,285,210
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,female age by pressure,165,330
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,female pressure,369,126
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,male age,460,35
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,male age by pressure,369,126
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,male pressure,460,35
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,previous,,erase UACR,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,previous,,require UACR,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,female age,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,female age by pressure,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,female pressure,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,male age,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,male age by pressure,12,0
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,male pressure,12,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,previous,,erase UACR,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,previous,,require UACR,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,female age,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,female age by pressure,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,female pressure,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,male age,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,male age by pressure,1,0
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,male pressure,1,0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,previous,,erase UACR,1,0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,previous,,require UACR,0,1
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,common,,female age,1,0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,common,,female age by pressure,1,0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,common,,female pressure,1,0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,common,,male age,1,0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,common,,male age by pressure,1,0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,common,,male pressure,1,0
+QRISK3,5,uniform,106308566,QRISK3,previous,,reverse diabetes types,41862542,64446024
+QRISK3,5,uniform,106308566,QRISK3,previous,,reverse smoking,106308566,0
+QRISK3,5,uniform,106308566,QRISK3,common,,female age,27099821,79208745
+QRISK3,5,uniform,106308566,QRISK3,common,,female age by pressure,0,106308566
+QRISK3,5,uniform,106308566,QRISK3,common,,female pressure,18767321,87541245
+QRISK3,5,uniform,106308566,QRISK3,common,,male age,34785422,71523144
+QRISK3,5,uniform,106308566,QRISK3,common,,male age by pressure,0,106308566
+QRISK3,5,uniform,106308566,QRISK3,common,,male pressure,18767321,87541245
+QRISK3,4,uniform,5160610,QRISK3,previous,,reverse diabetes types,1695770,3464840
+QRISK3,4,uniform,5160610,QRISK3,previous,,reverse smoking,5160609,1
+QRISK3,4,uniform,5160610,QRISK3,common,,female age,1077685,4082925
+QRISK3,4,uniform,5160610,QRISK3,common,,female age by pressure,0,5160610
+QRISK3,4,uniform,5160610,QRISK3,common,,female pressure,739335,4421275
+QRISK3,4,uniform,5160610,QRISK3,common,,male age,1396234,3764376
+QRISK3,4,uniform,5160610,QRISK3,common,,male age by pressure,0,5160610
+QRISK3,4,uniform,5160610,QRISK3,common,,male pressure,739335,4421275
+QRISK3,5,boundary,17664,QRISK3,previous,,reverse diabetes types,17664,0
+QRISK3,5,boundary,17664,QRISK3,previous,,reverse smoking,17664,0
+QRISK3,5,boundary,17664,QRISK3,common,,female age,11264,6400
+QRISK3,5,boundary,17664,QRISK3,common,,female age by pressure,0,17664
+QRISK3,5,boundary,17664,QRISK3,common,,female pressure,5120,12544
+QRISK3,5,boundary,17664,QRISK3,common,,male age,17664,0
+QRISK3,5,boundary,17664,QRISK3,common,,male age by pressure,0,17664
+QRISK3,5,boundary,17664,QRISK3,common,,male pressure,5120,12544
+QRISK3,4,boundary,3008,QRISK3,previous,,reverse diabetes types,3008,0
+QRISK3,4,boundary,3008,QRISK3,previous,,reverse smoking,3008,0
+QRISK3,4,boundary,3008,QRISK3,common,,female age,1792,1216
+QRISK3,4,boundary,3008,QRISK3,common,,female age by pressure,0,3008
+QRISK3,4,boundary,3008,QRISK3,common,,female pressure,592,2416
+QRISK3,4,boundary,3008,QRISK3,common,,male age,3008,0
+QRISK3,4,boundary,3008,QRISK3,common,,male age by pressure,0,3008
+QRISK3,4,boundary,3008,QRISK3,common,,male pressure,592,2416
+QRISK3,5,flags and units,22656,QRISK3,previous,,reverse diabetes types,22656,0
+QRISK3,5,flags and units,22656,QRISK3,previous,,reverse smoking,22656,0
+QRISK3,5,flags and units,22656,QRISK3,common,,female age,11472,11184
+QRISK3,5,flags and units,22656,QRISK3,common,,female age by pressure,0,22656
+QRISK3,5,flags and units,22656,QRISK3,common,,female pressure,0,22656
+QRISK3,5,flags and units,22656,QRISK3,common,,male age,22656,0
+QRISK3,5,flags and units,22656,QRISK3,common,,male age by pressure,0,22656
+QRISK3,5,flags and units,22656,QRISK3,common,,male pressure,0,22656
+QRISK3,4,flags and units,576,QRISK3,previous,,reverse diabetes types,576,0
+QRISK3,4,flags and units,576,QRISK3,previous,,reverse smoking,576,0
+QRISK3,4,flags and units,576,QRISK3,common,,female age,288,288
+QRISK3,4,flags and units,576,QRISK3,common,,female age by pressure,0,576
+QRISK3,4,flags and units,576,QRISK3,common,,female pressure,0,576
+QRISK3,4,flags and units,576,QRISK3,common,,male age,576,0
+QRISK3,4,flags and units,576,QRISK3,common,,male age by pressure,0,576
+QRISK3,4,flags and units,576,QRISK3,common,,male pressure,0,576
+QRISK3,4,age extremes,1,QRISK3,previous,,reverse diabetes types,1,0
+QRISK3,4,age extremes,1,QRISK3,previous,,reverse smoking,1,0
+QRISK3,4,age extremes,1,QRISK3,common,,female age,1,0
+QRISK3,4,age extremes,1,QRISK3,common,,female age by pressure,0,1
+QRISK3,4,age extremes,1,QRISK3,common,,female pressure,0,1
+QRISK3,4,age extremes,1,QRISK3,common,,male age,1,0
+QRISK3,4,age extremes,1,QRISK3,common,,male age by pressure,0,1
+QRISK3,4,age extremes,1,QRISK3,common,,male pressure,0,1
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,previous,,low region,575751,6
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,previous,,omit age by pressure,571389,4368
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,female age,495027,80730
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,female age by pressure,495027,80730
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,female pressure,495027,80730
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,male age,574965,792
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,male age by pressure,574965,792
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,male pressure,574965,792
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,previous,,low region,82236,15
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,previous,,omit age by pressure,80431,1820
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,female age,64701,17550
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,female age by pressure,64701,17550
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,female pressure,64701,17550
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,male age,81756,495
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,male age by pressure,81756,495
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,male pressure,81756,495
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,previous,,low region,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,previous,,omit age by pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,female age,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,female age by pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,female pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,male age,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,male age by pressure,512,0
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,male pressure,512,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,previous,,low region,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,previous,,omit age by pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,female age,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,female age by pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,female pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,male age,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,male age by pressure,16,0
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,male pressure,16,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,previous,,low region,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,previous,,omit age by pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,female age,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,female age by pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,female pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,male age,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,male age by pressure,7256,0
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,male pressure,7256,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,previous,,low region,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,previous,,omit age by pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,female age,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,female age by pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,female pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,male age,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,male age by pressure,2082,0
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,male pressure,2082,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,previous,,low region,1,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,previous,,omit age by pressure,1,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,common,,female age,1,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,common,,female age by pressure,1,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,common,,female pressure,1,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,common,,male age,1,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,common,,male age by pressure,1,0
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,common,,male pressure,1,0
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,internal,female diabetes=0,412335560,51971283
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,internal,female diabetes=1,178063067,286243776
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,internal,male diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,internal,male diabetes=1,166704187,297602656
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,public,female diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,public,female diabetes=1,178063067,286243776
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,public,male diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,public,male diabetes=1,166704187,297602656
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,internal,female diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,internal,female diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,internal,male diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,internal,male diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,public,female diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,public,female diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,public,male diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,public,male diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,internal,female diabetes=0,412335560,51971283
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,internal,female diabetes=1,178063067,286243776
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,internal,male diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,internal,male diabetes=1,166704187,297602656
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,public,female diabetes=0,406366324,57940519
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,public,female diabetes=1,178063067,286243776
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,public,male diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,public,male diabetes=1,166704187,297602656
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,internal,female diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,internal,female diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,internal,male diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,internal,male diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,public,female diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,public,female diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,public,male diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,public,male diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,internal,female diabetes=0,412335560,51971283
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,internal,female diabetes=1,178063067,286243776
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,internal,male diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,internal,male diabetes=1,166704187,297602656
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,public,female diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,public,female diabetes=1,178063067,286243776
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,public,male diabetes=0,403182779,61124064
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,public,male diabetes=1,166704187,297602656
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,internal,female diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,internal,female diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,internal,male diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,internal,male diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,public,female diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,public,female diabetes=1,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,public,male diabetes=0,0,464306843
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,public,male diabetes=1,0,464306843
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,internal,female diabetes=0,13781950,2919735
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,internal,female diabetes=1,5342805,11358880
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,internal,male diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,internal,male diabetes=1,4985045,11716640
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,public,female diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,public,female diabetes=1,5342805,11358880
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,public,male diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,public,male diabetes=1,4985045,11716640
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,internal,female diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,internal,female diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,internal,male diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,internal,male diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,public,female diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,public,female diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,public,male diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,public,male diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,internal,female diabetes=0,13781950,2919735
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,internal,female diabetes=1,5342805,11358880
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,internal,male diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,internal,male diabetes=1,4985045,11716640
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,public,female diabetes=0,13518140,3183545
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,public,female diabetes=1,5342805,11358880
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,public,male diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,public,male diabetes=1,4985045,11716640
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,internal,female diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,internal,female diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,internal,male diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,internal,male diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,public,female diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,public,female diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,public,male diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,public,male diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,internal,female diabetes=0,13781950,2919735
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,internal,female diabetes=1,5342805,11358880
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,internal,male diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,internal,male diabetes=1,4985045,11716640
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,public,female diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,public,female diabetes=1,5342805,11358880
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,public,male diabetes=0,13379725,3321960
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,public,male diabetes=1,4985045,11716640
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,internal,female diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,internal,female diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,internal,male diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,internal,male diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,public,female diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,public,female diabetes=1,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,public,male diabetes=0,0,16701685
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,public,male diabetes=1,0,16701685
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,internal,female diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,internal,female diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,internal,male diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,internal,male diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,public,female diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,public,female diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,public,male diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,public,male diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,internal,female diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,internal,female diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,internal,male diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,internal,male diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,public,female diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,public,female diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,public,male diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,public,male diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,internal,female diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,internal,female diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,internal,male diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,internal,male diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,public,female diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,public,female diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,public,male diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,public,male diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,internal,female diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,internal,female diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,internal,male diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,internal,male diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,public,female diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,public,female diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,public,male diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,public,male diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,internal,female diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,internal,female diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,internal,male diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,internal,male diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,public,female diabetes=0,671787,68229
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,public,female diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,public,male diabetes=0,685182,54834
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,public,male diabetes=1,146060,593956
+preventr full,5,boundary,740016,PREVENT-HF-full,post,internal,female diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,post,internal,female diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,post,internal,male diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,post,internal,male diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,post,public,female diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,post,public,female diabetes=1,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,post,public,male diabetes=0,0,740016
+preventr full,5,boundary,740016,PREVENT-HF-full,post,public,male diabetes=1,0,740016
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,internal,female diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,internal,female diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,internal,male diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,internal,male diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,public,female diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,public,female diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,public,male diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,public,male diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,internal,female diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,internal,female diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,internal,male diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,internal,male diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,public,female diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,public,female diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,public,male diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,public,male diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,internal,female diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,internal,female diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,internal,male diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,internal,male diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,public,female diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,public,female diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,public,male diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,public,male diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,internal,female diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,internal,female diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,internal,male diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,internal,male diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,public,female diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,public,female diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,public,male diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,public,male diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,internal,female diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,internal,female diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,internal,male diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,internal,male diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,public,female diabetes=0,87081,15855
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,public,female diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,public,male diabetes=0,89541,13395
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,public,male diabetes=1,17000,85936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,internal,female diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,internal,female diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,internal,male diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,internal,male diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,public,female diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,public,female diabetes=1,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,public,male diabetes=0,0,102936
+preventr full,4,boundary,102936,PREVENT-HF-full,post,public,male diabetes=1,0,102936
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,internal,female diabetes=0,449,43
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,internal,female diabetes=1,187,305
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,internal,male diabetes=0,435,57
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,internal,male diabetes=1,117,375
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,public,female diabetes=0,425,67
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,public,female diabetes=1,187,305
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,public,male diabetes=0,435,57
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,public,male diabetes=1,117,375
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,internal,female diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,internal,female diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,internal,male diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,internal,male diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,public,female diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,public,female diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,public,male diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,public,male diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,internal,female diabetes=0,449,43
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,internal,female diabetes=1,187,305
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,internal,male diabetes=0,435,57
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,internal,male diabetes=1,117,375
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,public,female diabetes=0,425,67
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,public,female diabetes=1,187,305
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,public,male diabetes=0,435,57
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,public,male diabetes=1,117,375
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,internal,female diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,internal,female diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,internal,male diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,internal,male diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,public,female diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,public,female diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,public,male diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,public,male diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,internal,female diabetes=0,449,43
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,internal,female diabetes=1,187,305
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,internal,male diabetes=0,435,57
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,internal,male diabetes=1,117,375
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,public,female diabetes=0,425,67
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,public,female diabetes=1,187,305
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,public,male diabetes=0,435,57
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,public,male diabetes=1,117,375
+preventr full,5,flags and units,492,PREVENT-HF-full,post,internal,female diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,post,internal,female diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,post,internal,male diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,post,internal,male diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,post,public,female diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,post,public,female diabetes=1,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,post,public,male diabetes=0,0,492
+preventr full,5,flags and units,492,PREVENT-HF-full,post,public,male diabetes=1,0,492
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,internal,female diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,internal,female diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,internal,male diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,internal,male diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,public,female diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,public,female diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,public,male diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,public,male diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,internal,female diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,internal,female diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,internal,male diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,internal,male diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,public,female diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,public,female diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,public,male diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,public,male diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,internal,female diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,internal,female diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,internal,male diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,internal,male diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,public,female diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,public,female diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,public,male diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,public,male diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,internal,female diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,internal,female diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,internal,male diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,internal,male diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,public,female diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,public,female diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,public,male diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,public,male diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,internal,female diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,internal,female diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,internal,male diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,internal,male diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,public,female diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,public,female diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,public,male diabetes=0,30,6
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,public,male diabetes=1,6,30
+preventr full,4,flags and units,36,PREVENT-HF-full,post,internal,female diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,post,internal,female diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,post,internal,male diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,post,internal,male diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,post,public,female diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,post,public,female diabetes=1,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,post,public,male diabetes=0,0,36
+preventr full,4,flags and units,36,PREVENT-HF-full,post,public,male diabetes=1,0,36
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,internal,female diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,internal,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,internal,male diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,internal,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,public,female diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,public,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,public,male diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,public,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,internal,female diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,internal,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,internal,male diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,internal,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,public,female diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,public,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,public,male diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,public,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,internal,female diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,internal,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,internal,male diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,internal,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,public,female diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,public,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,public,male diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,public,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,internal,female diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,internal,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,internal,male diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,internal,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,public,female diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,public,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,public,male diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,public,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,internal,female diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,internal,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,internal,male diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,internal,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,public,female diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,public,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,public,male diabetes=0,1,0
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,public,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,internal,female diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,internal,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,internal,male diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,internal,male diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,public,female diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,public,female diabetes=1,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,public,male diabetes=0,0,1
+preventr full,4,age extremes,1,PREVENT-HF-full,post,public,male diabetes=1,0,1
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=0,33471096,3478761
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=1,7915461,29034396
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=0,31943471,5006386
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=1,6077841,30872016
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=0,33130041,3819816
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=1,7915461,29034396
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=0,31488345,5461512
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=1,6077841,30872016
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,public,female diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,public,female diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,public,male diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,public,male diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,internal,female diabetes=0,33471096,3478761
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,internal,female diabetes=1,7915461,29034396
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,internal,male diabetes=0,31943471,5006386
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,internal,male diabetes=1,6077841,30872016
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,public,female diabetes=0,33471096,3478761
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,public,female diabetes=1,7915461,29034396
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,public,male diabetes=0,26525729,10424128
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,public,male diabetes=1,6077841,30872016
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,internal,female diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,internal,female diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,internal,male diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,internal,male diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,public,female diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,public,female diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,public,male diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,public,male diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,internal,female diabetes=0,33471096,3478761
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,internal,female diabetes=1,7915461,29034396
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,internal,male diabetes=0,31943471,5006386
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,internal,male diabetes=1,6077841,30872016
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,public,female diabetes=0,14412342,22537515
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,public,female diabetes=1,6077841,30872016
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,public,male diabetes=0,31488345,5461512
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,public,male diabetes=1,6077841,30872016
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,internal,female diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,internal,female diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,internal,male diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,internal,male diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,public,female diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,public,female diabetes=1,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,public,male diabetes=0,0,36949857
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,public,male diabetes=1,0,36949857
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=0,1884840,341055
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=1,388275,1837620
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=0,1770769,455126
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=1,296394,1929501
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=0,1858605,367290
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=1,388275,1837620
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=0,1738260,487635
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=1,296394,1929501
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,public,female diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,public,female diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,public,male diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,public,male diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,internal,female diabetes=0,1884840,341055
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,internal,female diabetes=1,388275,1837620
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,internal,male diabetes=0,1770769,455126
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,internal,male diabetes=1,296394,1929501
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,public,female diabetes=0,1884840,341055
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,public,female diabetes=1,388275,1837620
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,public,male diabetes=0,1411510,814385
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,public,male diabetes=1,296394,1929501
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,internal,female diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,internal,female diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,internal,male diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,internal,male diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,public,female diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,public,female diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,public,male diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,public,male diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,internal,female diabetes=0,1884840,341055
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,internal,female diabetes=1,388275,1837620
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,internal,male diabetes=0,1770769,455126
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,internal,male diabetes=1,296394,1929501
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,public,female diabetes=0,723394,1502501
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,public,female diabetes=1,296394,1929501
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,public,male diabetes=0,1738260,487635
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,public,male diabetes=1,296394,1929501
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,internal,female diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,internal,female diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,internal,male diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,internal,male diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,public,female diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,public,female diabetes=1,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,public,male diabetes=0,0,2225895
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,public,male diabetes=1,0,2225895
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=0,74062,4368
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=0,72697,5733
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=0,74062,4368
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=0,72697,5733
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,public,female diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,public,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,public,male diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,public,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,internal,female diabetes=0,74062,4368
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,internal,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,internal,male diabetes=0,72697,5733
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,internal,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,public,female diabetes=0,74062,4368
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,public,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,public,male diabetes=0,59050,19380
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,public,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,internal,female diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,internal,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,internal,male diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,internal,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,public,female diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,public,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,public,male diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,public,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,internal,female diabetes=0,74062,4368
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,internal,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,internal,male diabetes=0,72697,5733
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,internal,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,public,female diabetes=0,37466,40964
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,public,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,public,male diabetes=0,72697,5733
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,public,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,internal,female diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,internal,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,internal,male diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,internal,male diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,public,female diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,public,female diabetes=1,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,public,male diabetes=0,0,78430
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,public,male diabetes=1,0,78430
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=0,15430,1820
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=0,14975,2275
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=0,15430,1820
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=0,14975,2275
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,public,female diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,public,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,public,male diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,public,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,internal,female diabetes=0,15430,1820
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,internal,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,internal,male diabetes=0,14975,2275
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,internal,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,public,female diabetes=0,15430,1820
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,public,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,public,male diabetes=0,11436,5814
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,public,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,internal,female diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,internal,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,internal,male diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,internal,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,public,female diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,public,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,public,male diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,public,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,internal,female diabetes=0,15430,1820
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,internal,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,internal,male diabetes=0,14975,2275
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,internal,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,public,female diabetes=0,6855,10395
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,public,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,public,male diabetes=0,14975,2275
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,public,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,internal,female diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,internal,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,internal,male diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,internal,male diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,public,female diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,public,female diabetes=1,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,public,male diabetes=0,0,17250
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,public,male diabetes=1,0,17250
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=0,980,80
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=1,580,480
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=0,970,90
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=1,640,420
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=0,980,80
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=1,580,480
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=0,970,90
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=1,640,420
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,public,female diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,public,female diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,public,male diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,public,male diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,internal,female diabetes=0,980,80
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,internal,female diabetes=1,580,480
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,internal,male diabetes=0,970,90
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,internal,male diabetes=1,640,420
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,public,female diabetes=0,980,80
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,public,female diabetes=1,580,480
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,public,male diabetes=0,841,219
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,public,male diabetes=1,640,420
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,internal,female diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,internal,female diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,internal,male diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,internal,male diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,public,female diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,public,female diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,public,male diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,public,male diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,internal,female diabetes=0,980,80
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,internal,female diabetes=1,580,480
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,internal,male diabetes=0,970,90
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,internal,male diabetes=1,640,420
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,public,female diabetes=0,324,736
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,public,female diabetes=1,580,480
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,public,male diabetes=0,970,90
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,public,male diabetes=1,640,420
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,internal,female diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,internal,female diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,internal,male diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,internal,male diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,public,female diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,public,female diabetes=1,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,public,male diabetes=0,0,1060
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,public,male diabetes=1,0,1060
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=0,132,24
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=1,84,72
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=0,130,26
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=1,91,65
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=0,132,24
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=1,84,72
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=0,130,26
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=1,91,65
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,public,female diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,public,female diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,public,male diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,public,male diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,internal,female diabetes=0,132,24
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,internal,female diabetes=1,84,72
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,internal,male diabetes=0,130,26
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,internal,male diabetes=1,91,65
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,public,female diabetes=0,132,24
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,public,female diabetes=1,84,72
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,public,male diabetes=0,104,52
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,public,male diabetes=1,91,65
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,internal,female diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,internal,female diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,internal,male diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,internal,male diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,public,female diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,public,female diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,public,male diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,public,male diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,internal,female diabetes=0,132,24
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,internal,female diabetes=1,84,72
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,internal,male diabetes=0,130,26
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,internal,male diabetes=1,91,65
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,public,female diabetes=0,36,120
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,public,female diabetes=1,84,72
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,public,male diabetes=0,130,26
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,public,male diabetes=1,91,65
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,internal,female diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,internal,female diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,internal,male diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,internal,male diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,public,female diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,public,female diabetes=1,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,public,male diabetes=0,0,156
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,public,male diabetes=1,0,156
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,internal,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,internal,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,public,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,public,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,internal,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,internal,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,public,female diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,public,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,public,male diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,public,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,internal,female diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,internal,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,internal,male diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,internal,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,public,female diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,public,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,public,male diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,public,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,internal,female diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,internal,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,internal,male diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,internal,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,public,female diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,public,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,public,male diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,public,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,internal,female diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,internal,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,internal,male diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,internal,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,public,female diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,public,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,public,male diabetes=0,1,0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,public,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,internal,female diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,internal,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,internal,male diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,internal,male diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,public,female diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,public,female diabetes=1,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,public,male diabetes=0,0,1
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,public,male diabetes=1,0,1

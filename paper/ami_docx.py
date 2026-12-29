@@ -14,6 +14,7 @@ from paper.render import _sha256, render
 
 
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+DRAFT_MARKER = "Protocol draft — no confirmatory results"
 DOCUMENT = "word/document.xml"
 STYLES = "word/styles.xml"
 STYLE_MAP = {
@@ -91,6 +92,8 @@ def _styling(target, source):
         rpr = _prop(style, "rPr")
         font = "Palatino Linotype" if style_id == "MDPI71References" else "Garamond"
         _attrs(_prop(rpr, "rFonts", first=True), ascii=font, hAnsi=font, cs=font, eastAsia=font)
+        if style_id == "MDPI71References":
+            _attrs(_prop(ppr, "jc"), val="left")
         if style_id in {"MHeading1", "MHeading2", "MTitel", "MTablecaption", "Mreceived"}:
             _prop(ppr, "keepNext", first=True)
         if style_id in {"MHeading1", "MHeading2", "MTitel"}:
@@ -105,21 +108,49 @@ def _styling(target, source):
         raise ValueError(f"Not the AMI template: missing Word styles {', '.join(sorted(missing))}")
 
 
-def _layout(document, source):
+def _layout(document, source, *, draft: bool = False):
     body, = _children(document.documentElement, "body")
     paragraphs = _children(body, "p")
     title, = (p for p in paragraphs if _style(p) == "Title")
-    author, = (p for p in paragraphs if _style(p) == "Author")
-    address, = (p for p in paragraphs if _style(p) == "Subtitle")
-    abstract_index, = (i for i, p in enumerate(paragraphs) if _style(p) == "Heading1" and _text(p) == "Abstract")
-    abstract, summary, keywords = paragraphs[abstract_index:abstract_index + 3]
-    if not _text(keywords).startswith("Keywords:"):
-        raise ValueError("The AMI abstract must be one paragraph followed by Keywords")
+    authors = [p for p in paragraphs if _style(p) == "Author"]
+    addresses = [p for p in paragraphs if _style(p) == "Subtitle"]
+    if not authors or not addresses or any(not _text(p).strip() for p in [title, *authors, *addresses]):
+        raise ValueError("The AMI title page needs a title, author and subtitle")
+    headings = [(i, _text(p)) for i, p in enumerate(paragraphs) if _style(p) == "Heading1"]
+    indices = [i for i, name in headings if name == "Abstract"]
+    marked = any(_text(p) == DRAFT_MARKER for p in addresses)
+    if marked != draft:
+        raise ValueError("The protocol draft marker and --draft must occur together")
     body.insertBefore(_article_type(document), title)
-    body.insertBefore(author, address)
-    body.insertBefore(_article_type(document, second_page=True), abstract)
-    body.insertBefore(title.cloneNode(deep=True), abstract)
+    for author in authors:
+        body.insertBefore(author, addresses[0])
+    abstract = summary = keywords = None
+    if draft:
+        forbidden = {"Abstract", "Results", "Discussion", "Conclusion", "Conclusions"}
+        if (len(addresses) != 1 or any(name in forbidden for _, name in headings)
+                or any(_text(p).startswith("Keywords:") for p in paragraphs)):
+            raise ValueError("Draft mode is only for the marked pre-results protocol")
+    else:
+        if len(indices) != 1 or indices[0]+2 >= len(paragraphs):
+            raise ValueError("The final AMI manuscript requires one Abstract")
+        abstract, summary, keywords = paragraphs[indices[0]:indices[0]+3]
+        text = _text(summary).strip()
+        if (not _text(keywords).startswith("Keywords:") or not text
+                or not re.fullmatch(r"Aim:.+Materials and Methods:.+Results:.+Conclusions:.+", text, re.S)):
+            raise ValueError("The AMI abstract must be one structured paragraph followed by Keywords")
+        terms = _text(keywords).removeprefix("Keywords:").split(";")
+        if not 200 <= len(text.split()) <= 250 or len(terms) not in (4, 5) or not all(k.strip() for k in terms):
+            raise ValueError("Expected 200–250 abstract words and 4–5 semicolon-separated keywords")
+        body.insertBefore(_article_type(document, second_page=True), abstract)
+        body.insertBefore(title.cloneNode(deep=True), abstract)
+    for table in body.getElementsByTagNameNS(W, "tbl"):
+        for index, row in enumerate(_children(table, "tr")):
+            props = _prop(row, "trPr", before=("tc",))
+            _attrs(_prop(props, "cantSplit", before=("trHeight", "tblHeader")), val="1")
+            if index == 0:
+                _attrs(_prop(props, "tblHeader"), val="1")
     cell_paragraphs = {p for cell in body.getElementsByTagNameNS(W, "tc") for p in _children(cell, "p")}
+    figure_count = 0
     for paragraph in body.getElementsByTagNameNS(W, "p"):
         original = _style(paragraph)
         if paragraph in cell_paragraphs:
@@ -135,10 +166,22 @@ def _layout(document, source):
             props = _apply_style(paragraph, "MText")
             _attrs(_prop(props, "spacing"), line="276", lineRule="auto")
             _attrs(_prop(props, "ind"), firstLine="0")
+        elif original == "CaptionedFigure":
+            props = _apply_style(paragraph, "CaptionedFigure")
+            _prop(props, "keepNext", before=("spacing", "ind", "jc"))
+            _attrs(_prop(props, "jc"), val="center")
+        elif original == "ImageCaption":
+            figure_count += 1
+            props = _apply_style(paragraph, "MTablecaption")
+            _attrs(_prop(props, "keepNext", before=("spacing", "ind", "jc")), val="0")
+            _prop(props, "keepLines", before=("spacing", "ind", "jc"))
+            if not re.match(r"Figure \d+[.:] ", _text(paragraph)):
+                first = paragraph.getElementsByTagNameNS(W, "t")[0]
+                first.insertBefore(document.createTextNode(f"Figure {figure_count}. "), first.firstChild)
         elif original in STYLE_MAP:
             _apply_style(paragraph, STYLE_MAP[original])
         elif not original or original in {"BodyText", "FirstParagraph", "Compact"}:
-            caption = re.match(r"(?:Table|Figure) \d+\. ", _text(paragraph))
+            caption = re.match(r"(?:Table|Figure) S?\d+\. ", _text(paragraph))
             _apply_style(paragraph, "MTablecaption" if caption else "MText")
 
     template_section = source.getElementsByTagNameNS(W, "sectPr")[-1]
@@ -151,7 +194,7 @@ def _layout(document, source):
     body.appendChild(section)
 
 
-def build(template: Path, output: Path, source: Path) -> None:
+def build(template: Path, output: Path, source: Path, *, draft: bool = False) -> None:
     if output.suffix.lower() != ".docx":
         raise ValueError("Output must be a DOCX path")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -162,7 +205,7 @@ def build(template: Path, output: Path, source: Path) -> None:
         with ZipFile(template) as reference, ZipFile(stage) as manuscript:
             document = minidom.parseString(manuscript.read(DOCUMENT))
             styles = minidom.parseString(manuscript.read(STYLES))
-            _layout(document, minidom.parseString(reference.read(DOCUMENT)))
+            _layout(document, minidom.parseString(reference.read(DOCUMENT)), draft=draft)
             _styling(styles, minidom.parseString(reference.read(STYLES)))
             changed_parts = {DOCUMENT: document.toxml(encoding="utf-8"), STYLES: styles.toxml(encoding="utf-8")}
             with ZipFile(product, "w") as journal:
@@ -171,9 +214,11 @@ def build(template: Path, output: Path, source: Path) -> None:
                                      else manuscript.read(part))
         manifest = json.loads(stage.with_name(stage.stem + "_docx_render_manifest.json").read_bytes())
         manifest["format"] = "ami-docx"
+        manifest["draft"] = draft
         manifest["sources_and_outputs_sha256"].update({
             "template/" + template.name: _sha256(template),
             Path(__file__).name: _sha256(Path(__file__)),
+            "render.py": _sha256(Path(__file__).with_name("render.py")),
             output.name: _sha256(product),
         })
         product.replace(output)
@@ -184,6 +229,8 @@ def build(template: Path, output: Path, source: Path) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--template", type=Path, required=True)
+    parser.add_argument("--input", type=Path, default=Path(__file__).with_name("manuscript.md"))
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--draft", action="store_true", help="Build only the marked pre-results protocol")
     args = parser.parse_args()
-    build(args.template, args.output, Path(__file__).with_name("ami.md"))
+    build(args.template, args.output, args.input, draft=args.draft)

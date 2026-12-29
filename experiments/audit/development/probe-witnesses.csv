@@ -1,0 +1,11 @@
+case,panel,role,arguments_sha256,parent,fixed,result,target,criterion,parent_matches,fixed_matches
+SCORE2 direct,SCORE2 underlying,control,9750a90f1b460450d40ad344d1d569846deee9b1c6981cea212c1c3f346a093b,4.841062758067105,4.841062758067105,same,4.841062758067105,unchanged response,1,1
+SCORE2 marked,SCORE2 access,witness,01981b21c43369b96b604cdf6524fb85fbbcbb40ec24dd414985b7e2292740dd,,4.841062758067105,gained,4.841062758067105,direct calculation when the separate high-risk flag is true,0,1
+SCORE2-OP direct,SCORE2-OP underlying,control,c93d7dc5a5af15221e30684d1b3ffd863327f9eb2e463538d2682042f0150248,14.784747190542081,14.784747190542081,same,14.784747190542081,unchanged response,1,1
+SCORE2-OP marked,SCORE2-OP access,witness,463e2d044a57a6822746c92741b1a1afd7af21a3ee7ed013af1e4d86b7bfb8ee,,14.784747190542081,gained,14.784747190542081,direct calculation when the separate high-risk flag is true,0,1
+outside HDL bands,Framingham table,control,f0061723931c37efcc76dcdf061d805e340fe25120cbc5d628e9bad5346eb44d,4.7,4.7,same,4.7,unchanged response,1,1
+published HDL,Framingham table,witness,85aca0e7dc281d0ce90fb7ecf7c716c432fb9252f4214e12952b46a4629ea2bd,7.3,8.6,up,8.6,"D'Agostino et al. 2013 Table 5, 12 points",0,1
+published points,Framingham default,witness,8af93d8753d8e978350fef2bee3957970cb1646112050f42755eb244cd5617bb,15,8.6,down,8.6,"D'Agostino et al. 2013 Table 5, 12 points",0,1
+unchanged category,SCORE2 products,control,9de047ba384b5f97b41e186210a90b85cf5236bb5bc23a3bda3456369b8f9531,alert-danger,alert-danger,same,alert-danger,unchanged response,1,1
+upper category cut,Framingham default,control,211ceeae658a30b3143f1a5c8556c351c261a4593dbb0b17c5cdaf4428f2ed00,Intermediate,Intermediate,same,Intermediate,unchanged response,1,1
+zero age products,SCORE2 products,witness,609a140e1a139bad85142779507b25829942c6acca9990d96f6960873058bc98,3.9,3.29,down,3.29,zero centered terms; printed female low-region baseline and scales,0,1

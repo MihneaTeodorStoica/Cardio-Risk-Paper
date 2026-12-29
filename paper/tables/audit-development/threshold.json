@@ -1,0 +1,44 @@
+{
+  "example": {
+    "task": "SCORE2",
+    "cell": 1857,
+    "sex": "female",
+    "age": 42,
+    "smoker": false,
+    "region": "high",
+    "hdl_mmol_l": 1.4,
+    "non_hdl_mmol_l": 4.5,
+    "cutoff_percent": 2.5,
+    "systolic_mmhg": [
+      169,
+      170,
+      171
+    ],
+    "unrounded_percent": [
+      2.430721108296237,
+      2.477592347972104,
+      2.5253556506389603
+    ],
+    "tenths_percent": [
+      2.4,
+      2.5,
+      2.5
+    ]
+  },
+  "crossings": {
+    "equations": [
+      "SCORE2",
+      "SCORE2-OP"
+    ],
+    "parameters": "printed",
+    "step_mmhg": 1,
+    "within_cells": 2560,
+    "pressure_pairs": 2401600,
+    "unrounded": 19673,
+    "tenths": 19576,
+    "same_step": 7915,
+    "moved_earlier": 11047,
+    "unrounded_only": 711,
+    "tenths_only": 614
+  }
+}

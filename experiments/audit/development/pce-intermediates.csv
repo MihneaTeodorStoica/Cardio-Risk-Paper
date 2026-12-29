@@ -1,0 +1,5 @@
+case,branch,predictor,products,published,nearest,truncated,full_pp,published_sum_pp,reported_pp,full_tenth,products_tenth,published_tenth,nearest_tenth,truncated_tenth
+0,female/white,-29.676672053,-29.67,-29.67,-29.68,-29.67,2.052230,2.065825,2.1,2.1,2.1,2.1,2.0,2.1
+1,female/african_american,86.167699855,86.16,86.16,86.17,86.16,3.026329,3.003469,3.0,3.0,3.0,3.0,3.0,3.0
+2,male/white,60.699546225,60.70,60.69,60.70,60.69,5.384422,5.334655,5.3,5.4,5.4,5.3,5.4,5.3
+3,male/african_american,18.972797368,18.97,18.97,18.97,18.97,6.073437,6.056996,6.1,6.1,6.1,6.1,6.1,6.1

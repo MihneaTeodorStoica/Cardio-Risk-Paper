@@ -1,0 +1,19 @@
+panel,patch,role,check,n,both,fixed_only,parent_only,neither
+HF interaction,heart-failure,repair,local port at returned precision,42,42,0,0,0
+PCE bands,category-cut,repair,cut rule on fixed reported score,46,46,0,0,0
+PCE numeric,category-cut,control,local port at returned precision,46,40,0,0,6
+SCORE2 steps,unit-steps,repair,local port at returned precision,40,0,40,0,0
+SCORE2-OP centers,unit-steps,repair,local port at returned precision,40,0,0,0,40
+SCORE2-OP scales,low-region,repair,local port at returned precision,40,10,30,0,0
+age guard,age-guard,repair,local port at returned precision,46,46,0,0,0
+age numeric,age-gap,control,local port at returned precision,46,46,0,0,0
+diabetes type,diabetes-type,repair,local port at returned precision,103,103,0,0,0
+female terms,female-terms,repair,local port at returned precision,44,22,22,0,0
+fractional age,age-gap,repair,cut rule on fixed reported score,46,46,0,0,0
+lipid order,lipid-order,repair,local port at returned precision,46,46,0,0,0
+male terms,female-terms,control,local port at returned precision,22,22,0,0,0
+mixed ages,batch-index,repair,local port at returned precision,50,50,0,0,0
+numeric smoking,heart-failure,control,local port at returned precision,50,50,0,0,0
+positive lipids,positive-lipids,repair,local port at returned precision,46,46,0,0,0
+pressure guard,pressure-guard,repair,local port at returned precision,46,46,0,0,0
+younger scales,low-region,control,local port at returned precision,40,40,0,0,0

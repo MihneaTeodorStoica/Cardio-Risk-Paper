@@ -1,0 +1,840 @@
+panel,patch,bank,field,role,kind,task,call,entered,before,after,direction,change_pp,alarm
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:interior,d88ee3eb30e7a32e1e7beffd35775f21650ca88e75909eb6a9c8486d38e795eb,1.6248956925819162,1.6248956925819162,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:age:30:+0,5dea3f10f053e1937b92f9a90d4a4e3da027794eb210ac3f1c47b9d1cd6e32a0,0.22546098021029715,0.22546098021029715,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:age:30:+1,6ed01fd833771f6bb55a1ca46416d65b6a37ef5d488f9670f58a96cb69e99fc1,0.24489625546937122,0.24489625546937122,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:age:79:-1,2b8b66a907bb22c6fd30c4d9501fbe093da253975d092f170fbda5b6b4a0eb90,10.772746214961682,10.772746214961682,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:age:79:+0,970186a8037851d793c3b2734baa9ce44d468ae6ebd045f5d56c02429b641969,11.59571605589116,11.59571605589116,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:sbp:90:+0,1fc0ecee6a7295312042e15392250ff4807d84c3c26ec692d5a813e2c02c22e5,1.3522013545667577,1.3522013545667577,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:sbp:200:+0,74263828eb92fd82a68fd33b6fd1aecd44b0badd91e155008a39cede5d96b070,4.336488464658464,4.336488464658464,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:smoker:flip,d4704b2ab83c14faa6fad47d5f05361a53947167b57bcec8ba7e14664ea651a2,2.9090160736805806,2.9090160736805806,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:diabetes:flip,06ec9d423c5d6c5b04c00331eafb8d912df32c674f9a6c71b884030ac7bd0a5c,4.612455126069544,4.612455126069544,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:bp_treated:flip,a08799baa0fcb524ad940d2df83732d6c10123da8de2cb576e3fcf001572d997,2.1383645970240006,2.1383645970240006,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:egfr:15:+0,e6c3cc0659b80bdcf0865de3a6482b56a5cd11090a5099aafbb39afd9df726ed,15.087419361447315,15.087419361447315,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:egfr:150:+0,8d3ee48ca45286efbc9a5a39a16b38d8da7541bc4b7e1b1cf9e169bb493eb917,1.2691710304473076,1.2691710304473076,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:bmi:18.5:+0,b317b24369ad7fa225e241f78be790bf77e396edc09acf880f37b756ff9c560c,1.64992912586152,1.64992912586152,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:interior,459cbf5af3ac19bcd416ccf087471f560d79b955a6d2b0b8d8472fd17d2ec74f,2.2257463874241257,2.2257463874241257,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:age:30:+0,7f41444782cbd1c7379c2493bdbaccbdde93d748a6a150953efadb8ddea25f42,0.33217148229456983,0.33217148229456983,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:age:30:+1,1e9a9568639b899dba33622a8d3a505558b8d4302df70057ba5476bd299e6482,0.3597581272300508,0.3597581272300508,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:age:79:-1,285a226dfdd5e1afefa1d58d839ba549ea88ecc6fbc7fa418c5941e53c1eabda,13.456428315116199,13.456428315116199,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:age:79:+0,da8b07e5974d8441fe6f8bb9d521bdbc2a41a882252d8f7ed3c00e1bd126d0e3,14.416320648823966,14.416320648823966,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:sbp:90:+0,0033be13d484e8b22d64e7e30f44b302e10ac59483972cfb05b84de338c2b6cd,2.2753630712728943,2.2753630712728943,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:sbp:200:+0,d76bf75424fd2139c84593eb0c0333f0024ec529238deeb1d9362af49e0c9269,6.022011954069144,6.022011954069144,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:smoker:flip,6f99ddbbed1b76fe1da1e9a1f4d8eb5bc84c37a4a21fd68fda7e8aa054b455f8,3.6749867795628157,3.6749867795628157,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:diabetes:flip,184f78dce7dacfd335100d4d00633626f69f03b07a100a2d3d8c14aed14d94cb,5.580950570904037,5.580950570904037,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:bp_treated:flip,34a3d6b2ef5650ea50be018676929d15b1a4959f5e497807f5d2d09977e872d8,2.869809499831093,2.869809499831093,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:egfr:15:+0,8263acb5703d9bea878330f651219d993bd77494875d022935c335184aeac950,16.62021064624015,16.62021064624015,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:egfr:150:+0,800824e7d6b59cfa1234b0e0d54134ffcf4f7db6ecaad8df226cd2d15d0adeda,1.9920367553396865,1.9920367553396865,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:bmi:18.5:+0,f89a6b438ec6487c39445fa97169e63110838e4b547081f13cdeac30b4c0a06d,2.4647747881341826,2.4647747881341826,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:0:low:low,0d0bab255ab3d8afb1e8d660d2064d9710d3032c2892fe71a56ae8fdbf2d5ae7,0.12584722360490463,0.12584722360490463,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:0:low:high,9e79738a0877b7efd95e235aece7ceaee4af5c5f9793c2535eaeadf4a98d4f7d,1.1451109056259365,1.1451109056259365,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:0:high:low,9891adb6c640cde24760f6bc3229843d14cd0530d0db26e18e95e579118aac87,14.141370515119151,14.141370515119151,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:0:high:high,96a676e359743c1ad160471a87733057179f8d680ac9c79ad6e42bea07a5b15b,15.808537079711282,15.808537079711282,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:1:low:low,6c29431b48d09b6445781c1d98f6245a1d96866053203da323550cc61a26d3f8,3.1749411391126388,3.1749411391126388,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:1:low:high,c85490b15f1b8a0d58b06b13fb2ef74cf9970e0a552b0da78662409a3126092c,16.234934568558995,16.234934568558995,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:1:high:low,5043743e6acf29392cec70025515da1f4ce9a6915763648aa8f3409ae1a7282a,29.57833520064288,29.57833520064288,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:0:corner:1:high:high,3808cab8f5230bf2d189a2be2d6a1556b511a37a94f83d7b0bb93a0d2d2081b8,23.539676141071904,23.539676141071904,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:0:low:low,8b67ab72dda3ccda47d2066ad9baeecb4039993c49d7398fc123b5ed6017ea78,0.19796445084252126,0.19796445084252126,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:0:low:high,f0196df734e151ac7b227cf402c6e1fe13dc649f7169f83f21650d002e0f3634,2.149628592446347,2.149628592446347,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:0:high:low,d09110b7dca442f155070c0646498dcee6b120f477698bdae7f53ed474c022aa,23.244556829086633,23.244556829086633,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:0:high:high,24ac440d004eb7f995db04acb68ab6dfbf9eac4dc1f334756daf0984e7320d0d,16.348413352116356,16.348413352116356,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:1:low:low,719989b39437474cbfd985bdec5c290b3b0b4bbce87dbdd0fb252d1d0c152281,3.428408399966269,3.428408399966269,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:1:low:high,f390975968d723d09979600c2fe72a2595f0addbde61558487a22d3be1f9e071,23.912994874610966,23.912994874610966,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:1:high:low,b9e2ea924142669ca7a7ca5db8982650d61c28da53ce77e7c59be570a417a9cf,38.06558769909851,38.06558769909851,same,0.0,0
+HF interaction,heart-failure,hf,score,repair,arithmetic,PREVENT-HF,paired:1:corner:1:high:high,542ee59f6c163da5030a2b780c0d70f5695eb4919fe5c5db8052f19cd47bfa43,24.07228711152944,24.07228711152944,same,0.0,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:interior,59636c91c684d2a5dbe812533db8b55bddee84dd38f8b8bff2a22c1db83ff37e,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:age:40:+0,2e27ed6882f3717a6f90dc8f29eb0c21bff0283a02bdf2bb1dd2943724c73e99,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:age:40:+1,90ad29360459416393675ad17b58ff6d335733684b5bf418eee64ee1ecb0a487,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:age:79:-1,a34957527be4af653b890bf3864842cc3db5369e5d7f2f45d7ce4995c6d2af07,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:age:79:+0,3b4693a61810b9be85e81f11af69311a276d30cf132d8ae55cc45fee8d2ffdd8,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:sbp:90:+0,2c49011fa5f5f2f22c4986d0ab54e21d82ec1bc137756adbd65a32754f756b6c,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:sbp:200:+0,5d9188afa3677b14cdbe21bad77027bb9aca26e0703d9eeb6d0e9185186da53b,borderline,borderline,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:smoker:flip,211fe6facdf44ab74c19546d007bf6cb376b8c749f494a7d504aec54497c0eab,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:diabetes:flip,334426a1e92c9513aeb70363ad2fb605d9d0104cf23d9403f0b3a561a1f75e5b,borderline,borderline,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:bp_treated:flip,660e54c02ff98423f91a71908223dde9a965a3e19f9518a5acbf60fd752485bb,borderline,borderline,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:total_chol:131:+0,ddacb297f34e489f479821fd6114a2845423272c6ddbe87c85795bee680e65a3,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:total_chol:319:+0,0342d5e175f5f4736f2c156739cebcb9faa15c075d7534e93a1d97dac983f0f3,borderline,borderline,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:hdl_chol:21:+0,7c9d534bc2c1915c48f4590b5ba0d798029346eee8f04871cc1d7836f6c5b36e,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:hdl_chol:99:+0,6f85fea831ccb247bb220b8070dc662bbc3662537dbe413e6d9188dcd76cd218,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:race:african_american,3bcacd4fd9eee778ad4cf5b8e83b529c13813694f67134886170d526d89fbf06,borderline,borderline,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:interior,a98f875993a32a96873b4bf8d766852057289350c0a8ca942cfb6f7692e11152,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:age:40:+0,29b2ac092963b425ea6ec6cb4d25020ccb476068e3e4d0e35ac197948670ecbd,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:age:40:+1,0b0c2fa4578b20dcc5508abe1ae6e9857653560071ad21a09ecf784d26b14ea0,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:age:79:-1,14df58deb1747be94141e49cc16f84077a354b254770044adebdf8d1aa0e03d2,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:age:79:+0,41005808d7957c7123ed13cdf8b9fb9e882a6e4ee3fc54049794051c711b1d2f,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:sbp:90:+0,17da7cecef0e321dab50fc4f2a3fdc1e9e5240ab9806ae3eb5949e676c9910ba,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:sbp:200:+0,324ac157fc5428abb5de3149b554d4959e5c30c378f138657fb154f369ad5059,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:smoker:flip,0a37bd9cbf4dab3beaa7708e31cc7b294c6721ba830836143e2a5f2dfc0dedef,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:diabetes:flip,2f74d8e889982b3cbcdce2d147da60596bcbf1c83b5875d070ceae794baa0517,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:bp_treated:flip,17a15ecf3bce0408000bf94361bd52d98ee2b5bd5032878aaf6f6b2f6335f65b,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:total_chol:131:+0,e43d1c6f7e6edc7911404b0473e6d38555ea7bfe3e9525a9d22f6718080dbc15,borderline,borderline,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:total_chol:319:+0,aa40ba190f2059bad330d4f85ab2f9653e27bd1c81ad656e58f587b158d88a99,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:hdl_chol:21:+0,bba9f609451e737cb63c3e56bd6817acbebc502332c59a7233d1638f0f803e04,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:hdl_chol:99:+0,6521c2c07254f9a7bc34fd84a897c7e2459627d1e8c7a3869107a2eac77560fb,borderline,borderline,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:race:african_american,d9c6fe524bbeb0bfaf81f900a750db160a6679f1ce4ceff620fcaaefe369c968,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:0:low:low,2303bd4d5c26929789ae1a195ecd85df62d52b06582cd7761c247c418cbb5208,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:0:low:high,c9bdd0d1007af64c6807a1dcacc585435936ab7289b25f85562b2c2ea89afb64,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:0:high:low,aad28a4adac639e61cde2b698ae21172ab3d3fff1459fdd6edca2badb2938029,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:0:high:high,17e1e316f6cf58d9daeaa95cce0aa64d5979fa52917dc2ec9d3a0b0b78f8b3c9,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:1:low:low,3e961da3c374a4e8a8071ebc929a291aa3cbced375cbf5479c0d08ecd5921ff5,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:1:low:high,129f7c89cf890d0f5fab02414f99ba23e7752d32ba3b786d0261298df692fefb,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:1:high:low,d288348b45596a2e63b9222058af3bd0c409e584229bb2f72ae14e5f40b3a6d9,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:0:corner:1:high:high,b578fa86b54d0ad1717d1c6bc230a6f15d6fc9d311bc3cb56d03db5b2cafaa1d,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:0:low:low,be95727dbe2ad48b28b3e6710ed808934085380dd4c24fd36d4ed67abb00403f,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:0:low:high,5942349735b9b19113c93e568f17e1de50338746a4d88519221d67253ce5398e,low,low,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:0:high:low,541e7434778538a960a4af032d23d84ef8fc6ea65f453d96213db27461767ed2,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:0:high:high,09a0789e9950f7f7373ebc14e8c75ba447cd971eb7ea244612b1c39667dda7a6,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:1:low:low,9423c4d39f4f81f455ec1444570c75ecaef8db6078d5cdd03cf424d06294c562,intermediate,intermediate,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:1:low:high,31e3730a29868b18acc35422920dbb5c67e795b372dff25f6f20b52f7bd70308,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:1:high:low,29bc0c32a468d7fc5857ae18fd2212100ce414d36a24cbd86b1ac0907ffe8237,high,high,same,,0
+PCE bands,category-cut,pce,band,repair,category,PCE-2013,paired:1:corner:1:high:high,e33a85fe2f90a29c498e409d8945f60fd0143a333203339ccf4a120db909882d,high,high,same,,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:interior,59636c91c684d2a5dbe812533db8b55bddee84dd38f8b8bff2a22c1db83ff37e,3.9,3.9,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:age:40:+0,2e27ed6882f3717a6f90dc8f29eb0c21bff0283a02bdf2bb1dd2943724c73e99,0.8,0.8,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:age:40:+1,90ad29360459416393675ad17b58ff6d335733684b5bf418eee64ee1ecb0a487,0.8,0.8,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:age:79:-1,a34957527be4af653b890bf3864842cc3db5369e5d7f2f45d7ce4995c6d2af07,27.2,27.2,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:age:79:+0,3b4693a61810b9be85e81f11af69311a276d30cf132d8ae55cc45fee8d2ffdd8,29.9,29.9,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:sbp:90:+0,2c49011fa5f5f2f22c4986d0ab54e21d82ec1bc137756adbd65a32754f756b6c,1.6,1.6,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:sbp:200:+0,5d9188afa3677b14cdbe21bad77027bb9aca26e0703d9eeb6d0e9185186da53b,7.2,7.2,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:smoker:flip,211fe6facdf44ab74c19546d007bf6cb376b8c749f494a7d504aec54497c0eab,8.4,8.4,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:diabetes:flip,334426a1e92c9513aeb70363ad2fb605d9d0104cf23d9403f0b3a561a1f75e5b,7.4,7.4,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:bp_treated:flip,660e54c02ff98423f91a71908223dde9a965a3e19f9518a5acbf60fd752485bb,5.3,5.3,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:total_chol:131:+0,ddacb297f34e489f479821fd6114a2845423272c6ddbe87c85795bee680e65a3,2.5,2.5,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:total_chol:319:+0,0342d5e175f5f4736f2c156739cebcb9faa15c075d7534e93a1d97dac983f0f3,5.2,5.2,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:hdl_chol:21:+0,7c9d534bc2c1915c48f4590b5ba0d798029346eee8f04871cc1d7836f6c5b36e,8.3,8.3,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:hdl_chol:99:+0,6f85fea831ccb247bb220b8070dc662bbc3662537dbe413e6d9188dcd76cd218,2.7,2.7,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:race:african_american,3bcacd4fd9eee778ad4cf5b8e83b529c13813694f67134886170d526d89fbf06,7.1,7.1,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:interior,a98f875993a32a96873b4bf8d766852057289350c0a8ca942cfb6f7692e11152,9.5,9.5,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:age:40:+0,29b2ac092963b425ea6ec6cb4d25020ccb476068e3e4d0e35ac197948670ecbd,1.3,1.3,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:age:40:+1,0b0c2fa4578b20dcc5508abe1ae6e9857653560071ad21a09ecf784d26b14ea0,1.5,1.5,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:age:79:-1,14df58deb1747be94141e49cc16f84077a354b254770044adebdf8d1aa0e03d2,34.5,34.5,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:age:79:+0,41005808d7957c7123ed13cdf8b9fb9e882a6e4ee3fc54049794051c711b1d2f,36.4,36.4,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:sbp:90:+0,17da7cecef0e321dab50fc4f2a3fdc1e9e5240ab9806ae3eb5949e676c9910ba,4.2,4.2,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:sbp:200:+0,324ac157fc5428abb5de3149b554d4959e5c30c378f138657fb154f369ad5059,16.2,16.2,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:smoker:flip,0a37bd9cbf4dab3beaa7708e31cc7b294c6721ba830836143e2a5f2dfc0dedef,15.5,15.5,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:diabetes:flip,2f74d8e889982b3cbcdce2d147da60596bcbf1c83b5875d070ceae794baa0517,17.6,17.6,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:bp_treated:flip,17a15ecf3bce0408000bf94361bd52d98ee2b5bd5032878aaf6f6b2f6335f65b,11.2,11.2,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:total_chol:131:+0,e43d1c6f7e6edc7911404b0473e6d38555ea7bfe3e9525a9d22f6718080dbc15,5.7,5.7,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:total_chol:319:+0,aa40ba190f2059bad330d4f85ab2f9653e27bd1c81ad656e58f587b158d88a99,13.2,13.2,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:hdl_chol:21:+0,bba9f609451e737cb63c3e56bd6817acbebc502332c59a7233d1638f0f803e04,20.3,20.3,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:hdl_chol:99:+0,6521c2c07254f9a7bc34fd84a897c7e2459627d1e8c7a3869107a2eac77560fb,6.6,6.6,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:race:african_american,d9c6fe524bbeb0bfaf81f900a750db160a6679f1ce4ceff620fcaaefe369c968,9.6,9.6,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:0:low:low,2303bd4d5c26929789ae1a195ecd85df62d52b06582cd7761c247c418cbb5208,0.3,0.3,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:0:low:high,c9bdd0d1007af64c6807a1dcacc585435936ab7289b25f85562b2c2ea89afb64,1.5,1.5,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:0:high:low,aad28a4adac639e61cde2b698ae21172ab3d3fff1459fdd6edca2badb2938029,13.0,13.0,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:0:high:high,17e1e316f6cf58d9daeaa95cce0aa64d5979fa52917dc2ec9d3a0b0b78f8b3c9,48.6,48.6,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:1:low:low,3e961da3c374a4e8a8071ebc929a291aa3cbced375cbf5479c0d08ecd5921ff5,0.9,0.9,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:1:low:high,129f7c89cf890d0f5fab02414f99ba23e7752d32ba3b786d0261298df692fefb,53.6,53.6,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:1:high:low,d288348b45596a2e63b9222058af3bd0c409e584229bb2f72ae14e5f40b3a6d9,52.7,52.7,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:0:corner:1:high:high,b578fa86b54d0ad1717d1c6bc230a6f15d6fc9d311bc3cb56d03db5b2cafaa1d,85.5,85.5,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:0:low:low,be95727dbe2ad48b28b3e6710ed808934085380dd4c24fd36d4ed67abb00403f,0.6,0.6,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:0:low:high,5942349735b9b19113c93e568f17e1de50338746a4d88519221d67253ce5398e,2.4,2.4,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:0:high:low,541e7434778538a960a4af032d23d84ef8fc6ea65f453d96213db27461767ed2,17.7,17.7,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:0:high:high,09a0789e9950f7f7373ebc14e8c75ba447cd971eb7ea244612b1c39667dda7a6,55.0,55.0,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:1:low:low,9423c4d39f4f81f455ec1444570c75ecaef8db6078d5cdd03cf424d06294c562,8.3,8.3,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:1:low:high,31e3730a29868b18acc35422920dbb5c67e795b372dff25f6f20b52f7bd70308,33.1,33.1,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:1:high:low,29bc0c32a468d7fc5857ae18fd2212100ce414d36a24cbd86b1ac0907ffe8237,37.3,37.3,same,0.0,0
+PCE numeric,category-cut,pce,score,control,category,PCE-2013,paired:1:corner:1:high:high,e33a85fe2f90a29c498e409d8945f60fd0143a333203339ccf4a120db909882d,88.4,88.4,same,0.0,0
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:interior,4f77d7007205412e95628722936296f3bfb6d23a057edbefea9bfba8b02ab4d3,98.2,2.6,down,-95.60000000000001,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:age:40:+0,324ab01b29592dfa97a2f99df2b6a7d5dcf736dad054733986abb1c02499d29f,98.2,1.1,down,-97.10000000000001,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:age:40:+1,3a13902c00d4da1cd12c662700994504b2077a11ab36d1a9ea38b1b852489596,98.2,1.1,down,-97.10000000000001,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:age:69:-1,434244b5b3e52e3ae1b7ffbef8b7e32082a6a5c0ee709cafacfe994ec66110e6,90.8,6.5,down,-84.3,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:age:69:+0,2467ba2df6d9fbe9550cef53eb3e2f7dc16940064901110ae8488c05e34eb7c1,87.3,6.9,down,-80.39999999999999,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:sbp:90:+0,d79d078a05fe1fb3f95c5fa9be31a85ffa8b6b2272eabbdea7907cb2657a79b7,0,1.4,up,1.4,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:sbp:200:+0,8bbf1a636d556600a16abdd58cdac01f3dfa590df8bbd6cdbbef26205f498e0f,98.2,5.1,down,-93.10000000000001,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:smoker:flip,ba5e5f26499d077cc87f800b1fceedd0733e53f7f09931bcace9c719626b6e67,98.2,4.9,down,-93.3,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:total_chol:131:+0,2d98a80af15da767ec75a5bcd837366cee0cd298720c9d5f35c441689b0fff33,98.2,2.1,down,-96.10000000000001,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:total_chol:319:+0,990994cdd939a5ceab9d7f5b86d34b76171dad5acc24627fdb2e9d942d5dd14f,98.2,3.3,down,-94.9,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:hdl_chol:21:+0,89ec10b191c842b247a3ac19475bd03b3d1e617135a1399801b7bf903b42eaf2,98.2,4.2,down,-94.0,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:hdl_chol:99:+0,9a6790fe0595d5537df1ff4253bb1a2295ff80a70c12b732e8e71c056beb0851,98.2,1.7,down,-96.5,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:interior,5af95c8ac6e4a4bcfd72d477f8cc7410dc48923e67199a6662154c5be49315f0,99.6,4.1,down,-95.5,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:age:40:+0,08bf89989533b3481f3971eb555915dc776932afcf1dce2289aca7cf84cd0473,99.6,1.9,down,-97.69999999999999,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:age:40:+1,520d09535e40595caeaf37c617518498aa41225804f50c35382e3e8e7e77cec0,99.6,2,down,-97.6,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:age:69:-1,eae7f0aa8d73a0cbc0cffd15caef24e8e274a1be97647b07adf65eb063f5f58f,85.8,8.7,down,-77.1,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:age:69:+0,2d265408c0917789ee53c482caf58577aa4062c7a2bdd01583f946d51eda7b8b,80.3,9.2,down,-71.1,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:sbp:90:+0,97084b790256a8aef05c8749c9623fe703d222bcf3fd935c91312c32d4cb447e,0,2.2,up,2.2,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:sbp:200:+0,097b5e359cd08ea422763e592110a6a2a81a1dbaca4ad7cc2b8fc2c1215866d0,99.6,7.7,down,-91.89999999999999,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:smoker:flip,39794890d4ef781406a7a736fc5bbc6bf6d4833b5f00c994f099f4a63213b05c,99.6,6.8,down,-92.8,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:total_chol:131:+0,a65a6f777f22d86a7e81bde3d6e2acdbb1069a4bd17566103a0a211461f67d08,99.6,3,down,-96.6,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:total_chol:319:+0,042fdfcb899081a32044146261c84b16ad2b7acf27ed78c9091391c5a3c15392,99.6,5.7,down,-93.89999999999999,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:hdl_chol:21:+0,c0948100b202d6eb61f679990df97b3ba6590b0b5773bc71902857890d7c002d,99.6,6.6,down,-93.0,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:hdl_chol:99:+0,a5e6a327d63ce5fdba3d1ff3a735090800a2ba5ad5cb567967f0b5a648f63368,99.6,2.6,down,-97.0,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:0:low:low,bbf1c5b749ade176dc733a77857c246a98b3721043b2932e4c27a714a829b7bf,0,0.5,up,0.5,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:0:low:high,01e987777993cb5d1b61f52f0998f47bf8e7bafb441abd521be80a41e1d6c472,98.2,2.4,down,-95.8,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:0:high:low,cb9031c8b1269a3bf62bc03281659184b2c7f31ea3aa095a99083112b53e66b1,16.1,4.2,down,-11.900000000000002,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:0:high:high,7d653e0a85e3954181860dad40f1944637199d9990d827e054eca03ed87c5852,98.2,11.2,down,-87.0,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:1:low:low,7014c5a13c8584ed606cf0060bd2c309d78c59b72d842db982d5e243da45d1b8,0,1.1,up,1.1,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:1:low:high,002150870304e1ceb45f8d39c0305880cdb19fb01b62e2ece9ff0c3e2bae8fff,98.2,5.5,down,-92.7,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:1:high:low,f5a2ba62e7ced886eb193a7e43477f67903b98c993fd49466e825d033b48c281,14.1,6.2,down,-7.8999999999999995,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:0:corner:1:high:high,40a796138ff5131022817d0b820aa9d450fa3b4a22ff39838aed4ae91bb87401,98.2,16.3,down,-81.9,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:0:low:low,97fdbe7bc672b55c014c09e545fc254924cf2d6c057fcf01da0cabfc03315087,0,0.9,up,0.9,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:0:low:high,732a83a79c0b971591edcbfc50fe73adaed46380454bfa75466c8aa35532f4a6,99.6,4.2,down,-95.39999999999999,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:0:high:low,50d0376b470ac90818b5e77d2918b55792490798858b8a6c23d89da6fe55b5d5,20,5.8,down,-14.2,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:0:high:high,5beb67eb025c77bc783502d9ff7d055a56db33fbff127fb2d18d52116930998d,99.6,14.4,down,-85.19999999999999,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:1:low:low,3fcf403c084eda7bc4989eedf4895d42842d0e4be33d4548698fad30fe381b4b,0,1.7,up,1.7,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:1:low:high,410b11fb3562d29c25da316559b3be95d656af9c43408c5f8834650b79beb00c,99.6,8,down,-91.6,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:1:high:low,2196e1e20c41931c8abd05af6126a37c7359a7cd53262baa1750ca21735e3500,19,8.2,down,-10.8,1
+SCORE2 steps,unit-steps,low,score,repair,arithmetic,SCORE2,paired:1:corner:1:high:high,0257ebdbf53391d21e7ff90e8b8391af013e7e8505130715bd67fc9d067bf507,99.6,19.8,down,-79.8,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:interior,7e190d367cd95ababf1c8bab38e348c5127c5471169a27d8162b88d549521e26,45,16.9,down,-28.1,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:70:+0,0650ac64bb7950154926ab2d21b89dc4fc4aadf1250d8da5a80ca9834621e5c4,26.5,8.3,down,-18.2,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:70:+1,c89dcd54e63785b7ce090d853a0486eefc7638396e59e26845e6c7fbd45942aa,28.3,9,down,-19.3,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:89:-1,d322050169c712244224e22421c06e99757617fce7eaef1ad7858ca7379d46c0,68.7,32.7,down,-36.0,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:89:+0,42df65db295d7587abfba9ab1792a4323134697d39d3576cb0a2e717ecccebb7,71.4,35,down,-36.400000000000006,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:sbp:90:+0,1f8efe9b4e0cb4f4d891d8aa8d20eda7658df3dda3c83ccb85b3fd2d31fe1767,40.4,11.3,down,-29.099999999999998,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:sbp:200:+0,ccacc2baebb8cb3e910e9777b29ddf003a89d80022af431d89906b4dd1c74d4b,49.9,24.9,down,-25.0,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:smoker:flip,c8eb95b474f583b7fa9042bd429726a1c01bb0a8544026e700208d8e563c80c4,45.3,23,down,-22.299999999999997,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:total_chol:131:+0,59bb3f6dd727d2f650ebe6a34216a2489becfbbc3777734b63d1b1846fb9c205,41.6,14.9,down,-26.700000000000003,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:total_chol:319:+0,82e9b94e12aafd9ebf01ff86b8048ad0bedad0056c857f57fe18e567c417eac4,48.6,19.1,down,-29.5,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:hdl_chol:21:+0,9333c3fac40efbf1e45b2c98d6450acecf531c77794dfa97f0b74d32108a5998,45.4,20.5,down,-24.9,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:hdl_chol:99:+0,bc757af440c486b221cdf6f7a05ab8b05bb36df0d1a3d62bbe772e0e34bfb603,44.7,13.9,down,-30.800000000000004,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:interior,94a0f92626e48e5a28f2e2ee46e73845052ee9be7d764e367450ca79801a5e95,46.4,19.8,down,-26.599999999999998,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:70:+0,9d5003968ed2bbd71091c48906dad7d46f66d75e14bbb6dbcc30de5ff2f6afac,29.4,10,down,-19.4,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:70:+1,3fc70be28b832db9c43b9f0e52c5531e1439bd47a9b2c6362d23ece2a21d328b,31,10.9,down,-20.1,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:89:-1,19050ef5baa38952c708d78f352edc874c3c6b5b4a24603d8a41bdce665ac377,67.3,36.9,down,-30.4,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:89:+0,d72c69dffecd67fee76cc2cda1d6143a29f0642c219d930bf81e6611c4fa46e5,69.7,39.3,down,-30.400000000000006,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:sbp:90:+0,49f832c7f291facc0050e4f0318e360a2b507cc36e315768ecf8cde4acdf8c9c,46.6,13.5,down,-33.1,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:sbp:200:+0,3ffc350fc9a4ee7845f08075528d3cc49e98c6fde41e3a9614894a8d8f94c460,46.2,28.5,down,-17.700000000000003,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:smoker:flip,ffa407f05c605fcfd5c391a28de1e40a8b25d56ebf65defa140b133766628e0e,41.9,24.5,down,-17.4,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:total_chol:131:+0,b234517eea7d2391ad0737762e6bbeaae81c34bec16d197bcf4d695f63596cda,51.7,17.8,down,-33.900000000000006,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:total_chol:319:+0,9b4970eac38de2c6cee4085e46a006d209ef123f1972899900e73fe0c6c5ba93,41.4,22,down,-19.4,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:hdl_chol:21:+0,dd753394896ba404ae527ab733847979b42d2a0da8909408f11a9d2f50514173,53.2,26.7,down,-26.500000000000004,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:hdl_chol:99:+0,896af4897d6a0869259c3ad08495df8feed14584e5c555f3402be82cc3f9cef3,40,14.5,down,-25.5,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:low:low,a2c48859420a598126ee1b68bb93041a922996f6aef99fa16180a4655253346c,19.6,4.5,down,-15.100000000000001,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:low:high,9bd418a994a74a5e98dcbf2a03e6e695d47ad9949b0335abdb71436dc5028106,35.3,15.1,down,-20.199999999999996,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:high:low,53c399ed48995aad4d7314042c0757aa226e5fa2c5d90ccf47fa9ddb00b689bc,74.1,29.4,down,-44.699999999999996,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:high:high,0c461c69b5379ce58a351105553aba1de2948d4535fe129e1306752ab7fb021a,68.5,41.2,down,-27.299999999999997,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:low:low,4e36727ba9187d29546df0830293d568c32e9e44e0d4b74d147fb98d2c876595,24.2,7.9,down,-16.299999999999997,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:low:high,da5b503e0d7c7c6607a35ece413a37bb91d70b1690cdbec65f718d9a46aeff93,42.5,25.2,down,-17.3,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:high:low,513aa12dc82ed10ea0df49e119dc891d29109097622e601ab9dda5bbc4d981dd,65.1,31.6,down,-33.49999999999999,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:high:high,7a84836dee844473dcc9759ce436a118ec8802b40c6c3ac66e5f87da4d5d087f,59.4,43.9,down,-15.5,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:low:low,c6cd63a93d3a6e2c299540273e728ceebb8ed2ccab83249a65b853b718b47037,23,5.1,down,-17.9,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:low:high,d3cd2f49f3ad2ee08972ad3927053561b7cf0365af7d5558caf07d24bef211eb,37.1,19.4,down,-17.700000000000003,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:high:low,0aebb684811df409b831dc68f8fde7336ecc42c2889936b14877463747561c43,81.1,36.6,down,-44.49999999999999,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:high:high,6d74d79574a84c974a9c4d9c403be0dbfd6aabdc141040832a84c26591d5720e,57.4,42.2,down,-15.199999999999996,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:low:low,66137ddc25f109a98cabed48d2b6b936451859f2c4282dde3641ed20219043ec,25.6,8.3,down,-17.3,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:low:high,b6e68106930365b337cd6e8fe29ac31a1e50ee3384c59b52ac84b585a4039093,40.9,30.2,down,-10.7,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:high:low,8152102ac4085739ea4d1d76d68e878daa3d9685c3dee204975e5223413e6720,66,35.2,down,-30.799999999999997,1
+SCORE2-OP centers,unit-steps,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:high:high,934274e142124b5ce0ed635b5980357c1108fd3683bc7000fc60bcab8183d59e,42.5,40.6,down,-1.8999999999999986,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:interior,7e190d367cd95ababf1c8bab38e348c5127c5471169a27d8162b88d549521e26,13.0,14.0,up,1.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:70:+0,0650ac64bb7950154926ab2d21b89dc4fc4aadf1250d8da5a80ca9834621e5c4,7.0,7.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:70:+1,c89dcd54e63785b7ce090d853a0486eefc7638396e59e26845e6c7fbd45942aa,8.0,7.0,down,-1.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:89:-1,d322050169c712244224e22421c06e99757617fce7eaef1ad7858ca7379d46c0,22.0,27.0,up,5.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:age:89:+0,42df65db295d7587abfba9ab1792a4323134697d39d3576cb0a2e717ecccebb7,24.0,29.0,up,5.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:sbp:90:+0,1f8efe9b4e0cb4f4d891d8aa8d20eda7658df3dda3c83ccb85b3fd2d31fe1767,9.0,9.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:sbp:200:+0,ccacc2baebb8cb3e910e9777b29ddf003a89d80022af431d89906b4dd1c74d4b,18.0,20.0,up,2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:smoker:flip,c8eb95b474f583b7fa9042bd429726a1c01bb0a8544026e700208d8e563c80c4,17.0,19.0,up,2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:total_chol:131:+0,59bb3f6dd727d2f650ebe6a34216a2489becfbbc3777734b63d1b1846fb9c205,12.0,12.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:total_chol:319:+0,82e9b94e12aafd9ebf01ff86b8048ad0bedad0056c857f57fe18e567c417eac4,14.0,16.0,up,2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:hdl_chol:21:+0,9333c3fac40efbf1e45b2c98d6450acecf531c77794dfa97f0b74d32108a5998,15.0,17.0,up,2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:hdl_chol:99:+0,bc757af440c486b221cdf6f7a05ab8b05bb36df0d1a3d62bbe772e0e34bfb603,11.0,11.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:interior,94a0f92626e48e5a28f2e2ee46e73845052ee9be7d764e367450ca79801a5e95,18.0,18.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:70:+0,9d5003968ed2bbd71091c48906dad7d46f66d75e14bbb6dbcc30de5ff2f6afac,11.0,9.0,down,-2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:70:+1,3fc70be28b832db9c43b9f0e52c5531e1439bd47a9b2c6362d23ece2a21d328b,12.0,10.0,down,-2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:89:-1,19050ef5baa38952c708d78f352edc874c3c6b5b4a24603d8a41bdce665ac377,29.0,32.0,up,3.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:age:89:+0,d72c69dffecd67fee76cc2cda1d6143a29f0642c219d930bf81e6611c4fa46e5,31.0,34.0,up,3.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:sbp:90:+0,49f832c7f291facc0050e4f0318e360a2b507cc36e315768ecf8cde4acdf8c9c,14.0,12.0,down,-2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:sbp:200:+0,3ffc350fc9a4ee7845f08075528d3cc49e98c6fde41e3a9614894a8d8f94c460,24.0,26.0,up,2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:smoker:flip,ffa407f05c605fcfd5c391a28de1e40a8b25d56ebf65defa140b133766628e0e,22.0,22.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:total_chol:131:+0,b234517eea7d2391ad0737762e6bbeaae81c34bec16d197bcf4d695f63596cda,14.0,12.0,down,-2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:total_chol:319:+0,9b4970eac38de2c6cee4085e46a006d209ef123f1972899900e73fe0c6c5ba93,24.0,24.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:hdl_chol:21:+0,dd753394896ba404ae527ab733847979b42d2a0da8909408f11a9d2f50514173,24.0,24.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:hdl_chol:99:+0,896af4897d6a0869259c3ad08495df8feed14584e5c555f3402be82cc3f9cef3,14.0,13.0,down,-1.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:low:low,a2c48859420a598126ee1b68bb93041a922996f6aef99fa16180a4655253346c,4.0,4.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:low:high,9bd418a994a74a5e98dcbf2a03e6e695d47ad9949b0335abdb71436dc5028106,12.0,12.0,same,0.0,0
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:high:low,53c399ed48995aad4d7314042c0757aa226e5fa2c5d90ccf47fa9ddb00b689bc,20.0,24.0,up,4.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:0:high:high,0c461c69b5379ce58a351105553aba1de2948d4535fe129e1306752ab7fb021a,28.0,34.0,up,6.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:low:low,4e36727ba9187d29546df0830293d568c32e9e44e0d4b74d147fb98d2c876595,7.0,6.0,down,-1.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:low:high,da5b503e0d7c7c6607a35ece413a37bb91d70b1690cdbec65f718d9a46aeff93,18.0,21.0,up,3.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:high:low,513aa12dc82ed10ea0df49e119dc891d29109097622e601ab9dda5bbc4d981dd,22.0,26.0,up,4.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:0:corner:1:high:high,7a84836dee844473dcc9759ce436a118ec8802b40c6c3ac66e5f87da4d5d087f,29.0,37.0,up,8.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:low:low,c6cd63a93d3a6e2c299540273e728ceebb8ed2ccab83249a65b853b718b47037,7.0,5.0,down,-2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:low:high,d3cd2f49f3ad2ee08972ad3927053561b7cf0365af7d5558caf07d24bef211eb,19.0,18.0,down,-1.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:high:low,0aebb684811df409b831dc68f8fde7336ecc42c2889936b14877463747561c43,29.0,32.0,up,3.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:0:high:high,6d74d79574a84c974a9c4d9c403be0dbfd6aabdc141040832a84c26591d5720e,33.0,37.0,up,4.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:low:low,66137ddc25f109a98cabed48d2b6b936451859f2c4282dde3641ed20219043ec,10.0,8.0,down,-2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:low:high,b6e68106930365b337cd6e8fe29ac31a1e50ee3384c59b52ac84b585a4039093,26.0,28.0,up,2.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:high:low,8152102ac4085739ea4d1d76d68e878daa3d9685c3dee204975e5223413e6720,28.0,31.0,up,3.0,1
+SCORE2-OP scales,low-region,older low,score,repair,arithmetic,SCORE2-OP,paired:1:corner:1:high:high,934274e142124b5ce0ed635b5980357c1108fd3683bc7000fc60bcab8183d59e,32.0,36.0,up,4.0,1
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:interior,f7a8a1d5ae34f6587c4976b0700ec0d2bfb722e4ffef77052b749bfae172c52a,7.4,7.4,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:30:+0,6fbe26c11899d81c8334e2ff6bb1e79d79daa221e379153bd4116af5468850e4,2.1,2.1,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:30:+1,6f5097a5820fb4056673de8948f1519a8f683997511efd0822441713992982eb,2.3,2.3,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:74:-1,455509ca2e1592550a4e27e647241134b3593438b14da6762afeb3b6b1af70a0,15.5,15.5,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:74:+0,131ee93ee247df5473585337cd0577d751b8e48dbca6b561d73fef671bdde06f,15.9,15.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:sbp:90:+0,123c7453a53caa46820a6d330f01012f0fb668b053501eee93b4ca8121c2bff9,2,2,same,0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:sbp:200:+0,92f34e0a625fd4b46d1e2304efe3470963ecb6e78b17ccc22f2c251aa50fbf52,16.9,16.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:smoker:flip,498c4769c50d5c1490b18311c9aae8346a147a610f5b8ecb08002f2b3c4f41cb,12.2,12.2,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:diabetes:flip,e5a1989224fb2bc0cac2077d9ee9dd1f8e155df32f00ddcac3eaaec46481807d,14.1,14.1,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:bp_treated:flip,1611ce04262eb74ad52af0c459466fecb5abc338c46ce887856689c6ddffb154,9.8,9.8,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:total_chol:131:+0,85d76bcbf87bdc1c7df98b99b699502a88649ae0b2bc8c9350824c1c38f00d15,3.9,3.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:total_chol:319:+0,d9d92061655d2d7b2d4d189b02f3a8864b19b43518ab1d4a59973ff86820c076,11,11,same,0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:hdl_chol:21:+0,7e9c942b5e8d4dc6755ff3a92a4842fe073e36b2e09d364b53d6da9f73f45dae,14.8,14.8,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:hdl_chol:99:+0,e12fa65f196a7ed86dc11ce460b827f2a2a48994f15d70a4e85998f993ad60d2,5.2,5.2,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:high_display,5b60f16282ef2f6cecc12ee22039a43765f1f7ea5cc8f1e126932b9211d6b4b3,81.9,81.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:interior,601195a2d2d107c1c7931eac86d526f6287067a5f54e6fe0b5ae3a5992652921,11.1,11.1,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:30:+0,e2b2e5ceac978f211e462511b9356f281596d1592b67c23e23429285f274dc8b,2.2,2.2,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:30:+1,d5299cd1e89e039e3a1a1641c886d0d1fd6b3a8df6be36dfa47d942e5423a2f3,2.4,2.4,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:74:-1,ead4f88a46cd7cc46a75117bb98a78554d26c8a7f101b81fd9451e30d9926414,28.3,28.3,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:74:+0,9381200b9884adecad0e35f255edac79364af43c7e7dc2d8eacbcb87393b80cc,29.3,29.3,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:sbp:90:+0,2527f084a6315c759914d6beab5a119287b52d7113aa0ad2e93b57c5c1a4931b,4.6,4.6,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:sbp:200:+0,76b7cae73f11bdefabb0a629f75a02a38591b6dbe405cb197454a921d51f2d06,19.7,19.7,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:smoker:flip,bc292fcbf4442ce6876c26c8034b8aab97fbac14f32bd2e20162f0e5a73060e3,20.3,20.3,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:diabetes:flip,e1eed2385440d629b2a5cc06087ce47e74c980499ad59ec114f72f85777245e7,18.8,18.8,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:bp_treated:flip,975827a483c073b5bcf014e3183ee0bbd917d3efe2ad735ebe75418d788555ef,15.1,15.1,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:total_chol:131:+0,24b0027d12f640f84b41874932d258a5cd3b5937c19a0a926ee3934d2451d529,6.2,6.2,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:total_chol:319:+0,34fc7ab13f469e5908bad72bf5ef8096d6f1c63723db274a1c9ff900fa32a39a,16,16,same,0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:hdl_chol:21:+0,728021420b8c07f1de1cccdfbed413b8d5718f8d4ae45a89b417749a6631ca3b,26.9,26.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:hdl_chol:99:+0,217ad18ce504909026c6d81c242d253f0bce0d932b2f3b1f6858cdd296815231,7.1,7.1,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:high_display,20737fe8a8a2212df6392302e54ab7f6972bab8ffeedf4b7d854ca32d96300e3,94,94,same,0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:low:low,0ef227a7d196924b5dc1c13baf19d4385936bbe091a3c1a96da71e22cf4849de,0.6,0.6,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:low:high,e7074a53f2fbb0e3b33e16971b81284c1676c8643c1e7dae90cf86b244655d22,5,5,same,0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:high:low,eb8210d1c76475969ab0f83a76fb70ee01c55668f3d47ed3b72ab904c200db0c,4.5,4.5,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:high:high,64875437e3cd0dfcb7c8a53f3c3e9291976adc8b290d9a2e576a54d6f3e9dc7f,34.4,34.4,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:low:low,ec7c97bfcb92d18a699454f45d16419439ed15da2546711a46c44c565c71b9b1,2.5,2.5,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:low:high,f3c37f51c2596666049003f98b1989752f6267c341dc8fc08c359056ede63af4,21.4,21.4,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:high:low,b19dd6a7a008757ab06131228fee6ecd67f446ff056525541b343a7ce0b3b640,18.7,18.7,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:high:high,fc0ec96ee9dcaaa607220b49ae10d3e29514f2123d7b8570cc899840654d7c65,86.1,86.1,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:low:low,b96bed22a8502ec24cbe372794055d5b5a0dc783fffc915c9d821cbdc3f4ab19,0.9,0.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:low:high,50026479c3a603e179d73991973df6c49b5a3a93e7aac7bafe741986f55ef812,4,4,same,0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:high:low,7e51b8ae91524944fc3579a99f52da344c9ca187efa9265639364df9d92cc12a,12.9,12.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:high:high,b5c37caafe3a7a6d379970951bb43c6f7d5857b0f66ef2f57c814ab5f83854b5,47.5,47.5,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:low:low,8b6dd34f8debdd9188303c92ca1abd39aad42151d8f46c9598f09885f8979464,3.9,3.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:low:high,9f7e17f429bc7f17dc2557addb56a93b05f1c94be07d8d5b5327be5666c7e0f7,17.9,17.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:high:low,d4f8ad1230891527e43ccd3e8488a272c3aba1bcba844851168a6400cb21052d,46.9,46.9,same,0.0,0
+age guard,age-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:high:high,a190157da56cf556b8f1f86a3de6cd8af14be1f72c995157342daaa206e94e2f,95.6,95.6,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:interior,4f77d7007205412e95628722936296f3bfb6d23a057edbefea9bfba8b02ab4d3,2.6,2.6,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:age:40:+0,324ab01b29592dfa97a2f99df2b6a7d5dcf736dad054733986abb1c02499d29f,1.1,1.1,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:age:40:+1,3a13902c00d4da1cd12c662700994504b2077a11ab36d1a9ea38b1b852489596,1.1,1.1,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:age:69:-1,434244b5b3e52e3ae1b7ffbef8b7e32082a6a5c0ee709cafacfe994ec66110e6,6.5,6.5,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:age:69:+0,2467ba2df6d9fbe9550cef53eb3e2f7dc16940064901110ae8488c05e34eb7c1,6.9,6.9,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:sbp:90:+0,d79d078a05fe1fb3f95c5fa9be31a85ffa8b6b2272eabbdea7907cb2657a79b7,1.4,1.4,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:sbp:200:+0,8bbf1a636d556600a16abdd58cdac01f3dfa590df8bbd6cdbbef26205f498e0f,5.1,5.1,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:smoker:flip,ba5e5f26499d077cc87f800b1fceedd0733e53f7f09931bcace9c719626b6e67,4.9,4.9,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:total_chol:131:+0,2d98a80af15da767ec75a5bcd837366cee0cd298720c9d5f35c441689b0fff33,2.1,2.1,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:total_chol:319:+0,990994cdd939a5ceab9d7f5b86d34b76171dad5acc24627fdb2e9d942d5dd14f,3.3,3.3,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:hdl_chol:21:+0,89ec10b191c842b247a3ac19475bd03b3d1e617135a1399801b7bf903b42eaf2,4.2,4.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:hdl_chol:99:+0,9a6790fe0595d5537df1ff4253bb1a2295ff80a70c12b732e8e71c056beb0851,1.7,1.7,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:region:moderate,624d16406d42418983364529cfd12a1a2e81d725439827bd34da0dafdd3639da,3.1,3.1,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:region:high,799df41abd15cfde25f3131ad5c954f4aebf6227b92dbb25a7a87cecbb16040c,3.7,3.7,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:region:very_high,84724d37e9938df537366c2ecd37126d10d3b7e706b992b9d10dcb59dd61047d,8.1,8.1,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:interior,5af95c8ac6e4a4bcfd72d477f8cc7410dc48923e67199a6662154c5be49315f0,4.1,4.1,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:age:40:+0,08bf89989533b3481f3971eb555915dc776932afcf1dce2289aca7cf84cd0473,1.9,1.9,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:age:40:+1,520d09535e40595caeaf37c617518498aa41225804f50c35382e3e8e7e77cec0,2.0,2.0,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:age:69:-1,eae7f0aa8d73a0cbc0cffd15caef24e8e274a1be97647b07adf65eb063f5f58f,8.7,8.7,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:age:69:+0,2d265408c0917789ee53c482caf58577aa4062c7a2bdd01583f946d51eda7b8b,9.2,9.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:sbp:90:+0,97084b790256a8aef05c8749c9623fe703d222bcf3fd935c91312c32d4cb447e,2.2,2.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:sbp:200:+0,097b5e359cd08ea422763e592110a6a2a81a1dbaca4ad7cc2b8fc2c1215866d0,7.7,7.7,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:smoker:flip,39794890d4ef781406a7a736fc5bbc6bf6d4833b5f00c994f099f4a63213b05c,6.8,6.8,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:total_chol:131:+0,a65a6f777f22d86a7e81bde3d6e2acdbb1069a4bd17566103a0a211461f67d08,3.0,3.0,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:total_chol:319:+0,042fdfcb899081a32044146261c84b16ad2b7acf27ed78c9091391c5a3c15392,5.7,5.7,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:hdl_chol:21:+0,c0948100b202d6eb61f679990df97b3ba6590b0b5773bc71902857890d7c002d,6.6,6.6,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:hdl_chol:99:+0,a5e6a327d63ce5fdba3d1ff3a735090800a2ba5ad5cb567967f0b5a648f63368,2.6,2.6,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:region:moderate,eda9c2f990fc317c7805af866f3ee556ea06b0e7033952a69c880717480b6e9e,5.2,5.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:region:high,8ed2b4c3bb446b56cd0213ff8f70eaa2385ea9b9230b06ffb72f88a9861b8194,5.2,5.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:region:very_high,2b659215881a17353ca87f0d6348a3902678ab129edd61f24bee241782be1f7c,9.6,9.6,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:0:low:low,bbf1c5b749ade176dc733a77857c246a98b3721043b2932e4c27a714a829b7bf,0.5,0.5,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:0:low:high,01e987777993cb5d1b61f52f0998f47bf8e7bafb441abd521be80a41e1d6c472,2.4,2.4,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:0:high:low,cb9031c8b1269a3bf62bc03281659184b2c7f31ea3aa095a99083112b53e66b1,4.2,4.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:0:high:high,7d653e0a85e3954181860dad40f1944637199d9990d827e054eca03ed87c5852,11.2,11.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:1:low:low,e24cbdbfcd3218b5dd20cc41305f5b17ebc8368666d112480accf4fc2402cb50,2.9,2.9,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:1:low:high,ec6b56bff8c126865653af761a013af9cd316cb2a467737c91258c1f24d2142f,18.6,18.6,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:1:high:low,4180bdd2b29921e694b770536b7b8a658364c1e8a0f2b47dd20bd96deda36ada,21.2,21.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:0:corner:1:high:high,bd184168f078affed4c7c6b757aa4d20a8ad4f2b3ca84586148365ec22b95771,54.8,54.8,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:0:low:low,97fdbe7bc672b55c014c09e545fc254924cf2d6c057fcf01da0cabfc03315087,0.9,0.9,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:0:low:high,732a83a79c0b971591edcbfc50fe73adaed46380454bfa75466c8aa35532f4a6,4.2,4.2,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:0:high:low,50d0376b470ac90818b5e77d2918b55792490798858b8a6c23d89da6fe55b5d5,5.8,5.8,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:0:high:high,5beb67eb025c77bc783502d9ff7d055a56db33fbff127fb2d18d52116930998d,14.4,14.4,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:1:low:low,d92347ab04a0dda42044ba8b3ad8ab64b967aec5091491ba15cc68812415102a,3.7,3.7,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:1:low:high,2ad9b5f223857239c052d8a8ff4db8ca73dc275c689f2f253fe626ee020a7d59,19.4,19.4,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:1:high:low,709777b18e093c94dbbd6fb74a03c166709f311c580a9b3bbc82e44c09382144,19.7,19.7,same,0.0,0
+age numeric,age-gap,regions,score,control,category,SCORE2,paired:1:corner:1:high:high,c6a784401528f9aa17d6ab84bbb19af71dcaa05c9fbb052e62933afd39b6392b,46.8,46.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:interior,92456dd1d621f50c5191a2a14b8a98bc08b3ba754848103e7c29fcac5cc0a630,6.1,6.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:age:25:+0,dfb582ce855fe02f3787db2c40fe2473a8a9d0f6aa97255a1aac2113ab926abd,0.3,0.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:age:25:+1,1c582803943603252e8ffbe789370ed75f6800584c8276447d9f315f100cffd5,0.4,0.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:age:84:-1,a8b4836340383b32617e216757e8eaff8eebb876465e28d10af042b192209940,42.5,42.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:age:84:+0,4583d698a7d279b4abd688637562cbdceb6f51a19ebf1a6a4aa2866a9469e0b7,44.9,44.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:bmi:18.5:+0,8c5831cddb68c98709828223b4eef0183b1808d5dee4f87a90f7796772404075,5.5,5.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:bmi:45:+0,42f5184c0e11a67d16703d05f82615715203862b0bd5e388bb7748a5469161ac,6.6,6.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:chol_hdl_ratio:2:+0,27c903eb75a40ea122eac0e90a31f3c39317ad582019790eb907638ac632ff8f,3.6,3.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:chol_hdl_ratio:9:+0,ca085049469341d47e3f2563b1a7024742d6a0a8270c21123b970dcb5daf33aa,10.2,10.2,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:sbp:90:+0,0cf328daf586bee63e359f0a6248c9396dd31219e8479497598f286ae8570a54,3.4,3.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:sbp:200:+0,3e6181c684ed260a569ab5d20af275ac756d6b595c305c04dbce442a3feac23d,10.8,10.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:sbp_sd:3:+0,c9fe24d1f8e6447e34e25a56d6641778743bc9af83ebd0c5b4d8d4ce2cb81991,5.6,5.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:sbp_sd:25:+0,c18d69a33852f6eefae880730bb0e1c6a52137c88ec2194bab49e3235d258ee2,6.6,6.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:townsend:-5:+0,1e46eace0c7a7f128f97ff1c0d14634f990d953e2b5a66e201cec761d137e3a2,4.1,4.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:townsend:8:+0,beb054db93a3c364f8546e4a21fc1077369884b10fd3f134f8591f999006cd6b,9.0,9.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:indian,f105be4ccbabc73649724bf67ba7c217ad37da2d90e6f407bb554ae9113b1ccc,8.0,8.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:pakistani,d3ebd489ebeb488ea5991ad05f75557c31d34190b2b0ee8645af124466dea32c,10.4,10.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:bangladeshi,3e8dae240d2260f01ba73900b282181cb6edfa3b80b7f4d013b4dbd7cd471c20,8.1,8.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:other_asian,2084a4f803a86d8874f2b4ce3fb5b4fedbd81e3874f62d07dfba71276c6aedd3,6.5,6.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:black_caribbean,742ae901d3e150d3af237440d30fc22e160340ea97b81cf55bdc0b42712aa5ec,5.1,5.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:black_african,d83eba668998bcd93c47aebf8eaf3ac7ccee8e9e2f696b66d9f4621708e987e1,4.1,4.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:chinese,8ebd9345fadb0edef56204acca824a7c845986e9a9a5ae05290eeb9d812a51f2,4.4,4.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ethnicity:other,0174db0fd3dda9c958d44f1e8ed2a1368121cb0013eec6d08d1ef2ae24c484a1,5.1,5.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:smoking:ex,eed1f9e062c83d6aaf52eb381a09a0e3a37d12f1e3dd1908ac4b1118d65018bc,7.0,7.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:smoking:light,abbbf21eeaf72cfecf024a5c9ea06bd08fd048e4b33600c5ea859de61ac07951,9.7,9.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:smoking:moderate,960025203e0ab92e7a48f3caa56ca3099d82e76b097d4b6f4873ff453cb95b91,10.5,10.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:smoking:heavy,2605ba21b1c082a8706bc4e818551ae0051e561ca9d9244d4c26a08221e1abc6,11.7,11.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:diabetes:type1,f3d86e535be7edcf8c6de057fc4e7f1cf5f9875d3c99917549ac25b86337aa3b,23.3,23.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:diabetes:type2,4b9ed095881c24f7cd6a5411c917313067de6366d67c2b063768edc93266ca86,13.4,13.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:af:flip,1d5826043c3918129cb01e15bbdd26d055461620653fc3c4ee6b6cef784377ff,17.7,17.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:atypical_antipsychotics:flip,4deb785a9b6a681ca71d18c07ecbcb2862a50a73c0a2c9d1867729959072f1ff,7.7,7.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corticosteroids:flip,3eb055bb12f22611a2b1da936e71b6b6da14c884aacfb51e176917cfa35bd936,9.7,9.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:migraine:flip,8a40c6a76f5c5105c46c3d32a1612cee23608b623051c1dbbdd3454bc1c0b421,7.4,7.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:rheumatoid_arthritis:flip,ecfae82bb9b4223c27c8321369fb4051f46a6850e77c7ff0ced44ef5fac2159c,7.5,7.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:ckd:flip,4c2fc081794748a2a9df11e95d65806bff761f64b49d889808c163f433ff191f,9.6,9.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:severe_mental_illness:flip,946db8fdafbdae0ae990d9f3b9b97ad70086d871830638366ad4b86dee5434d0,6.9,6.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:sle:flip,c2a79a58a96c4594581482babd4ed005bcef5676de7fb7b81c8efdbe8e5e77c9,9.5,9.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:bp_treated:flip,8e32e53cf3ba1d366631c15cbe2fe376fedc3eb32e1345514cde04f42446ba17,8.0,8.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:family_history:flip,8c83b01bcccfa3794adc988f624db03aa06ff0f46c6ccd00c3cfdfc2633acf8e,8.5,8.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:interaction:25:1,333515077a8fb4271e6c14f4c53871ae92431a81c8d4ac8b653077e17995bcd8,100.0,100.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:interaction:25:2,2979f73896bdafc99a4e6c715e709eaa9f611932190a702b57b1c230eec67e79,100.0,100.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:interaction:84:1,6e5f8e80be8e022628ab30d7a527a1d7e0232e99e4182f5556f3ae071a4b572d,82.8,82.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:interaction:84:2,fc6d4f3c02429a6afd4df18affc5279747c47066e32195aa44e9781c1a31d290,76.3,76.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:interior,893ff835a372e871624ff04f6a3697039a9c04cac2878253569df9c1edff9b1d,10.6,10.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:age:25:+0,f416c94cba23774cd6d7d106cc9e67834f42092c7cdd267c839c7f9a5e219221,0.3,0.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:age:25:+1,99f7aa660d6227d7650b4e717bf4ff06e11feb82bf8d5677da5bcc8400d12af6,0.3,0.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:age:84:-1,121e2c5b78fbd3e22ab52e88b3c755a26bfc053d0a4eb610ef1d72bafeb934f8,53.1,53.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:age:84:+0,ef3f5dbf1fdd0e5d09a64d2ed910ec7c423c290d0b3639203af7c50b8cb408b4,55.5,55.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:bmi:18.5:+0,77477b25be685c08914d2970d56d1b2a41d89d90bc3910be1e5c3556ec698ca5,10.6,10.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:bmi:45:+0,2abe7a4a8f03f0b42a11b6da88ad51eb26f12bd382aa140f063ffc864df2b2a1,11.5,11.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:chol_hdl_ratio:2:+0,c6ae7204dc5129cd783c582e6c369120dfc0a34e411b34da220ae7128a24ae11,5.9,5.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:chol_hdl_ratio:9:+0,b4028ce6aa34c9fddf6ad5fb0875c1a2086938c0d9a4a12df13ea5042ed94c90,18.5,18.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:sbp:90:+0,587f3dea33870e8577792d6dc8665d49c86bd3e961e39c9b63a7c36a1a147d8e,5.9,5.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:sbp:200:+0,1f528221e23317dce77aadcc471ff4f3eda429842fb8fe4c7e95dfc83901ade8,18.4,18.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:sbp_sd:3:+0,feb919d412c6a9dc9939d6170df415fc7f1718d88d261c54c703297237d38b38,9.5,9.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:sbp_sd:25:+0,3af5b231880cd4d08e72f78222929188f440fe53560ca5952fc58e56776d6ab8,11.7,11.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:townsend:-5:+0,49d97c2e4460617642c2de829e088bcf58c04ea95528c6b14f69be444f87b371,8.7,8.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:townsend:8:+0,cc7e6f811de6461c0ea7dc27be186d5497f87003b5b227e1ec60fe836245312c,12.7,12.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:indian,b450ce2af74ba9a73ee48bc12f30f2644f51fcd5696094f0fd283cae0121346a,13.7,13.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:pakistani,b45a785884c3a75f041f990a4f9c917f05bfdac0a6fa45539974288aecb1c3e5,16.4,16.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:bangladeshi,7a25451bafdb511b02e2e600c7d6df12e97f0ebed3b95b7909d1c3b445561e98,17.3,17.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:other_asian,b6794b6a8528c8b4587b387dfbb87982da0b14463935b7071d15b3564cdd7ff0,10.9,10.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:black_caribbean,8fc2786b603918035a50381b1dd46f49e51dc8c9e51e6af218e3a6c764935c4c,7.5,7.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:black_african,57b8baeb637702f2b2bbad47b48261d5ef967184074075a39ba29a80e039623e,7.2,7.2,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:chinese,c52a09d48c83e8dd925f5c1e33d53b168775136296716da8f44a6f9ed8785bdf,7.1,7.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ethnicity:other,1884e0cb09e5f00b1bc07acd18a40ec7227d0c34015595a27aefac1706b0632d,8.2,8.2,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:smoking:ex,063e96d1bdaec2924fc95d49f98da395bc9b02601ffa717ef87fcd8297cfbb15,12.3,12.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:smoking:light,fb8a02690338204d1756124b85b8fa5ea2539789f85774faa109b0e03d4781d8,16.1,16.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:smoking:moderate,798d5dff7a8aa6d1186bc1ef074303021fd368458470bdf545e22dc251052e17,17.1,17.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:smoking:heavy,2c4716d66815a14dcff388b12b881483df6f5364aee7103da1b5ee0ec11cc6cd,18.7,18.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:diabetes:type1,3cdcd6614e3657ef698e96b00cf76112c3a2af79bca40c620691a336e2163c9c,26.6,26.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:diabetes:type2,6d399c0ab53a35c6048bb9172c95662e922b0eb528cb83725807234eed19d0a7,19.4,19.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:af:flip,20f33a0fc76f016acc20640e5882f065f110039fbba52baa78568fb3f1fae08c,19.8,19.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:atypical_antipsychotics:flip,4e3c6540c2e4c3c88ab754cbc9b5d6f978339e9b61bebe4456f35bfb0e201aa4,11.9,11.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corticosteroids:flip,5b14ed869c580ae0a0141562dba4e88e539508c853f0ee6e814da803c680311a,15.0,15.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:erectile_dysfunction:flip,794deedc8d9d6073d0e27a51e433185143f2de4316d7397b167c48048c2e8fa6,12.8,12.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:migraine:flip,5a384b89432ea373f8e8deb0b9ba2557901194643ab8973d279cbd9cf2bc08a2,12.2,12.2,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:rheumatoid_arthritis:flip,982fa96bbd490ba7e6a438df32d3cb722ab8464e1f1ceb829928e181b43d7771,12.8,12.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:ckd:flip,040cee9158d03817ec6651c9c4b20bd6a43a40eca574fc887c597cc5698ce87f,18.3,18.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:severe_mental_illness:flip,a44414a867b6edb248f97898cd78196fcf24b657696ecf4b86ec04171bae2130,11.8,11.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:sle:flip,93f36a6380e26737489e3ba5a3c424187fc5ee30210252571f9e6fc1e0e6db42,15.9,15.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:bp_treated:flip,df2ce335bf29d544ee29e3cf3a38dd548624a1e8c29eeab7555c5495fc17b0a6,13.3,13.3,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:family_history:flip,7d20ae0d240c4bbbe9620bb262e12045115595c42fc6b03403d9989fdcd0c4ee,15.1,15.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:interaction:25:1,156a27b65268c7d3734f554e3d85bba63a7ac555fc3ca383f83bcf42f3b298ca,99.7,99.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:interaction:25:2,5d151d3e6a3d2fd83250ec4663feda3eece0fcb05b1c0961e2cb8bb1e39b9ecb,95.9,95.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:interaction:84:1,2232af60163ff8a849486d6622e80035d55299231061a01334601150753a1d97,90.1,90.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:interaction:84:2,81e9ca41d3d07996fedc1e13857137819c701c3bb18faf3539e8c4e0b34422e5,70.6,70.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:0:low:low,50fa8e7edbbe05b3b777e9a9e8aa9334429ed6dcea74585eb7171aa1a466392f,0.1,0.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:0:low:high,ba7c71559f682a84239312b02c4d6d0f7d136830c411f5cdc12542e112021b28,0.9,0.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:0:high:low,93fbd7d4adf4269f1f705b9bbf80f8f9db033f1f86d8b63ef2fb7b0bb704a523,35.4,35.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:0:high:high,db407f0c00da2ad993720d065dcd0db628b985c6e68bbf3db78214d054ca8a86,55.7,55.7,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:1:low:low,c74232d80f8be09a24173b6de3bbe6b7c3ef10adac86a0ffb8277eaf48373c94,100.0,100.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:1:low:high,4db563c5c1c3467b6f221dec8ba5f6ac4f282f4d8165eb7308170b01f298b5a0,100.0,100.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:1:high:low,acd6684fc894ac7bc40dc98cf3654153cd4754ab5ed3e0f305f0ad6ffebcb2a6,96.1,96.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:0:corner:1:high:high,c1cdcfe030b8609804dabcc72312bcba0701326f7d7968b95436ebef5596a2f2,99.8,99.8,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:0:low:low,90d3c8503a4215756ce98f1569cf334ea5c25a583c83be873bd9bf32b39abca3,0.1,0.1,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:0:low:high,4c7f01ae1f9968b0cd39d7674237a78e66482255de9de9a1551980c58c5f4471,0.6,0.6,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:0:high:low,c77ef9bbac0e24e97f164c1064791f9c0bb12eb13e111c69d4cef75fe3a48e2d,47.4,47.4,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:0:high:high,1f66a6294e1ff7cad7bb7abf459d26d8f9eb16e136ae695602543eae360f261e,63.9,63.9,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:1:low:low,3d2ec7ec4b412853fb0179d13b1ef7b327720d25213fef149301babce15b6958,100.0,100.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:1:low:high,9132f717e79162f0498d1b08f912a864acfe606bec8386a4b5d0ee1ca7a39fb9,100.0,100.0,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:1:high:low,4509a1b3436c16973551c6640a4be1456e710eb40344a4ddc6290a899268b2e3,94.5,94.5,same,0.0,0
+diabetes type,diabetes-type,qrisk,score,repair,input guard,QRISK3,paired:1:corner:1:high:high,88b2db6b50e29de4be354dc1a5669f5269ea9251c46c9e5b42d1bfed3423ccf7,99.0,99.0,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:interior,59636c91c684d2a5dbe812533db8b55bddee84dd38f8b8bff2a22c1db83ff37e,0.0,3.9,up,3.9,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:age:40:+0,2e27ed6882f3717a6f90dc8f29eb0c21bff0283a02bdf2bb1dd2943724c73e99,0.0,0.8,up,0.8,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:age:40:+1,90ad29360459416393675ad17b58ff6d335733684b5bf418eee64ee1ecb0a487,0.0,0.8,up,0.8,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:age:79:-1,a34957527be4af653b890bf3864842cc3db5369e5d7f2f45d7ce4995c6d2af07,0.0,27.2,up,27.2,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:age:79:+0,3b4693a61810b9be85e81f11af69311a276d30cf132d8ae55cc45fee8d2ffdd8,0.0,29.9,up,29.9,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:sbp:90:+0,2c49011fa5f5f2f22c4986d0ab54e21d82ec1bc137756adbd65a32754f756b6c,0.0,1.6,up,1.6,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:sbp:200:+0,5d9188afa3677b14cdbe21bad77027bb9aca26e0703d9eeb6d0e9185186da53b,0.0,7.2,up,7.2,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:smoker:flip,211fe6facdf44ab74c19546d007bf6cb376b8c749f494a7d504aec54497c0eab,0.0,8.4,up,8.4,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:diabetes:flip,334426a1e92c9513aeb70363ad2fb605d9d0104cf23d9403f0b3a561a1f75e5b,0.0,7.4,up,7.4,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:bp_treated:flip,660e54c02ff98423f91a71908223dde9a965a3e19f9518a5acbf60fd752485bb,0.0,5.3,up,5.3,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:total_chol:131:+0,ddacb297f34e489f479821fd6114a2845423272c6ddbe87c85795bee680e65a3,0.0,2.5,up,2.5,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:total_chol:319:+0,0342d5e175f5f4736f2c156739cebcb9faa15c075d7534e93a1d97dac983f0f3,0.0,5.2,up,5.2,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:hdl_chol:21:+0,7c9d534bc2c1915c48f4590b5ba0d798029346eee8f04871cc1d7836f6c5b36e,0.0,8.3,up,8.3,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:hdl_chol:99:+0,6f85fea831ccb247bb220b8070dc662bbc3662537dbe413e6d9188dcd76cd218,0.0,2.7,up,2.7,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:interior,a98f875993a32a96873b4bf8d766852057289350c0a8ca942cfb6f7692e11152,9.6,9.6,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:age:40:+0,29b2ac092963b425ea6ec6cb4d25020ccb476068e3e4d0e35ac197948670ecbd,1.3,1.3,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:age:40:+1,0b0c2fa4578b20dcc5508abe1ae6e9857653560071ad21a09ecf784d26b14ea0,1.5,1.5,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:age:79:-1,14df58deb1747be94141e49cc16f84077a354b254770044adebdf8d1aa0e03d2,34.6,34.6,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:age:79:+0,41005808d7957c7123ed13cdf8b9fb9e882a6e4ee3fc54049794051c711b1d2f,36.4,36.4,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:sbp:90:+0,17da7cecef0e321dab50fc4f2a3fdc1e9e5240ab9806ae3eb5949e676c9910ba,4.2,4.2,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:sbp:200:+0,324ac157fc5428abb5de3149b554d4959e5c30c378f138657fb154f369ad5059,16.2,16.2,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:smoker:flip,0a37bd9cbf4dab3beaa7708e31cc7b294c6721ba830836143e2a5f2dfc0dedef,15.5,15.5,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:diabetes:flip,2f74d8e889982b3cbcdce2d147da60596bcbf1c83b5875d070ceae794baa0517,17.6,17.6,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:bp_treated:flip,17a15ecf3bce0408000bf94361bd52d98ee2b5bd5032878aaf6f6b2f6335f65b,11.2,11.2,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:total_chol:131:+0,e43d1c6f7e6edc7911404b0473e6d38555ea7bfe3e9525a9d22f6718080dbc15,5.7,5.7,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:total_chol:319:+0,aa40ba190f2059bad330d4f85ab2f9653e27bd1c81ad656e58f587b158d88a99,13.2,13.2,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:hdl_chol:21:+0,bba9f609451e737cb63c3e56bd6817acbebc502332c59a7233d1638f0f803e04,20.3,20.3,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:hdl_chol:99:+0,6521c2c07254f9a7bc34fd84a897c7e2459627d1e8c7a3869107a2eac77560fb,6.6,6.6,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:0:low:low,2303bd4d5c26929789ae1a195ecd85df62d52b06582cd7761c247c418cbb5208,0.0,0.3,up,0.3,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:0:low:high,c9bdd0d1007af64c6807a1dcacc585435936ab7289b25f85562b2c2ea89afb64,0.0,1.5,up,1.5,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:0:high:low,aad28a4adac639e61cde2b698ae21172ab3d3fff1459fdd6edca2badb2938029,0.0,13.0,up,13.0,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:0:high:high,17e1e316f6cf58d9daeaa95cce0aa64d5979fa52917dc2ec9d3a0b0b78f8b3c9,0.0,48.6,up,48.6,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:1:low:low,a50dc564a59c2a7cff7fe0145da6ddb11f24c708d5cc560bfb59259625487cc8,0.0,3.3,up,3.3,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:1:low:high,db0c25b07558264a02d8c21174459caf243679673b0e59121fc2c996e9807d80,0.0,15.4,up,15.4,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:1:high:low,134a25bd94fdd2ec57f840b3a602871ab65d3589c69d6f1ef0f904059a6f2e9a,0.0,38.2,up,38.2,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:0:corner:1:high:high,6400023e0884b66f73eea3abfa3f2752837ffdfdadfe2aa8d81559dd9a4981ad,0.0,91.1,up,91.1,1
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:0:low:low,be95727dbe2ad48b28b3e6710ed808934085380dd4c24fd36d4ed67abb00403f,0.6,0.6,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:0:low:high,5942349735b9b19113c93e568f17e1de50338746a4d88519221d67253ce5398e,2.4,2.4,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:0:high:low,541e7434778538a960a4af032d23d84ef8fc6ea65f453d96213db27461767ed2,17.7,17.7,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:0:high:high,09a0789e9950f7f7373ebc14e8c75ba447cd971eb7ea244612b1c39667dda7a6,55.0,55.0,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:1:low:low,8e221fd0ffbd81d9e67a988cfb7f125472af43e514e906108e938691e16b720c,4.3,4.3,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:1:low:high,cedc09b48dfae75d636352dfc8799572dc080a1f6a4bbe5028494814fbb91e40,16.9,16.9,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:1:high:low,36aeef8a652b2f8fbb97210dbfb711dedb1e0f635c53a257a548bbb8674af88b,35.3,35.3,same,0.0,0
+female terms,female-terms,white,score,repair,arithmetic,PCE-2013,paired:1:corner:1:high:high,c546a07bf26803dee3346e0329bcbc5284f58a8a6c059f3f0b522706cc0cf2ec,83.9,83.9,same,0.0,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:interior,4f77d7007205412e95628722936296f3bfb6d23a057edbefea9bfba8b02ab4d3,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:age:40:+0,324ab01b29592dfa97a2f99df2b6a7d5dcf736dad054733986abb1c02499d29f,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:age:40:+1,3a13902c00d4da1cd12c662700994504b2077a11ab36d1a9ea38b1b852489596,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:age:69:-1,434244b5b3e52e3ae1b7ffbef8b7e32082a6a5c0ee709cafacfe994ec66110e6,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:age:69:+0,2467ba2df6d9fbe9550cef53eb3e2f7dc16940064901110ae8488c05e34eb7c1,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:sbp:90:+0,d79d078a05fe1fb3f95c5fa9be31a85ffa8b6b2272eabbdea7907cb2657a79b7,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:sbp:200:+0,8bbf1a636d556600a16abdd58cdac01f3dfa590df8bbd6cdbbef26205f498e0f,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:smoker:flip,ba5e5f26499d077cc87f800b1fceedd0733e53f7f09931bcace9c719626b6e67,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:total_chol:131:+0,2d98a80af15da767ec75a5bcd837366cee0cd298720c9d5f35c441689b0fff33,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:total_chol:319:+0,990994cdd939a5ceab9d7f5b86d34b76171dad5acc24627fdb2e9d942d5dd14f,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:hdl_chol:21:+0,89ec10b191c842b247a3ac19475bd03b3d1e617135a1399801b7bf903b42eaf2,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:hdl_chol:99:+0,9a6790fe0595d5537df1ff4253bb1a2295ff80a70c12b732e8e71c056beb0851,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:region:moderate,624d16406d42418983364529cfd12a1a2e81d725439827bd34da0dafdd3639da,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:region:high,799df41abd15cfde25f3131ad5c954f4aebf6227b92dbb25a7a87cecbb16040c,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:region:very_high,84724d37e9938df537366c2ecd37126d10d3b7e706b992b9d10dcb59dd61047d,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:interior,5af95c8ac6e4a4bcfd72d477f8cc7410dc48923e67199a6662154c5be49315f0,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:age:40:+0,08bf89989533b3481f3971eb555915dc776932afcf1dce2289aca7cf84cd0473,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:age:40:+1,520d09535e40595caeaf37c617518498aa41225804f50c35382e3e8e7e77cec0,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:age:69:-1,eae7f0aa8d73a0cbc0cffd15caef24e8e274a1be97647b07adf65eb063f5f58f,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:age:69:+0,2d265408c0917789ee53c482caf58577aa4062c7a2bdd01583f946d51eda7b8b,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:sbp:90:+0,97084b790256a8aef05c8749c9623fe703d222bcf3fd935c91312c32d4cb447e,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:sbp:200:+0,097b5e359cd08ea422763e592110a6a2a81a1dbaca4ad7cc2b8fc2c1215866d0,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:smoker:flip,39794890d4ef781406a7a736fc5bbc6bf6d4833b5f00c994f099f4a63213b05c,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:total_chol:131:+0,a65a6f777f22d86a7e81bde3d6e2acdbb1069a4bd17566103a0a211461f67d08,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:total_chol:319:+0,042fdfcb899081a32044146261c84b16ad2b7acf27ed78c9091391c5a3c15392,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:hdl_chol:21:+0,c0948100b202d6eb61f679990df97b3ba6590b0b5773bc71902857890d7c002d,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:hdl_chol:99:+0,a5e6a327d63ce5fdba3d1ff3a735090800a2ba5ad5cb567967f0b5a648f63368,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:region:moderate,eda9c2f990fc317c7805af866f3ee556ea06b0e7033952a69c880717480b6e9e,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:region:high,8ed2b4c3bb446b56cd0213ff8f70eaa2385ea9b9230b06ffb72f88a9861b8194,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:region:very_high,2b659215881a17353ca87f0d6348a3902678ab129edd61f24bee241782be1f7c,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:0:low:low,bbf1c5b749ade176dc733a77857c246a98b3721043b2932e4c27a714a829b7bf,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:0:low:high,01e987777993cb5d1b61f52f0998f47bf8e7bafb441abd521be80a41e1d6c472,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:0:high:low,cb9031c8b1269a3bf62bc03281659184b2c7f31ea3aa095a99083112b53e66b1,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:0:high:high,7d653e0a85e3954181860dad40f1944637199d9990d827e054eca03ed87c5852,High risk,High risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:1:low:low,e24cbdbfcd3218b5dd20cc41305f5b17ebc8368666d112480accf4fc2402cb50,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:1:low:high,ec6b56bff8c126865653af761a013af9cd316cb2a467737c91258c1f24d2142f,High risk,High risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:1:high:low,4180bdd2b29921e694b770536b7b8a658364c1e8a0f2b47dd20bd96deda36ada,High risk,High risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:0:corner:1:high:high,bd184168f078affed4c7c6b757aa4d20a8ad4f2b3ca84586148365ec22b95771,High risk,High risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:0:low:low,97fdbe7bc672b55c014c09e545fc254924cf2d6c057fcf01da0cabfc03315087,Low risk,Low risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:0:low:high,732a83a79c0b971591edcbfc50fe73adaed46380454bfa75466c8aa35532f4a6,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:0:high:low,50d0376b470ac90818b5e77d2918b55792490798858b8a6c23d89da6fe55b5d5,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:0:high:high,5beb67eb025c77bc783502d9ff7d055a56db33fbff127fb2d18d52116930998d,High risk,High risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:1:low:low,d92347ab04a0dda42044ba8b3ad8ab64b967aec5091491ba15cc68812415102a,Moderate risk,Moderate risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:1:low:high,2ad9b5f223857239c052d8a8ff4db8ca73dc275c689f2f253fe626ee020a7d59,High risk,High risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:1:high:low,709777b18e093c94dbbd6fb74a03c166709f311c580a9b3bbc82e44c09382144,High risk,High risk,same,,0
+fractional age,age-gap,regions,band,repair,category,SCORE2,paired:1:corner:1:high:high,c6a784401528f9aa17d6ab84bbb19af71dcaa05c9fbb052e62933afd39b6392b,High risk,High risk,same,,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:interior,f7a8a1d5ae34f6587c4976b0700ec0d2bfb722e4ffef77052b749bfae172c52a,7.4,7.4,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:30:+0,6fbe26c11899d81c8334e2ff6bb1e79d79daa221e379153bd4116af5468850e4,2.1,2.1,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:30:+1,6f5097a5820fb4056673de8948f1519a8f683997511efd0822441713992982eb,2.3,2.3,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:74:-1,455509ca2e1592550a4e27e647241134b3593438b14da6762afeb3b6b1af70a0,15.5,15.5,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:74:+0,131ee93ee247df5473585337cd0577d751b8e48dbca6b561d73fef671bdde06f,15.9,15.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:sbp:90:+0,123c7453a53caa46820a6d330f01012f0fb668b053501eee93b4ca8121c2bff9,2,2,same,0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:sbp:200:+0,92f34e0a625fd4b46d1e2304efe3470963ecb6e78b17ccc22f2c251aa50fbf52,16.9,16.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:smoker:flip,498c4769c50d5c1490b18311c9aae8346a147a610f5b8ecb08002f2b3c4f41cb,12.2,12.2,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:diabetes:flip,e5a1989224fb2bc0cac2077d9ee9dd1f8e155df32f00ddcac3eaaec46481807d,14.1,14.1,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:bp_treated:flip,1611ce04262eb74ad52af0c459466fecb5abc338c46ce887856689c6ddffb154,9.8,9.8,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:total_chol:131:+0,85d76bcbf87bdc1c7df98b99b699502a88649ae0b2bc8c9350824c1c38f00d15,3.9,3.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:total_chol:319:+0,d9d92061655d2d7b2d4d189b02f3a8864b19b43518ab1d4a59973ff86820c076,11,11,same,0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:hdl_chol:21:+0,7e9c942b5e8d4dc6755ff3a92a4842fe073e36b2e09d364b53d6da9f73f45dae,14.8,14.8,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:hdl_chol:99:+0,e12fa65f196a7ed86dc11ce460b827f2a2a48994f15d70a4e85998f993ad60d2,5.2,5.2,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:high_display,5b60f16282ef2f6cecc12ee22039a43765f1f7ea5cc8f1e126932b9211d6b4b3,81.9,81.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:interior,601195a2d2d107c1c7931eac86d526f6287067a5f54e6fe0b5ae3a5992652921,11.1,11.1,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:30:+0,e2b2e5ceac978f211e462511b9356f281596d1592b67c23e23429285f274dc8b,2.2,2.2,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:30:+1,d5299cd1e89e039e3a1a1641c886d0d1fd6b3a8df6be36dfa47d942e5423a2f3,2.4,2.4,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:74:-1,ead4f88a46cd7cc46a75117bb98a78554d26c8a7f101b81fd9451e30d9926414,28.3,28.3,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:74:+0,9381200b9884adecad0e35f255edac79364af43c7e7dc2d8eacbcb87393b80cc,29.3,29.3,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:sbp:90:+0,2527f084a6315c759914d6beab5a119287b52d7113aa0ad2e93b57c5c1a4931b,4.6,4.6,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:sbp:200:+0,76b7cae73f11bdefabb0a629f75a02a38591b6dbe405cb197454a921d51f2d06,19.7,19.7,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:smoker:flip,bc292fcbf4442ce6876c26c8034b8aab97fbac14f32bd2e20162f0e5a73060e3,20.3,20.3,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:diabetes:flip,e1eed2385440d629b2a5cc06087ce47e74c980499ad59ec114f72f85777245e7,18.8,18.8,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:bp_treated:flip,975827a483c073b5bcf014e3183ee0bbd917d3efe2ad735ebe75418d788555ef,15.1,15.1,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:total_chol:131:+0,24b0027d12f640f84b41874932d258a5cd3b5937c19a0a926ee3934d2451d529,6.2,6.2,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:total_chol:319:+0,34fc7ab13f469e5908bad72bf5ef8096d6f1c63723db274a1c9ff900fa32a39a,16,16,same,0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:hdl_chol:21:+0,728021420b8c07f1de1cccdfbed413b8d5718f8d4ae45a89b417749a6631ca3b,26.9,26.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:hdl_chol:99:+0,217ad18ce504909026c6d81c242d253f0bce0d932b2f3b1f6858cdd296815231,7.1,7.1,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:high_display,20737fe8a8a2212df6392302e54ab7f6972bab8ffeedf4b7d854ca32d96300e3,94,94,same,0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:low:low,0ef227a7d196924b5dc1c13baf19d4385936bbe091a3c1a96da71e22cf4849de,0.6,0.6,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:low:high,e7074a53f2fbb0e3b33e16971b81284c1676c8643c1e7dae90cf86b244655d22,5,5,same,0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:high:low,eb8210d1c76475969ab0f83a76fb70ee01c55668f3d47ed3b72ab904c200db0c,4.5,4.5,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:high:high,64875437e3cd0dfcb7c8a53f3c3e9291976adc8b290d9a2e576a54d6f3e9dc7f,34.4,34.4,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:low:low,ec7c97bfcb92d18a699454f45d16419439ed15da2546711a46c44c565c71b9b1,2.5,2.5,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:low:high,f3c37f51c2596666049003f98b1989752f6267c341dc8fc08c359056ede63af4,21.4,21.4,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:high:low,b19dd6a7a008757ab06131228fee6ecd67f446ff056525541b343a7ce0b3b640,18.7,18.7,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:high:high,fc0ec96ee9dcaaa607220b49ae10d3e29514f2123d7b8570cc899840654d7c65,86.1,86.1,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:low:low,b96bed22a8502ec24cbe372794055d5b5a0dc783fffc915c9d821cbdc3f4ab19,0.9,0.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:low:high,50026479c3a603e179d73991973df6c49b5a3a93e7aac7bafe741986f55ef812,4,4,same,0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:high:low,7e51b8ae91524944fc3579a99f52da344c9ca187efa9265639364df9d92cc12a,12.9,12.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:high:high,b5c37caafe3a7a6d379970951bb43c6f7d5857b0f66ef2f57c814ab5f83854b5,47.5,47.5,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:low:low,8b6dd34f8debdd9188303c92ca1abd39aad42151d8f46c9598f09885f8979464,3.9,3.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:low:high,9f7e17f429bc7f17dc2557addb56a93b05f1c94be07d8d5b5327be5666c7e0f7,17.9,17.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:high:low,d4f8ad1230891527e43ccd3e8488a272c3aba1bcba844851168a6400cb21052d,46.9,46.9,same,0.0,0
+lipid order,lipid-order,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:high:high,a190157da56cf556b8f1f86a3de6cd8af14be1f72c995157342daaa206e94e2f,95.6,95.6,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:interior,a98f875993a32a96873b4bf8d766852057289350c0a8ca942cfb6f7692e11152,9.6,9.6,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:age:40:+0,29b2ac092963b425ea6ec6cb4d25020ccb476068e3e4d0e35ac197948670ecbd,1.3,1.3,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:age:40:+1,0b0c2fa4578b20dcc5508abe1ae6e9857653560071ad21a09ecf784d26b14ea0,1.5,1.5,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:age:79:-1,14df58deb1747be94141e49cc16f84077a354b254770044adebdf8d1aa0e03d2,34.6,34.6,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:age:79:+0,41005808d7957c7123ed13cdf8b9fb9e882a6e4ee3fc54049794051c711b1d2f,36.4,36.4,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:sbp:90:+0,17da7cecef0e321dab50fc4f2a3fdc1e9e5240ab9806ae3eb5949e676c9910ba,4.2,4.2,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:sbp:200:+0,324ac157fc5428abb5de3149b554d4959e5c30c378f138657fb154f369ad5059,16.2,16.2,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:smoker:flip,0a37bd9cbf4dab3beaa7708e31cc7b294c6721ba830836143e2a5f2dfc0dedef,15.5,15.5,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:diabetes:flip,2f74d8e889982b3cbcdce2d147da60596bcbf1c83b5875d070ceae794baa0517,17.6,17.6,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:bp_treated:flip,17a15ecf3bce0408000bf94361bd52d98ee2b5bd5032878aaf6f6b2f6335f65b,11.2,11.2,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:total_chol:131:+0,e43d1c6f7e6edc7911404b0473e6d38555ea7bfe3e9525a9d22f6718080dbc15,5.7,5.7,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:total_chol:319:+0,aa40ba190f2059bad330d4f85ab2f9653e27bd1c81ad656e58f587b158d88a99,13.2,13.2,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:hdl_chol:21:+0,bba9f609451e737cb63c3e56bd6817acbebc502332c59a7233d1638f0f803e04,20.3,20.3,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:hdl_chol:99:+0,6521c2c07254f9a7bc34fd84a897c7e2459627d1e8c7a3869107a2eac77560fb,6.6,6.6,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:0:low:low,be95727dbe2ad48b28b3e6710ed808934085380dd4c24fd36d4ed67abb00403f,0.6,0.6,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:0:low:high,5942349735b9b19113c93e568f17e1de50338746a4d88519221d67253ce5398e,2.4,2.4,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:0:high:low,541e7434778538a960a4af032d23d84ef8fc6ea65f453d96213db27461767ed2,17.7,17.7,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:0:high:high,09a0789e9950f7f7373ebc14e8c75ba447cd971eb7ea244612b1c39667dda7a6,55.0,55.0,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:1:low:low,8e221fd0ffbd81d9e67a988cfb7f125472af43e514e906108e938691e16b720c,4.3,4.3,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:1:low:high,cedc09b48dfae75d636352dfc8799572dc080a1f6a4bbe5028494814fbb91e40,16.9,16.9,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:1:high:low,36aeef8a652b2f8fbb97210dbfb711dedb1e0f635c53a257a548bbb8674af88b,35.3,35.3,same,0.0,0
+male terms,female-terms,white men,score,control,arithmetic,PCE-2013,paired:1:corner:1:high:high,c546a07bf26803dee3346e0329bcbc5284f58a8a6c059f3f0b522706cc0cf2ec,83.9,83.9,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:interior,137e868521376deec143116d54911d01b4f11a22f346982793ae2fa50f59d58a,2.583754294702517,2.583754294702517,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:age:30:+0,bf6bce1403535850b5062ad7fe33f2ed47dae2c85ab759fe454079d4158a0e9b,0.5869888203596666,0.5869888203596666,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:age:30:+1,b4d45b6eb9d16e95529ea5ce6a6bc7228065060b0bcdabc845cbb19434fc2263,0.6246689328168292,0.6246689328168292,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:age:79:-1,48a8127a0f907d998e06e70d4f95912a016fcd277182071168bc290940d3da2b,10.645574680596717,10.645574680596717,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:age:79:+0,19b1aa2599b9318211050ba566ecc95ab8be8d7248155c87715b4ffd56b11bd7,11.255831592440387,11.255831592440387,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:sbp:90:+0,034b49a31d03dbd4d1c337a3a7721003eee1bc0d56c63f0ab4b5abcf49cb6428,1.4874912832851404,1.4874912832851404,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:sbp:200:+0,c592adcda7696edb7b51442eb4a9b3867fa4a4ca07ee314455d373a816699df6,6.829207780119663,6.829207780119663,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:smoker:flip,878046132bfed5b0bb0e5cbffef67273e1daf1ecef2d3494621af589205783e4,4.15376404650062,4.15376404650062,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:diabetes:flip,badbd088ba791ad90ae6bb6d7a208903540f4a7e2cc59b525d73876c4940ed60,5.892731873759159,5.892731873759159,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:bp_treated:flip,ba0aaea2f048226930b407034195d973f40e9d6ef514fa90a2da44884ad1f14c,3.1282907582264574,3.1282907582264574,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:total_chol:131:+0,a9d19961daf7574cdd4cf0ddd7584daa7fc3a239b57193b45a2a4fab0f4fbc28,1.9271759731847637,1.9271759731847637,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:total_chol:319:+0,0973686c1dd38a86c2d6997582c5b79c37ee212a3ae37810a4251b08033b6a84,3.4561422056721867,3.4561422056721867,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:hdl_chol:21:+0,069de56b7c0f137eb42d40b7e360e1d8a30063c9af18ecf7a6f14efe54f89042,4.80569733002608,4.80569733002608,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:hdl_chol:99:+0,7a96ed4def8ae0934932ffdbb22706cdf6f9289b0a2d52f1612e1620325242e3,1.3743085526964327,1.3743085526964327,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:statin:flip,95a686a1f915f8619a0fd3300f938b0e8c38adf19faeb8333e8f2e6b0d930165,2.597688082297812,2.597688082297812,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:egfr:15:+0,958be70f4266d3342889beec62019afdc2fa9f75ec06233df86bf01bd8e88476,11.29904761378335,11.29904761378335,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:egfr:150:+0,fbb18713d93617b4f6b23d64a65288b71c5da4d781731a4da6d8b087d2cb910a,2.1694779626523597,2.1694779626523597,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:interior,df3c7f694b6c0e6890ee5d3215c2963c61e739f3de9ff3b20edb566d3941e292,3.626590767182399,3.626590767182399,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:age:30:+0,9e37112106225484d0820c0b88e76ba5c880e4dcbed8b6a1bd406a989a1219f4,0.809271105624213,0.809271105624213,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:age:30:+1,06e1086301fd7eb3982be38cd8437d96d00d5d22b0889b083a228c4be9e211d4,0.8620375960098894,0.8620375960098894,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:age:79:-1,a92c80e262212cb2b813af3613c214a447925436b1d621f1efdbd2be9e0d8bea,14.789480475097056,14.789480475097056,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:age:79:+0,b504b2fee1fd63162c24775df37a5f1cc69abc36576423ede787056b433000c7,15.610335319871698,15.610335319871698,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:sbp:90:+0,14cb8c16ffbd3966764bddd5e97e6cac1270976cf7c172da655b41a195b9ead1,2.713462837595226,2.713462837595226,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:sbp:200:+0,d70e03d727962769a7fcf54adea7e893870ac44159a9d39ca9dcff8fdfe71f87,8.600257894127001,8.600257894127001,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:smoker:flip,2f02ed1e8bda561ea0b9327e0eace988f8e94aa71fb7c0ed7186d60435f5ee57,5.3426854675376605,5.3426854675376605,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:diabetes:flip,e0915f20cc19c2494a8f8fc79128ad764a48c9540a7044449e22fdcce0dc7f26,7.304750391762087,7.304750391762087,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:bp_treated:flip,8274806aeb76385b9335ba7b7bfccfd18d9961e78bda1f66323959d4f1a1f558,4.308647841187293,4.308647841187293,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:total_chol:131:+0,c74616de2975c994ff4cc694329b84a5c58596760333d4326f3b770eb871a5c1,2.4353508844206995,2.4353508844206995,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:total_chol:319:+0,3295463e143d34db385647d07b1f0b00795ceb47d975bae60d3f7c7aeb58ed5c,5.3684575217438955,5.3684575217438955,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:hdl_chol:21:+0,c4c3d714abd485ea3e2c3635375865b096fd8f6bbce25ab2d6b296660e655e15,6.197075113787219,6.197075113787219,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:hdl_chol:99:+0,2365536ff04cdf386212d3f2188bc65ec815599d6c6091f9bab172e353361d7b,2.0984652335317064,2.0984652335317064,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:statin:flip,02651998ad4fc4061f017524893bb5c8c5621a91652481721d02e9cd7fe0d2f4,3.631138023487459,3.631138023487459,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:egfr:15:+0,6753b90f691fdf90f67a5bb6eceba324c5b44b1c2b326b4c26ab4165ad069c34,10.852860986385759,10.852860986385759,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:egfr:150:+0,f9f67f8a0351103062b8188732b1a5870016ec66bfea9eee7e3b37cbdc3a27a3,3.3196017590309803,3.3196017590309803,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:0:low:low,5de13bf9a2a30c95c5eec76615750740b0c09d618e1a997eb8e53ea4857447f5,0.2170793743651033,0.2170793743651033,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:0:low:high,b4ae613151529dee8b9998673324654c81baed3618777266a924b96f0510501d,3.1317540487082756,3.1317540487082756,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:0:high:low,6ea78d95ebef90c543c4ce895860fc2648033b5f5d4d83ad344cc94d19c3c142,10.202072958594208,10.202072958594208,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:0:high:high,aa1a07b29f52f9ba40eb3706e53e6f213a1c7918c2e4ef59fc1cd39ba3ba3013,14.671681740982972,14.671681740982972,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:1:low:low,88eb662cbfc1dd132a645eb88eaa194e7468b860ffd2c3834b31429bd5ecc30c,2.3231888330666925,2.3231888330666925,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:1:low:high,6c7550455cb7352e87afcda59e2b6f56de68e3aa409f1d9903d78bfe64d085c0,22.827352141445605,22.827352141445605,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:1:high:low,84e71668318a5ee43be511c02ef4f03738c1a12a8624ae17d7dcdcb5b0bf0cd0,20.497910990347496,20.497910990347496,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:0:corner:1:high:high,1074f364fd3a9a6c9e6bfa5c84c11d7ac30e041d4f51c0b7d5aba8d78d3a0719,24.616538008861216,24.616538008861216,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:0:low:low,623b2234a2b7f2242ba4584f31d5a4dfde6b61dd0957e7b6a3d622ccef43f164,0.40802288236611567,0.40802288236611567,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:0:low:high,f0aecfd2bed123ba6cfa5733550dfe62064553ddfcf7cd32ac1b653a5c2fdcfa,3.6251724524113786,3.6251724524113786,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:0:high:low,724d11306642319f36c134d6b39b2498d925de131a698aae0c5bdfe9ff643932,17.059214649007124,17.059214649007124,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:0:high:high,526a9a64adcc20a61cffd2c6dbbc46f1ca403fa29cb75b35c467c33c9d1a2fca,19.649382138126423,19.649382138126423,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:1:low:low,83141e27b9fa075e96df079b83dba1a040dd03ea6cdf7e0e1ef79cfc2f01dd18,3.2347084620042357,3.2347084620042357,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:1:low:high,c57597639b77907275cb73f890fe8137d41167bab0378f675ac9860a059f8bd1,20.974033469649395,20.974033469649395,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:1:high:low,6f757a5db1b78c8ddca38cbd471afbc686cf5668aea66892778f999770064d95,27.950710679254364,27.950710679254364,same,0.0,0
+mixed ages,batch-index,ascvd,score,repair,batch,PREVENT-ASCVD,paired:1:corner:1:high:high,995c463110d31a5daa60254297b0c7d98d3a947cff078ef3f8f04215dbeab1be,28.513366667604355,28.513366667604355,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:interior,137e868521376deec143116d54911d01b4f11a22f346982793ae2fa50f59d58a,2.583754294702517,2.583754294702517,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:age:30:+0,bf6bce1403535850b5062ad7fe33f2ed47dae2c85ab759fe454079d4158a0e9b,0.5869888203596666,0.5869888203596666,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:age:30:+1,b4d45b6eb9d16e95529ea5ce6a6bc7228065060b0bcdabc845cbb19434fc2263,0.6246689328168292,0.6246689328168292,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:age:79:-1,48a8127a0f907d998e06e70d4f95912a016fcd277182071168bc290940d3da2b,10.645574680596717,10.645574680596717,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:age:79:+0,19b1aa2599b9318211050ba566ecc95ab8be8d7248155c87715b4ffd56b11bd7,11.255831592440387,11.255831592440387,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:sbp:90:+0,034b49a31d03dbd4d1c337a3a7721003eee1bc0d56c63f0ab4b5abcf49cb6428,1.4874912832851404,1.4874912832851404,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:sbp:200:+0,c592adcda7696edb7b51442eb4a9b3867fa4a4ca07ee314455d373a816699df6,6.829207780119663,6.829207780119663,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:smoker:flip,878046132bfed5b0bb0e5cbffef67273e1daf1ecef2d3494621af589205783e4,4.15376404650062,4.15376404650062,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:diabetes:flip,badbd088ba791ad90ae6bb6d7a208903540f4a7e2cc59b525d73876c4940ed60,5.892731873759159,5.892731873759159,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:bp_treated:flip,ba0aaea2f048226930b407034195d973f40e9d6ef514fa90a2da44884ad1f14c,3.1282907582264574,3.1282907582264574,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:total_chol:131:+0,a9d19961daf7574cdd4cf0ddd7584daa7fc3a239b57193b45a2a4fab0f4fbc28,1.9271759731847637,1.9271759731847637,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:total_chol:319:+0,0973686c1dd38a86c2d6997582c5b79c37ee212a3ae37810a4251b08033b6a84,3.4561422056721867,3.4561422056721867,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:hdl_chol:21:+0,069de56b7c0f137eb42d40b7e360e1d8a30063c9af18ecf7a6f14efe54f89042,4.80569733002608,4.80569733002608,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:hdl_chol:99:+0,7a96ed4def8ae0934932ffdbb22706cdf6f9289b0a2d52f1612e1620325242e3,1.3743085526964327,1.3743085526964327,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:statin:flip,95a686a1f915f8619a0fd3300f938b0e8c38adf19faeb8333e8f2e6b0d930165,2.597688082297812,2.597688082297812,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:egfr:15:+0,958be70f4266d3342889beec62019afdc2fa9f75ec06233df86bf01bd8e88476,11.29904761378335,11.29904761378335,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:egfr:150:+0,fbb18713d93617b4f6b23d64a65288b71c5da4d781731a4da6d8b087d2cb910a,2.1694779626523597,2.1694779626523597,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:interior,df3c7f694b6c0e6890ee5d3215c2963c61e739f3de9ff3b20edb566d3941e292,3.626590767182399,3.626590767182399,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:age:30:+0,9e37112106225484d0820c0b88e76ba5c880e4dcbed8b6a1bd406a989a1219f4,0.809271105624213,0.809271105624213,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:age:30:+1,06e1086301fd7eb3982be38cd8437d96d00d5d22b0889b083a228c4be9e211d4,0.8620375960098894,0.8620375960098894,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:age:79:-1,a92c80e262212cb2b813af3613c214a447925436b1d621f1efdbd2be9e0d8bea,14.789480475097056,14.789480475097056,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:age:79:+0,b504b2fee1fd63162c24775df37a5f1cc69abc36576423ede787056b433000c7,15.610335319871698,15.610335319871698,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:sbp:90:+0,14cb8c16ffbd3966764bddd5e97e6cac1270976cf7c172da655b41a195b9ead1,2.713462837595226,2.713462837595226,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:sbp:200:+0,d70e03d727962769a7fcf54adea7e893870ac44159a9d39ca9dcff8fdfe71f87,8.600257894127001,8.600257894127001,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:smoker:flip,2f02ed1e8bda561ea0b9327e0eace988f8e94aa71fb7c0ed7186d60435f5ee57,5.3426854675376605,5.3426854675376605,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:diabetes:flip,e0915f20cc19c2494a8f8fc79128ad764a48c9540a7044449e22fdcce0dc7f26,7.304750391762087,7.304750391762087,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:bp_treated:flip,8274806aeb76385b9335ba7b7bfccfd18d9961e78bda1f66323959d4f1a1f558,4.308647841187293,4.308647841187293,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:total_chol:131:+0,c74616de2975c994ff4cc694329b84a5c58596760333d4326f3b770eb871a5c1,2.4353508844206995,2.4353508844206995,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:total_chol:319:+0,3295463e143d34db385647d07b1f0b00795ceb47d975bae60d3f7c7aeb58ed5c,5.3684575217438955,5.3684575217438955,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:hdl_chol:21:+0,c4c3d714abd485ea3e2c3635375865b096fd8f6bbce25ab2d6b296660e655e15,6.197075113787219,6.197075113787219,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:hdl_chol:99:+0,2365536ff04cdf386212d3f2188bc65ec815599d6c6091f9bab172e353361d7b,2.0984652335317064,2.0984652335317064,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:statin:flip,02651998ad4fc4061f017524893bb5c8c5621a91652481721d02e9cd7fe0d2f4,3.631138023487459,3.631138023487459,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:egfr:15:+0,6753b90f691fdf90f67a5bb6eceba324c5b44b1c2b326b4c26ab4165ad069c34,10.852860986385759,10.852860986385759,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:egfr:150:+0,f9f67f8a0351103062b8188732b1a5870016ec66bfea9eee7e3b37cbdc3a27a3,3.3196017590309803,3.3196017590309803,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:0:low:low,5de13bf9a2a30c95c5eec76615750740b0c09d618e1a997eb8e53ea4857447f5,0.2170793743651033,0.2170793743651033,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:0:low:high,b4ae613151529dee8b9998673324654c81baed3618777266a924b96f0510501d,3.1317540487082756,3.1317540487082756,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:0:high:low,6ea78d95ebef90c543c4ce895860fc2648033b5f5d4d83ad344cc94d19c3c142,10.202072958594208,10.202072958594208,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:0:high:high,aa1a07b29f52f9ba40eb3706e53e6f213a1c7918c2e4ef59fc1cd39ba3ba3013,14.671681740982972,14.671681740982972,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:1:low:low,88eb662cbfc1dd132a645eb88eaa194e7468b860ffd2c3834b31429bd5ecc30c,2.3231888330666925,2.3231888330666925,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:1:low:high,6c7550455cb7352e87afcda59e2b6f56de68e3aa409f1d9903d78bfe64d085c0,22.827352141445605,22.827352141445605,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:1:high:low,84e71668318a5ee43be511c02ef4f03738c1a12a8624ae17d7dcdcb5b0bf0cd0,20.497910990347496,20.497910990347496,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:0:corner:1:high:high,1074f364fd3a9a6c9e6bfa5c84c11d7ac30e041d4f51c0b7d5aba8d78d3a0719,24.616538008861216,24.616538008861216,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:0:low:low,623b2234a2b7f2242ba4584f31d5a4dfde6b61dd0957e7b6a3d622ccef43f164,0.40802288236611567,0.40802288236611567,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:0:low:high,f0aecfd2bed123ba6cfa5733550dfe62064553ddfcf7cd32ac1b653a5c2fdcfa,3.6251724524113786,3.6251724524113786,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:0:high:low,724d11306642319f36c134d6b39b2498d925de131a698aae0c5bdfe9ff643932,17.059214649007124,17.059214649007124,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:0:high:high,526a9a64adcc20a61cffd2c6dbbc46f1ca403fa29cb75b35c467c33c9d1a2fca,19.649382138126423,19.649382138126423,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:1:low:low,83141e27b9fa075e96df079b83dba1a040dd03ea6cdf7e0e1ef79cfc2f01dd18,3.2347084620042357,3.2347084620042357,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:1:low:high,c57597639b77907275cb73f890fe8137d41167bab0378f675ac9860a059f8bd1,20.974033469649395,20.974033469649395,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:1:high:low,6f757a5db1b78c8ddca38cbd471afbc686cf5668aea66892778f999770064d95,27.950710679254364,27.950710679254364,same,0.0,0
+numeric smoking,heart-failure,ascvd,score,control,arithmetic,PREVENT-ASCVD,paired:1:corner:1:high:high,995c463110d31a5daa60254297b0c7d98d3a947cff078ef3f8f04215dbeab1be,28.513366667604355,28.513366667604355,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:interior,59636c91c684d2a5dbe812533db8b55bddee84dd38f8b8bff2a22c1db83ff37e,3.9128701471872307,3.9128701471872307,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:age:40:+0,2e27ed6882f3717a6f90dc8f29eb0c21bff0283a02bdf2bb1dd2943724c73e99,0.7894376872490283,0.7894376872490283,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:age:40:+1,90ad29360459416393675ad17b58ff6d335733684b5bf418eee64ee1ecb0a487,0.8370611915868964,0.8370611915868964,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:age:79:-1,a34957527be4af653b890bf3864842cc3db5369e5d7f2f45d7ce4995c6d2af07,27.1585176873803,27.1585176873803,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:age:79:+0,3b4693a61810b9be85e81f11af69311a276d30cf132d8ae55cc45fee8d2ffdd8,29.860775982618126,29.860775982618126,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:sbp:90:+0,2c49011fa5f5f2f22c4986d0ab54e21d82ec1bc137756adbd65a32754f756b6c,1.5573474569754664,1.5573474569754664,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:sbp:200:+0,5d9188afa3677b14cdbe21bad77027bb9aca26e0703d9eeb6d0e9185186da53b,7.215904616289459,7.215904616289459,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:smoker:flip,211fe6facdf44ab74c19546d007bf6cb376b8c749f494a7d504aec54497c0eab,8.378182044280692,8.378182044280692,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:diabetes:flip,334426a1e92c9513aeb70363ad2fb605d9d0104cf23d9403f0b3a561a1f75e5b,7.4391686443667115,7.4391686443667115,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:bp_treated:flip,660e54c02ff98423f91a71908223dde9a965a3e19f9518a5acbf60fd752485bb,5.289223835999213,5.289223835999213,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:total_chol:131:+0,ddacb297f34e489f479821fd6114a2845423272c6ddbe87c85795bee680e65a3,2.4987715490686346,2.4987715490686346,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:total_chol:319:+0,0342d5e175f5f4736f2c156739cebcb9faa15c075d7534e93a1d97dac983f0f3,5.215451390388393,5.215451390388393,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:hdl_chol:21:+0,7c9d534bc2c1915c48f4590b5ba0d798029346eee8f04871cc1d7836f6c5b36e,8.295953786678078,8.295953786678078,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:hdl_chol:99:+0,6f85fea831ccb247bb220b8070dc662bbc3662537dbe413e6d9188dcd76cd218,2.7207627094271603,2.7207627094271603,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:race:african_american,3bcacd4fd9eee778ad4cf5b8e83b529c13813694f67134886170d526d89fbf06,7.149202251292641,7.149202251292641,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:interior,a98f875993a32a96873b4bf8d766852057289350c0a8ca942cfb6f7692e11152,9.558821786968208,9.558821786968208,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:age:40:+0,29b2ac092963b425ea6ec6cb4d25020ccb476068e3e4d0e35ac197948670ecbd,1.3440214083398572,1.3440214083398572,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:age:40:+1,0b0c2fa4578b20dcc5508abe1ae6e9857653560071ad21a09ecf784d26b14ea0,1.5251973209512215,1.5251973209512215,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:age:79:-1,14df58deb1747be94141e49cc16f84077a354b254770044adebdf8d1aa0e03d2,34.563428091152495,34.563428091152495,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:age:79:+0,41005808d7957c7123ed13cdf8b9fb9e882a6e4ee3fc54049794051c711b1d2f,36.42138997643808,36.42138997643808,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:sbp:90:+0,17da7cecef0e321dab50fc4f2a3fdc1e9e5240ab9806ae3eb5949e676c9910ba,4.239325806384842,4.239325806384842,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:sbp:200:+0,324ac157fc5428abb5de3149b554d4959e5c30c378f138657fb154f369ad5059,16.236678899985833,16.236678899985833,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:smoker:flip,0a37bd9cbf4dab3beaa7708e31cc7b294c6721ba830836143e2a5f2dfc0dedef,15.51753772496488,15.51753772496488,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:diabetes:flip,2f74d8e889982b3cbcdce2d147da60596bcbf1c83b5875d070ceae794baa0517,17.634307100420344,17.634307100420344,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:bp_treated:flip,17a15ecf3bce0408000bf94361bd52d98ee2b5bd5032878aaf6f6b2f6335f65b,11.166227386428762,11.166227386428762,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:total_chol:131:+0,e43d1c6f7e6edc7911404b0473e6d38555ea7bfe3e9525a9d22f6718080dbc15,5.710412880659788,5.710412880659788,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:total_chol:319:+0,aa40ba190f2059bad330d4f85ab2f9653e27bd1c81ad656e58f587b158d88a99,13.23529578170496,13.23529578170496,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:hdl_chol:21:+0,bba9f609451e737cb63c3e56bd6817acbebc502332c59a7233d1638f0f803e04,20.316138646931602,20.316138646931602,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:hdl_chol:99:+0,6521c2c07254f9a7bc34fd84a897c7e2459627d1e8c7a3869107a2eac77560fb,6.582446482182158,6.582446482182158,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:race:african_american,d9c6fe524bbeb0bfaf81f900a750db160a6679f1ce4ceff620fcaaefe369c968,9.595807718145133,9.595807718145133,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:0:low:low,2303bd4d5c26929789ae1a195ecd85df62d52b06582cd7761c247c418cbb5208,0.31118350605697787,0.31118350605697787,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:0:low:high,c9bdd0d1007af64c6807a1dcacc585435936ab7289b25f85562b2c2ea89afb64,1.4761516285817677,1.4761516285817677,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:0:high:low,aad28a4adac639e61cde2b698ae21172ab3d3fff1459fdd6edca2badb2938029,13.018677973792181,13.018677973792181,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:0:high:high,17e1e316f6cf58d9daeaa95cce0aa64d5979fa52917dc2ec9d3a0b0b78f8b3c9,48.59969056037507,48.59969056037507,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:1:low:low,3e961da3c374a4e8a8071ebc929a291aa3cbced375cbf5479c0d08ecd5921ff5,0.9038695218294701,0.9038695218294701,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:1:low:high,129f7c89cf890d0f5fab02414f99ba23e7752d32ba3b786d0261298df692fefb,53.79353105033135,53.79353105033135,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:1:high:low,d288348b45596a2e63b9222058af3bd0c409e584229bb2f72ae14e5f40b3a6d9,52.947399176670594,52.947399176670594,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:0:corner:1:high:high,b578fa86b54d0ad1717d1c6bc230a6f15d6fc9d311bc3cb56d03db5b2cafaa1d,85.69699549227512,85.69699549227512,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:0:low:low,be95727dbe2ad48b28b3e6710ed808934085380dd4c24fd36d4ed67abb00403f,0.5817087048401115,0.5817087048401115,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:0:low:high,5942349735b9b19113c93e568f17e1de50338746a4d88519221d67253ce5398e,2.3579450718527073,2.3579450718527073,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:0:high:low,541e7434778538a960a4af032d23d84ef8fc6ea65f453d96213db27461767ed2,17.73840750883846,17.73840750883846,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:0:high:high,09a0789e9950f7f7373ebc14e8c75ba447cd971eb7ea244612b1c39667dda7a6,55.00664791431179,55.00664791431179,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:1:low:low,9423c4d39f4f81f455ec1444570c75ecaef8db6078d5cdd03cf424d06294c562,8.34143844859888,8.34143844859888,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:1:low:high,31e3730a29868b18acc35422920dbb5c67e795b372dff25f6f20b52f7bd70308,33.11653740971675,33.11653740971675,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:1:high:low,29bc0c32a468d7fc5857ae18fd2212100ce414d36a24cbd86b1ac0907ffe8237,37.342700820437656,37.342700820437656,same,0.0,0
+positive lipids,positive-lipids,pce,score,repair,input guard,PCE-2013,paired:1:corner:1:high:high,e33a85fe2f90a29c498e409d8945f60fd0143a333203339ccf4a120db909882d,88.45391282476025,88.45391282476025,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:interior,f7a8a1d5ae34f6587c4976b0700ec0d2bfb722e4ffef77052b749bfae172c52a,7.4,7.4,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:30:+0,6fbe26c11899d81c8334e2ff6bb1e79d79daa221e379153bd4116af5468850e4,2.1,2.1,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:30:+1,6f5097a5820fb4056673de8948f1519a8f683997511efd0822441713992982eb,2.3,2.3,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:74:-1,455509ca2e1592550a4e27e647241134b3593438b14da6762afeb3b6b1af70a0,15.5,15.5,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:age:74:+0,131ee93ee247df5473585337cd0577d751b8e48dbca6b561d73fef671bdde06f,15.9,15.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:sbp:90:+0,123c7453a53caa46820a6d330f01012f0fb668b053501eee93b4ca8121c2bff9,2,2,same,0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:sbp:200:+0,92f34e0a625fd4b46d1e2304efe3470963ecb6e78b17ccc22f2c251aa50fbf52,16.9,16.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:smoker:flip,498c4769c50d5c1490b18311c9aae8346a147a610f5b8ecb08002f2b3c4f41cb,12.2,12.2,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:diabetes:flip,e5a1989224fb2bc0cac2077d9ee9dd1f8e155df32f00ddcac3eaaec46481807d,14.1,14.1,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:bp_treated:flip,1611ce04262eb74ad52af0c459466fecb5abc338c46ce887856689c6ddffb154,9.8,9.8,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:total_chol:131:+0,85d76bcbf87bdc1c7df98b99b699502a88649ae0b2bc8c9350824c1c38f00d15,3.9,3.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:total_chol:319:+0,d9d92061655d2d7b2d4d189b02f3a8864b19b43518ab1d4a59973ff86820c076,11,11,same,0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:hdl_chol:21:+0,7e9c942b5e8d4dc6755ff3a92a4842fe073e36b2e09d364b53d6da9f73f45dae,14.8,14.8,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:hdl_chol:99:+0,e12fa65f196a7ed86dc11ce460b827f2a2a48994f15d70a4e85998f993ad60d2,5.2,5.2,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:high_display,5b60f16282ef2f6cecc12ee22039a43765f1f7ea5cc8f1e126932b9211d6b4b3,81.9,81.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:interior,601195a2d2d107c1c7931eac86d526f6287067a5f54e6fe0b5ae3a5992652921,11.1,11.1,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:30:+0,e2b2e5ceac978f211e462511b9356f281596d1592b67c23e23429285f274dc8b,2.2,2.2,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:30:+1,d5299cd1e89e039e3a1a1641c886d0d1fd6b3a8df6be36dfa47d942e5423a2f3,2.4,2.4,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:74:-1,ead4f88a46cd7cc46a75117bb98a78554d26c8a7f101b81fd9451e30d9926414,28.3,28.3,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:age:74:+0,9381200b9884adecad0e35f255edac79364af43c7e7dc2d8eacbcb87393b80cc,29.3,29.3,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:sbp:90:+0,2527f084a6315c759914d6beab5a119287b52d7113aa0ad2e93b57c5c1a4931b,4.6,4.6,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:sbp:200:+0,76b7cae73f11bdefabb0a629f75a02a38591b6dbe405cb197454a921d51f2d06,19.7,19.7,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:smoker:flip,bc292fcbf4442ce6876c26c8034b8aab97fbac14f32bd2e20162f0e5a73060e3,20.3,20.3,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:diabetes:flip,e1eed2385440d629b2a5cc06087ce47e74c980499ad59ec114f72f85777245e7,18.8,18.8,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:bp_treated:flip,975827a483c073b5bcf014e3183ee0bbd917d3efe2ad735ebe75418d788555ef,15.1,15.1,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:total_chol:131:+0,24b0027d12f640f84b41874932d258a5cd3b5937c19a0a926ee3934d2451d529,6.2,6.2,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:total_chol:319:+0,34fc7ab13f469e5908bad72bf5ef8096d6f1c63723db274a1c9ff900fa32a39a,16,16,same,0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:hdl_chol:21:+0,728021420b8c07f1de1cccdfbed413b8d5718f8d4ae45a89b417749a6631ca3b,26.9,26.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:hdl_chol:99:+0,217ad18ce504909026c6d81c242d253f0bce0d932b2f3b1f6858cdd296815231,7.1,7.1,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:high_display,20737fe8a8a2212df6392302e54ab7f6972bab8ffeedf4b7d854ca32d96300e3,94,94,same,0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:low:low,0ef227a7d196924b5dc1c13baf19d4385936bbe091a3c1a96da71e22cf4849de,0.6,0.6,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:low:high,e7074a53f2fbb0e3b33e16971b81284c1676c8643c1e7dae90cf86b244655d22,5,5,same,0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:high:low,eb8210d1c76475969ab0f83a76fb70ee01c55668f3d47ed3b72ab904c200db0c,4.5,4.5,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:0:high:high,64875437e3cd0dfcb7c8a53f3c3e9291976adc8b290d9a2e576a54d6f3e9dc7f,34.4,34.4,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:low:low,ec7c97bfcb92d18a699454f45d16419439ed15da2546711a46c44c565c71b9b1,2.5,2.5,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:low:high,f3c37f51c2596666049003f98b1989752f6267c341dc8fc08c359056ede63af4,21.4,21.4,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:high:low,b19dd6a7a008757ab06131228fee6ecd67f446ff056525541b343a7ce0b3b640,18.7,18.7,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:0:corner:1:high:high,fc0ec96ee9dcaaa607220b49ae10d3e29514f2123d7b8570cc899840654d7c65,86.1,86.1,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:low:low,b96bed22a8502ec24cbe372794055d5b5a0dc783fffc915c9d821cbdc3f4ab19,0.9,0.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:low:high,50026479c3a603e179d73991973df6c49b5a3a93e7aac7bafe741986f55ef812,4,4,same,0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:high:low,7e51b8ae91524944fc3579a99f52da344c9ca187efa9265639364df9d92cc12a,12.9,12.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:0:high:high,b5c37caafe3a7a6d379970951bb43c6f7d5857b0f66ef2f57c814ab5f83854b5,47.5,47.5,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:low:low,8b6dd34f8debdd9188303c92ca1abd39aad42151d8f46c9598f09885f8979464,3.9,3.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:low:high,9f7e17f429bc7f17dc2557addb56a93b05f1c94be07d8d5b5327be5666c7e0f7,17.9,17.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:high:low,d4f8ad1230891527e43ccd3e8488a272c3aba1bcba844851168a6400cb21052d,46.9,46.9,same,0.0,0
+pressure guard,pressure-guard,lab,score,repair,input guard,Framingham-CVD-labs,paired:1:corner:1:high:high,a190157da56cf556b8f1f86a3de6cd8af14be1f72c995157342daaa206e94e2f,95.6,95.6,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:interior,4f77d7007205412e95628722936296f3bfb6d23a057edbefea9bfba8b02ab4d3,3.0,3.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:age:40:+0,324ab01b29592dfa97a2f99df2b6a7d5dcf736dad054733986abb1c02499d29f,1.0,1.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:age:40:+1,3a13902c00d4da1cd12c662700994504b2077a11ab36d1a9ea38b1b852489596,1.0,1.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:age:69:-1,434244b5b3e52e3ae1b7ffbef8b7e32082a6a5c0ee709cafacfe994ec66110e6,6.0,6.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:age:69:+0,2467ba2df6d9fbe9550cef53eb3e2f7dc16940064901110ae8488c05e34eb7c1,7.0,7.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:sbp:90:+0,d79d078a05fe1fb3f95c5fa9be31a85ffa8b6b2272eabbdea7907cb2657a79b7,1.0,1.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:sbp:200:+0,8bbf1a636d556600a16abdd58cdac01f3dfa590df8bbd6cdbbef26205f498e0f,5.0,5.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:smoker:flip,ba5e5f26499d077cc87f800b1fceedd0733e53f7f09931bcace9c719626b6e67,5.0,5.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:total_chol:131:+0,2d98a80af15da767ec75a5bcd837366cee0cd298720c9d5f35c441689b0fff33,2.0,2.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:total_chol:319:+0,990994cdd939a5ceab9d7f5b86d34b76171dad5acc24627fdb2e9d942d5dd14f,3.0,3.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:hdl_chol:21:+0,89ec10b191c842b247a3ac19475bd03b3d1e617135a1399801b7bf903b42eaf2,4.0,4.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:hdl_chol:99:+0,9a6790fe0595d5537df1ff4253bb1a2295ff80a70c12b732e8e71c056beb0851,2.0,2.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:interior,5af95c8ac6e4a4bcfd72d477f8cc7410dc48923e67199a6662154c5be49315f0,4.0,4.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:age:40:+0,08bf89989533b3481f3971eb555915dc776932afcf1dce2289aca7cf84cd0473,2.0,2.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:age:40:+1,520d09535e40595caeaf37c617518498aa41225804f50c35382e3e8e7e77cec0,2.0,2.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:age:69:-1,eae7f0aa8d73a0cbc0cffd15caef24e8e274a1be97647b07adf65eb063f5f58f,9.0,9.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:age:69:+0,2d265408c0917789ee53c482caf58577aa4062c7a2bdd01583f946d51eda7b8b,9.0,9.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:sbp:90:+0,97084b790256a8aef05c8749c9623fe703d222bcf3fd935c91312c32d4cb447e,2.0,2.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:sbp:200:+0,097b5e359cd08ea422763e592110a6a2a81a1dbaca4ad7cc2b8fc2c1215866d0,8.0,8.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:smoker:flip,39794890d4ef781406a7a736fc5bbc6bf6d4833b5f00c994f099f4a63213b05c,7.0,7.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:total_chol:131:+0,a65a6f777f22d86a7e81bde3d6e2acdbb1069a4bd17566103a0a211461f67d08,3.0,3.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:total_chol:319:+0,042fdfcb899081a32044146261c84b16ad2b7acf27ed78c9091391c5a3c15392,6.0,6.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:hdl_chol:21:+0,c0948100b202d6eb61f679990df97b3ba6590b0b5773bc71902857890d7c002d,7.0,7.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:hdl_chol:99:+0,a5e6a327d63ce5fdba3d1ff3a735090800a2ba5ad5cb567967f0b5a648f63368,3.0,3.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:0:low:low,bbf1c5b749ade176dc733a77857c246a98b3721043b2932e4c27a714a829b7bf,0.0,0.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:0:low:high,01e987777993cb5d1b61f52f0998f47bf8e7bafb441abd521be80a41e1d6c472,2.0,2.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:0:high:low,cb9031c8b1269a3bf62bc03281659184b2c7f31ea3aa095a99083112b53e66b1,4.0,4.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:0:high:high,7d653e0a85e3954181860dad40f1944637199d9990d827e054eca03ed87c5852,11.0,11.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:1:low:low,7014c5a13c8584ed606cf0060bd2c309d78c59b72d842db982d5e243da45d1b8,1.0,1.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:1:low:high,002150870304e1ceb45f8d39c0305880cdb19fb01b62e2ece9ff0c3e2bae8fff,6.0,6.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:1:high:low,f5a2ba62e7ced886eb193a7e43477f67903b98c993fd49466e825d033b48c281,6.0,6.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:0:corner:1:high:high,40a796138ff5131022817d0b820aa9d450fa3b4a22ff39838aed4ae91bb87401,16.0,16.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:0:low:low,97fdbe7bc672b55c014c09e545fc254924cf2d6c057fcf01da0cabfc03315087,1.0,1.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:0:low:high,732a83a79c0b971591edcbfc50fe73adaed46380454bfa75466c8aa35532f4a6,4.0,4.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:0:high:low,50d0376b470ac90818b5e77d2918b55792490798858b8a6c23d89da6fe55b5d5,6.0,6.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:0:high:high,5beb67eb025c77bc783502d9ff7d055a56db33fbff127fb2d18d52116930998d,14.0,14.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:1:low:low,3fcf403c084eda7bc4989eedf4895d42842d0e4be33d4548698fad30fe381b4b,2.0,2.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:1:low:high,410b11fb3562d29c25da316559b3be95d656af9c43408c5f8834650b79beb00c,8.0,8.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:1:high:low,2196e1e20c41931c8abd05af6126a37c7359a7cd53262baa1750ca21735e3500,8.0,8.0,same,0.0,0
+younger scales,low-region,low,score,control,arithmetic,SCORE2,paired:1:corner:1:high:high,0257ebdbf53391d21e7ff90e8b8391af013e7e8505130715bd67fc9d067bf507,20.0,20.0,same,0.0,0

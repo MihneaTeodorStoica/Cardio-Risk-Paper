@@ -1,0 +1,23 @@
+task,source,n,outside_wrapper,step_pp,policy,all_printed_box_misses,fixed_compatible,fixed_indeterminate,fixed_question,fixed_worst_left,precision_compatible,precision_indeterminate,precision_question,precision_worst_left
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,1,four-place,,,1,,,,0
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,1,,,,0,,,,0
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,0,,,,0,MESA-CHD/slope:age;MESA-CHD/slope:hdl_chol;MESA-CHD/slope:sbp;MESA-CHD/slope:total_chol;MESA-CHD/survival,,0:joint:4:1,3
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,0,,,,0,MESA-CHD/slope:sbp;MESA-CHD/slope:total_chol;MESA-CHD/survival,,0:pair:sbp:smoker:01,2
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,0,,,,0,MESA-CHD/slope:sbp;MESA-CHD/slope:total_chol;MESA-CHD/survival,,1:joint:1:1,2
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,0,,,,0,,,,0
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,0,four-place;table2,,0:center,1,MESA-CHD-CAC/slope:african_american;MESA-CHD-CAC/slope:age;MESA-CHD-CAC/slope:bp_meds;MESA-CHD-CAC/slope:chinese;MESA-CHD-CAC/slope:diabetes;MESA-CHD-CAC/slope:family_history;MESA-CHD-CAC/slope:hdl_chol;MESA-CHD-CAC/slope:hispanic;MESA-CHD-CAC/slope:lipid_meds;MESA-CHD-CAC/slope:log1p_cac;MESA-CHD-CAC/slope:male;MESA-CHD-CAC/slope:sbp;MESA-CHD-CAC/slope:smoker;MESA-CHD-CAC/slope:total_chol;MESA-CHD-CAC/survival,,,15
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,0,four-place,,,1,,,,0
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,0,table2,,,1,MESA-CHD-CAC/slope:african_american;MESA-CHD-CAC/slope:age;MESA-CHD-CAC/slope:bp_meds;MESA-CHD-CAC/slope:chinese;MESA-CHD-CAC/slope:diabetes;MESA-CHD-CAC/slope:family_history;MESA-CHD-CAC/slope:hdl_chol;MESA-CHD-CAC/slope:hispanic;MESA-CHD-CAC/slope:lipid_meds;MESA-CHD-CAC/slope:log1p_cac;MESA-CHD-CAC/slope:male;MESA-CHD-CAC/slope:sbp;MESA-CHD-CAC/slope:smoker;MESA-CHD-CAC/slope:total_chol;MESA-CHD-CAC/survival,,,15
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,0,,,,0,MESA-CHD-CAC/slope:total_chol,,,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,0,table2,,,1,MESA-CHD-CAC/slope:african_american;MESA-CHD-CAC/slope:age;MESA-CHD-CAC/slope:bp_meds;MESA-CHD-CAC/slope:chinese;MESA-CHD-CAC/slope:diabetes;MESA-CHD-CAC/slope:family_history;MESA-CHD-CAC/slope:hdl_chol;MESA-CHD-CAC/slope:hispanic;MESA-CHD-CAC/slope:lipid_meds;MESA-CHD-CAC/slope:log1p_cac;MESA-CHD-CAC/slope:male;MESA-CHD-CAC/slope:sbp;MESA-CHD-CAC/slope:smoker;MESA-CHD-CAC/slope:total_chol;MESA-CHD-CAC/survival,,,15
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,0,,,,0,,,,0
+PCE-2013,paper,4,0,0.1,nearest,0,,,,0,male/white/slope:age_hdl;male/white/slope:age_tc,,1:joint:2:1,1
+PCE-2013,paper,4,0,0.1,truncate,0,,,,0,,,,0
+Reynolds-Men,paper,1,0,0.1,nearest,0,,,,0,Reynolds-Men/slope:sbp;Reynolds-Men/slope:total_chol,,,2
+Reynolds-Men,paper,1,0,0.1,truncate,0,model-b,,,1,Reynolds-Men/center;Reynolds-Men/joint-offset;Reynolds-Men/slope:age;Reynolds-Men/slope:hdl_chol;Reynolds-Men/slope:hscrp;Reynolds-Men/slope:parental_history;Reynolds-Men/slope:sbp;Reynolds-Men/slope:smoker;Reynolds-Men/slope:total_chol;Reynolds-Men/survival,,,10
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,0,model-b,,,1,Reynolds-Men/center;Reynolds-Men/joint-offset;Reynolds-Men/slope:age;Reynolds-Men/slope:hdl_chol;Reynolds-Men/slope:hscrp;Reynolds-Men/slope:parental_history;Reynolds-Men/slope:sbp;Reynolds-Men/slope:smoker;Reynolds-Men/slope:total_chol;Reynolds-Men/survival,,,10
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,0,,,,0,Reynolds-Men/center;Reynolds-Men/joint-offset;Reynolds-Men/slope:age;Reynolds-Men/slope:hdl_chol;Reynolds-Men/slope:hscrp;Reynolds-Men/slope:parental_history;Reynolds-Men/slope:sbp;Reynolds-Men/slope:total_chol;Reynolds-Men/survival,,1:pair:age:hscrp:10,7
+Reynolds-Women,paper,16,2,0.1,nearest,0,extrapolated;hybrid,,,2,Reynolds-Women/joint-offset;Reynolds-Women/slope:age;Reynolds-Women/slope:hdl_chol;Reynolds-Women/slope:sbp;Reynolds-Women/slope:total_chol,,,5
+Reynolds-Women,paper,16,2,0.1,truncate,0,,,,0,,,,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,16,cook,,,1,,,,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,16,,,,0,,,,0

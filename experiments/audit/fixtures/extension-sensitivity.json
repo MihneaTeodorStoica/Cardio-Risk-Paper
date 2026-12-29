@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-27",
+  "status": "Post hoc extension after the minimum layouts, rectangle sensitivity, historical tests and two paper values were known. Recorded before calculating these direct-comparison witnesses. No change to the original layout choice, cases or audit criterion.",
+  "design_sha256": "6ce43ea57c5889eaa96b7b7300f7a6aa41a4f962fbc792829cf9fb39ff78b68c",
+  "inputs_sha256": {
+    "interaction-minima.csv": "7ffacb87e0e431bd4b05d717d0a0022b4d957922a77188a042c6e9ba2fc6d093",
+    "interaction-layouts.csv": "20a58a3eea326caa0eb7e803849875c60841a3b8fdbe35929df998cf467a3470",
+    "rectangle-panel.json": "430982f97b150201f166e7ffe0634221db292272e9ef2c75196b5b6a01df8b38",
+    "rectangle-example.json": "f56628321983b21796946f92e3164208e6e08d5bf625c30728c45de3e837848b"
+  },
+  "question": "Could the minimum additional directions leave a discrepancy at another two-low corner even if the old answers and every selected new answer were satisfactory? Restrict to the same added interaction class. Use the first minimum-gain layout in each of the 15 cases. Never interpret a constructed perturbation as an observed defect.",
+  "method": "Use a deliberately smaller box of permitted responses. At each unrounded workbook input allow 0.99 of the audit tolerance around the unchanged port. For the lipid paper tier repeat with published displays instead of workbook answers on the two published inputs, permitting plus or minus 0.049 pp around each printed tenth (strictly inside the half step). Keep all other comparisons unrounded. Intersect the log cumulative hazard shifts of repeated product rows, including both sexes for shared coefficients. Enumerate every vertex of the independent shift intervals. Map each vertex through the selected square system and reevaluate the nonlinear score and constraints. For each layout keep the largest absolute shift over the unselected two-low directions, both sexes where shared. Use earlier workbook discrepancy bounds on all inputs, including the target, and a numerical allowance. Report a counterexample only when the selected comparisons pass and the withheld comparison necessarily fails. These are constructive examples, not estimates of clinical errors or worst cases over unrestricted software.",
+  "tolerance_fraction": 0.99,
+  "printed_radius_pp": 0.049
+}

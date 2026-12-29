@@ -1,0 +1,409 @@
+cohort,group,calls,menu,strategy,patches,repositories,exposed,detection,probability,equal_repository,omit_one_low,omit_one_high,mean_calls
+known,arithmetic,4,generated,balanced,4,4,4,15/16,0.937500,15/16,11/12,1,949/576
+known,arithmetic,4,generated,boundary,4,4,4,1,1.000000,1,1,1,131/96
+known,arithmetic,4,generated,flags and units,4,4,4,8/9,0.888889,8/9,23/27,1,1501/864
+known,arithmetic,4,generated,ordered,4,4,4,1,1.000000,1,1,1,1
+known,arithmetic,4,generated,rank,4,4,4,615/641,0.959438,615/641,1819/1923,1,645763129/396353376
+known,arithmetic,4,generated,uniform,4,4,4,6659/7280,0.914698,6659/7280,1613/1820,127/130,775/448
+known,arithmetic,4,original,balanced,4,4,3,3/4,0.750000,3/4,2/3,1,559/288
+known,arithmetic,4,original,boundary,4,4,3,3/4,0.750000,3/4,2/3,1,187/96
+known,arithmetic,4,original,flags and units,4,4,3,3/4,0.750000,3/4,2/3,1,247/125
+known,arithmetic,4,original,rank,4,4,3,3/4,0.750000,3/4,2/3,1,559747/282624
+known,arithmetic,4,original,uniform,4,4,3,47430943/64448228,0.735954,47430943/64448228,31318886/48336171,47430943/48336171,86883/42484
+known,arithmetic,4,valid,balanced,4,4,4,15/16,0.937500,15/16,11/12,1,949/576
+known,arithmetic,4,valid,boundary,4,4,4,1,1.000000,1,1,1,131/96
+known,arithmetic,4,valid,flags and units,4,4,4,8/9,0.888889,8/9,23/27,1,1501/864
+known,arithmetic,4,valid,ordered,4,4,4,1,1.000000,1,1,1,1
+known,arithmetic,4,valid,rank,4,4,4,615/641,0.959438,615/641,1819/1923,1,645763129/396353376
+known,arithmetic,4,valid,uniform,4,4,4,6659/7280,0.914698,6659/7280,1613/1820,127/130,775/448
+known,arithmetic,5,generated,balanced,4,4,4,51/52,0.980769,51/52,38/39,1,15429/9776
+known,arithmetic,5,generated,boundary,4,4,4,1,1.000000,1,1,1,1369/960
+known,arithmetic,5,generated,flags and units,4,4,4,55/58,0.948276,55/58,27/29,1,29156363/16592640
+known,arithmetic,5,generated,ordered,4,4,4,1,1.000000,1,1,1,1
+known,arithmetic,5,generated,rank,4,4,4,93/95,0.978947,93/95,277/285,1,6931347/4202800
+known,arithmetic,5,generated,uniform,4,4,4,2759/2912,0.947459,2759/2912,677/728,103/104,52859/29120
+known,arithmetic,5,original,balanced,4,4,3,3/4,0.750000,3/4,2/3,1,102121/46080
+known,arithmetic,5,original,boundary,4,4,3,3/4,0.750000,3/4,2/3,1,359/160
+known,arithmetic,5,original,flags and units,4,4,3,3/4,0.750000,3/4,2/3,1,67549/30000
+known,arithmetic,5,original,rank,4,4,3,3/4,0.750000,3/4,2/3,1,57027/25600
+known,arithmetic,5,original,uniform,4,4,3,191757233/257792912,0.743842,191757233/257792912,42436335/64448228,191757233/193344684,37204699/16112057
+known,arithmetic,5,valid,balanced,4,4,4,51/52,0.980769,51/52,38/39,1,15429/9776
+known,arithmetic,5,valid,boundary,4,4,4,1,1.000000,1,1,1,1369/960
+known,arithmetic,5,valid,flags and units,4,4,4,55/58,0.948276,55/58,27/29,1,29156363/16592640
+known,arithmetic,5,valid,ordered,4,4,4,1,1.000000,1,1,1,1
+known,arithmetic,5,valid,rank,4,4,4,93/95,0.978947,93/95,277/285,1,6931347/4202800
+known,arithmetic,5,valid,uniform,4,4,4,2759/2912,0.947459,2759/2912,677/728,103/104,52859/29120
+known,batch,4,generated,balanced,1,1,0,0,0.000000,0,,,4
+known,batch,4,generated,boundary,1,1,0,0,0.000000,0,,,4
+known,batch,4,generated,flags and units,1,1,0,0,0.000000,0,,,4
+known,batch,4,generated,ordered,1,1,0,0,0.000000,0,,,4
+known,batch,4,generated,rank,1,1,0,0,0.000000,0,,,4
+known,batch,4,generated,uniform,1,1,0,0,0.000000,0,,,4
+known,batch,4,original,balanced,1,1,0,0,0.000000,0,,,4
+known,batch,4,original,boundary,1,1,0,0,0.000000,0,,,4
+known,batch,4,original,flags and units,1,1,0,0,0.000000,0,,,4
+known,batch,4,original,rank,1,1,0,0,0.000000,0,,,4
+known,batch,4,original,uniform,1,1,0,0,0.000000,0,,,4
+known,batch,4,valid,balanced,1,1,0,0,0.000000,0,,,4
+known,batch,4,valid,boundary,1,1,0,0,0.000000,0,,,4
+known,batch,4,valid,flags and units,1,1,0,0,0.000000,0,,,4
+known,batch,4,valid,ordered,1,1,0,0,0.000000,0,,,4
+known,batch,4,valid,rank,1,1,0,0,0.000000,0,,,4
+known,batch,4,valid,uniform,1,1,0,0,0.000000,0,,,4
+known,batch,5,generated,balanced,1,1,0,0,0.000000,0,,,5
+known,batch,5,generated,boundary,1,1,0,0,0.000000,0,,,5
+known,batch,5,generated,flags and units,1,1,0,0,0.000000,0,,,5
+known,batch,5,generated,ordered,1,1,0,0,0.000000,0,,,5
+known,batch,5,generated,rank,1,1,0,0,0.000000,0,,,5
+known,batch,5,generated,uniform,1,1,0,0,0.000000,0,,,5
+known,batch,5,original,balanced,1,1,0,0,0.000000,0,,,5
+known,batch,5,original,boundary,1,1,0,0,0.000000,0,,,5
+known,batch,5,original,flags and units,1,1,0,0,0.000000,0,,,5
+known,batch,5,original,rank,1,1,0,0,0.000000,0,,,5
+known,batch,5,original,uniform,1,1,0,0,0.000000,0,,,5
+known,batch,5,valid,balanced,1,1,0,0,0.000000,0,,,5
+known,batch,5,valid,boundary,1,1,0,0,0.000000,0,,,5
+known,batch,5,valid,flags and units,1,1,0,0,0.000000,0,,,5
+known,batch,5,valid,ordered,1,1,0,0,0.000000,0,,,5
+known,batch,5,valid,rank,1,1,0,0,0.000000,0,,,5
+known,batch,5,valid,uniform,1,1,0,0,0.000000,0,,,5
+known,category,4,generated,balanced,2,2,2,1/5,0.200000,1/5,0,2/5,37/10
+known,category,4,generated,boundary,2,2,2,0,0.000000,0,0,0,4
+known,category,4,generated,flags and units,2,2,2,0,0.000000,0,0,0,4
+known,category,4,generated,ordered,2,2,2,1,1.000000,1,1,1,2
+known,category,4,generated,rank,2,2,2,75/188,0.398936,75/188,0,75/94,3737/1128
+known,category,4,generated,uniform,2,2,2,9/20,0.450000,9/20,9/20,9/20,197/60
+known,category,4,original,balanced,2,2,0,0,0.000000,0,0,0,4
+known,category,4,original,boundary,2,2,0,0,0.000000,0,0,0,4
+known,category,4,original,flags and units,2,2,0,0,0.000000,0,0,0,4
+known,category,4,original,rank,2,2,0,0,0.000000,0,0,0,4
+known,category,4,original,uniform,2,2,0,0,0.000000,0,0,0,4
+known,category,4,valid,balanced,2,2,1,1/5,0.200000,1/5,0,2/5,37/10
+known,category,4,valid,boundary,2,2,1,0,0.000000,0,0,0,4
+known,category,4,valid,flags and units,2,2,1,0,0.000000,0,0,0,4
+known,category,4,valid,ordered,2,2,1,1/2,0.500000,1/2,0,1,3
+known,category,4,valid,rank,2,2,1,75/188,0.398936,75/188,0,75/94,3737/1128
+known,category,4,valid,uniform,2,2,1,9/40,0.225000,9/40,0,9/20,437/120
+known,category,5,generated,balanced,2,2,2,1/4,0.250000,1/4,0,1/2,9/2
+known,category,5,generated,boundary,2,2,2,1/13,0.076923,1/13,0,2/13,63/13
+known,category,5,generated,flags and units,2,2,2,12/115,0.104348,12/115,0,24/115,551/115
+known,category,5,generated,ordered,2,2,2,1,1.000000,1,1,1,2
+known,category,5,generated,rank,2,2,2,61/132,0.462121,61/132,0,61/66,511/132
+known,category,5,generated,uniform,2,2,2,13/24,0.541667,13/24,13/24,13/24,23/6
+known,category,5,original,balanced,2,2,0,0,0.000000,0,0,0,5
+known,category,5,original,boundary,2,2,0,0,0.000000,0,0,0,5
+known,category,5,original,flags and units,2,2,0,0,0.000000,0,0,0,5
+known,category,5,original,rank,2,2,0,0,0.000000,0,0,0,5
+known,category,5,original,uniform,2,2,0,0,0.000000,0,0,0,5
+known,category,5,valid,balanced,2,2,1,1/4,0.250000,1/4,0,1/2,9/2
+known,category,5,valid,boundary,2,2,1,0,0.000000,0,0,0,5
+known,category,5,valid,flags and units,2,2,1,0,0.000000,0,0,0,5
+known,category,5,valid,ordered,2,2,1,1/2,0.500000,1/2,0,1,7/2
+known,category,5,valid,rank,2,2,1,61/132,0.462121,61/132,0,61/66,511/132
+known,category,5,valid,uniform,2,2,1,13/48,0.270833,13/48,0,13/24,53/12
+known,controls,4,generated,balanced,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,generated,boundary,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,generated,flags and units,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,generated,ordered,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,generated,rank,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,generated,uniform,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,original,balanced,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,original,boundary,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,original,flags and units,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,original,rank,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,original,uniform,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,valid,balanced,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,valid,boundary,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,valid,flags and units,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,valid,ordered,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,valid,rank,5,4,0,0,0.000000,0,0,0,4
+known,controls,4,valid,uniform,5,4,0,0,0.000000,0,0,0,4
+known,controls,5,generated,balanced,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,generated,boundary,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,generated,flags and units,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,generated,ordered,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,generated,rank,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,generated,uniform,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,original,balanced,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,original,boundary,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,original,flags and units,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,original,rank,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,original,uniform,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,valid,balanced,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,valid,boundary,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,valid,flags and units,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,valid,ordered,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,valid,rank,5,4,0,0,0.000000,0,0,0,5
+known,controls,5,valid,uniform,5,4,0,0,0.000000,0,0,0,5
+known,input guard,4,generated,balanced,5,2,5,0,0.000000,0,0,0,4
+known,input guard,4,generated,boundary,5,2,5,0,0.000000,0,0,0,4
+known,input guard,4,generated,flags and units,5,2,5,0,0.000000,0,0,0,4
+known,input guard,4,generated,ordered,5,2,5,3/5,0.600000,3/4,1/2,1,16/5
+known,input guard,4,generated,rank,5,2,5,0,0.000000,0,0,0,4
+known,input guard,4,generated,uniform,5,2,5,33/100,0.330000,3/8,3/10,9/20,2093/600
+known,input guard,4,original,balanced,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,original,boundary,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,original,flags and units,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,original,rank,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,original,uniform,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,valid,balanced,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,valid,boundary,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,valid,flags and units,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,valid,ordered,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,valid,rank,5,2,0,0,0.000000,0,0,0,4
+known,input guard,4,valid,uniform,5,2,0,0,0.000000,0,0,0,4
+known,input guard,5,generated,balanced,5,2,5,0,0.000000,0,0,0,5
+known,input guard,5,generated,boundary,5,2,5,173/1500,0.115333,317/2400,5/48,4/25,3577/750
+known,input guard,5,generated,flags and units,5,2,5,13/135,0.096296,25/216,1/12,4/27,649/135
+known,input guard,5,generated,ordered,5,2,5,3/5,0.600000,3/4,1/2,1,18/5
+known,input guard,5,generated,rank,5,2,5,0,0.000000,0,0,0,5
+known,input guard,5,generated,uniform,5,2,5,97/240,0.404167,175/384,71/192,13/24,499/120
+known,input guard,5,original,balanced,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,original,boundary,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,original,flags and units,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,original,rank,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,original,uniform,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,valid,balanced,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,valid,boundary,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,valid,flags and units,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,valid,ordered,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,valid,rank,5,2,0,0,0.000000,0,0,0,5
+known,input guard,5,valid,uniform,5,2,0,0,0.000000,0,0,0,5
+known,repairs,4,generated,balanced,12,7,11,83/240,0.345833,131/280,63/220,83/160,27353/8640
+known,repairs,4,generated,boundary,12,7,11,1/3,0.333333,3/7,3/11,1/2,899/288
+known,repairs,4,generated,flags and units,12,7,11,8/27,0.296296,25/63,23/99,4/9,8413/2592
+known,repairs,4,generated,ordered,12,7,11,3/4,0.750000,6/7,7/10,7/8,7/3
+known,repairs,4,generated,rank,12,7,11,93105/241016,0.386302,223949/421778,219061/662794,279315/482032,172980280889/55885826016
+known,repairs,4,generated,uniform,12,7,11,565/1092,0.517399,384/637,474/1001,2279/3640,58679/20160
+known,repairs,4,original,balanced,12,7,3,1/4,0.250000,5/14,2/11,3/8,2863/864
+known,repairs,4,original,boundary,12,7,3,1/4,0.250000,5/14,2/11,3/8,955/288
+known,repairs,4,original,flags and units,12,7,3,1/4,0.250000,5/14,2/11,3/8,1247/375
+known,repairs,4,original,rank,12,7,3,1/4,0.250000,5/14,2/11,3/8,2820739/847872
+known,repairs,4,original,uniform,12,7,3,47430943/193344684,0.245318,39393426/112784399,31318886/177232627,47430943/128896456,426755/127452
+known,repairs,4,valid,balanced,12,7,5,83/240,0.345833,131/280,63/220,83/160,27353/8640
+known,repairs,4,valid,boundary,12,7,5,1/3,0.333333,3/7,3/11,1/2,899/288
+known,repairs,4,valid,flags and units,12,7,5,8/27,0.296296,25/63,23/99,4/9,8413/2592
+known,repairs,4,valid,ordered,12,7,5,5/12,0.416667,4/7,4/11,5/8,17/6
+known,repairs,4,valid,rank,12,7,5,93105/241016,0.386302,223949/421778,219061/662794,279315/482032,172980280889/55885826016
+known,repairs,4,valid,uniform,12,7,5,3739/10920,0.342399,11811/25480,2829/10010,3739/7280,64181/20160
+known,repairs,5,generated,balanced,12,7,11,115/312,0.368590,45/91,89/286,115/208,36915/9776
+known,repairs,5,generated,boundary,12,7,11,18449/46800,0.394209,52121/109200,14549/42900,701/1300,690193/187200
+known,repairs,5,generated,flags and units,12,7,11,403697/1080540,0.373607,1164239/2521260,313652/990495,186841/360180,39196864357/10304029440
+known,repairs,5,generated,ordered,12,7,11,3/4,0.750000,6/7,7/10,7/8,31/12
+known,repairs,5,generated,rank,12,7,11,30347/75240,0.403336,24341/43890,24077/68970,30347/50160,1537381301/416077200
+known,repairs,5,generated,uniform,12,7,11,30113/52416,0.574500,80449/122304,7793/14560,1971/2912,889307/262080
+known,repairs,5,original,balanced,12,7,3,1/4,0.250000,5/14,2/11,3/8,562921/138240
+known,repairs,5,original,boundary,12,7,3,1/4,0.250000,5/14,2/11,3/8,653/160
+known,repairs,5,original,flags and units,12,7,3,1/4,0.250000,5/14,2/11,3/8,367549/90000
+known,repairs,5,original,rank,12,7,3,1/4,0.250000,5/14,2/11,3/8,313027/76800
+known,repairs,5,original,uniform,12,7,3,191757233/773378736,0.247947,39886365/112784399,127309005/708930508,191757233/515585824,66108423/16112057
+known,repairs,5,valid,balanced,12,7,5,115/312,0.368590,45/91,89/286,115/208,36915/9776
+known,repairs,5,valid,boundary,12,7,5,1/3,0.333333,3/7,3/11,1/2,10969/2880
+known,repairs,5,valid,flags and units,12,7,5,55/174,0.316092,12/29,81/319,55/116,195082763/49777920
+known,repairs,5,valid,ordered,12,7,5,5/12,0.416667,4/7,4/11,5/8,41/12
+known,repairs,5,valid,rank,12,7,5,30347/75240,0.403336,24341/43890,24077/68970,30347/50160,1537381301/416077200
+known,repairs,5,valid,uniform,12,7,5,2365/6552,0.360958,3737/7644,1819/6006,2365/4368,1006697/262080
+new,arithmetic,4,generated,balanced,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,generated,boundary,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,generated,flags and units,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,generated,ordered,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,generated,rank,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,generated,uniform,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,original,balanced,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,original,boundary,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,original,flags and units,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,original,rank,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,original,uniform,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,valid,balanced,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,valid,boundary,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,valid,flags and units,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,valid,ordered,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,valid,rank,1,1,1,1,1.000000,1,,,1
+new,arithmetic,4,valid,uniform,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,generated,balanced,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,generated,boundary,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,generated,flags and units,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,generated,ordered,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,generated,rank,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,generated,uniform,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,original,balanced,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,original,boundary,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,original,flags and units,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,original,rank,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,original,uniform,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,valid,balanced,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,valid,boundary,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,valid,flags and units,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,valid,ordered,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,valid,rank,1,1,1,1,1.000000,1,,,1
+new,arithmetic,5,valid,uniform,1,1,1,1,1.000000,1,,,1
+new,controls,4,generated,balanced,1,1,0,0,0.000000,0,,,4
+new,controls,4,generated,boundary,1,1,0,0,0.000000,0,,,4
+new,controls,4,generated,flags and units,1,1,0,0,0.000000,0,,,4
+new,controls,4,generated,ordered,1,1,0,0,0.000000,0,,,4
+new,controls,4,generated,rank,1,1,0,0,0.000000,0,,,4
+new,controls,4,generated,uniform,1,1,0,0,0.000000,0,,,4
+new,controls,4,original,balanced,1,1,0,0,0.000000,0,,,4
+new,controls,4,original,boundary,1,1,0,0,0.000000,0,,,4
+new,controls,4,original,flags and units,1,1,0,0,0.000000,0,,,4
+new,controls,4,original,rank,1,1,0,0,0.000000,0,,,4
+new,controls,4,original,uniform,1,1,0,0,0.000000,0,,,4
+new,controls,4,valid,balanced,1,1,0,0,0.000000,0,,,4
+new,controls,4,valid,boundary,1,1,0,0,0.000000,0,,,4
+new,controls,4,valid,flags and units,1,1,0,0,0.000000,0,,,4
+new,controls,4,valid,ordered,1,1,0,0,0.000000,0,,,4
+new,controls,4,valid,rank,1,1,0,0,0.000000,0,,,4
+new,controls,4,valid,uniform,1,1,0,0,0.000000,0,,,4
+new,controls,5,generated,balanced,1,1,0,0,0.000000,0,,,5
+new,controls,5,generated,boundary,1,1,0,0,0.000000,0,,,5
+new,controls,5,generated,flags and units,1,1,0,0,0.000000,0,,,5
+new,controls,5,generated,ordered,1,1,0,0,0.000000,0,,,5
+new,controls,5,generated,rank,1,1,0,0,0.000000,0,,,5
+new,controls,5,generated,uniform,1,1,0,0,0.000000,0,,,5
+new,controls,5,original,balanced,1,1,0,0,0.000000,0,,,5
+new,controls,5,original,boundary,1,1,0,0,0.000000,0,,,5
+new,controls,5,original,flags and units,1,1,0,0,0.000000,0,,,5
+new,controls,5,original,rank,1,1,0,0,0.000000,0,,,5
+new,controls,5,original,uniform,1,1,0,0,0.000000,0,,,5
+new,controls,5,valid,balanced,1,1,0,0,0.000000,0,,,5
+new,controls,5,valid,boundary,1,1,0,0,0.000000,0,,,5
+new,controls,5,valid,flags and units,1,1,0,0,0.000000,0,,,5
+new,controls,5,valid,ordered,1,1,0,0,0.000000,0,,,5
+new,controls,5,valid,rank,1,1,0,0,0.000000,0,,,5
+new,controls,5,valid,uniform,1,1,0,0,0.000000,0,,,5
+new,input guard,4,generated,balanced,1,1,0,0,0.000000,0,,,4
+new,input guard,4,generated,boundary,1,1,0,0,0.000000,0,,,4
+new,input guard,4,generated,flags and units,1,1,0,0,0.000000,0,,,4
+new,input guard,4,generated,ordered,1,1,0,0,0.000000,0,,,4
+new,input guard,4,generated,rank,1,1,0,0,0.000000,0,,,4
+new,input guard,4,generated,uniform,1,1,0,0,0.000000,0,,,4
+new,input guard,4,original,balanced,1,1,0,0,0.000000,0,,,4
+new,input guard,4,original,boundary,1,1,0,0,0.000000,0,,,4
+new,input guard,4,original,flags and units,1,1,0,0,0.000000,0,,,4
+new,input guard,4,original,rank,1,1,0,0,0.000000,0,,,4
+new,input guard,4,original,uniform,1,1,0,0,0.000000,0,,,4
+new,input guard,4,valid,balanced,1,1,0,0,0.000000,0,,,4
+new,input guard,4,valid,boundary,1,1,0,0,0.000000,0,,,4
+new,input guard,4,valid,flags and units,1,1,0,0,0.000000,0,,,4
+new,input guard,4,valid,ordered,1,1,0,0,0.000000,0,,,4
+new,input guard,4,valid,rank,1,1,0,0,0.000000,0,,,4
+new,input guard,4,valid,uniform,1,1,0,0,0.000000,0,,,4
+new,input guard,5,generated,balanced,1,1,0,0,0.000000,0,,,5
+new,input guard,5,generated,boundary,1,1,0,0,0.000000,0,,,5
+new,input guard,5,generated,flags and units,1,1,0,0,0.000000,0,,,5
+new,input guard,5,generated,ordered,1,1,0,0,0.000000,0,,,5
+new,input guard,5,generated,rank,1,1,0,0,0.000000,0,,,5
+new,input guard,5,generated,uniform,1,1,0,0,0.000000,0,,,5
+new,input guard,5,original,balanced,1,1,0,0,0.000000,0,,,5
+new,input guard,5,original,boundary,1,1,0,0,0.000000,0,,,5
+new,input guard,5,original,flags and units,1,1,0,0,0.000000,0,,,5
+new,input guard,5,original,rank,1,1,0,0,0.000000,0,,,5
+new,input guard,5,original,uniform,1,1,0,0,0.000000,0,,,5
+new,input guard,5,valid,balanced,1,1,0,0,0.000000,0,,,5
+new,input guard,5,valid,boundary,1,1,0,0,0.000000,0,,,5
+new,input guard,5,valid,flags and units,1,1,0,0,0.000000,0,,,5
+new,input guard,5,valid,ordered,1,1,0,0,0.000000,0,,,5
+new,input guard,5,valid,rank,1,1,0,0,0.000000,0,,,5
+new,input guard,5,valid,uniform,1,1,0,0,0.000000,0,,,5
+new,model replacement,4,generated,balanced,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,generated,boundary,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,generated,flags and units,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,generated,ordered,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,generated,rank,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,generated,uniform,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,original,balanced,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,original,boundary,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,original,flags and units,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,original,rank,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,original,uniform,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,valid,balanced,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,valid,boundary,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,valid,flags and units,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,valid,ordered,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,valid,rank,1,1,1,1,1.000000,1,,,1
+new,model replacement,4,valid,uniform,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,generated,balanced,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,generated,boundary,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,generated,flags and units,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,generated,ordered,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,generated,rank,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,generated,uniform,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,original,balanced,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,original,boundary,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,original,flags and units,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,original,rank,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,original,uniform,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,valid,balanced,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,valid,boundary,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,valid,flags and units,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,valid,ordered,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,valid,rank,1,1,1,1,1.000000,1,,,1
+new,model replacement,5,valid,uniform,1,1,1,1,1.000000,1,,,1
+new,point table,4,generated,balanced,1,1,0,0,0.000000,0,,,4
+new,point table,4,generated,boundary,1,1,0,0,0.000000,0,,,4
+new,point table,4,generated,flags and units,1,1,0,0,0.000000,0,,,4
+new,point table,4,generated,ordered,1,1,0,0,0.000000,0,,,4
+new,point table,4,generated,rank,1,1,0,0,0.000000,0,,,4
+new,point table,4,generated,uniform,1,1,0,0,0.000000,0,,,4
+new,point table,4,original,balanced,1,1,1,0,0.000000,0,,,4
+new,point table,4,original,boundary,1,1,1,0,0.000000,0,,,4
+new,point table,4,original,flags and units,1,1,1,0,0.000000,0,,,4
+new,point table,4,original,rank,1,1,1,0,0.000000,0,,,4
+new,point table,4,original,uniform,1,1,1,2/23,0.086957,2/23,,,89/23
+new,point table,4,valid,balanced,1,1,0,0,0.000000,0,,,4
+new,point table,4,valid,boundary,1,1,0,0,0.000000,0,,,4
+new,point table,4,valid,flags and units,1,1,0,0,0.000000,0,,,4
+new,point table,4,valid,ordered,1,1,0,0,0.000000,0,,,4
+new,point table,4,valid,rank,1,1,0,0,0.000000,0,,,4
+new,point table,4,valid,uniform,1,1,0,0,0.000000,0,,,4
+new,point table,5,generated,balanced,1,1,0,0,0.000000,0,,,5
+new,point table,5,generated,boundary,1,1,0,0,0.000000,0,,,5
+new,point table,5,generated,flags and units,1,1,0,0,0.000000,0,,,5
+new,point table,5,generated,ordered,1,1,0,0,0.000000,0,,,5
+new,point table,5,generated,rank,1,1,0,0,0.000000,0,,,5
+new,point table,5,generated,uniform,1,1,0,0,0.000000,0,,,5
+new,point table,5,original,balanced,1,1,1,0,0.000000,0,,,5
+new,point table,5,original,boundary,1,1,1,0,0.000000,0,,,5
+new,point table,5,original,flags and units,1,1,1,43/916,0.046943,43/916,,,2247/458
+new,point table,5,original,rank,1,1,1,0,0.000000,0,,,5
+new,point table,5,original,uniform,1,1,1,5/46,0.108696,5/46,,,110/23
+new,point table,5,valid,balanced,1,1,0,0,0.000000,0,,,5
+new,point table,5,valid,boundary,1,1,0,0,0.000000,0,,,5
+new,point table,5,valid,flags and units,1,1,0,0,0.000000,0,,,5
+new,point table,5,valid,ordered,1,1,0,0,0.000000,0,,,5
+new,point table,5,valid,rank,1,1,0,0,0.000000,0,,,5
+new,point table,5,valid,uniform,1,1,0,0,0.000000,0,,,5
+new,repairs,4,generated,balanced,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,generated,boundary,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,generated,flags and units,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,generated,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,generated,rank,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,generated,uniform,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,original,balanced,4,4,3,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,original,boundary,4,4,3,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,original,flags and units,4,4,3,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,original,rank,4,4,3,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,original,uniform,4,4,3,12/23,0.521739,12/23,25/69,16/23,227/92
+new,repairs,4,valid,balanced,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,valid,boundary,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,valid,flags and units,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,valid,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,valid,rank,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,4,valid,uniform,4,4,2,1/2,0.500000,1/2,1/3,2/3,5/2
+new,repairs,5,generated,balanced,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,generated,boundary,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,generated,flags and units,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,generated,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,generated,rank,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,generated,uniform,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,original,balanced,4,4,3,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,original,boundary,4,4,3,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,original,flags and units,4,4,3,1875/3664,0.511736,1875/3664,959/2748,625/916,5453/1832
+new,repairs,5,original,rank,4,4,3,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,original,uniform,4,4,3,97/184,0.527174,97/184,17/46,97/138,271/92
+new,repairs,5,valid,balanced,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,valid,boundary,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,valid,flags and units,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,valid,ordered,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,valid,rank,4,4,2,1/2,0.500000,1/2,1/3,2/3,3
+new,repairs,5,valid,uniform,4,4,2,1/2,0.500000,1/2,1/3,2/3,3

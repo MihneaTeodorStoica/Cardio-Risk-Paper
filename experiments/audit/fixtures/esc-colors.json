@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-28",
+  "status": "Exploratory reading of existing Figure 3 sources; no patient, service or prospective observations. Previous numerical discrepancies were known. Do not redistribute artwork or full grids.",
+  "sources": {
+    "epdf9": "b7b85ab2decb4ca0f8f83ee5b1263bf5411c077bbae3125be8e245e288ba5fcd",
+    "score2_figure3": "fd3992ed11c1b578c2995f43185cc55b2cfe9c6d9dc50576c2cc432362d9243f",
+    "op_figure3": "78582f3d5badc4a458de14cac31090c2753e77ec6714736755e499fef2c00cc5"
+  },
+  "reading": "Guideline PDF pages 20–23: vector fill of each circle, joined by center to the printed integer. SCORE2 PDF page 7 and SCORE2-OP PDF page 8: raster background of each cell. Colors refer to ordinal legend positions 0, 1, 2 from lowest to highest. The two publications gave identical color sequences for each variant. Direct replay independently samples rendered backgrounds in all three PDFs. The guideline numbers are checked separately, never used to read color.",
+  "order": "SHA-256 of one unsigned byte per cell, filtered by task in esc2021_charts.csv order. Low, moderate, high and very high risk regions; descending age and pressure, then women before men, nonsmokers before smokers, and increasing non-HDL. Published article labels recover the two observed color sequences under the age rules, subject to the independent hashes below.",
+  "SCORE2": {
+    "cells": 1536,
+    "guideline_numbers": "38802ac454613305cc6e4c0046ca3744ae4a5119af0e4a49f23f0fbd32c1d764",
+    "colors": "4e18e5d4d33252bbd8e97ce9120b4bc746a773a444d2d288c82675e1ae9302b9"
+  },
+  "SCORE2-OP": {
+    "cells": 1024,
+    "guideline_numbers": "e887b6b8de85fa9ad0f0e625dce3d79501ddef2cf58ca1c2db43575e435605ad",
+    "colors": "cac281ab1e085775e7bac32eef5e139691fd8dec877984775b9603e2c75dbb69"
+  }
+}

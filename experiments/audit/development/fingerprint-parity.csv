@@ -1,0 +1,25 @@
+scope,task,comparator,n,tolerance_pp,over_tolerance
+original,MESA-CHD,cvd-risk printed,244,1e-06,0
+original,MESA-CHD,four-place,244,1e-06,0
+original,MESA-CHD,table2,244,1e-06,0
+original,MESA-CHD-CAC,cvd-risk printed,308,1e-06,0
+original,MESA-CHD-CAC,four-place,308,1e-06,0
+original,MESA-CHD-CAC,table2,308,1e-06,0
+original,PCE-2013,cvd-risk printed,732,1e-06,0
+original,PCE-2013,omnibus,732,1e-06,0
+original,PCE-2013,plus,732,1e-06,0
+original,Reynolds-Men,cvd-risk printed,92,1e-06,0
+original,Reynolds-Men,model-b,92,1e-06,0
+original,Reynolds-Women,cvd-risk printed,88,1e-06,0
+original,Reynolds-Women,cook,88,1e-06,0
+original,Reynolds-Women,extrapolated,88,1e-06,0
+original,Reynolds-Women,hybrid,88,1e-06,0
+original,Reynolds-Women,model-b,88,1e-06,0
+supplement,PCE-2013,cvd-risk printed,280,1e-06,0
+supplement,PCE-2013,omnibus,280,1e-06,0
+supplement,PCE-2013,plus,280,1e-06,0
+supplement,Reynolds-Women,cvd-risk printed,1,1e-06,0
+supplement,Reynolds-Women,cook,1,1e-06,0
+supplement,Reynolds-Women,extrapolated,1,1e-06,0
+supplement,Reynolds-Women,hybrid,1,1e-06,0
+supplement,Reynolds-Women,model-b,1,1e-06,0

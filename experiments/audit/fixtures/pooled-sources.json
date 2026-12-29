@@ -1,0 +1,27 @@
+{
+  "package": "PooledCohort",
+  "version": "0.0.2",
+  "rights": "MIT + file LICENSE, copyright 2020 Byron Jaeger. Retrieve only the unmodified calculation path, descriptions, internal data and notices in temporary storage. No redistribution of source, coefficients or score grids.",
+  "report": "https://github.com/bcjaeger/PooledCohort/issues/2#issuecomment-2344018194",
+  "change": "https://github.com/bcjaeger/PooledCohort/pull/3",
+  "common": {
+    "DESCRIPTION": [1337, "0cd13562e59c21742d5ad8abe22031331daa89d038d84176fa7ae410a714d84a"],
+    "LICENSE": [42, "8a8f4ed05217a3c0bb640b961fc3d0a651c602f9424534e34b91745c7a20304c"],
+    "R/check_args.R": [8612, "04b186ebf2c88a30cca22f9984a64a162ea232e650d2f1c148b5c8a0ba915040"],
+    "R/sysdata.rda": [20076, "4f1c1d2d200f337478bd81dede0a43e827606dbb435fe75a2f758b9e537316e5"]
+  },
+  "parent": {
+    "revision": "63d03e4e59173db2ce3cddfacc99bcedeb8af7f2",
+    "files": {
+      "R/predict_risk.R": [47050, "2bdab93aebff887cedb95ab512add7e8cae690653d86af13df734bc022c28c81"],
+      "R/prevent.R": [11204, "6c10e86b19bcecd4296552e71eca62db7f31561b098c62042b8fdfd875d8f674"]
+    }
+  },
+  "merge": {
+    "revision": "b6c7d86a39842cf60b07000809d047ec9ad4a5f2",
+    "files": {
+      "R/predict_risk.R": [47122, "80e48b5033fe59b4cd67b8c96b394d2f1de512b538d6a9686a0ddcc0c1895dfa"],
+      "R/prevent.R": [11019, "a10dd56ae3c40210948582cc0ab6b0767bbb26e0cdc535dcac2f5e2dfd7868ce"]
+    }
+  }
+}

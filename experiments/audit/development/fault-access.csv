@@ -1,0 +1,7 @@
+policy,available,detected,missed,best_by_size,minimum,suites,alarm_ties,direction_ties,tenth_ties,hundredth_ties,alarm_separate_all,direction_separate_all,tenth_separate_all,hundredth_separate_all
+all,52,7,,4;5;6;7,4,576,shared factor ~ early tenth,,,,0,344,496,576
+no cache,48,7,,4;5;6;7,4,192,shared factor ~ early tenth,,,,0,80,160,192
+cache only,10,6,exclude 74,4;5;6,3,32,clean ~ exclude 74 | shared factor ~ early tenth ~ exclude 30,clean ~ exclude 74,clean ~ exclude 74,clean ~ exclude 74,0,0,0,0
+neither,6,3,shared factor;early tenth;exclude 30;exclude 74,2;3,2,8,clean ~ shared factor ~ early tenth ~ exclude 30 ~ exclude 74 | pressure swap ~ flag swap,clean ~ shared factor ~ early tenth ~ exclude 30 ~ exclude 74,clean ~ shared factor ~ early tenth ~ exclude 30 ~ exclude 74,clean ~ shared factor ~ early tenth ~ exclude 30 ~ exclude 74,0,0,0,0
+cache and acceptance,14,7,,4;5;6;7,4,64,shared factor ~ early tenth,,,,0,16,16,64
+acceptance only,10,5,shared factor;early tenth,2;3;4;5,4,32,clean ~ shared factor ~ early tenth | pressure swap ~ flag swap,clean ~ shared factor ~ early tenth,clean ~ shared factor ~ early tenth,clean ~ shared factor ~ early tenth,0,0,0,0

@@ -1,0 +1,355 @@
+task,source,n,outside_wrapper,step_pp,policy,candidate,status,active_rows,scale,outer_lower,outer_upper,witness_shift,lower_case,upper_case
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/survival,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:age,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:male,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:chinese,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:african_american,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:hispanic,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:diabetes,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:smoker,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:total_chol,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:hdl_chol,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:lipid_meds,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:sbp,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:bp_meds,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,nearest,MESA-CHD/slope:family_history,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/survival,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:age,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:male,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:chinese,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:african_american,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:hispanic,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:diabetes,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:smoker,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:total_chol,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:hdl_chol,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:lipid_meds,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:sbp,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:bp_meds,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD,MESA Figure 2,1,0,0.1,truncate,MESA-CHD/slope:family_history,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/survival,compatible,2,parameter,0.99962626263128672269680021739817464677,0.99962902477490841224360625015729387270,0.00634247772396035572533411680349182675,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:age,compatible,2,parameter,0.045543879396227230056463973416130872016,0.04555,0.000046939698113615028231986708065436008332,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:male,excluded,2,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:chinese,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:african_american,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:hispanic,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:diabetes,excluded,1,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:smoker,excluded,1,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:total_chol,compatible,2,parameter,0.0053169855727331213121796026126958214258,0.00535,0.000033492786366560656089801306347910712903,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:hdl_chol,compatible,2,parameter,-0.013952131567752112665675665364220866891,-0.01395,0.000048934216123943667162167317889566554545,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:lipid_meds,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:sbp,compatible,2,parameter,0.0085188054555259557384845600354846594357,0.00855,0.000034402727762977869242280017742329717857,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:bp_meds,excluded,1,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,nearest,MESA-CHD/slope:family_history,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/survival,compatible,2,parameter,0.99962499999999999999999999999999999999,0.99962764410643858232931845137951740133,0.00988689691395570843667962849948563705,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:age,excluded,2,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:male,excluded,2,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:chinese,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:african_american,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:hispanic,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:diabetes,excluded,1,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:smoker,excluded,1,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:total_chol,compatible,2,parameter,0.0053409565981901212993008686772290541251,0.00535,0.0000454782990950606496504343386145270625805,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:hdl_chol,excluded,2,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:lipid_meds,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:sbp,compatible,2,parameter,0.0085453448051390628670831046069321670671,0.00855,0.000047672402569531433541552303466083533571,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:bp_meds,excluded,1,,,,,Blaha 2016 Figure 6A,print precision
+MESA-CHD,MESA Figure 6,2,0,0.1,truncate,MESA-CHD/slope:family_history,excluded,0,,,,,Blaha 2016 Figure 6A,Blaha 2016 Figure 6A
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/survival,compatible,11,parameter,0.99962724479601830541134891160187253794,0.99962805920690932338551882581499306358,0.0063264676472514790514874873524509803,4,6
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:age,excluded,11,,,,,3,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:male,excluded,5,,,,,3,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:chinese,excluded,2,,,,,3,3
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:african_american,excluded,2,,,,,3,3
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:hispanic,excluded,3,,,,,3,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:diabetes,excluded,4,,,,,3,3
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:smoker,excluded,3,,,,,3,3
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:total_chol,compatible,11,parameter,0.0053234907408643369176203464748645489252,0.0053359807024097856349641534081750961614,0.0000297357216370612762922499415198225433295,7,2
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:hdl_chol,excluded,11,,,,,3,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:lipid_meds,excluded,4,,,,,3,3
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:sbp,compatible,11,parameter,0.0085361111193199326260995673882963048768,0.0085494685799228163642885382514008316234,0.000042789849621374495194052819848568250067,5,6
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:bp_meds,excluded,6,,,,,3,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,nearest,MESA-CHD/slope:family_history,excluded,4,,,,,3,3
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/survival,excluded,11,,,,,12,7
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:age,excluded,11,,,,,1,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:male,excluded,5,,,,,1,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:chinese,excluded,2,,,,,1,1
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:african_american,excluded,2,,,,,1,1
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:hispanic,excluded,3,,,,,1,1
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:diabetes,excluded,4,,,,,1,1
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:smoker,excluded,3,,,,,1,1
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:total_chol,excluded,11,,,,,3,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:hdl_chol,excluded,11,,,,,1,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:lipid_meds,excluded,4,,,,,1,1
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:sbp,excluded,11,,,,,1,print precision
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:bp_meds,excluded,6,,,,,1,1
+MESA-CHD,MESA archived displays (within wrapper),11,0,0.1,truncate,MESA-CHD/slope:family_history,excluded,4,,,,,1,1
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/survival,compatible,1,parameter,0.99832499999999999999999999999999999999,0.99833497353516287808530008454419159399,0,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:age,compatible,1,parameter,0.017157355734944556420947307690826459351,0.01725,0,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:male,compatible,1,parameter,0.40785,0.40795,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:chinese,compatible,0,parameter,-0.34755,-0.34745,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:african_american,compatible,0,parameter,0.03525,0.03535,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:hispanic,compatible,1,parameter,-0.02225,-0.02215,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:diabetes,compatible,0,parameter,0.38915,0.38925,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:smoker,compatible,0,parameter,0.37165,0.37175,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:total_chol,compatible,1,parameter,0.0042842889549795734182437449387255376557,0.00435,0,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:hdl_chol,compatible,1,parameter,-0.01145,-0.01135,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:lipid_meds,compatible,0,parameter,0.12055,0.12065,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:sbp,compatible,1,parameter,0.0065770377034316842266639349104450165738,0.00665,0,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:bp_meds,compatible,1,parameter,0.22775,0.22785,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:family_history,compatible,0,parameter,0.32385,0.32395,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,nearest,MESA-CHD-CAC/slope:log1p_cac,compatible,0,parameter,0.27425,0.27435,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/survival,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:age,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:male,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:chinese,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:african_american,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:hispanic,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:diabetes,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:smoker,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:total_chol,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:hdl_chol,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:lipid_meds,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:sbp,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:bp_meds,excluded,1,,,,,McClelland 2015 Figure 2,print precision
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:family_history,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD-CAC,MESA Figure 2,1,0,0.1,truncate,MESA-CHD-CAC/slope:log1p_cac,excluded,0,,,,,McClelland 2015 Figure 2,McClelland 2015 Figure 2
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/survival,compatible,2,parameter,0.99832906631654115081190093281040848733,0.99833046738965231465658254998606760827,0,Blaha 2016 Figure 6B,Blaha 2016 Figure 6A
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:age,compatible,2,parameter,0.017195330879402556228156852202627041729,0.017209323385841041106254824438017979427,0,Blaha 2016 Figure 6B,Blaha 2016 Figure 6A
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:male,compatible,2,parameter,0.40785,0.40795,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:chinese,compatible,0,parameter,-0.34755,-0.34745,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:african_american,compatible,0,parameter,0.03525,0.03535,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:hispanic,compatible,0,parameter,-0.02225,-0.02215,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:diabetes,compatible,1,parameter,0.38915,0.38925,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:smoker,compatible,1,parameter,0.37165,0.37175,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:total_chol,compatible,2,parameter,0.0042983021379645659011479462555007424472,0.0043036090525836288153244481695553468749,0,Blaha 2016 Figure 6B,Blaha 2016 Figure 6A
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:hdl_chol,compatible,2,parameter,-0.011404669120597443771843147797372958271,-0.011389829033627955156812918794889476989,0,Blaha 2016 Figure 6B,Blaha 2016 Figure 6A
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:lipid_meds,compatible,0,parameter,0.12055,0.12065,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:sbp,compatible,2,parameter,0.0065978450212627182591493164012124807984,0.0066039957367890176169663533305791340401,0,Blaha 2016 Figure 6B,Blaha 2016 Figure 6A
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:bp_meds,compatible,1,parameter,0.22775,0.22785,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:family_history,compatible,0,parameter,0.32385,0.32395,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,nearest,MESA-CHD-CAC/slope:log1p_cac,compatible,1,parameter,0.27425,0.27435,0,print precision,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/survival,excluded,2,,,,,Blaha 2016 Figure 6B,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:age,excluded,2,,,,,Blaha 2016 Figure 6B,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:male,excluded,2,,,,,Blaha 2016 Figure 6B,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:chinese,excluded,0,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:african_american,excluded,0,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:hispanic,excluded,0,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:diabetes,excluded,1,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:smoker,excluded,1,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:total_chol,compatible,2,parameter,0.0043399240942751976953650857696121079024,0.00435,0.0000449620471375988476825428848060539512115,Blaha 2016 Figure 6B,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:hdl_chol,excluded,2,,,,,Blaha 2016 Figure 6B,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:lipid_meds,excluded,0,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:sbp,excluded,2,,,,,Blaha 2016 Figure 6B,print precision
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:bp_meds,excluded,1,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:family_history,excluded,0,,,,,Blaha 2016 Figure 6B,Blaha 2016 Figure 6B
+MESA-CHD-CAC,MESA Figure 6,2,0,0.1,truncate,MESA-CHD-CAC/slope:log1p_cac,excluded,1,,,,,Blaha 2016 Figure 6B,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/survival,compatible,10,parameter,0.99832700919082250837924414977181925750,0.99833078916157056904403106785984894864,0,12,4
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:age,compatible,10,parameter,0.017193429740873919325488484137173420813,0.017227550760521092848251918197492506094,0,12,4
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:male,compatible,4,parameter,0.40785,0.40795,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:chinese,compatible,2,parameter,-0.34755,-0.34745,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:african_american,compatible,1,parameter,0.03525,0.03535,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:hispanic,compatible,3,parameter,-0.02225,-0.02215,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:diabetes,compatible,3,parameter,0.38915,0.38925,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:smoker,compatible,3,parameter,0.37165,0.37175,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:total_chol,compatible,10,parameter,0.0042976923967947423972447358920804209687,0.0043074616643077959797348945118208870671,0,12,4
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:hdl_chol,compatible,10,parameter,-0.011408156183742720837324640381439891404,-0.011355230014153224121590632929074677597,0,12,4
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:lipid_meds,compatible,3,parameter,0.12055,0.12065,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:sbp,compatible,10,parameter,0.0065963186096725462368495786605174031019,0.0066111924964616939696023417677313306007,0,12,4
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:bp_meds,compatible,5,parameter,0.22775,0.22785,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:family_history,compatible,3,parameter,0.32385,0.32395,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,nearest,MESA-CHD-CAC/slope:log1p_cac,compatible,7,parameter,0.27425,0.27435,0,print precision,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/survival,excluded,10,,,,,6,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:age,excluded,10,,,,,12,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:male,excluded,4,,,,,1,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:chinese,excluded,2,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:african_american,excluded,1,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:hispanic,excluded,3,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:diabetes,excluded,3,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:smoker,excluded,3,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:total_chol,excluded,10,,,,,6,4
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:hdl_chol,excluded,10,,,,,12,print precision
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:lipid_meds,excluded,3,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:sbp,excluded,10,,,,,12,4
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:bp_meds,excluded,5,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:family_history,excluded,3,,,,,1,1
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0,0.1,truncate,MESA-CHD-CAC/slope:log1p_cac,excluded,7,,,,,1,1
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/survival,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/center,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/joint-offset,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:age,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:total_chol,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:hdl_chol,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:treated,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:untreated,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:smoker,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:diabetes,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:age_hdl,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:age_treated,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/african_american/slope:age_untreated,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/survival,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/center,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/joint-offset,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:age,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:total_chol,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:age_tc,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:hdl_chol,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:age_hdl,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:treated,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:untreated,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:smoker,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:age_smoker,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:diabetes,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,female/white/slope:age_sq,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/survival,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/center,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/joint-offset,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/slope:age,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/slope:total_chol,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/slope:hdl_chol,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/slope:treated,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/slope:untreated,excluded,1,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/slope:smoker,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/african_american/slope:diabetes,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/survival,excluded,1,,,,,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/center,excluded,1,,,,,2,print precision
+PCE-2013,paper,4,0,0.1,nearest,male/white/joint-offset,excluded,1,,,,,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:age,excluded,1,,,,,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:total_chol,excluded,1,,,,,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:age_tc,compatible,1,parameter,-2.6645,-2.6643069009087818048898145799969369606,-0.000403450454390902444907289998468480325295,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:hdl_chol,excluded,1,,,,,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:age_hdl,compatible,1,parameter,1.7685,1.7685794029238534816638403847148678887,-0.000460298538073259168079807642566055698185,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:treated,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:untreated,excluded,1,,,,,print precision,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:smoker,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:age_smoker,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,nearest,male/white/slope:diabetes,excluded,0,,,,,2,2
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/survival,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/center,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/joint-offset,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:age,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:total_chol,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:hdl_chol,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:treated,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:untreated,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:smoker,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:diabetes,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:age_hdl,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:age_treated,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/african_american/slope:age_untreated,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/white/survival,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/center,excluded,1,,,,,print precision,0
+PCE-2013,paper,4,0,0.1,truncate,female/white/joint-offset,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:age,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:total_chol,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:age_tc,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:hdl_chol,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:age_hdl,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:treated,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:untreated,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:smoker,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:age_smoker,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:diabetes,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,female/white/slope:age_sq,excluded,1,,,,,0,print precision
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/survival,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/center,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/joint-offset,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/slope:age,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/slope:total_chol,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/slope:hdl_chol,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/slope:treated,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/slope:untreated,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/slope:smoker,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/african_american/slope:diabetes,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/survival,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/center,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/joint-offset,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:age,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:total_chol,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:age_tc,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:hdl_chol,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:age_hdl,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:treated,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:untreated,excluded,1,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:smoker,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:age_smoker,excluded,0,,,,,0,0
+PCE-2013,paper,4,0,0.1,truncate,male/white/slope:diabetes,excluded,0,,,,,0,0
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/survival,excluded,1,,,,,print precision,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/center,excluded,1,,,,,16,print precision
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/joint-offset,excluded,1,,,,,print precision,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/slope:age,excluded,1,,,,,print precision,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/slope:sbp,compatible,1,parameter,2.6065,2.6065538176466720364783087651022811341,-0.00047309117666398176084561744885943298142,print precision,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/slope:total_chol,compatible,1,parameter,0.9625,0.96259199626066439572757217059230709534,-0.000454001869667802136213914703846452333015,print precision,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/slope:hdl_chol,excluded,1,,,,,print precision,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/slope:smoker,excluded,0,,,,,16,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/slope:hscrp,excluded,1,,,,,print precision,16
+Reynolds-Men,paper,1,0,0.1,nearest,Reynolds-Men/slope:parental_history,excluded,1,,,,,print precision,16
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/survival,compatible,1,parameter,0.89894999999999999999999999999999999993,0.89905000000000000000000000000000000008,0,print precision,print precision
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/center,compatible,1,parameter,33.0965,33.0975,0,print precision,print precision
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/joint-offset,compatible,1,log hazard shift,-0.0010224867458005596380107978282961865,0.0005725692283000352256454900813413390,0,print precision,16
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/slope:age,compatible,1,parameter,4.3845,4.3851371624603278243267340823598764149,0,print precision,16
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/slope:sbp,compatible,1,parameter,2.6065,2.6071176302364426912187243684623815306,0,print precision,16
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/slope:total_chol,compatible,1,parameter,0.9625,0.96310756493610645311900739167129589728,0,print precision,16
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/slope:hdl_chol,compatible,1,parameter,-0.7725,-0.77184958760335629808320674652171697833,0,print precision,16
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/slope:smoker,compatible,0,parameter,0.4045,0.4055,0,print precision,print precision
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/slope:hscrp,compatible,1,parameter,0.1015,0.10241302139311704077200153563398878235,0,print precision,16
+Reynolds-Men,paper,1,0,0.1,truncate,Reynolds-Men/slope:parental_history,compatible,1,parameter,0.5405,0.5415,0,print precision,print precision
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/survival,compatible,1,parameter,0.89899952528733133510464668759018097925,0.89900005033941793848408421157634580595,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/center,compatible,1,parameter,33.096995040547232698530686777841522659,33.097000525910922337139657308441206944,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/joint-offset,compatible,1,log hazard shift,-5.259109223371396573084412069435E-7,0.0000049594527673014693132221584773408,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/slope:age,compatible,1,parameter,4.3849998740148222159828897531302523012,4.3850011880672411655422289669909500287,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/slope:sbp,compatible,1,parameter,2.6069998919553774728977158647876601293,2.6070010188839581479045708237624685535,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/slope:total_chol,compatible,1,parameter,0.96299990120046282117537369093746663534,0.96300093170082091490182038650492150620,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/slope:hdl_chol,compatible,1,parameter,-0.77200013815538513078715830228114614527,-0.77199869716509392964209166661724423641,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/slope:smoker,compatible,0,parameter,0.4045,0.4055,0,print precision,print precision
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/slope:hscrp,compatible,1,parameter,0.10199962063546019743392156259386362883,0.10200357748895645443799677936813267819,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,nearest,Reynolds-Men/slope:parental_history,compatible,1,parameter,0.5409994740890776628603426915587930565,0.5410049594527673014693132221584773408,0,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/survival,compatible,1,parameter,0.89899926276115539398341388242043266908,0.89899978781341884990973971651295323748,0.0000049594498685299935345702726319367,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/center,compatible,1,parameter,33.096992297874084208273780365369641340,33.096997783226178731739150494085094787,-0.0000049594498685299935345702726319367,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/joint-offset,compatible,1,log hazard shift,0.0000022167738212682608495059149052134,0.0000077021259157917262196346303586600,0.0000049594498685299935345702726319367,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/slope:age,compatible,1,parameter,4.3850005310417261127001037462900314840,4.3850018450913673815140026146811760097,0.00000118806654674710705318048560374682775797,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/slope:sbp,compatible,1,parameter,2.6070004554202633451889351869966728247,2.6070015823464618870518706111232807405,0.000001018883362616120402899059976782620535665,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/slope:total_chol,compatible,1,parameter,0.96300041645118644452960161724485079595,0.96300144694936623778525392821212732479,9.3170027634115742777272848906037202179E-7,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/slope:hdl_chol,compatible,1,parameter,-0.77199941765947802690199574966724265048,-0.77199797667223283132604906221874817366,0.00000130283414457088597759405700458792543666,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/slope:smoker,excluded,0,,,,,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/slope:hscrp,compatible,1,parameter,0.10200159906429935809862325464186031412,0.10200555590943150754459406111254328379,0.00000357748686543282160865787720179895917315,16,16
+Reynolds-Men,Cook SAS,1,0,0.0001,truncate,Reynolds-Men/slope:parental_history,compatible,1,parameter,0.5410022167738212682608495059149052134,0.5410077021259157917262196346303586600,0.0000049594498685299935345702726319367,16,16
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/survival,excluded,16,,,,,print precision,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/center,excluded,16,,,,,7,print precision
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/joint-offset,compatible,16,log hazard shift,-0.0008686280243379485176757275685152881,-0.0007719985044096011411680379790742103,-0.0008203132643737748294218827737947492,print precision,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/slope:age,compatible,16,parameter,0.07985,0.079884560029911807977176639240418515794,-0.000032719985044096011411680379790742103,print precision,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/slope:sbp,compatible,16,parameter,3.1365,3.1368469297180957902415648694185589731,-0.00032653514095210487921756529072051348447,print precision,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/slope:total_chol,compatible,16,parameter,1.3815023383708127014025627438658944484,1.3818591407835459353952955730165321797,-0.000319260422820681601070841558786685968685,4,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/slope:hdl_chol,compatible,16,parameter,-1.1725,-1.1722171372509970778920472867971206936,-0.000358568625498538946023643398560346817175,print precision,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/slope:smoker,excluded,16,,,,,print precision,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/slope:hscrp,excluded,14,,,,,print precision,7
+Reynolds-Women,paper,16,2,0.1,nearest,Reynolds-Women/slope:parental_history,excluded,8,,,,,print precision,7
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/survival,excluded,16,,,,,4,print precision
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/center,excluded,16,,,,,print precision,4
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/joint-offset,excluded,16,,,,,4,print precision
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/slope:age,excluded,16,,,,,4,print precision
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/slope:sbp,excluded,16,,,,,4,print precision
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/slope:total_chol,excluded,16,,,,,4,print precision
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/slope:hdl_chol,excluded,16,,,,,4,print precision
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/slope:smoker,excluded,16,,,,,4,print precision
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/slope:hscrp,excluded,14,,,,,4,4
+Reynolds-Women,paper,16,2,0.1,truncate,Reynolds-Women/slope:parental_history,excluded,8,,,,,4,4
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/survival,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/center,excluded,16,,,,,0,print precision
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/joint-offset,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/slope:age,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/slope:sbp,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/slope:total_chol,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/slope:hdl_chol,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/slope:smoker,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/slope:hscrp,excluded,14,,,,,0,print precision
+Reynolds-Women,Cook SAS,16,2,0.0001,nearest,Reynolds-Women/slope:parental_history,excluded,8,,,,,0,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/survival,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/center,excluded,16,,,,,0,print precision
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/joint-offset,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/slope:age,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/slope:sbp,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/slope:total_chol,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/slope:hdl_chol,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/slope:smoker,excluded,16,,,,,print precision,0
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/slope:hscrp,excluded,14,,,,,0,print precision
+Reynolds-Women,Cook SAS,16,2,0.0001,truncate,Reynolds-Women/slope:parental_history,excluded,8,,,,,0,0

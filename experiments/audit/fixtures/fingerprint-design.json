@@ -1,0 +1,23 @@
+{
+  "scope": "Exploratory extension using known examples, previously generated development requests and local numerical translations only. Not preregistered. No new queries to calculators, locked draws, model training, causal attribution or clinical use.",
+  "previous_sha256": {
+    "fixtures/probe-before.json": "0b5e555f1ee10f063466fd6de6a9ee3f7b759f0c336c08605965b4fa65878985",
+    "development/comparisons.csv": "aca5c905e605cdb83f75f2893f9759c1040f5171c7d301fdfcd8092ee7e5ec27",
+    "development/display-bounds.csv": "79b579fcf41b2ad40669289c8508857f4820eaf3c6e3d88393b89bff7767fabb",
+    "development/pce-versions.csv": "d7509def003c71bd63775bcd01495fd111700e79c905176619b555abdbe8b6d9",
+    "development/probe-inventory.csv": "44924c56001903ce24c7d00d954649da2f53ff707dbdd6267251987ca891ced6"
+  },
+  "versions": {
+    "MESA-CHD": {"table2": "McClelland 2015 Table 2, no CAC", "four-place": "Hypothesis: round survival alone to four decimals"},
+    "MESA-CHD-CAC": {"table2": "McClelland 2015 Table 2, measured CAC", "four-place": "Hypothesis: round survival alone to four decimals"},
+    "PCE-2013": {"table-a": "Goff Appendix 7 Table A", "plus": "Estimator Plus constants", "omnibus": "Omnibus constants, including the more precise means"},
+    "Reynolds-Men": {"model-b": "Male Model B and the Cook arithmetic are the same equation here"},
+    "Reynolds-Women": {"model-b": "Female Model B", "cook": "Cook statements, horizon unspecified", "hybrid": "Hypothesis: Cook slopes and center with paper survival", "extrapolated": "Hypothesis: Cook baseline extrapolated from eight to ten years at constant hazard"}
+  },
+  "steps_pp": ["1", "0.1", "0.01", "0.0001", "0.000001"],
+  "policies": ["nearest", "truncate"],
+  "transcript": "One task, one build, one display increment in percentage points, one rule for the entire transcript. Nearest is half up. Truncate means down for nonnegative scores. Do not select whichever rule fits each row. Reject unsupported input or precision; do not treat a refusal as zero. Keep ambiguous numerical bins separate. Do not combine examples from different sources or unknown builds.",
+  "precision": "Starting from printed constants, bound one shared slope change at a time within half a last printed digit. Also test baseline survival, center where applicable, and their joint shift on log cumulative hazard. Constants belong to their equation branch, not to an observation. Zero factors impose the unperturbed constraint. Distinguish outer feasible ranges from verified interior witnesses and report unresolved endpoints. These mechanisms overlap and are not prior probabilities. A compatible change need not be necessary or unique.",
+  "questions": "Restrict primary questions to the previously generated valid named profiles, non-diabetic Reynolds only, excluding inputs already observed. At each step minimize the largest possible remaining candidate count after one more displayed answer. Break ties by most certainly separated pairs, then lexical request ID. Report which pairs cannot be distinguished on this menu. Use the same criterion on feasible precision explanations separately with outward ranges. No separation is not mathematical identity. Explore whether finer input resolution can separate the two close female Reynolds sensitivities at tenths on one fixed pressure line, separately from the original menu.",
+  "evaluation": "For each step and task report pair separations and complete adaptive paths over the finite catalog, with nearest as the primary rule and either rule as sensitivity. Compare the chosen first call to a uniform single choice over that same menu. These are exhaustive closed-catalog calculations, not accuracy on independent builds. Check local translations against earlier scalar code, the package and accepted stored PCE arithmetic. Analyze known MESA displays by source and task, Reynolds worked examples separately from cached Cook arithmetic, and PCE worked examples. External bulk cases stay external. No identification of a live or historical product."
+}

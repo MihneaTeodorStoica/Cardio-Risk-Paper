@@ -1,0 +1,7 @@
+task,scope,parameters,cells,lower_cut,upper_cut,number_color_conflicts,integer_misses,band_from_integer_up,band_from_integer_down,interval_touches_cut,color_up,color_down,color_change_matching_integer,color_change_touches_cut,at_lower_cut,at_upper_cut,lower_than_color_possible,higher_than_color_possible,spans_both_cuts,color_at_extreme,multiple_bands,split_in_both,split_only_here,different_color_in_both,different_color_only_here,nearest_endpoint_to_cut_pp
+SCORE2,esc_young,printed,512,2.5,7.5,1857,2,0,1,211,0,0,0,0,0,0,159,116,0,512,275,275,,0,,0.00038529754527738547
+SCORE2,esc_young,source,512,2.5,7.5,1857,1,0,1,211,0,0,0,0,0,0,159,116,0,512,275,275,,0,,0.0007999747624238829
+SCORE2,esc_middle,printed,1024,5,10,,5,72,0,134,72,0,72,72,37,35,380,133,0,1024,513,513,,72,,0.003357209990589638
+SCORE2,esc_middle,source,1024,5,10,,3,72,0,134,72,0,72,72,37,35,380,133,0,1024,513,513,,72,,0.0023032077769755688
+SCORE2-OP,esc_older,printed,1024,7.5,15,,172,13,0,36,13,0,10,13,0,13,147,47,0,1024,194,192,234;754,12,113,0.009004230935252266
+SCORE2-OP,esc_older,source,1024,7.5,15,,1,13,0,36,13,0,13,13,0,13,149,46,0,1024,195,192,124;848;1520,12,892,0.00034343330893982227

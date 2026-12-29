@@ -1,0 +1,10 @@
+scope,budget,error_pp,grids,uniform_knots,adaptive_knots,fewer,tied,more
+line-specific,grid_upper_pp,,120,1440,1287,89,31,0
+line-specific,common,0.000001,120,136875,113535,120,0,0
+line-specific,common,0.01,120,1548,1359,95,25,0
+line-specific,common,0.1,120,610,564,46,74,0
+line-specific,common,1,120,323,323,0,120,0
+shared,common,0.000001,1,1552,1346,1,0,0
+shared,common,0.01,1,17,15,1,0,0
+shared,common,0.1,1,6,6,0,1,0
+shared,common,1,1,3,3,0,1,0

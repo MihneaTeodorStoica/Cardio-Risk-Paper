@@ -1,0 +1,10 @@
+outcome,strategy,calls,status_changes,gained_scores,lost_scores,both_unscored,paired,score_changes,cases
+ascvd,age extremes,4,0,0,0,0,4,0,0:age:30:+0;0:age:79:+0;1:age:30:+0;1:age:79:+0
+ascvd,complete,4,0,0,0,0,4,0,0:interior;0:diabetes:flip;1:interior;1:diabetes:flip
+ascvd,omit BMI,4,2,2,0,0,2,0,0:interior;0:omitted;1:interior;1:omitted
+cvd,age extremes,4,0,0,0,0,4,0,0:age:30:+0;0:age:79:+0;1:age:30:+0;1:age:79:+0
+cvd,complete,4,0,0,0,0,4,0,0:interior;0:diabetes:flip;1:interior;1:diabetes:flip
+cvd,omit BMI,4,2,2,0,0,2,0,0:interior;0:omitted;1:interior;1:omitted
+hf,age extremes,4,0,0,0,0,4,0,0:age:30:+0;0:age:79:+0;1:age:30:+0;1:age:79:+0
+hf,complete,4,0,0,0,0,4,0,0:interior;0:diabetes:flip;1:interior;1:diabetes:flip
+hf,omit BMI,4,0,0,0,2,2,0,0:interior;0:omitted;1:interior;1:omitted

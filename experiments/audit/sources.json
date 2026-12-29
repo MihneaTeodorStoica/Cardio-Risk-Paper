@@ -1,0 +1,808 @@
+{
+  "commit": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+  "package": "cvd-risk",
+  "version": "2.1.2",
+  "wheel_url": "https://files.pythonhosted.org/packages/05/e7/d17577a790629249671c962131df57be7010769f4d3c8c27fa9edf355754/cvd_risk-2.1.2-py3-none-any.whl",
+  "wheel_sha256": "2af134bfa13c4e47e3c20e6ee2eeda0b66fea6c6cbe198e5118aeb2c3616d3eb",
+  "requirements_lock_sha256": "73e208a9a8887843a7bc3eb9d8af9497720655fe24a8fb9b7e85d412b87a0bc1",
+  "wheel_files": {
+    "cvd_risk/__init__.py": "ba1cfcdfe5f456d23cc8dbacdbea76d0aee93dbb35a64125973a53368f14503b",
+    "cvd_risk/_inputs.py": "7306a0e6cbd87c534cf0b2182a7590d415b66012153d222eb31e3f8414bb891f",
+    "cvd_risk/_lifetable.py": "050ac106686925079172d1c6a44677d88f8324588f574d68fe29f7c6aecf1597",
+    "cvd_risk/adrs/__init__.py": "110425ead63b389fdfbfe7e9a8c141f121549f45f8ff56fe49f743a1cd2efc31",
+    "cvd_risk/adrs/adrs.py": "f0ebdf63cfdc894c48cf80469eb07d61862ce13b80bd5e2bc347a7b691c04625",
+    "cvd_risk/af/__init__.py": "60368faaea03115bbc05ce6e1d13da61308ddf3936abe4506d407e997773448e",
+    "cvd_risk/af/af.py": "f9903f09dde11eb935873b7ce1d82cde4e90b6a797b4f380eba5c099c972e41f",
+    "cvd_risk/assign/__init__.py": "6a9160b40f637a2ff587277c522e2c4ec681fa44431e1648d53e6bb6e5e596d4",
+    "cvd_risk/assign/assign.py": "6b921189974ef2b38932ba17c5ffd1c68db44030181e51a575cb8c1997694da6",
+    "cvd_risk/auscvd/__init__.py": "fd1de29ea072d3daa1fc6a1b1c48cbb2885bf9faac0a2f7f8c9b891848a0ea24",
+    "cvd_risk/auscvd/auscvd.py": "bbe9a7e813d7041054f2d549e4fe1fba7c29f92d9c1b1ef14cfed117dfb89add",
+    "cvd_risk/china_ascvd/__init__.py": "fc5cee1ac44dae2e839ee250c65b45b88965c1e480982e39d735df77cd997ce1",
+    "cvd_risk/china_ascvd/china_ascvd.py": "df36da8d532998966c52580abed33dc7de9f4270622028d5e94cffb05ba617bf",
+    "cvd_risk/china_par/__init__.py": "5419b46ff1533f00d3ed2a9f0595648d2041c5f6f4b0aba6ea6da7a102f57cbf",
+    "cvd_risk/china_par/china_par.py": "138e0ee6ee4dde794842d8810c101eca6181eb950882b5a410f9364969ecd497",
+    "cvd_risk/crusade/__init__.py": "1b504ff38926dcb280bf0a9230d6466157ef3b6365b9485072116569eca94daa",
+    "cvd_risk/crusade/crusade.py": "89a37854410c9042a2abbc94e8bc0f87bc9280f742b59d9180805829a9a0fa0e",
+    "cvd_risk/cuore/__init__.py": "c0fa8b91fc450aa1d56b0973752dcd278b64821bb969476b279aef1c39634256",
+    "cvd_risk/cuore/cuore.py": "9259cd1a1c11b63ff3c725398df191fa146a7ec8d75a9c78894a387325155232",
+    "cvd_risk/dial2/__init__.py": "cf9be79047e507f6deb61d0663bdfaaec2080b7a8628d7c731189916505a8b25",
+    "cvd_risk/dial2/coefficients.py": "fd8cb8a998d3096dec91156e81042e5d32bfc3fd2bba7e65d849920e7f399d9a",
+    "cvd_risk/dial2/dial2.py": "b714850c666a399342fa07d09b4680c6b68823390be6404d92bded034382b8f0",
+    "cvd_risk/edacs/__init__.py": "55905dabc18919c55b735d36e74b0dc3d24c76d80430f0c6da59644b8f3c66f7",
+    "cvd_risk/edacs/edacs.py": "d9fecc1067592feb325c6de9108dfb4f665434ecb51dde1f4d4557de878ff6aa",
+    "cvd_risk/epoch_japan/__init__.py": "a53c4488bdbbab82bfe8af92e65cb7c47f5cd3cff9ff9bc510c38c9bda610be4",
+    "cvd_risk/epoch_japan/epoch_japan.py": "4416907dc1052ba8d59dbcb09c1198640c3ffc2c50cf667f647c95fabd72f708",
+    "cvd_risk/finrisk/__init__.py": "cad7fb81e32cf4a598f7d0bd7438b39a2ca48343bb6cf187d64cd07a7c5322ce",
+    "cvd_risk/finrisk/finrisk.py": "f80cce3abda646f464718875f81e1964d0760555bdbb534587822f6427b2124b",
+    "cvd_risk/framingham/__init__.py": "a4a134ddde673ad31398e1bcd8db0116896270316df526c92ca3cf7a848daf87",
+    "cvd_risk/framingham/coefficients.py": "4450bfc02e789648166ebe48b01d65e6dfb2f86f57b95a18d0f16b74353842ec",
+    "cvd_risk/framingham/framingham.py": "8c24cab64300c4d18d1747d8a60e82dba392c0ab04d185a853807ed95ef80235",
+    "cvd_risk/globorisk/__init__.py": "5ff6fb5b85d2135fa8d400b2a5035da1ec85b961811c544be165f1059908bfc7",
+    "cvd_risk/globorisk/coefficients.py": "6be2661e0a8e2912d211ee4330213f5b746fb67f5baa922b0e7447227114a2d8",
+    "cvd_risk/globorisk/data.npz": "6aee6f47cb6de81ca69138ad7f2cf7febd8b4ec27bb73ea1de531c3dddeee2d0",
+    "cvd_risk/globorisk/globorisk.py": "a1c00212f2a9f976306aa21ab75038540fffe974d0fafd41b09275dcd4eaf943",
+    "cvd_risk/grace/__init__.py": "e49a4ea2fe20e5d0bfd74f92762641a21c5e22c1a06072eb3dc385ce7480b0aa",
+    "cvd_risk/grace/grace.py": "6126fe5d73a905dddcaa730f5c7b03d1ab81e1ed1af6528ffb94a5dc0b7fb26e",
+    "cvd_risk/grace/grace2.py": "c3786fa06e66bcd821e00265b3dae9b5c094071b65085d936463c3c463427cf4",
+    "cvd_risk/heart/__init__.py": "f622682f53ef9e7e7b79b9690a975ef901b7be17fd4bc901e307ba55eeed2f96",
+    "cvd_risk/heart/heart.py": "6277839b6545a68013017a2ecc2ac98370e924d97720658e7867fbc32274f416",
+    "cvd_risk/hisayama/__init__.py": "3b16fb0d5989113d024593bf3a778634159535e99a63200fe8d36685e6444b60",
+    "cvd_risk/hisayama/hisayama.py": "d296f42fb79fa6af847861ad1c38759c0245bb4685544cd54699768abe2bee88",
+    "cvd_risk/jals/__init__.py": "17b5d219f27d86ad85520ea72bcc0cb0a789d90239a76d60e294ee04f25a17bd",
+    "cvd_risk/jals/jals.py": "66693d1846ebf01da2675e04e7eec6d371c47c113d37d3046210b65c517defdb",
+    "cvd_risk/life_cvd2/__init__.py": "2c7f7eb66a3ceda0b0bf2d66230b92e5f6fa5ed1a70e2e939e1bf3586bdebfc5",
+    "cvd_risk/life_cvd2/coefficients.py": "ebc805883d6818228269b38184665265f9f1b1d950343b9f8c3e8a136036ac63",
+    "cvd_risk/life_cvd2/life_cvd2.py": "7ef43c5d781102081b4db272af46378e1e4d293ba05accc345fba0261e9cc122",
+    "cvd_risk/mesa/__init__.py": "5dddccfd5094b7d013c00140c722d3e257f380994a2b6c7754bd64e9cab3b2d8",
+    "cvd_risk/mesa/mesa.py": "69567e6372ca6f0125e23947a8a2484e91730a4df5cab773d996b623393235b9",
+    "cvd_risk/pce/__init__.py": "8d8a6bc6e0c0b0f594eae8e19b7b62d12e122036c516d8d81658fad3d5f996b9",
+    "cvd_risk/pce/coefficients.py": "ca71e3da8eec32502e56ed899389a970af8209c380759741cfa1c5c66e1fb661",
+    "cvd_risk/pce/pce.py": "fdec475fc7f5fe2abc8af71e36bae048e2433585feaa377ed7e391974de28d11",
+    "cvd_risk/pce/revised.py": "23612d6885c44cca6fe47053efba82b330333283ca2a40f3d752c04931abf99b",
+    "cvd_risk/predict/__init__.py": "f2d84b2a27e7f50071e1f9a7d238e9e1bc6dc80001173b0c395984dd6b3a679e",
+    "cvd_risk/predict/coefficients.py": "35fa0717c96825709d4a3a3e062ce0a2563c19a58c119eafa20a4d50c9ade71b",
+    "cvd_risk/predict/predict.py": "6356edc6800357b788cfd7525a4434dc88263329f520bed124b310c299dc564e",
+    "cvd_risk/prevent/__init__.py": "42252cd37274422e9cf2ce2f2bfba7920b8f2375b444abaedc636ee5f8e9c5b4",
+    "cvd_risk/prevent/coefficients.csv": "750bc551bcb47d1fbf5500f94cd4d5cb492682dd12c073523022f133a853a9c4",
+    "cvd_risk/prevent/prevent.py": "4171960e1d0716bf56222fe114483f8058bfa3023a5dd5d6511c3795e8cb25dd",
+    "cvd_risk/procam/__init__.py": "892d2d18f5e3405ab016aef66e82961b665d168e6c33a86c0704173a6a0534e0",
+    "cvd_risk/procam/procam.py": "4c5cc807821491f30f74fd1fa7e1584c43242eb5bba32a3c36d12d0aa828d9ce",
+    "cvd_risk/qrisk2/COPYING.GPL": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "cvd_risk/qrisk2/LICENSE": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+    "cvd_risk/qrisk2/__init__.py": "2ae58e255b96940433a2c39d3dc6bcd36d9283d7354ac2d2e8715d6346c49628",
+    "cvd_risk/qrisk2/coefficients.py": "5f3fccaecc8c13412f32dc105da08b799ff066a25d6b2d3eb870e693647686e2",
+    "cvd_risk/qrisk2/qrisk2.py": "a0f7afb383afec8c9d4e8c09ca9f12d851890fefa984250d3617b2d522d9b477",
+    "cvd_risk/qrisk3/COPYING.GPL": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "cvd_risk/qrisk3/LICENSE": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+    "cvd_risk/qrisk3/__init__.py": "5fe6990087bc5d2c0c03567899b3ff2dc8fcbb287f0f9bf1ec2c159b9d892347",
+    "cvd_risk/qrisk3/coefficients.py": "bd35df37234a8807d371f341f3072dd17a7c81efa77403194bd485c4bc44fc2d",
+    "cvd_risk/qrisk3/qrisk3.py": "5686dcdccbe8d8832842eb8fbf7ed1389780fb80aef2d8d55ff2a8e61cf19bcf",
+    "cvd_risk/regicor/__init__.py": "5de6af9daa79eb58dd37158512cf078091ea291916c73b3dfc16975908e98ec4",
+    "cvd_risk/regicor/coefficients.py": "e5849721945f06d2047b9f477b7626d4849ffebad313d12ee03627b0d041cd11",
+    "cvd_risk/regicor/regicor.py": "442ee5426188a539641040916838e850fc3647aa9aa676a62833b14ccb06701a",
+    "cvd_risk/reynolds/__init__.py": "6a574b8c726ae1ff1f406ad15182e81af59098dbb64845f0d387de1ceb76ab8b",
+    "cvd_risk/reynolds/coefficients.py": "f66c0134c1f6de92d1a9a558574317c4c70acfe659e657eb65ad74491b81b4fa",
+    "cvd_risk/reynolds/reynolds.py": "0b4c7970d97c246dd18992f3611d354d28ccb1e8eee51816c619c1304c449344",
+    "cvd_risk/score/__init__.py": "3f19c64d3517201d7eac327b5cada510e39df574b1ec388711b9a48dda91da89",
+    "cvd_risk/score/coefficients.py": "c4d64c7e8d4eff5aa2d7be6152c85c23beb3af3621dd6f463ebfcfae9dbbfed2",
+    "cvd_risk/score/score.py": "c531020bf8d84a3cefc355bd1f754e76c88029fcf9a7a0edee8d952c04b264aa",
+    "cvd_risk/score2/__init__.py": "7f7cd496847047911684dea4b90282ec32fa4cdb0485fb5d1f56c61257b2a659",
+    "cvd_risk/score2/coefficients.py": "1a36af96c47d6030d1ba1cef38806fc9acf831737965e108fc59c953b6be38e3",
+    "cvd_risk/score2/score2.py": "d8d0c331493bc578a220d467945338136cf7d4115fb7a8049cd2b249c560da7d",
+    "cvd_risk/score2/score2_ckd.py": "457c2c235d998d137d9c9fdf0019e5418d600a03831e191b4e88a986ecaf1c51",
+    "cvd_risk/sg_frs/__init__.py": "3249a07e9627c727750093576762f7e30e6c22c781ce11aebeb82c73948b43a8",
+    "cvd_risk/sg_frs/sg_frs.py": "c5c592051f56d257cd62276b1a6afd719d2a24e113af7535d23772a0b196c76e",
+    "cvd_risk/smart2/__init__.py": "6d8f25c9132ad3d426a6f97ebb477ddd55c91090858e910372a106d20b59567b",
+    "cvd_risk/smart2/smart2.py": "f64474246eb28c21e133d137d268dd35aba0e3f57f4bf0203e977ce1ef96ad64",
+    "cvd_risk/smart_reach/__init__.py": "a057b405d8e0d5ee5c0692751494b79a22ba1b9814876e5d47f7e1e520ae8d97",
+    "cvd_risk/smart_reach/coefficients.py": "f7c334e120f64c58937457743254d1e341282953dc2dee5316e4c73823d27555",
+    "cvd_risk/smart_reach/smart_reach.py": "b60514304033f4383229364be0ac49d7d325f4bbdb2aeb50f7ab17cc679666f5",
+    "cvd_risk/suita/__init__.py": "17fae2b1d10d9563175964876ab915a1feec34276167a5690d6dfff0aedc955a",
+    "cvd_risk/suita/suita.py": "0e908513851de80f249b804de9297ff37e47fd80164c6afa1b4be02707129b52",
+    "cvd_risk/suita/suita_cvd.py": "66602b2bf900d53085f65b61df33be77e71bd0eb0e438cc1fc275c382eeb959f",
+    "cvd_risk/timi/__init__.py": "f8134c770c9e9bb3165173dc34bfe660ae78dabf55b2c33d2aec35563c2240c5",
+    "cvd_risk/timi/timi.py": "1da4a53c673ff2a0a917e86c9f1bfc1f20944dc0304b19c4b25ca15bd3bfb9e8",
+    "cvd_risk/uniscore/__init__.py": "674fe02b9bc9c62c5b784d44c0698d19c4f95d124a0db129013238ab31cc671b",
+    "cvd_risk/uniscore/routing.csv": "a08cccc85a2822e16ce8ad81a155fd720e5bcf4145e959ed254a3b9687d1b8d8",
+    "cvd_risk/uniscore/uniscore.py": "57361bb220f02f91616e98cfc64c79494f5b6605a8897619fc5fa704ce97697a",
+    "cvd_risk/who2019/__init__.py": "bd1bdfa11cc3bdefbcd84aeb9f90ea34256bf3740523dacc5c3d8154f242ad73",
+    "cvd_risk/who2019/coefficients.py": "dc7d8076519cf705b22740ba1e11f7e4dd4b4f63bcd5eb1ad68d4f29e19f3b02",
+    "cvd_risk/who2019/countries.csv": "0f70a2435147d05f2f8b53952928ca338d63a089fcef19e63f5031c568ffcdd8",
+    "cvd_risk/who2019/recalibration.csv": "48f43980c7e9a418cb451f71451534be3a0090d8ae4a597ab12a33601b8869d0",
+    "cvd_risk/who2019/who2019.py": "20cf3d37c0bbd59d29580118ea01505269da73fa77b7343029298cdedd757e67",
+    "cvd_risk/who_ish/__init__.py": "5e4daa150726704671cef470052c3a160b1d3d1065feb1cb7d46f297340c80fd",
+    "cvd_risk/who_ish/charts.csv": "fad5f6f5c89fd7ee5f98eb39d4fb70aac4ebe94087c3a9dd8118cab05bf7ffc9",
+    "cvd_risk/who_ish/who_ish.py": "1f49736cd5754109eb510e5ab06d23f34d391792390bd916b778e50369b05af2",
+    "cvd_risk-2.1.2.dist-info/METADATA": "264af4d3056d8cf07c4cb40a4f58277efb992e64b2f075087deacd9bdb7aa054",
+    "cvd_risk-2.1.2.dist-info/WHEEL": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+    "cvd_risk-2.1.2.dist-info/licenses/LICENSE": "194eff9939f7a949cfe0448100ffc8c92571b2969b486c5df00eb31e784cdce9"
+  },
+  "preventr": {
+    "acquired": "2026-12-24",
+    "url": "https://martingmayer.com/preventr/news/index.html",
+    "rights": "MIT, copyright 2024 preventr authors. Read the CRAN sources and notice in scratch only. Not a grant from AHA.",
+    "finding": "Martin Mayer's independent R port. 0.12.0 before the HbA1c correction, 0.12.1 after it, 0.12.2 also accepts SDI deciles directly. Compare strict public output, optional-input fallback and internal dp=14 separately. R 4.2.2 Patched, dplyr 1.0.10.",
+    "files": {
+      "preventr_0.12.0.tar.gz": {
+        "url": "https://cran.r-project.org/src/contrib/Archive/preventr/preventr_0.12.0.tar.gz",
+        "revision": "0.12.0",
+        "bytes": 818145,
+        "sha256": "9ba50a36fbfba12adaabdb82c2aefce904ac614e0b7d22d8d4d5dad26777635a"
+      },
+      "preventr_0.12.1.tar.gz": {
+        "url": "https://cran.r-project.org/src/contrib/Archive/preventr/preventr_0.12.1.tar.gz",
+        "revision": "0.12.1",
+        "bytes": 820118,
+        "sha256": "88616fb461a550d356760df9e77989bdff88b88c21ab37d81b66fd224b3718fd"
+      },
+      "preventr_0.12.2.tar.gz": {
+        "url": "https://cran.r-project.org/src/contrib/preventr_0.12.2.tar.gz",
+        "revision": "0.12.2",
+        "bytes": 822310,
+        "sha256": "6975313b1193e398f13c92863fd3c4f0418883d2772459de9d977bd57c0b5d63"
+      }
+    }
+  },
+  "who": {
+    "acquired": "2026-12-24",
+    "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+    "url": "https://github.com/skkceu/stata/tree/b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+    "rights": "Kaptoge and Pennells, whocvdrisk. No express redistribution license identified in this tree. Obtain in scratch; no code or calibration data mirrored.",
+    "finding": "Source translation, not native Stata. Ten-year GBD 2017 regional cal2_who_cvdx_m1/m2: recalibrate the coronary and stroke components before combining. Also check all available country and year keys in the installed tables. Use only 2017 regional estimates for scores.",
+    "storage": "https://www.stata.com/support/faqs/data-management/float-data-type/",
+    "files": {
+      "whocvdrisk.pkg": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/whocvdrisk.pkg",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 685,
+        "sha256": "c2efd9e5e4b6581ef33f3f1de81bb3478e4cadfe7d3677178a48ae15a0620d61"
+      },
+      "whocvdrisk.hlp": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/whocvdrisk.hlp",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 5201,
+        "sha256": "250462b618e7be546e1b359f44d93670ad45fe72a6bb630148383371366658f6"
+      },
+      "whocvdrisk.ado": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/whocvdrisk.ado",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 16660,
+        "sha256": "a45e42624f0ce1fe9848abbf2d33ee08986ec7676e0e6a5d83b8197bf7645b76"
+      },
+      "whocvdrisk_erfc_score_v03.ado": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/whocvdrisk_erfc_score_v03.ado",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 6868,
+        "sha256": "e1a395eb4ccb6e25d2a7704862c6fad6a51fed5995fbf1f23417882753db0e16"
+      },
+      "whocvdrisk_t10_calparms_gbd_sens0.dta": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/whocvdrisk_t10_calparms_gbd_sens0.dta",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 903205,
+        "sha256": "684963c2670993450cb0d8c9cd9a9a7ae5c0bc7681e4430e06f6986a49055910"
+      }
+    }
+  },
+  "score2": {
+    "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+    "acquired": "2026-12-24",
+    "url": "https://github.com/skkceu/stata/tree/b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+    "rights": "External source only. Inspect mathematical parameters; do not redistribute or execute upstream programs.",
+    "finding": "European defaults: rounded=0, dppscale=0, SCORE2-Diabetes fulladj=1, multdiab=1 and multextra=1. Translate in double precision for known inputs only; no native Stata or service observation.",
+    "files": {
+      "score2risk.ado": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/score2risk.ado",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 33042,
+        "sha256": "f1280162f6f82ceec0ae97b9e01d68ade90712c33c4feb128919136451b7117b"
+      },
+      "score2oprisk.ado": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/score2oprisk.ado",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 20054,
+        "sha256": "61d2736845245dcc9c5c4abb73275e7db3a68427deaafd14eb5c3dcc79746d66"
+      },
+      "score2dmrisk.ado": {
+        "url": "https://raw.githubusercontent.com/skkceu/stata/b7df4aa3af774ead8e50a4679375f2aafab9d2a3/score2dmrisk.ado",
+        "revision": "b7df4aa3af774ead8e50a4679375f2aafab9d2a3",
+        "bytes": 23481,
+        "sha256": "eae9de07825865e607567cfa00920feb833ccc8253739acb1e12635b035dc6fb"
+      }
+    }
+  },
+  "globorisk": {
+    "revision": "af8322eb15b24921dd534f30615a5dd4d327f6b5",
+    "version": "1.0.2",
+    "acquired": "2026-12-24",
+    "rights": "MIT software, copyright 2021 globorisk authors. Retrieve notices with the code and internal calibration for local risk calculation. No redistribution of source tables or intermediate values. The package grant does not establish upstream data terms for bulk scores or models. See docs/third-party.md#globorisk-calibration.",
+    "finding": "The authors' R subtree matches the version used for the pinned upstream cases. Ten-year fatal plus nonfatal lab and office, updated_lac=FALSE. R 4.2.2 Patched (r83330), separate from the cached R 4.3.3 run.",
+    "calibration": {
+      "reviewed": "2026-12-24",
+      "build": "https://github.com/boyercb/globorisk/blob/af8322eb15b24921dd534f30615a5dd4d327f6b5/data-raw/create_globorisk_datasets.R",
+      "port": "https://github.com/m-aljasem/PyCVDRisk/blob/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/globorisk/extract_data.R",
+      "methods": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5354360/",
+      "lineage": "R/sysdata.rda contains coefs, cvdr and rf. The Python archive repacks the same rates and means. The authors exclude data-raw/_data; the article describes the derivation, not a file-level license or version match for the original Stata inputs."
+    },
+    "files": {
+      "DESCRIPTION": {
+        "url": "https://raw.githubusercontent.com/boyercb/globorisk/af8322eb15b24921dd534f30615a5dd4d327f6b5/DESCRIPTION",
+        "revision": "af8322eb15b24921dd534f30615a5dd4d327f6b5",
+        "bytes": 1981,
+        "sha256": "77f2eef8ad9ef213392eee232a78aca2d91e56d081cd70717d0b9d5ec70207f9"
+      },
+      "R/globorisk.R": {
+        "url": "https://raw.githubusercontent.com/boyercb/globorisk/af8322eb15b24921dd534f30615a5dd4d327f6b5/R/globorisk.R",
+        "revision": "af8322eb15b24921dd534f30615a5dd4d327f6b5",
+        "bytes": 9350,
+        "sha256": "c035e2eb1d0e88d4d27c0591d6a72f73e1c8ccaf9f3edb1f62c74cf5c25912bb"
+      },
+      "R/sysdata.rda": {
+        "url": "https://raw.githubusercontent.com/boyercb/globorisk/af8322eb15b24921dd534f30615a5dd4d327f6b5/R/sysdata.rda",
+        "revision": "af8322eb15b24921dd534f30615a5dd4d327f6b5",
+        "bytes": 11772947,
+        "sha256": "06415088e53f25a2d3013e1f780fed0dfa1f518a3a1996d9fb722968002edd8e"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/boyercb/globorisk/af8322eb15b24921dd534f30615a5dd4d327f6b5/LICENSE",
+        "revision": "af8322eb15b24921dd534f30615a5dd4d327f6b5",
+        "bytes": 47,
+        "sha256": "b4dad9e877657b2acf10a842d78837de57bc9fb0874f91e16bf8257967cfd306"
+      },
+      "LICENSE.md": {
+        "url": "https://raw.githubusercontent.com/boyercb/globorisk/af8322eb15b24921dd534f30615a5dd4d327f6b5/LICENSE.md",
+        "revision": "af8322eb15b24921dd534f30615a5dd4d327f6b5",
+        "bytes": 1076,
+        "sha256": "08a872f276c3c56967bb2aa5bae2a399d9cd29dd90f06e08e75dff8deeb8be9b"
+      }
+    }
+  },
+  "verification_reports": {
+    "reference/README.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/README.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 23960,
+      "sha256": "ca647c10b5aeb97ce8ade174810adc58cdee758f80bff8516f5ca4cce00c0ea6"
+    },
+    "reference/third_party/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/third_party/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 9032,
+      "sha256": "cdfab3ef4e1db97ee9adebbe740e9a049d543e9e10e4a9ec72aae73f18fa5326"
+    },
+    "reference/framingham/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/framingham/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 1800,
+      "sha256": "1386d3869143b26d0c0eb0fe4b34ef014bd22dc4145c8ad36b1b8fccd6f473b1"
+    },
+    "reference/globorisk/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/globorisk/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 2526,
+      "sha256": "90d8f048dbd73d575b3401882a598c4d075d786535ed114484e4a7eb40c2c925"
+    },
+    "reference/mesa/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/mesa/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 1969,
+      "sha256": "b82a4d96adb70a3ee4fd2177bda825438253360f687138cb2332b9e0ac0ca711"
+    },
+    "reference/pce/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/pce/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 4379,
+      "sha256": "bd4c0e1b0d859d98b8165d3a221dfb89d2a887abc232cc9f3c536f966df79c29"
+    },
+    "reference/prevent/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/prevent/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 5055,
+      "sha256": "eeb4304410dbfc4d7e181cf808624ddd291515610dd16c80b46894833995ab32"
+    },
+    "reference/qrisk3/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/qrisk3/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 2091,
+      "sha256": "b4534e0602de4be191016c28f29399402d7a5ed8cff6e4a7ff4a1166124978cf"
+    },
+    "reference/reynolds/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/reynolds/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 6923,
+      "sha256": "6db08f684ed559c17fc2e00fc9339a65db9570b60401944a623aba0b0e04f716"
+    },
+    "reference/score2/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/score2/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 8322,
+      "sha256": "25f41dcba5c44013bd2491c6cf4e1ede88ebdb45363ca48ba642e80fdac38e49"
+    },
+    "reference/smart2/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/smart2/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 3426,
+      "sha256": "7fcb1201bdbc254ad8f5027eb927361b80788cc7e1c5f17921e690181f06e9ea"
+    },
+    "reference/who2019/REPORT.md": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/who2019/REPORT.md",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 2666,
+      "sha256": "989c176ca36428bd2867a221d52a4918bc35725740dc22cd97518a0a26601715"
+    }
+  },
+  "fixtures": {
+    "reference/smart2/fixtures/uprevent_patients.json": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/smart2/fixtures/uprevent_patients.json",
+      "sha256": "a2996ee263638e1a0623761fe0520794f7b949f3ffa7b96f777429d549af9785",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 9918
+    },
+    "reference/smart2/fixtures/uprevent_patients2.json": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/smart2/fixtures/uprevent_patients2.json",
+      "sha256": "031bdc116594e9df4613af9087396f3adb6577953d66a2e586a72cb4f81064aa",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 8125
+    },
+    "reference/smart2/fixtures/uprevent_results.jsonl": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/smart2/fixtures/uprevent_results.jsonl",
+      "sha256": "f09f55f22a90a65ce375265f8983024c0d0fb481e419bf5046dff732b41bd8f4",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 12193
+    },
+    "reference/smart2/fixtures/uprevent_results2.jsonl": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/smart2/fixtures/uprevent_results2.jsonl",
+      "sha256": "54630b7d0d9bff1e7601673c82b36be18dbd63beda3b98bee406112a79e74791",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 4416
+    },
+    "reference/framingham/fixtures/spreadsheet_examples.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/framingham/fixtures/spreadsheet_examples.csv",
+      "sha256": "a004443d3edc35ed7668b042782149296a6a77da4efa1529faad7924f8a49f15",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 701
+    },
+    "reference/globorisk/fixtures/patients.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/globorisk/fixtures/patients.csv",
+      "sha256": "5e7eb60b1af4dcc931fac1287f77c84963e3d2cea03e2856aa530cf7c363aec2",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 1471038
+    },
+    "reference/globorisk/fixtures/reference.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/globorisk/fixtures/reference.csv",
+      "sha256": "40576dae081d6833b77a5d6cfc0c21702257f40a6352bec97b6e3f85dba337d8",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 1988691
+    },
+    "reference/globorisk/fixtures/VERSION": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/globorisk/fixtures/VERSION",
+      "sha256": "0a63bc44a6a53456a386b452cc3b62ca681d3c28e68e5eac23f803dabfbfb4e7",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 176
+    },
+    "reference/mesa/fixtures/manual_entry_mesa_nhlbi.json": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/mesa/fixtures/manual_entry_mesa_nhlbi.json",
+      "sha256": "b6b613f7a137c70dc1d0011717cbbd15a389044d5ef7231003a1e0d85953ab9d",
+      "license": "Upstream MIT repository. Inputs only; results array empty. Do not query or mirror the service.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 9893
+    },
+    "reference/pce/fixtures/patients.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/pce/fixtures/patients.csv",
+      "sha256": "e36d731474b5124fbe5bde2152576c03b4d05af620e3e705df0ed92dc26139f7",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 1032179
+    },
+    "reference/pce/fixtures/acc_reference.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/pce/fixtures/acc_reference.csv",
+      "sha256": "f1cb70a44878afbe15092564f400909248409cd77cff56784d1e0f153cba75a9",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 515381
+    },
+    "reference/prevent/fixtures/worked_examples.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/prevent/fixtures/worked_examples.csv",
+      "sha256": "1359c4d8e517e933db7db6ba30970b6c8ced6604fd1ad23e35181ea85c54c72f",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 2627
+    },
+    "reference/prevent/fixtures/aha_patients.json": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/prevent/fixtures/aha_patients.json",
+      "sha256": "2dfe9773e56025ac627888526674f0581a71e0af7c514643d01218f2ecbef302",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 7827
+    },
+    "reference/prevent/fixtures/aha_results.jsonl": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/prevent/fixtures/aha_results.jsonl",
+      "sha256": "b010c39a0251bd1803bbefbe253c7da19a67502e3a0bfd1f6d4921694df02d39",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 10964
+    },
+    "tests/testthat/test-mesa.R": {
+      "url": "https://raw.githubusercontent.com/raminrzn/mesachdpexa/b8ec98b7766a4da86f394c2eaa93495ec9e6c048/tests/testthat/test-mesa.R",
+      "sha256": "5eb6f5dc7c5c63105dd51ae6edfef7b5854049f35acb5b2dd43f65d6b0ec2ffb",
+      "revision": "b8ec98b7766a4da86f394c2eaa93495ec9e6c048",
+      "acquired": "2026-12-25",
+      "bytes": 3027,
+      "license": "Ramin Rezaeianzadeh, mesachdpexa 0.1.0, GPL-3 code. No redistribution of the code, test vectors or service answers.",
+      "finding": "Read only the ref data frame, one-based row IDs. Twelve generated inputs and paired 0.1 pp displays attributed by the package maintainer to MESACHDRiskCoronaryAge. No identified service build, live requests or independent unrounded answers."
+    },
+    "reference/reynolds/fixtures/cook_sas_worked_examples.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/reynolds/fixtures/cook_sas_worked_examples.csv",
+      "sha256": "5eb3d249d6467e370b836796489c304e8648b17659b03e6b9417697c9c715ce5",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 732
+    },
+    "reference/score2/fixtures/esc2021_charts.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/score2/fixtures/esc2021_charts.csv",
+      "sha256": "8c545398979dd56a9ccca2e6a7aafbd00329e96837e0afcb5521a1d315ed0d11",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 125097
+    },
+    "reference/score2/fixtures/uprevent_diabetes_patients.json": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/score2/fixtures/uprevent_diabetes_patients.json",
+      "sha256": "3725fca8dff622894c555c15fd642725b06649a8abd63e4cf002f4441bbf8780",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 7142
+    },
+    "reference/score2/fixtures/uprevent_diabetes_results.jsonl": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/score2/fixtures/uprevent_diabetes_results.jsonl",
+      "sha256": "0c4c588ef9aa05cd8f2eb384977d24a47b42e8d1c16b407d37a462bd9d4823e2",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 5635
+    },
+    "reference/who2019/fixtures/charts.csv": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/who2019/fixtures/charts.csv",
+      "sha256": "0a43ec93c9fddc55682bb6b9b159cc6bd142559b358eadfb8709937a4757bd58",
+      "license": "Upstream MIT repository; third-party outputs not relicensed. Acquire externally; do not mirror complete chart or calculator files.",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 2390070
+    },
+    "reference/qrisk3/harness.c": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/qrisk3/harness.c",
+      "sha256": "6208dd9f22d41af43634b4faa2d5ffce42566306ed88a6f948aa853a64764809",
+      "license": "MIT; upstream code and notices",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 1179
+    },
+    "reference/qrisk3/source/qrisk3_2017.c": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/qrisk3/source/qrisk3_2017.c",
+      "sha256": "4362398beace2f4f165832d21be1ffba95156a2418ed6af6d470ae0272808a3d",
+      "license": "LGPL-3.0-or-later; ClinRisk disclaimer",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 13146
+    },
+    "src/cvd_risk/qrisk3/LICENSE": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/src/cvd_risk/qrisk3/LICENSE",
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+      "license": "LGPL-3.0-or-later; ClinRisk disclaimer",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 7652
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/LICENSE",
+      "sha256": "194eff9939f7a949cfe0448100ffc8c92571b2969b486c5df00eb31e784cdce9",
+      "license": "MIT; upstream code and notices",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "acquired": "2026-12-24",
+      "bytes": 1090
+    }
+  },
+  "originals": {
+    "mesa_table": {
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2015.08.035",
+      "finding": "Final publisher HTML Table 2 and footnote resolve the PMC row shift. TC, HDL and lipid treatment are separate rows; coefficients are per mg/dL for lipids. Same order in https://pmc.ncbi.nlm.nih.gov/articles/PMC5117817/. No centering. All 14 nonreference slopes and S(10) = 0.99833 in the with-CAC model agree with the pinned mesa/mesa.py. This checks transcription, not an independent unrounded answer.",
+      "date": "2026-12-24",
+      "rights": "external; independent arithmetic, no image or table reproduction"
+    },
+    "mesa_figure": {
+      "url": "https://www.jacc.org/cms/10.1016/j.jacc.2015.08.035/asset/893b96b7-9cd5-4b19-bad0-3f22a8512c7d/assets/graphic/gr3.jpg",
+      "sha256": "43ec7a84c18cc61b54e85cad508375a1b08a03a80bc6172c4a3035fd60016863",
+      "finding": "McClelland et al. Figure 2: one complete worked profile, 9.3% risk factors only, 3.1% including measured CAC 0. See fixtures/mesa.json.",
+      "date": "2026-12-24",
+      "rights": "factual worked example; screenshot excluded"
+    },
+    "mesa_figure6": {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1aa2/5117817/f812fd620f90/nihms809616f6.jpg",
+      "article": "https://doi.org/10.1016/j.gheart.2016.08.003",
+      "sha256": "74583cd37d8c420b1b4d3ca65610825cb7c7a25d62adcfa959b44f9c5f47f27e",
+      "finding": "Blaha et al. Figure 6A and B: two calculator displays with CAC 0 and 260. Table 2 repeats the 2015 constants. The calculator build is unidentified.",
+      "date": "2026-12-24",
+      "rights": "factual worked examples; screenshots excluded"
+    },
+    "uprevent_manual": {
+      "url": "https://www.u-prevent.com/manual/technical",
+      "instructions": "https://www.u-prevent.com/manual/instructions",
+      "finding": "Type 2 diabetes ages 55–90. Display precision depends on the model; no intermediate rule specified. Technical description 1.206.304.20260303.2 and site footer 1.238.309.20261125.2 do not identify the earlier captured form build.",
+      "date": "2026-12-24",
+      "rights": "public manual only; no form entries, service execution or permission inferred"
+    },
+    "smart_thesis": {
+      "url": "https://dspace.library.uu.nl/handle/1874/261025",
+      "file": "https://dspace.library.uu.nl/server/api/core/bitstreams/17fc638d-37b0-47ff-903a-82847bf308e0/content",
+      "sha256": "5a82a24ffbc9172673ebf0edd052a82967f15e89172703fded775235a0118cca",
+      "finding": "J.A.N. Dorresteijn, Utrecht 2013, chapter 2 (submitted), Appendix Table 2 p.31, clinical model A. Use quadratic terms 0.00105 and 0.000306, not rounded main-table coefficients. Table 1 hsCRP mg/L vs natural logarithm of mg/dL in the equation. Does not authenticate the final Heart supplement.",
+      "date": "2026-12-24",
+      "rights": "https://www.uu.nl/en/university-library/license-and-reuse-conditions defaults to CC BY 4.0 unless specified otherwise; attributed arithmetic adaptation, not permission for other sources"
+    },
+    "smart_gunn": {
+      "url": "https://www.bassconference.org/tutorials/BASS%202021%20Gunn.pdf",
+      "sha256": "3173f80019e561ae20580f013b7a99584bfaed74a851be492c5276d4d3376adb",
+      "finding": "L.H. Gunn, BASS 2021, slides 7 and 34. Same printed clinical equation and 13 illustrative cases corresponding to McKay et al. Table 4 (10.1093/eurjpc/zwab093). Only eight numeric durations. Imputed hsCRP shown in mg/L. The study also used unpublished developer information.",
+      "date": "2026-12-24",
+      "rights": "externally supplied deck; aggregate comparison only; no slide or patient rows redistributed"
+    },
+    "smart_units": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12538155.1/mmc1.pdf",
+      "sha256": "6ac256d199b68d4a50038818dae672c583ec81a4ad3915e7bee94bad1cd120a1",
+      "finding": "10.1016/j.jacadv.2025.102162 supplement p.6 converts CRP by dividing by ten but combines aneurysm with peripheral disease. Not the original SMART target.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+
+    "reynolds_men_article": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752381/",
+      "sha256": "77acb8ddd15e01ede4a30b9d44414257af5ec52a6efc08bdaee16396b5ca645e",
+      "finding": "Practical example, Model B 20.4%; Appendix C gives S0=0.8990 and mean 33.097.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "reynolds_women_article": {
+      "url": "https://bpb-us-w2.wpmucdn.com/sites.uab.edu/dist/2/579/files/2026/02/Reynolds-Risk-Score-Ref.pdf",
+      "sha256": "24d4b255f5e4290f88866e2df72beb314eeb60fef66d3ff2eebb040a2968d3a8",
+      "finding": "JAMA reprint: p. 2 compares observed and predicted values at eight years; pp. 6–7 describe extrapolation to ten years. Box p. 5 and Table 6 p. 7; S0=0.98634; 13.4% and 14.6% for hsCRP 3 and 5 with parental history. The article does not identify the later SAS constant's horizon.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "score2_figure3": {
+      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3274117/1?col=81522199330002711",
+      "sha256": "fd3992ed11c1b578c2995f43185cc55b2cfe9c6d9dc50576c2cc432362d9243f",
+      "finding": "ehab309, abstract and Results; Figure 3 PDF p. 7. Independently read 1536 integer cells. Four differ from epdf9; see fixtures/figure3.json.",
+      "date": "2026-12-24",
+      "rights": "external; grid not redistributed"
+    },
+    "score2_coefficients": {
+      "url": "https://dspace.library.uu.nl/server/api/core/bitstreams/4b2307f9-b190-4c65-a802-5dc465d8bc9c/content",
+      "sha256": "28aa6aec0b83418f775e3e7f04a3b20285bf54928ff65af23ee0bf3d30ed65df",
+      "finding": "ehab761, authors' Table 1 p. 3: SCORE2 centering, coefficients, baseline survival and calibration at four decimals.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "op_figure3": {
+      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3279582/1?col=81522199330002711",
+      "sha256": "78582f3d5badc4a458de14cac31090c2753e77ec6714736755e499fef2c00cc5",
+      "finding": "ehab312, Figure 3 PDF p. 8. Independently read 1024 integer cells; all match epdf9.",
+      "date": "2026-12-24",
+      "rights": "external; grid not redistributed"
+    },
+    "op_supplement": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/8248997/bin/ehab312_supplementary_data.zip",
+      "sha256": "3d83763887832894a6d0b63427f156ee746b9c81a613febface65b32e4ac8481",
+      "finding": "Supplementary Methods Tables 1–3. Use Table 1 regional factors and the more precise baseline and mean in Table 3. Table 3 worked examples use different low-risk factors; keep distinct.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "diabetes_article": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10361012.1/PMC10361012.1.pdf",
+      "sha256": "babaf427a2783918dbfb80e0fd8cc0ee2a8acf63c00cb2befa3572bc31bea02c",
+      "finding": "ehad260, structured graphical abstract p. 2 and Results p. 7. Same moderate-risk woman: 7.6% in the graphic, 7.9% in prose.",
+      "date": "2026-12-24",
+      "rights": "external; numerical examples only"
+    },
+    "smartaws": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9312860.1/ehac056_supplementary_data.zip",
+      "sha256": "733ab3573ad99d75b09416d49d45ef982e9b0406f812a2271b82ad6301561162",
+      "finding": "Supplementary Table 2, all beta, baseline, mean and E/O terms; extra centering not printed",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "smartpm": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9312860/",
+      "sha256": "8b1bfa26d0b321cfa09209d1fdd8ef2c814bbde4e605ad188b544bfd562726aa",
+      "finding": "Table 2 SBP per 10 mmHg",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "diabook": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10361012.1/appendix_2.xlsx",
+      "sha256": "b7c53407de4f288afd943bc3719abf416da19d013c502fb4455524a2d4440301",
+      "bytes": 16432,
+      "finding": "Appendix 2 calculator!B2:B11, B13 percent. Cached example and 39 independent recalculations in LibreOffice 26.8.4.1 with formula caches cleared. See fixtures/diabetes-workbook.csv.",
+      "date": "2026-12-24",
+      "rights": "External original for noncommercial verification only. Article doi:10.1093/eurheartj/ehad260 directs readers to Appendix 2. No separate notice identified. Retain attribution, CC BY-NC 4.0 for covered material and changes; do not distribute the workbook or train on answers."
+    },
+    "whosupp": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7025029.1/mmc2.pdf",
+      "bytes": 1106128,
+      "revision": "PMC7025029.1",
+      "sha256": "68ab741131d86897542a3b8e8598f185c34e2d66234b14ae97881667ddc1ca17",
+      "finding": "Appendix 2 pp. 3–23 and 25–45: 44,100 integer cells in page order. Check original labels and the fill on both sides of each number against that page's legend; see fixtures/who.csv.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "epdf9": {
+      "url": "https://avesis.hacettepe.edu.tr/publication/details/1d014141-af51-4ca3-bdba-127c8ec760f8/oai/document.pdf",
+      "sha256": "b7b85ab2decb4ca0f8f83ee5b1263bf5411c077bbae3125be8e245e288ba5fcd",
+      "finding": "ESC 2021 Fig 3 pp. 20–23: 2560 integer cells compared in row order, zero transcription differences",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "framlab": {
+      "url": "https://www.framinghamheartstudy.org/files/2017/08/gencardio_lipids.xls",
+      "sha256": "83818029a3c73384247ab08b3cfbe524c3d204cb31754cb22528b67744e64274",
+      "finding": "FHS lipids XLS, Sheet_1 C5:C12, C14 via Sheet2 D31/E31. Macro execution disabled; LibreOffice 26.8.4.1 XLS import, clear caches and recalculate as XLSX. FHS also publishes both centering constants in the primary model footnote on its 10-year general CVD page.",
+      "date": "2026-12-24",
+      "rights": "FHS public calculator use; cite FHS; no endorsement or workbook redistribution. See docs/third-party.md for the policy and conditional numerical uses."
+    },
+    "frambmi": {
+      "url": "https://www.framinghamheartstudy.org/files/2017/08/gencardio_bmi.xls",
+      "sha256": "1f164c4b141a8392ac953a9d438b8a2190a7d1e1ee229604e81b68d251a621b0",
+      "finding": "FHS BMI XLS, Sheet_2 C5:C11, C14 via Sheet2 H31/I31. Same macro-disabled import and recalculation. Direct XLS import alone can show #VALUE!; never use its cached score. The port cites the workbook for the centering constants. FHS also publishes both in the office model footnote on its 10-year general CVD page.",
+      "date": "2026-12-24",
+      "rights": "FHS public calculator use; cite FHS; no endorsement or workbook redistribution. See docs/third-party.md for the policy and conditional numerical uses."
+    },
+    "omnibus": {
+      "url": "https://static.heart.org/ahamah/risk/Omnibus_Risk_Estimator.xls",
+      "sha256": "b328037f7f084e93f1f5b25d7104d3b2543ec2d8c72e2d356fbd50e792dcb3e4",
+      "bytes": 64512,
+      "date": "2026-12-25",
+      "finding": "Original ACC/AHA companion spreadsheet, cited in doi:10.1016/j.jacc.2015.10.068 ref. 2. Omnibus C3:C11, B13 percent via 10-Year ASCVD G29 fraction. Unlike Estimator Plus the workbook also uses more precise centering means. Four known Appendix 7 inputs only.",
+      "rights": "External original, user supplied. Local development checks only. Retain aggregates and digests, not workbook material or answer vectors. No authorization for a new panel or training."
+    },
+    "omnibus_archive": {
+      "url": "https://web.archive.org/web/20131118024033id_/http://cardiosource.org/~/media/Files/Science%20and%20Quality/Guidelines/Omnibus%20Spreadsheet%20NEW.aspx",
+      "sha256": "28948f763bf2add3a9c0e522b2bad0b6cec80085bd6c93f31ea3f7f542bbce6c",
+      "bytes": 64512,
+      "date": "2026-12-25",
+      "finding": "ACC capture, 18 November 2013. Worksheet bytes match the AHA Omnibus original. The only differing Workbook stream record is WRITEACCESS. One implementation, not two independent checks.",
+      "rights": "Provenance only. No workbook redistribution."
+    },
+    "pcjs": {
+      "url": "https://tools.acc.org/CVD-Risk-Estimator-Plus/assets/js/riskformulas.js",
+      "sha256": "7fcaa5534b5ff5f4a94c527d40188e4dff862af9632027976e29d6c52e089abc",
+      "finding": "ACC live riskformulas.js precision check; not byte-identical to cache",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "pce_ref": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/pce/source/acc_cvd_risk_estimator_riskformulas.js",
+      "sha256": "4d2c569402fe46faf48b1211c41d8d007972d6cf527e5b3fd5f41be082116a08",
+      "finding": "Pinned ACC source used by fixture author",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "reference/reynolds/source/cook_sas/risk_score_code.sas": {
+      "url": "https://raw.githubusercontent.com/m-aljasem/PyCVDRisk/98024bea88a9bbc2898c8900f3082e1e47b3b293/reference/reynolds/source/cook_sas/risk_score_code.sas",
+      "sha256": "bc0673afc94017adb41e4eea22319103c049bb79771956e9a16f48740cd69bf4",
+      "revision": "98024bea88a9bbc2898c8900f3082e1e47b3b293",
+      "bytes": 3503,
+      "finding": "Nancy Cook, 25 August 2014. Read the four AHA/ACC predictors as an independent port at Appendix 7 precision, not PCE developer code. The separate women's Reynolds statements use 0.989057 with no explicit horizon. No SAS execution.",
+      "date": "2026-12-25",
+      "rights": "external; metadata only"
+    },
+    "ngsp": {
+      "url": "https://ngsp.org/ifccngsp.asp",
+      "sha256": "f6047bf850230797ce353d48689cde3dfae929be9c87ed19696e37768eccbcfa",
+      "finding": "NGSP percent = 0.09148 * IFCC + 2.152",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "pcepm": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4700825/",
+      "sha256": "67b14202f79e6176c78c445f7aa15c22fb0cef3df85e77eaff9f948c974ab5eb",
+      "finding": "Goff Appendix 7 Tables A/B. The pinned pce/coefficients.py and pce/pce.py use the printed equations, not the ACC product's extra precision.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "pce_nhlbi": {
+      "url": "https://www.nhlbi.nih.gov/sites/default/files/media/docs/risk-assessment.pdf",
+      "sha256": "5921a9ec88a90dfa6a92c89c13eb793d67e19f7d82603243c9b01101efe6da76",
+      "bytes": 2699794,
+      "finding": "2013 Risk Assessment Work Group report, Tables 4a/4b, PDF pp. 24–25. The 38 nonzero slopes, four means and four baseline survivals match the printed guideline. Use the 120 mmHg nonsmoker in the tables, not the conflicting 124 mmHg smoker description near Table 5. No new numerical fixture.",
+      "date": "2026-12-24",
+      "rights": "External; no tables reproduced. Source: National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services. No endorsement."
+    },
+    "mesachdcacpm": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4603537/",
+      "sha256": "c3c369b8cf70c97d9bc03a6db33c184460f2de285e124c8b12cf1754b7a917a2",
+      "finding": "Author manuscript Table 2 only; final publisher PDF denied",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "score2diabetespm": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361012/",
+      "sha256": "e0697e6bfc510c26f76a95c988455aed0b2a5f12aa03bdb7af6f609efe7405c6",
+      "finding": "Results prose, favorable moderate-region woman 7.9%; see diabetes_article for conflicting graphic.",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "nice": {
+      "url": "https://www.nice.org.uk/guidance/NG238/chapter/recommendations",
+      "sha256": "f3d2761270f7502c5e0388f9deb5eebccbd336250e6079f136754b14d6e7dd34",
+      "finding": "NG238 recommendation 1.6.7",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "nihprevent": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/10910659/bin/NIHMS1953934-supplement-Supplemental_Tables.xlsx",
+      "sha256": "64c0853148769fae8bd20179bd497ec9415bc4146dd95314ca346475d3938872",
+      "date": "2026-12-24",
+      "rights": "Author manuscript on PMC, not an open redistribution license. Original workbook and score vectors excluded.",
+      "finding": "Historical S12A–E sheets 17–21, inputs C4 onward and risk fractions E6:J6. In S12C rows 72/73 and S12E rows 82/83, in DM precedes no DM. This is not the amended workbook. Recalculated in LibreOffice 26.8.4.1 on worked profiles and complete-input development controls."
+    },
+    "ahacode": {
+      "url": "https://professional.heart.org/en/guidelines-and-statements/about-prevent-calculator",
+      "agreement": "https://www.jotform.com/240774577352161",
+      "date": "2026-12-24",
+      "rights": "Separate agreement required. No terms accepted, no request filed and no code accessed.",
+      "finding": "AHA offers researchers no-cost R and Stata source via AHA-DS-Analytics/PREVENT after agreement. Research use is listed; no redistribution clearance assumed."
+    },
+    "ahabook": {
+      "url": "https://www.ahajournals.org/action/downloadSupplement?doi=10.1161%2FCIRCULATIONAHA.123.067626&file=supplement-tables-for-manuscript_withcalc_20260925.xlsx",
+      "finding": "403; prior checksum lead 1d07fa2a2892280bb120f17a164580dbb3df50920933af53f5e573d1114bf0b9 not independently verified",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "ahafaq": {
+      "url": "https://professional.heart.org/-/media/PHD-Files/Guidelines-and-Statements/PREVENT/PREVENT-Update-FAQ-101426.pdf?sc_lang=en",
+      "finding": "AHA FAQ read via public document reader: inversion affects S12C/E at 10 years, not A/B/D",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "guidance": {
+      "url": "https://professional.heart.org/en/science-news/-/media/731B2098BB23427F9EA8EDDF98E08145.ashx",
+      "finding": "AHA summary table read via public document reader: 3/5/10%",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "smartorig": {
+      "url": "https://heart.bmj.com/content/99/12/866",
+      "finding": "Abstract only, no executable or full coefficient access",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    },
+    "mesafinal": {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0735109715049761/pdf",
+      "finding": "PDF 403; final Table 2 and Figure 2 verified separately via JACC HTML and image",
+      "date": "2026-12-24",
+      "rights": "external; metadata only"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+task,source,n,survival,half_last_digit,joint_lower,joint_upper,within_precision,center_only,survival_and_center,nearest_misses,truncation_misses,four_decimal_survival_misses,compatible_single_slopes,positive_cac_n,cac_slope_lower,cac_slope_upper
+MESA-CHD,MESA Figure 2,1,0.99963,5e-06,0.9995967745978369,0.9996013025381872,False,,,1,1,0,,,,
+MESA-CHD,MESA Figure 6,2,0.99963,5e-06,0.9996262626312867,0.9996290247749084,True,,,1,2,2,,,,
+MESA-CHD,MESA archived displays,11,0.99963,5e-06,0.9996272447960183,0.9996280592069093,True,,,6,9,11,,,,
+MESA-CHD-CAC,MESA Figure 2,1,0.99833,5e-06,0.9982795473653941,0.9983349735351629,True,,,0,1,0,,0,,
+MESA-CHD-CAC,MESA Figure 6,2,0.99833,5e-06,0.9983290663165412,0.9983304673896524,True,,,0,1,2,,1,0.27424965473835844,0.27671025892005746
+MESA-CHD-CAC,MESA archived displays,11,0.99833,5e-06,0.9983298553056813,0.9983307891615706,True,,,0,4,9,,8,0.27410754975683166,0.2743122286140307
+MESA-CHD-CAC,MESA archived displays (within wrapper),10,0.99833,5e-06,0.9983270091908225,0.9983307891615706,True,,,0,4,8,,7,0.27410754975683166,0.2746241000246728
+Reynolds-Men,paper,1,0.899,5e-05,0.8992076807134861,0.8997324161828137,False,False,False,1,0,,sbp;total_chol,,,
+Reynolds-Women,paper,16,0.98634,5e-06,0.9863504691575671,0.9863769523401107,False,False,True,2,2,,age;sbp;total_chol;hdl_chol,,,

@@ -1,0 +1,381 @@
+task,scope,contrast,kind,n,distinct_inputs,step_pp,cut,effective_cut_pp,side,side_n,different,max_distance_pp,farthest_ids,strictly_farther,sufficient_if_distance,displacement_bound_pp,sufficient_n
+PCE-2013,accepted,printed to Plus,numerical,4081,4081,0,7.5,7.5,below,997,0,,,,>,0.01797910065091,996
+PCE-2013,accepted,printed to Plus,numerical,4081,4081,0,7.5,7.5,at or above,3084,4,0.045169863545362,6034,3078,>=,0.48840912774837,3023
+PCE-2013,accepted,printed to Plus,numerical,4081,4081,0.1,7.5,7.45,below,997,2,0.049907524134338,1692,991,>,0.06797910065091,989
+PCE-2013,accepted,printed to Plus,numerical,4081,4081,0.1,7.5,7.45,at or above,3084,1,0.002901868069496,181,3083,>=,0.53840912774837,3015
+PCE-2013,accepted,printed to Plus,numerical,4081,4081,1,7.5,7.5,below,997,0,,,,>,0.51797910065091,931
+PCE-2013,accepted,printed to Plus,numerical,4081,4081,1,7.5,7.5,at or above,3084,4,0.045169863545362,6034,3078,>=,0.98840912774837,2968
+PCE-2013,accepted,printed to Omnibus,numerical,4081,4081,0,7.5,7.5,below,997,0,,,,>,0.04019095807938,994
+PCE-2013,accepted,printed to Omnibus,numerical,4081,4081,0,7.5,7.5,at or above,3084,4,0.045169863545362,6034,3078,>=,0.41855011079721,3028
+PCE-2013,accepted,printed to Omnibus,numerical,4081,4081,0.1,7.5,7.45,below,997,2,0.044308647278061,3688,993,>,0.09019095807938,985
+PCE-2013,accepted,printed to Omnibus,numerical,4081,4081,0.1,7.5,7.45,at or above,3084,1,0.002901868069496,181,3083,>=,0.46855011079721,3025
+PCE-2013,accepted,printed to Omnibus,numerical,4081,4081,1,7.5,7.5,below,997,0,,,,>,0.54019095807938,929
+PCE-2013,accepted,printed to Omnibus,numerical,4081,4081,1,7.5,7.5,at or above,3084,4,0.045169863545362,6034,3078,>=,0.91855011079721,2971
+PCE-2013,accepted,Plus to Omnibus,numerical,4081,4081,0,7.5,7.5,below,1001,0,,,,>,0.069896500178082,990
+PCE-2013,accepted,Plus to Omnibus,numerical,4081,4081,0,7.5,7.5,at or above,3080,0,,,,>=,0.09196726181280,3076
+PCE-2013,accepted,Plus to Omnibus,numerical,4081,4081,0.1,7.5,7.45,below,1001,2,0.054259156322116,1692,993,>,0.119896500178082,982
+PCE-2013,accepted,Plus to Omnibus,numerical,4081,4081,0.1,7.5,7.45,at or above,3080,0,,,,>=,0.14196726181280,3066
+PCE-2013,accepted,Plus to Omnibus,numerical,4081,4081,1,7.5,7.5,below,1001,0,,,,>,0.569896500178082,924
+PCE-2013,accepted,Plus to Omnibus,numerical,4081,4081,1,7.5,7.5,at or above,3080,0,,,,>=,0.59196726181280,3009
+PCE-2013,accepted,printed versus both,numerical,4081,4081,0,7.5,7.5,below,997,0,,,,>,0.04019095807938,994
+PCE-2013,accepted,printed versus both,numerical,4081,4081,0,7.5,7.5,at or above,3084,4,0.045169863545362,6034,3078,>=,0.48840912774837,3023
+PCE-2013,accepted,printed versus both,numerical,4081,4081,0.1,7.5,7.45,below,997,3,0.049907524134338,1692,991,>,0.09019095807938,985
+PCE-2013,accepted,printed versus both,numerical,4081,4081,0.1,7.5,7.45,at or above,3084,1,0.002901868069496,181,3083,>=,0.53840912774837,3015
+PCE-2013,accepted,printed versus both,numerical,4081,4081,1,7.5,7.5,below,997,0,,,,>,0.54019095807938,929
+PCE-2013,accepted,printed versus both,numerical,4081,4081,1,7.5,7.5,at or above,3084,4,0.045169863545362,6034,3078,>=,0.98840912774837,2968
+PCE-2013,accepted male white,printed to Plus,numerical,1000,1000,0,7.5,7.5,below,235,0,,,,>,0.01797910065091,235
+PCE-2013,accepted male white,printed to Plus,numerical,1000,1000,0,7.5,7.5,at or above,765,0,,,,>=,0,765
+PCE-2013,accepted male white,printed to Plus,numerical,1000,1000,0.1,7.5,7.45,below,235,0,,,,>,0.06797910065091,231
+PCE-2013,accepted male white,printed to Plus,numerical,1000,1000,0.1,7.5,7.45,at or above,765,0,,,,>=,0.05,764
+PCE-2013,accepted male white,printed to Plus,numerical,1000,1000,1,7.5,7.5,below,235,0,,,,>,0.51797910065091,213
+PCE-2013,accepted male white,printed to Plus,numerical,1000,1000,1,7.5,7.5,at or above,765,0,,,,>=,0.5,754
+PCE-2013,accepted female white,printed to Plus,numerical,978,978,0,7.5,7.5,below,370,0,,,,>,0,370
+PCE-2013,accepted female white,printed to Plus,numerical,978,978,0,7.5,7.5,at or above,608,0,,,,>=,0.022347550679375,607
+PCE-2013,accepted female white,printed to Plus,numerical,978,978,0.1,7.5,7.45,below,370,1,0.049907524134338,1692,368,>,0.05,368
+PCE-2013,accepted female white,printed to Plus,numerical,978,978,0.1,7.5,7.45,at or above,608,0,,,,>=,0.072347550679375,607
+PCE-2013,accepted female white,printed to Plus,numerical,978,978,1,7.5,7.5,below,370,0,,,,>,0.5,359
+PCE-2013,accepted female white,printed to Plus,numerical,978,978,1,7.5,7.5,at or above,608,0,,,,>=,0.522347550679375,586
+PCE-2013,accepted male african_american,printed to Plus,numerical,1014,1014,0,7.5,7.5,below,123,0,,,,>,0.01487164673276,123
+PCE-2013,accepted male african_american,printed to Plus,numerical,1014,1014,0,7.5,7.5,at or above,891,0,,,,>=,0,891
+PCE-2013,accepted male african_american,printed to Plus,numerical,1014,1014,0.1,7.5,7.45,below,123,0,,,,>,0.06487164673276,123
+PCE-2013,accepted male african_american,printed to Plus,numerical,1014,1014,0.1,7.5,7.45,at or above,891,0,,,,>=,0.05,891
+PCE-2013,accepted male african_american,printed to Plus,numerical,1014,1014,1,7.5,7.5,below,123,0,,,,>,0.51487164673276,110
+PCE-2013,accepted male african_american,printed to Plus,numerical,1014,1014,1,7.5,7.5,at or above,891,0,,,,>=,0.5,868
+PCE-2013,accepted female african_american,printed to Plus,numerical,1089,1089,0,7.5,7.5,below,269,0,,,,>,0,269
+PCE-2013,accepted female african_american,printed to Plus,numerical,1089,1089,0,7.5,7.5,at or above,820,4,0.045169863545362,6034,816,>=,0.48840912774837,813
+PCE-2013,accepted female african_american,printed to Plus,numerical,1089,1089,0.1,7.5,7.45,below,269,1,0.006258151574518,2885,268,>,0.05,268
+PCE-2013,accepted female african_american,printed to Plus,numerical,1089,1089,0.1,7.5,7.45,at or above,820,1,0.002901868069496,181,819,>=,0.53840912774837,813
+PCE-2013,accepted female african_american,printed to Plus,numerical,1089,1089,1,7.5,7.5,below,269,0,,,,>,0.5,252
+PCE-2013,accepted female african_american,printed to Plus,numerical,1089,1089,1,7.5,7.5,at or above,820,4,0.045169863545362,6034,816,>=,0.98840912774837,804
+PCE-2013,rejected stress,printed to Plus,numerical,15919,15919,0,7.5,7.5,below,3642,0,,,,>,0.01797925000693,3638
+PCE-2013,rejected stress,printed to Plus,numerical,15919,15919,0,7.5,7.5,at or above,12277,8,0.060291277709676,10203,12247,>=,0.487161407463986,12047
+PCE-2013,rejected stress,printed to Plus,numerical,15919,15919,0.1,7.5,7.45,below,3642,7,0.047479267462765,4135,3623,>,0.06797925000693,3616
+PCE-2013,rejected stress,printed to Plus,numerical,15919,15919,0.1,7.5,7.45,at or above,12277,0,,,,>=,0.537161407463986,12020
+PCE-2013,rejected stress,printed to Plus,numerical,15919,15919,1,7.5,7.5,below,3642,0,,,,>,0.51797925000693,3404
+PCE-2013,rejected stress,printed to Plus,numerical,15919,15919,1,7.5,7.5,at or above,12277,8,0.060291277709676,10203,12247,>=,0.987161407463986,11803
+PCE-2013,rejected stress,printed to Omnibus,numerical,15919,15919,0,7.5,7.5,below,3642,0,,,,>,0.04019151189944,3629
+PCE-2013,rejected stress,printed to Omnibus,numerical,15919,15919,0,7.5,7.5,at or above,12277,11,0.060291277709676,10203,12247,>=,0.41726861270064,12084
+PCE-2013,rejected stress,printed to Omnibus,numerical,15919,15919,0.1,7.5,7.45,below,3642,8,0.043917354444287,6129,3625,>,0.09019151189944,3611
+PCE-2013,rejected stress,printed to Omnibus,numerical,15919,15919,0.1,7.5,7.45,at or above,12277,0,,,,>=,0.46726861270064,12061
+PCE-2013,rejected stress,printed to Omnibus,numerical,15919,15919,1,7.5,7.5,below,3642,0,,,,>,0.54019151189944,3395
+PCE-2013,rejected stress,printed to Omnibus,numerical,15919,15919,1,7.5,7.5,at or above,12277,11,0.060291277709676,10203,12247,>=,0.91726861270064,11837
+PCE-2013,rejected stress,Plus to Omnibus,numerical,15919,15919,0,7.5,7.5,below,3650,1,0.010620542287936,10612,3647,>,0.06989708025658,3623
+PCE-2013,rejected stress,Plus to Omnibus,numerical,15919,15919,0,7.5,7.5,at or above,12269,4,0.014252524888654,5882,12261,>=,0.09196944430327,12223
+PCE-2013,rejected stress,Plus to Omnibus,numerical,15919,15919,0.1,7.5,7.45,below,3650,5,0.051832260197431,4135,3627,>,0.11989708025658,3605
+PCE-2013,rejected stress,Plus to Omnibus,numerical,15919,15919,0.1,7.5,7.45,at or above,12269,0,,,,>=,0.14196944430327,12207
+PCE-2013,rejected stress,Plus to Omnibus,numerical,15919,15919,1,7.5,7.5,below,3650,1,0.010620542287936,10612,3647,>,0.56989708025658,3393
+PCE-2013,rejected stress,Plus to Omnibus,numerical,15919,15919,1,7.5,7.5,at or above,12269,4,0.014252524888654,5882,12261,>=,0.59196944430327,11988
+PCE-2013,rejected stress,printed versus both,numerical,15919,15919,0,7.5,7.5,below,3642,0,,,,>,0.04019151189944,3629
+PCE-2013,rejected stress,printed versus both,numerical,15919,15919,0,7.5,7.5,at or above,12277,12,0.060291277709676,10203,12247,>=,0.487161407463986,12047
+PCE-2013,rejected stress,printed versus both,numerical,15919,15919,0.1,7.5,7.45,below,3642,10,0.047479267462765,4135,3623,>,0.09019151189944,3611
+PCE-2013,rejected stress,printed versus both,numerical,15919,15919,0.1,7.5,7.45,at or above,12277,0,,,,>=,0.537161407463986,12020
+PCE-2013,rejected stress,printed versus both,numerical,15919,15919,1,7.5,7.5,below,3642,0,,,,>,0.54019151189944,3395
+PCE-2013,rejected stress,printed versus both,numerical,15919,15919,1,7.5,7.5,at or above,12277,12,0.060291277709676,10203,12247,>=,0.987161407463986,11803
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,5,5,below,3850,649,0.499973340831246,27680,3201,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,5,5,at or above,25550,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,10,10,below,10406,636,0.499784512770232,28565,9770,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,10,10,at or above,18994,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,20,20,below,20526,362,0.49933332429343,12714,20164,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,20,20,at or above,8874,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,30,30,below,25717,184,0.49829704634464,26662,25533,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,0,30,30,at or above,3683,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,5,4.5,below,3850,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,5,4.5,at or above,25550,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,10,9.5,below,10406,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,10,9.5,at or above,18994,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,20,19.5,below,20526,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,20,19.5,at or above,8874,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,30,29.5,below,25717,0,,,,,,
+WHO-2019-lab,inferred grid,port to chart class,chart,29400,29400,1,30,29.5,at or above,3683,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,5,5,below,2827,434,0.499524615245579,34161,2393,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,5,5,at or above,11873,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,10,10,below,6785,376,0.499831569724476,36531,6409,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,10,10,at or above,7915,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,20,20,below,11798,166,0.49766887970241,43717,11632,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,20,20,at or above,2902,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,30,30,below,13802,72,0.499939502878973,32228,13730,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,0,30,30,at or above,898,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,5,4.5,below,2827,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,5,4.5,at or above,11873,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,10,9.5,below,6785,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,10,9.5,at or above,7915,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,20,19.5,below,11798,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,20,19.5,at or above,2902,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,30,29.5,below,13802,0,,,,,,
+WHO-2019-nonlab,inferred grid,port to chart class,chart,14700,14700,1,30,29.5,at or above,898,0,,,,,,
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0,5,5,below,153,0,,,,>,0.001320900463931,153
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0,5,5,at or above,871,0,,,,>=,0.00207913826540,871
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0,10,10,below,504,0,,,,>,0.001320900463931,504
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0,10,10,at or above,520,0,,,,>=,0.00207913826540,520
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0.1,5,4.95,below,153,0,,,,>,0.051320900463931,149
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0.1,5,4.95,at or above,871,0,,,,>=,0.05207913826540,870
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0.1,10,9.95,below,504,0,,,,>,0.051320900463931,499
+SCORE2,esc_middle,printed to source,numerical,1024,1024,0.1,10,9.95,at or above,520,0,,,,>=,0.05207913826540,519
+SCORE2,esc_middle,printed to source,numerical,1024,1024,1,5,4.5,below,153,0,,,,>,0.501320900463931,116
+SCORE2,esc_middle,printed to source,numerical,1024,1024,1,5,4.5,at or above,871,0,,,,>=,0.50207913826540,838
+SCORE2,esc_middle,printed to source,numerical,1024,1024,1,10,9.5,below,504,0,,,,>,0.501320900463931,469
+SCORE2,esc_middle,printed to source,numerical,1024,1024,1,10,9.5,at or above,520,0,,,,>=,0.50207913826540,490
+SCORE2,esc_young,printed to source,numerical,512,512,0,2.5,2.5,below,110,0,,,,>,0.001154623253386,110
+SCORE2,esc_young,printed to source,numerical,512,512,0,2.5,2.5,at or above,402,0,,,,>=,0.001736964417919,402
+SCORE2,esc_young,printed to source,numerical,512,512,0,7.5,7.5,below,383,0,,,,>,0.001154623253386,383
+SCORE2,esc_young,printed to source,numerical,512,512,0,7.5,7.5,at or above,129,0,,,,>=,0.001736964417919,129
+SCORE2,esc_young,printed to source,numerical,512,512,0.1,2.5,2.45,below,110,0,,,,>,0.051154623253386,105
+SCORE2,esc_young,printed to source,numerical,512,512,0.1,2.5,2.45,at or above,402,0,,,,>=,0.051736964417919,398
+SCORE2,esc_young,printed to source,numerical,512,512,0.1,7.5,7.45,below,383,0,,,,>,0.051154623253386,383
+SCORE2,esc_young,printed to source,numerical,512,512,0.1,7.5,7.45,at or above,129,0,,,,>=,0.051736964417919,127
+SCORE2,esc_young,printed to source,numerical,512,512,1,2.5,2.5,below,110,0,,,,>,0.501154623253386,71
+SCORE2,esc_young,printed to source,numerical,512,512,1,2.5,2.5,at or above,402,0,,,,>=,0.501736964417919,357
+SCORE2,esc_young,printed to source,numerical,512,512,1,7.5,7.5,below,383,0,,,,>,0.501154623253386,366
+SCORE2,esc_young,printed to source,numerical,512,512,1,7.5,7.5,at or above,129,0,,,,>=,0.501736964417919,112
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0,7.5,7.5,below,8,0,,,,>,0.76033431827297,3
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0,7.5,7.5,at or above,1016,0,,,,>=,0.76564657373353,1013
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0,15,15,below,105,1,0.045190041612095,113,104,>,0.76033431827297,89
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0,15,15,at or above,919,1,0.009994745236298,892,918,>=,0.76564657373353,902
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0.1,7.5,7.45,below,8,0,,,,>,0.81033431827297,3
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0.1,7.5,7.45,at or above,1016,0,,,,>=,0.81564657373353,1012
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0.1,15,14.95,below,105,0,,,,>,0.81033431827297,88
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,0.1,15,14.95,at or above,919,0,,,,>=,0.81564657373353,902
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,1,7.5,7.5,below,8,0,,,,>,1.26033431827297,2
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,1,7.5,7.5,at or above,1016,0,,,,>=,1.26564657373353,1008
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,1,15,14.5,below,105,4,0.752310604551774,112,89,>,1.26033431827297,84
+SCORE2-OP,esc_older,printed to source,numerical,1024,1024,1,15,14.5,at or above,919,0,,,,>=,1.26564657373353,893
+QRISK3,accepted,port to ClinRisk C,numerical,107,107,0,10,10,below,51,0,,,,>,2E-14,51
+QRISK3,accepted,port to ClinRisk C,numerical,107,107,0,10,10,at or above,56,0,,,,>=,9E-15,56
+QRISK3,accepted,port to ClinRisk C,numerical,107,107,0.1,10,9.95,below,51,0,,,,>,0.05000000000002,51
+QRISK3,accepted,port to ClinRisk C,numerical,107,107,0.1,10,9.95,at or above,56,0,,,,>=,0.050000000000009,56
+QRISK3,accepted,port to ClinRisk C,numerical,107,107,1,10,9.5,below,51,0,,,,>,0.50000000000002,47
+QRISK3,accepted,port to ClinRisk C,numerical,107,107,1,10,9.5,at or above,56,0,,,,>=,0.500000000000009,53
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0,3,3,below,33,0,,,,>,0,33
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0,3,3,at or above,45,0,,,,>=,0,45
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0,5,5,below,53,0,,,,>,0,53
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0,5,5,at or above,25,0,,,,>=,0,25
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0,10,10,below,67,0,,,,>,0,67
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0,10,10,at or above,11,0,,,,>=,0,11
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0.1,3,2.95,below,33,0,,,,>,0.05,33
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0.1,3,2.95,at or above,45,0,,,,>=,0.05,45
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0.1,5,4.95,below,53,0,,,,>,0.05,53
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0.1,5,4.95,at or above,25,0,,,,>=,0.05,25
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0.1,10,9.95,below,67,0,,,,>,0.05,67
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,0.1,10,9.95,at or above,11,0,,,,>=,0.05,11
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,1,3,2.5,below,33,0,,,,>,0.5,23
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,1,3,2.5,at or above,45,0,,,,>=,0.5,39
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,1,5,4.5,below,53,0,,,,>,0.5,51
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,1,5,4.5,at or above,25,0,,,,>=,0.5,21
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,1,10,9.5,below,67,0,,,,>,0.5,67
+PREVENT-ASCVD,accepted,old to corrected,numerical,78,66,1,10,9.5,at or above,11,0,,,,>=,0.5,10
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0,3,3,below,12,0,,,,>,0.622476837462589,5
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0,3,3,at or above,61,0,,,,>=,2.187553396351115,41
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0,5,5,below,32,0,,,,>,0.622476837462589,24
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0,5,5,at or above,41,1,0.354619411689937,boundary:0:bp_treated:flip,40,>=,2.187553396351115,24
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0,10,10,below,60,0,,,,>,0.622476837462589,60
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0,10,10,at or above,13,2,0.838093698692008,boundary:0:hba1c:15:+0;boundary:0:hba1c:15:-1,11,>=,2.187553396351115,9
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0.1,3,2.95,below,12,0,,,,>,0.672476837462589,5
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0.1,3,2.95,at or above,61,0,,,,>=,2.237553396351115,41
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0.1,5,4.95,below,32,0,,,,>,0.672476837462589,24
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0.1,5,4.95,at or above,41,1,0.354619411689937,boundary:0:bp_treated:flip,40,>=,2.237553396351115,24
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0.1,10,9.95,below,60,0,,,,>,0.672476837462589,59
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,0.1,10,9.95,at or above,13,2,0.838093698692008,boundary:0:hba1c:15:+0;boundary:0:hba1c:15:-1,11,>=,2.237553396351115,9
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,1,3,2.5,below,12,3,0.4946974327967415,AHA ZIP blank:18,7,>,1.122476837462589,5
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,1,3,2.5,at or above,61,0,,,,>=,2.687553396351115,30
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,1,5,4.5,below,32,0,,,,>,1.122476837462589,19
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,1,5,4.5,at or above,41,0,,,,>=,2.687553396351115,24
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,1,10,9.5,below,60,1,0.631941482184242,S12 old labels:male,59,>,1.122476837462589,57
+PREVENT-ASCVD-HbA1c,accepted,old to corrected,numerical,73,61,1,10,9.5,at or above,13,2,0.838093698692008,boundary:0:hba1c:15:+0;boundary:0:hba1c:15:-1,11,>=,2.687553396351115,9
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0,3,3,below,0,0,,,,>,0.622476837462589,0
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0,3,3,at or above,5,0,,,,>=,0,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0,5,5,below,1,0,,,,>,0.622476837462589,1
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0,5,5,at or above,4,0,,,,>=,0,4
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0,10,10,below,5,0,,,,>,0.622476837462589,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0,10,10,at or above,0,0,,,,>=,0,0
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0.1,3,2.95,below,0,0,,,,>,0.672476837462589,0
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0.1,3,2.95,at or above,5,0,,,,>=,0.05,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0.1,5,4.95,below,1,0,,,,>,0.672476837462589,1
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0.1,5,4.95,at or above,4,0,,,,>=,0.05,4
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0.1,10,9.95,below,5,0,,,,>,0.672476837462589,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,0.1,10,9.95,at or above,0,0,,,,>=,0.05,0
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,1,3,2.5,below,0,0,,,,>,1.122476837462589,0
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,1,3,2.5,at or above,5,0,,,,>=,0.5,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,1,5,4.5,below,1,0,,,,>,1.122476837462589,0
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,1,5,4.5,at or above,4,0,,,,>=,0.5,4
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,1,10,9.5,below,5,0,,,,>,1.122476837462589,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=1,old to corrected,numerical,5,4,1,10,9.5,at or above,0,0,,,,>=,0.5,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0,3,3,below,0,0,,,,>,0.368512665257789,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0,3,3,at or above,4,0,,,,>=,0,4
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0,5,5,below,0,0,,,,>,0.368512665257789,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0,5,5,at or above,4,0,,,,>=,0,4
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0,10,10,below,4,0,,,,>,0.368512665257789,4
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0,10,10,at or above,0,0,,,,>=,0,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0.1,3,2.95,below,0,0,,,,>,0.418512665257789,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0.1,3,2.95,at or above,4,0,,,,>=,0.05,4
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0.1,5,4.95,below,0,0,,,,>,0.418512665257789,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0.1,5,4.95,at or above,4,0,,,,>=,0.05,4
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0.1,10,9.95,below,4,0,,,,>,0.418512665257789,4
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,0.1,10,9.95,at or above,0,0,,,,>=,0.05,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,1,3,2.5,below,0,0,,,,>,0.868512665257789,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,1,3,2.5,at or above,4,0,,,,>=,0.5,4
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,1,5,4.5,below,0,0,,,,>,0.868512665257789,0
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,1,5,4.5,at or above,4,0,,,,>=,0.5,3
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,1,10,9.5,below,4,1,0.631941482184242,S12 old labels:male,3,>,0.868512665257789,3
+PREVENT-ASCVD-HbA1c,accepted male diabetes=1,old to corrected,numerical,4,3,1,10,9.5,at or above,0,0,,,,>=,0.5,0
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0,3,3,below,10,0,,,,>,0,10
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0,3,3,at or above,24,0,,,,>=,2.187553396351115,13
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0,5,5,below,21,0,,,,>,0,21
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0,5,5,at or above,13,1,0.354619411689937,boundary:0:bp_treated:flip,12,>=,2.187553396351115,9
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0,10,10,below,27,0,,,,>,0,27
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0,10,10,at or above,7,2,0.838093698692008,boundary:0:hba1c:15:+0;boundary:0:hba1c:15:-1,5,>=,2.187553396351115,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0.1,3,2.95,below,10,0,,,,>,0.05,10
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0.1,3,2.95,at or above,24,0,,,,>=,2.237553396351115,13
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0.1,5,4.95,below,21,0,,,,>,0.05,21
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0.1,5,4.95,at or above,13,1,0.354619411689937,boundary:0:bp_treated:flip,12,>=,2.237553396351115,9
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0.1,10,9.95,below,27,0,,,,>,0.05,27
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,0.1,10,9.95,at or above,7,2,0.838093698692008,boundary:0:hba1c:15:+0;boundary:0:hba1c:15:-1,5,>=,2.237553396351115,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,1,3,2.5,below,10,3,0.4946974327967415,AHA ZIP blank:18,5,>,0.5,5
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,1,3,2.5,at or above,24,0,,,,>=,2.687553396351115,12
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,1,5,4.5,below,21,0,,,,>,0.5,21
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,1,5,4.5,at or above,13,0,,,,>=,2.687553396351115,9
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,1,10,9.5,below,27,0,,,,>,0.5,27
+PREVENT-ASCVD-HbA1c,accepted female diabetes=0,old to corrected,numerical,34,29,1,10,9.5,at or above,7,2,0.838093698692008,boundary:0:hba1c:15:+0;boundary:0:hba1c:15:-1,5,>=,2.687553396351115,5
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0,3,3,below,2,0,,,,>,0,2
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0,3,3,at or above,28,0,,,,>=,1.218585145345996,20
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0,5,5,below,10,0,,,,>,0,10
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0,5,5,at or above,20,0,,,,>=,1.218585145345996,12
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0,10,10,below,24,0,,,,>,0,24
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0,10,10,at or above,6,0,,,,>=,1.218585145345996,6
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0.1,3,2.95,below,2,0,,,,>,0.05,2
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0.1,3,2.95,at or above,28,0,,,,>=,1.268585145345996,20
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0.1,5,4.95,below,10,0,,,,>,0.05,10
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0.1,5,4.95,at or above,20,0,,,,>=,1.268585145345996,12
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0.1,10,9.95,below,24,0,,,,>,0.05,24
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,0.1,10,9.95,at or above,6,0,,,,>=,1.268585145345996,6
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,1,3,2.5,below,2,0,,,,>,0.5,2
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,1,3,2.5,at or above,28,0,,,,>=,1.718585145345996,20
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,1,5,4.5,below,10,0,,,,>,0.5,10
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,1,5,4.5,at or above,20,0,,,,>=,1.718585145345996,11
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,1,10,9.5,below,24,0,,,,>,0.5,24
+PREVENT-ASCVD-HbA1c,accepted male diabetes=0,old to corrected,numerical,30,25,1,10,9.5,at or above,6,0,,,,>=,1.718585145345996,4
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0,3,3,below,38,0,,,,>,0,38
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0,3,3,at or above,68,0,,,,>=,0,68
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0,5,5,below,68,0,,,,>,0,68
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0,5,5,at or above,38,0,,,,>=,0,38
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0,10,10,below,98,0,,,,>,0,98
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0,10,10,at or above,8,0,,,,>=,0,8
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0.1,3,2.95,below,38,0,,,,>,0.05,38
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0.1,3,2.95,at or above,68,0,,,,>=,0.05,68
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0.1,5,4.95,below,68,0,,,,>,0.05,68
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0.1,5,4.95,at or above,38,0,,,,>=,0.05,36
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0.1,10,9.95,below,98,0,,,,>,0.05,98
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,0.1,10,9.95,at or above,8,0,,,,>=,0.05,7
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,1,3,2.5,below,38,0,,,,>,0.5,19
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,1,3,2.5,at or above,68,0,,,,>=,0.5,51
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,1,5,4.5,below,68,0,,,,>,0.5,65
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,1,5,4.5,at or above,38,0,,,,>=,0.5,33
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,1,10,9.5,below,98,0,,,,>,0.5,96
+PREVENT-ASCVD-SDI,accepted,old to corrected,numerical,106,88,1,10,9.5,at or above,8,0,,,,>=,0.5,6
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0,3,3,below,13,0,,,,>,0,13
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0,3,3,at or above,63,0,,,,>=,0,63
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0,5,5,below,21,0,,,,>,0,21
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0,5,5,at or above,55,0,,,,>=,0,55
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0,10,10,below,50,0,,,,>,0,50
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0,10,10,at or above,26,0,,,,>=,0,26
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0.1,3,2.95,below,13,0,,,,>,0.05,13
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0.1,3,2.95,at or above,63,0,,,,>=,0.05,63
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0.1,5,4.95,below,21,0,,,,>,0.05,21
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0.1,5,4.95,at or above,55,0,,,,>=,0.05,55
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0.1,10,9.95,below,50,0,,,,>,0.05,50
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,0.1,10,9.95,at or above,26,0,,,,>=,0.05,26
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,1,3,2.5,below,13,0,,,,>,0.5,10
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,1,3,2.5,at or above,63,0,,,,>=,0.5,63
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,1,5,4.5,below,21,0,,,,>,0.5,20
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,1,5,4.5,at or above,55,0,,,,>=,0.5,52
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,1,10,9.5,below,50,0,,,,>,0.5,42
+PREVENT-ASCVD-UACR,accepted,old to corrected,numerical,76,66,1,10,9.5,at or above,26,0,,,,>=,0.5,26
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0,3,3,below,12,0,,,,>,0.905383825261564,3
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0,3,3,at or above,116,1,0.0124014282321605,boundary:0:uacr:missing,115,>=,2.70991867714458,110
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0,5,5,below,17,0,,,,>,0.905383825261564,17
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0,5,5,at or above,111,0,,,,>=,2.70991867714458,103
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0,10,10,below,38,0,,,,>,0.905383825261564,35
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0,10,10,at or above,90,11,0.280824770376876,boundary:0:sdi:missing,79,>=,2.70991867714458,51
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0.1,3,2.95,below,12,0,,,,>,0.955383825261564,3
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0.1,3,2.95,at or above,116,1,0.0124014282321605,boundary:0:uacr:missing,115,>=,2.75991867714458,110
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0.1,5,4.95,below,17,0,,,,>,0.955383825261564,17
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0.1,5,4.95,at or above,111,0,,,,>=,2.75991867714458,103
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0.1,10,9.95,below,38,1,0.36106007926502,S12 old labels:female,35,>,0.955383825261564,35
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,0.1,10,9.95,at or above,90,11,0.280824770376876,boundary:0:sdi:missing,79,>=,2.75991867714458,49
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,1,3,2.5,below,12,1,0.4824299598851893,boundary:0:age:30:+0,5,>,1.405383825261564,2
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,1,3,2.5,at or above,116,0,,,,>=,3.20991867714458,106
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,1,5,4.5,below,17,0,,,,>,1.405383825261564,15
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,1,5,4.5,at or above,111,0,,,,>=,3.20991867714458,100
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,1,10,9.5,below,38,0,,,,>,1.405383825261564,30
+PREVENT-ASCVD-full,accepted,old to corrected,numerical,128,110,1,10,9.5,at or above,90,1,0.053380166509308,boundary:0:statin:flip,89,>=,3.20991867714458,46
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0,3,3,below,0,0,,,,>,0.905383825261564,0
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0,3,3,at or above,14,0,,,,>=,0,14
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0,5,5,below,1,0,,,,>,0.905383825261564,1
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0,5,5,at or above,13,0,,,,>=,0,13
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0,10,10,below,3,0,,,,>,0.905383825261564,2
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0,10,10,at or above,11,0,,,,>=,0,11
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0.1,3,2.95,below,0,0,,,,>,0.955383825261564,0
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0.1,3,2.95,at or above,14,0,,,,>=,0.05,13
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0.1,5,4.95,below,1,0,,,,>,0.955383825261564,1
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0.1,5,4.95,at or above,13,0,,,,>=,0.05,13
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0.1,10,9.95,below,3,1,0.36106007926502,S12 old labels:female,2,>,0.955383825261564,2
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,0.1,10,9.95,at or above,11,0,,,,>=,0.05,11
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,1,3,2.5,below,0,0,,,,>,1.405383825261564,0
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,1,3,2.5,at or above,14,0,,,,>=,0.5,13
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,1,5,4.5,below,1,0,,,,>,1.405383825261564,1
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,1,5,4.5,at or above,13,0,,,,>=,0.5,12
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,1,10,9.5,below,3,0,,,,>,1.405383825261564,2
+PREVENT-ASCVD-full,accepted female diabetes=1,old to corrected,numerical,14,13,1,10,9.5,at or above,11,0,,,,>=,0.5,11
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0,3,3,below,0,0,,,,>,0.464529261025998,0
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0,3,3,at or above,13,0,,,,>=,0,13
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0,5,5,below,1,0,,,,>,0.464529261025998,1
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0,5,5,at or above,12,0,,,,>=,0,12
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0,10,10,below,1,0,,,,>,0.464529261025998,1
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0,10,10,at or above,12,0,,,,>=,0,12
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0.1,3,2.95,below,0,0,,,,>,0.514529261025998,0
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0.1,3,2.95,at or above,13,0,,,,>=,0.05,13
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0.1,5,4.95,below,1,0,,,,>,0.514529261025998,1
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0.1,5,4.95,at or above,12,0,,,,>=,0.05,12
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0.1,10,9.95,below,1,0,,,,>,0.514529261025998,1
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,0.1,10,9.95,at or above,12,0,,,,>=,0.05,12
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,1,3,2.5,below,0,0,,,,>,0.964529261025998,0
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,1,3,2.5,at or above,13,0,,,,>=,0.5,13
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,1,5,4.5,below,1,0,,,,>,0.964529261025998,1
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,1,5,4.5,at or above,12,0,,,,>=,0.5,12
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,1,10,9.5,below,1,0,,,,>,0.964529261025998,1
+PREVENT-ASCVD-full,accepted male diabetes=1,old to corrected,numerical,13,12,1,10,9.5,at or above,12,0,,,,>=,0.5,12
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0,3,3,below,7,0,,,,>,0.0009060391846745,7
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0,3,3,at or above,45,1,0.0124014282321605,boundary:0:uacr:missing,44,>=,2.70991867714458,43
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0,5,5,below,9,0,,,,>,0.0009060391846745,9
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0,5,5,at or above,43,0,,,,>=,2.70991867714458,38
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0,10,10,below,21,0,,,,>,0.0009060391846745,21
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0,10,10,at or above,31,11,0.280824770376876,boundary:0:sdi:missing,20,>=,2.70991867714458,9
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0.1,3,2.95,below,7,0,,,,>,0.0509060391846745,7
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0.1,3,2.95,at or above,45,1,0.0124014282321605,boundary:0:uacr:missing,44,>=,2.75991867714458,43
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0.1,5,4.95,below,9,0,,,,>,0.0509060391846745,9
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0.1,5,4.95,at or above,43,0,,,,>=,2.75991867714458,38
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0.1,10,9.95,below,21,0,,,,>,0.0509060391846745,21
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,0.1,10,9.95,at or above,31,11,0.280824770376876,boundary:0:sdi:missing,20,>=,2.75991867714458,9
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,1,3,2.5,below,7,1,0.4824299598851893,boundary:0:age:30:+0,5,>,0.5009060391846745,5
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,1,3,2.5,at or above,45,0,,,,>=,3.20991867714458,39
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,1,5,4.5,below,9,0,,,,>,0.5009060391846745,9
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,1,5,4.5,at or above,43,0,,,,>=,3.20991867714458,36
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,1,10,9.5,below,21,0,,,,>,0.5009060391846745,21
+PREVENT-ASCVD-full,accepted female diabetes=0,old to corrected,numerical,52,44,1,10,9.5,at or above,31,1,0.053380166509308,boundary:0:statin:flip,30,>=,3.20991867714458,9
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0,3,3,below,5,0,,,,>,0,5
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0,3,3,at or above,44,0,,,,>=,1.228639775895822,43
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0,5,5,below,6,0,,,,>,0,6
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0,5,5,at or above,43,0,,,,>=,1.228639775895822,43
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0,10,10,below,13,0,,,,>,0,13
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0,10,10,at or above,36,0,,,,>=,1.228639775895822,31
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0.1,3,2.95,below,5,0,,,,>,0.05,5
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0.1,3,2.95,at or above,44,0,,,,>=,1.278639775895822,43
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0.1,5,4.95,below,6,0,,,,>,0.05,6
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0.1,5,4.95,at or above,43,0,,,,>=,1.278639775895822,43
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0.1,10,9.95,below,13,0,,,,>,0.05,13
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,0.1,10,9.95,at or above,36,0,,,,>=,1.278639775895822,31
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,1,3,2.5,below,5,0,,,,>,0.5,0
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,1,3,2.5,at or above,44,0,,,,>=,1.728639775895822,43
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,1,5,4.5,below,6,0,,,,>,0.5,6
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,1,5,4.5,at or above,43,0,,,,>=,1.728639775895822,43
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,1,10,9.5,below,13,0,,,,>,0.5,11
+PREVENT-ASCVD-full,accepted male diabetes=0,old to corrected,numerical,49,41,1,10,9.5,at or above,36,0,,,,>=,1.728639775895822,21

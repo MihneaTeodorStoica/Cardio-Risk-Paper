@@ -1,0 +1,2079 @@
+{
+  "ancestry": "No repository marked fork or mirror on the reviewed pages. Two Framingham general-CVD implementations share a published point table, and two SCORE2 implementations share equations. No common implementation source identified in the selected files; different repositories do not establish independent error mechanisms. Only the changes listed in the source pins enter the comparison.",
+  "before_sha256": "0b5e555f1ee10f063466fd6de6a9ee3f7b759f0c336c08605965b4fa65878985",
+  "candidates": {
+    "0456f1f4018783643e745d974bb63cf92db6dbef": {
+      "all_positions": [
+        [
+          23,
+          2
+        ]
+      ],
+      "decision": "No affirmative license for the implementation identified. No execution. Clinica-Core would also require external record retrieval.",
+      "first": [
+        23,
+        2
+      ],
+      "first_parent": "79959423e86c8385c146cbf6ee23fd817c0ac9a9",
+      "repository": "yigitcankzl/Clinica-Core"
+    },
+    "04f9ce07aca18df78ffd2027318ca9c90310d0e4": {
+      "all_positions": [
+        [
+          5,
+          7
+        ],
+        [
+          17,
+          3
+        ]
+      ],
+      "decision": "New tools or removal of missing engines; no paired repair for a common path.",
+      "first": [
+        5,
+        7
+      ],
+      "first_parent": "e3e472a72d35879d249ae29b646c58cfdd2d4597",
+      "repository": "drmanojkurmana/StewardMD"
+    },
+    "0add9794bd27cff5f5d97839b4ea41650a71fe30": {
+      "all_positions": [
+        [
+          11,
+          3
+        ]
+      ],
+      "decision": "Replacement by a different equation family, not a repair to the same ten-year outcome.",
+      "first": [
+        11,
+        3
+      ],
+      "first_parent": "67e0639bd02e11d1e147ee6270f711b901f0626e",
+      "repository": "filustrias/navegador-clinico"
+    },
+    "12af373444e3542107d085e78e2d91bc2c345abb": {
+      "all_positions": [
+        [
+          4,
+          7
+        ],
+        [
+          15,
+          60
+        ]
+      ],
+      "decision": "Other score, study data preparation, workflow, reimbursement or display, not a documented implementation repair to a shared calculator entry point.",
+      "first": [
+        4,
+        7
+      ],
+      "first_parent": "294e0b27a3f40457bf9cbad9259e55239f4ec12f",
+      "repository": "darongzhensuo-afk/clinictools"
+    },
+    "1a09eb28ca4892d2d5bb03841a2626fb7139238b": {
+      "all_positions": [
+        [
+          2,
+          20
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        2,
+        20
+      ],
+      "first_parent": "1f73a697c987731eb09cebfedcb767f62877a9f9",
+      "repository": "leomancillas/ece-obes-frontend"
+    },
+    "1c43bd14aa71934844d6434bc28976ef0001d28d": {
+      "all_positions": [
+        [
+          6,
+          3
+        ]
+      ],
+      "decision": "Study-specific covariate recoding and spreadsheet correction, not an isolated change to the QRISK3 calculation or admission contract. No records retrieved.",
+      "first": [
+        6,
+        3
+      ],
+      "first_parent": "0d2c76313c60836d1b66f057bfda537ada33ab14",
+      "repository": "ldelius/codiet-multi-domain-cvd-risk"
+    },
+    "1e72426d4ebcc26300ac45fa62efdee4636d2521": {
+      "all_positions": [
+        [
+          5,
+          38
+        ]
+      ],
+      "decision": "Request routing, saved results or profile transfer, not an isolated change to score, class or validation in both revisions.",
+      "first": [
+        5,
+        38
+      ],
+      "first_parent": "b193dc5c930d1a127908f3d3f780c9a182fe8743",
+      "repository": "ma3u/relate-hackathon-team"
+    },
+    "1edfe47d845a11e8ceb8664fa445c48058bce412": {
+      "all_positions": [
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          15,
+          42
+        ],
+        [
+          15,
+          49
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        9,
+        3
+      ],
+      "first_parent": "1767358f8e1c49880c2103a28279842e90d3968d",
+      "repository": "bobvarkey/ncd-app-maker"
+    },
+    "1f73a697c987731eb09cebfedcb767f62877a9f9": {
+      "all_positions": [
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          9
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        2,
+        10
+      ],
+      "first_parent": "faeaaead419086312acdd6acdc4bbfa492cf97d9",
+      "repository": "leomancillas/ece-obes-frontend"
+    },
+    "24ae5134a02e772d4585af5f75f15c5d6e54f54b": {
+      "all_positions": [
+        [
+          11,
+          9
+        ]
+      ],
+      "decision": "New tools or removal of missing engines; no paired repair for a common path.",
+      "first": [
+        11,
+        9
+      ],
+      "first_parent": "0dc2794cc2a28aec886ba585f35844fe19dcb97f",
+      "repository": "alalawi2/Med_calculator"
+    },
+    "251c8451de376c368d57f6896c9c8b5386d0a591": {
+      "all_positions": [
+        [
+          15,
+          88
+        ]
+      ],
+      "decision": "Other score, study data preparation, workflow, reimbursement or display, not a documented implementation repair to a shared calculator entry point.",
+      "first": [
+        15,
+        88
+      ],
+      "first_parent": "c0411a39393d722471390cca767a24d2a6793e24",
+      "repository": "stoneaaronstone/sg-frs-2023"
+    },
+    "29cfd58ca98796540c0930c1800348974ad9d224": {
+      "all_positions": [
+        [
+          5,
+          25
+        ],
+        [
+          "h1",
+          11
+        ]
+      ],
+      "decision": "Eligible: native SCORE2 calculation suppressed by high-risk flag. Region, sex and ordinary background unchanged. Added history is absent from generator; separate witness only. Exclude manual-score display and medication recommendation changes.",
+      "first": [
+        5,
+        25
+      ],
+      "first_parent": "fce11f4788a910d4c3bbf188835f9aab339c22b1",
+      "repository": "xino00/Calculadora_Lipidos"
+    },
+    "2e5107d1af3e18160802a02b21cc6c5d33b0eb6c": {
+      "all_positions": [
+        [
+          14,
+          6
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        14,
+        6
+      ],
+      "first_parent": "a75a634f3d783669fe367aaa2eae93a10b5e5f87",
+      "repository": "shereefelibiary-tech/riskcontinuum-landing"
+    },
+    "33c30a6f05e66e253bc3f100334a43fa684dc4dc": {
+      "all_positions": [
+        [
+          "h2",
+          33
+        ]
+      ],
+      "decision": "Tests, documentation or results revisions; no documented common scoring repair.",
+      "first": [
+        "h2",
+        33
+      ],
+      "first_parent": "16331e01896461bfa091d3f50afa1454d9a822de",
+      "repository": "starriet9/gapcheck"
+    },
+    "34392d3714c98498738e63b83a82e6019d4d9e04": {
+      "all_positions": [
+        [
+          "h1",
+          20
+        ]
+      ],
+      "decision": "New tools or removal of missing engines; no paired repair for a common path.",
+      "first": [
+        "h1",
+        20
+      ],
+      "first_parent": "56ce31df27e3a5b8ca76a22d2a8b01c1a91debf0",
+      "repository": "xino00/Calculadora_Lipidos"
+    },
+    "3a76722f5ac9c3e64440f8b3c9640a98516e9ede": {
+      "all_positions": [
+        [
+          15,
+          99
+        ]
+      ],
+      "decision": "Other score, study data preparation, workflow, reimbursement or display, not a documented implementation repair to a shared calculator entry point.",
+      "first": [
+        15,
+        99
+      ],
+      "first_parent": "733e73ee8edd94bd389e40b56ba28204b9b2a9aa",
+      "repository": "botkin-health/Botkin"
+    },
+    "3d555fa301d12861a9d261e58439428edf121fb7": {
+      "all_positions": [
+        [
+          15,
+          25
+        ]
+      ],
+      "decision": "Local age multipliers 0.80 and 0.92 are a different score specification, not PCE-2013 or PREVENT.",
+      "first": [
+        15,
+        25
+      ],
+      "first_parent": "ffb4b195f8cfa07d4ac8d1c904347674e6b09e7e",
+      "repository": "botkin-health/Botkin"
+    },
+    "4214f8dce137fb02b7c848c62d58d2109119c310": {
+      "all_positions": [
+        [
+          16,
+          5
+        ]
+      ],
+      "decision": "Changed Framingham display to a different classification convention. Not a repair under a fixed specification.",
+      "first": [
+        16,
+        5
+      ],
+      "first_parent": "40bb769f9a598a0c2667091e06e4eba1f5a364cb",
+      "repository": "Celine-004/sourcewell-project"
+    },
+    "498c24d330950406e7bda2d3823d54e8517a36a6": {
+      "all_positions": [
+        [
+          5,
+          39
+        ]
+      ],
+      "decision": "Request routing, saved results or profile transfer, not an isolated change to score, class or validation in both revisions.",
+      "first": [
+        5,
+        39
+      ],
+      "first_parent": "be7fc7dd7ce9b6a3c2a487ceba476f253ed9d6cc",
+      "repository": "ma3u/MinimumViableHealthDataspacev2"
+    },
+    "4ce6810bab881740566ca5afa7c748d433919cd0": {
+      "all_positions": [
+        [
+          18,
+          7
+        ]
+      ],
+      "decision": "Other score, study data preparation, workflow, reimbursement or display, not a documented implementation repair to a shared calculator entry point.",
+      "first": [
+        18,
+        7
+      ],
+      "first_parent": "3648b35fdccb655115ae0032086f884ca4c68bee",
+      "repository": "wnl-icb-analytics/dbt-analytics"
+    },
+    "4fd7112bcdfbb24382a55b761cd17b18b92dffa5": {
+      "all_positions": [
+        [
+          7,
+          24
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        7,
+        24
+      ],
+      "first_parent": "eff97c925f52f5a4857c3a81bf3c1c114e98f1ec",
+      "repository": "morganpitts0416-ux/HormoneHealthAI"
+    },
+    "6183bf3fb8576c6fecab2db41108f8915ec7ac04": {
+      "all_positions": [
+        [
+          7,
+          25
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        7,
+        25
+      ],
+      "first_parent": "ebd70be33931b96206ed4b5a367818636040f066",
+      "repository": "morganpitts0416-ux/HormoneHealthAI"
+    },
+    "6580f995391f97e6619f57788d693bfaa2a143e0": {
+      "all_positions": [
+        [
+          19,
+          46
+        ]
+      ],
+      "decision": "Other score, study data preparation, workflow, reimbursement or display, not a documented implementation repair to a shared calculator entry point.",
+      "first": [
+        19,
+        46
+      ],
+      "first_parent": "2ac321dcbc640671ed7b8091f95567ad45dd79e8",
+      "repository": "sudoshi/Medgnosis"
+    },
+    "67e0639bd02e11d1e147ee6270f711b901f0626e": {
+      "all_positions": [
+        [
+          11,
+          7
+        ]
+      ],
+      "decision": "Replacement by a different equation family, not a repair to the same ten-year outcome.",
+      "first": [
+        11,
+        7
+      ],
+      "first_parent": "c86af1bfb119bbc06de5e3c6af8add25a78f73ea",
+      "repository": "filustrias/navegador-clinico"
+    },
+    "69b6083e3508401f1a7c27de1d7122bc4db7e11c": {
+      "all_positions": [
+        [
+          "h1",
+          6
+        ]
+      ],
+      "decision": "Risk floors, targets and treatment recommendations, not a change to the requested 10-year score, class or admission.",
+      "first": [
+        "h1",
+        6
+      ],
+      "first_parent": "abec072a18297862bb4b0b525504bd37345a8231",
+      "repository": "xino00/Calculadora_Lipidos"
+    },
+    "706b96ecbe671c5cd9b78de25c441947c8b44e83": {
+      "all_positions": [
+        [
+          5,
+          28
+        ]
+      ],
+      "decision": "Risk floors, targets and treatment recommendations, not a change to the requested 10-year score, class or admission.",
+      "first": [
+        5,
+        28
+      ],
+      "first_parent": "d7f004fe97b8cfeb6f02da085ee531ec8274fd6e",
+      "repository": "johncashton55-source/lab-simulations"
+    },
+    "75ebb03c840c9c0c3b334a0432fbb20f476f8b52": {
+      "all_positions": [
+        [
+          15,
+          36
+        ]
+      ],
+      "decision": "No affirmative license for the implementation identified. No execution. Clinica-Core would also require external record retrieval.",
+      "first": [
+        15,
+        36
+      ],
+      "first_parent": "26e90a01da3e4df62ff52709bf864a08884b81c3",
+      "repository": "Bangkok-Hospital-Surat/heartcheck-wise"
+    },
+    "839352777516cfbe4a5433dd4f09d7ba67cbb4c8": {
+      "all_positions": [
+        [
+          24,
+          4
+        ]
+      ],
+      "decision": "Eligible: common low-region SCORE2 numerical function formerly used four hard-coded interaction products; now input-dependent. Use original age branch 40–69 only, not the newly enabled older UI, slider events, guidelines or treatment advice. Rounding changed too.",
+      "first": [
+        24,
+        4
+      ],
+      "first_parent": "040f3b2aeddf9d75dd8f1287fc7d137ab89fef5a",
+      "repository": "djibe/recommandations-medicales"
+    },
+    "8d96ae0d31343f4fd7181447a6e5d9fe77b44d5f": {
+      "all_positions": [
+        [
+          15,
+          56
+        ]
+      ],
+      "decision": "No affirmative license for the implementation identified. No execution. Clinica-Core would also require external record retrieval.",
+      "first": [
+        15,
+        56
+      ],
+      "first_parent": "df3474f2171116a86fbf2dd709ca19d3a3a22f05",
+      "repository": "jarrod-dalton/fluxASCVD"
+    },
+    "8dcee1706aecf271772f536ba2e724465b239ca8": {
+      "all_positions": [
+        [
+          7,
+          5
+        ]
+      ],
+      "decision": "Audit display/documentation corrected, not the PREVENT calculation.",
+      "first": [
+        7,
+        5
+      ],
+      "first_parent": "a0749a7164ed64ce680e54ea2ad3458d458332c9",
+      "repository": "LasoHealth/aleron-web-exploration"
+    },
+    "8ec2fc04656a0aec3db90073066f70063f68af8c": {
+      "all_positions": [
+        [
+          22,
+          3
+        ]
+      ],
+      "decision": "No affirmative license for the implementation identified. No execution. Clinica-Core would also require external record retrieval.",
+      "first": [
+        22,
+        3
+      ],
+      "first_parent": "ced413f8e301f568bc6ca7a625a6d65a0a9328fb",
+      "repository": "zhaoxiongjun/heart-risk-calculator"
+    },
+    "9435d78dee6848265cd16d6a66a106fc29b25ff6": {
+      "all_positions": [
+        [
+          16,
+          41
+        ]
+      ],
+      "decision": "Request routing, saved results or profile transfer, not an isolated change to score, class or validation in both revisions.",
+      "first": [
+        16,
+        41
+      ],
+      "first_parent": "95850bf7a60d5d3109c4d6b8829ba712c8aacdd1",
+      "repository": "mikagit25/MEDMind"
+    },
+    "9a1d361cea945291836d27fae50896bd1534a2db": {
+      "all_positions": [
+        [
+          9,
+          6
+        ],
+        [
+          15,
+          93
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        9,
+        6
+      ],
+      "first_parent": "35232569c6bab3f7859534255aee2f23782a971e",
+      "repository": "kennyguber/cardiology-assessment-app"
+    },
+    "b26a1d914dab6f5fc12c5bfb604b48b9594e0ff1": {
+      "all_positions": [
+        [
+          9,
+          7
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        9,
+        7
+      ],
+      "first_parent": "f1b997285c7459d3df4efabda2eba4e5494209d3",
+      "repository": "gplayer/LonGenixP3"
+    },
+    "b297aa5c7dcbdb64b87a5121d706db24a1458a09": {
+      "all_positions": [
+        [
+          "h5",
+          5
+        ]
+      ],
+      "decision": "Tests, documentation or results revisions; no documented common scoring repair.",
+      "first": [
+        "h5",
+        5
+      ],
+      "first_parent": "97f703ac292f658e974dc67b16f1355e4678a233",
+      "repository": "Yasir-Alazmi/cardiovascular-risk-external-validation"
+    },
+    "c09c0170b038ab53c67976b0a2ea6536dc3c553d": {
+      "all_positions": [
+        [
+          16,
+          8
+        ]
+      ],
+      "decision": "Eligible: same named general CVD outcome and Python API. The default percent switches from an incorrect point score to a continuous equation and hardens checks. Treat as one bundled replacement; no attribution of a change to any one coefficient. Compare point-specific witnesses separately.",
+      "first": [
+        16,
+        8
+      ],
+      "first_parent": "427de213235ee3e4d476a6ffc33db24097c278c4",
+      "repository": "abusuraihsakhri/framingham-risk-calculator"
+    },
+    "d350a8701253f68b7914c2aeacaa608fb5a7e8a8": {
+      "all_positions": [
+        [
+          15,
+          33
+        ]
+      ],
+      "decision": "No affirmative license for the implementation identified. No execution. Clinica-Core would also require external record retrieval.",
+      "first": [
+        15,
+        33
+      ],
+      "first_parent": "1a09eb28ca4892d2d5bb03841a2626fb7139238b",
+      "repository": "leomancillas/ece-obes-frontend"
+    },
+    "d9cd170b0bcf8d3c5e01c605385c4e79779cddad": {
+      "all_positions": [
+        [
+          16,
+          24
+        ]
+      ],
+      "decision": "Eligible: retained general-CVD percentage table and predictors in both versions despite conflicting old ATP III citation and CHD README. Explicit HDL band and male 15-point repairs; separate below-1 sentinel difference. This is a point variant, not the continuous local port.",
+      "first": [
+        16,
+        24
+      ],
+      "first_parent": "93ef1984de0310fdcea222ae741d54e101c6f074",
+      "repository": "nerdocs/medimetry"
+    },
+    "dffcf97580e7d1ef6413242f098172f941e38c05": {
+      "all_positions": [
+        [
+          16,
+          40
+        ]
+      ],
+      "decision": "No affirmative license for the implementation identified. No execution. Clinica-Core would also require external record retrieval.",
+      "first": [
+        16,
+        40
+      ],
+      "first_parent": "1e3f62923ef885792505d06eb7f4a768a23723d3",
+      "repository": "Yoshilaj/HackTheValley"
+    },
+    "e0e24898c0d3bc8a89890fdc4b0c93a4eab71bc9": {
+      "all_positions": [
+        [
+          16,
+          60
+        ]
+      ],
+      "decision": "Other score, study data preparation, workflow, reimbursement or display, not a documented implementation repair to a shared calculator entry point.",
+      "first": [
+        16,
+        60
+      ],
+      "first_parent": "a0dc211ca3a4d1da381e4bc23340302daeb7e29b",
+      "repository": "hadigghazi/cardio-risk"
+    },
+    "e448bc0bad60b619b4a4392f66b0413a88bc4625": {
+      "all_positions": [
+        [
+          16,
+          4
+        ]
+      ],
+      "decision": "Request routing, saved results or profile transfer, not an isolated change to score, class or validation in both revisions.",
+      "first": [
+        16,
+        4
+      ],
+      "first_parent": "4fa8a38819cf3fc9bc67f8a85008f929125d6e6e",
+      "repository": "oss-slu/TheHealthApp"
+    },
+    "eaa9e90d2bebf11ad6f0d5bcccd61467b325acc6": {
+      "all_positions": [
+        [
+          4,
+          4
+        ],
+        [
+          15,
+          31
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        4,
+        4
+      ],
+      "first_parent": "c5ae95a7b849c11d9e79a46dda208eea71873a1e",
+      "repository": "medicalchange/med-info"
+    },
+    "f7d7deecbee043b865d7dac1772885eb7cb5c8f3": {
+      "all_positions": [
+        [
+          5,
+          13
+        ],
+        [
+          24,
+          11
+        ]
+      ],
+      "decision": "No affirmative open implementation license identified from the repository metadata; no execution.",
+      "first": [
+        5,
+        13
+      ],
+      "first_parent": "054b53b05cc266b883d729ab1e70ae20c030e1a3",
+      "repository": "junzhi1117-web/lipidcheck"
+    },
+    "ffe31e01410313f2d0bf75cdd257ec5146226775": {
+      "all_positions": [
+        [
+          5,
+          33
+        ]
+      ],
+      "decision": "Tests, documentation or results revisions; no documented common scoring repair.",
+      "first": [
+        5,
+        33
+      ],
+      "first_parent": "36e889d3b1242b950d54e504c699036c837f127e",
+      "repository": "fbraza/python-vitals"
+    }
+  },
+  "closed": "2026-12-28T08:12:12+00:00",
+  "commits": {
+    "not_retained": [
+      "000192ef3928084817aa2162dbd7c009ac5cbf80",
+      "006089388f0c6b6f86b61205671c6a9327b3afda",
+      "00623dd081bdf7dd93c0601a9270bf91b631261b",
+      "008453ceb0271d961cff77372a8fe34397b5ac4f",
+      "00a001e3335cd2c4dd20c8338ee3400e2b044c2f",
+      "012c04b7eb9d52100d3af3b8ddd73a185cee0a42",
+      "012d86111d9f1a27c4b1e88bb99f385dc73b2deb",
+      "01ba2458922b72c11fd46dd153d0111879f038e5",
+      "01f489ceb0a39aef8f290e8ed68ffd7c99dd83f2",
+      "0287309a0c4d6e72e9f499b46eaf7c8da5e69b95",
+      "02e6f2afd8594acc28571d66d32cdb72d48d84bc",
+      "04f0dc493275d7a42cac84fa0f8a3617ef1603f6",
+      "053dea623d31a7c2fb7435d95a281615aa5b5afb",
+      "0614f551f892f6f5a62b483aeca976f307800d20",
+      "06de87ca41af5b08a3e79786fc6a33739dec058c",
+      "074c6b4beffa51b2b9f1a33a761efc03a8d0bdc9",
+      "077db5020263c5e58f490979cdff96033972534a",
+      "07f20389950c8f30dc23afb666aac1cc9216c06d",
+      "081c3c71c1f3c288816ff9b33777247b8133f918",
+      "0834a25d6a9b5500f3a21367143a2a6afd80c21a",
+      "094d210de921a0b53d7ae4fdd59ab9e7cb2429ef",
+      "0a5074390a6115fbf25b015f3cfeabf9c6955502",
+      "0ab77b739199e9aa75d5033a8131eb32cc12e07f",
+      "0ac036b5d757b476bc8e691eb7f195dac0577565",
+      "0b43a9346080615890ee2c8e900ac2753f934850",
+      "0b518f33a5c358cd4cd6aabb2e61d4ea9d2c194d",
+      "0b99523c7c4e3e40a243fdd202c66f6b57071ab6",
+      "0c0b7154aa31884dd27a761f37e6e867cbf13e96",
+      "0c353259f84c07930b6e4c4f5dba8508a9093e14",
+      "0c98716a75b7137d7f9e7d5445acbe6bcc9c479a",
+      "0d3ffbbc9e3dc77cd55c63f66d7dc30c1b2d066e",
+      "0d803cbf8fdfaf061072279e4544c8b82a8bef99",
+      "0dc2794cc2a28aec886ba585f35844fe19dcb97f",
+      "0f68b9f62905f3caf6f12f6aeec49295b8be5951",
+      "110d580eb306ec51af37726d521bf950249c5699",
+      "111109ee16c935feebcfc5cb6ed3abfabf12e8bc",
+      "1277f2c9d5329c7540a99462fc732b50a530f166",
+      "12e1cda3ad780cfbb844569177e3008ff485a52d",
+      "12e665ad371b1b383f36e0a68c0ce564e4b818a0",
+      "141e6baba06d0ff46df8c3a7ce3b75a8f58048f9",
+      "1440e51d36521ac77a7065e085b7a74f5485e2ba",
+      "14a1e39df5067695d9c7d49934c02eb38e9292fb",
+      "15bc48e7fee245ffe4c8b0cd97338ec6c437c363",
+      "160d0d1b0fd48ee632df26a8cabeba841d90f651",
+      "160ed79ae6314850a336627dc9086b3f33c2b1a7",
+      "16331e01896461bfa091d3f50afa1454d9a822de",
+      "16480d52211e539b6b23ef648ee1486a1ae6532b",
+      "16b4fc7d1ef44cd5a40e0e18b058e4db1e0693df",
+      "1702f31cdd84fc3097375c5760eb1b26eb99bae5",
+      "1715a5ca7cd13eb38766d5c3d15e47e6bb6c845e",
+      "1784ebda01923f157060428fd270917fae5f2683",
+      "1922a9a6da19434c44fe844fbb58437070ce4a78",
+      "192c61f61c9ddfd3f8364363d148305a0b109e9c",
+      "19389a10cd2ca42f609084a40959e671380339f1",
+      "1975ec6bbf25ef2f111b4af6cc5ea2ee68e1e4b6",
+      "199ecb129045b27bf97ff1e22543ab6e0ec14028",
+      "1a25f488cf53d93cb17da95aff12baaf550e505a",
+      "1b1130090b8b5a3969b8a66accb89273a98d6a01",
+      "1b3536cfa6645f866a408334caedb22910ba6bda",
+      "1b42015c27e06dfc73ee1cda76cbdfe545cdd6a5",
+      "1d06dce77e081ae17676cf52f0cd10287570803c",
+      "1dbff7300a90eba537cb2263dba05d810db02ef2",
+      "1e384a6712b3ff532aad4e236783bafedf2c3905",
+      "1f7ca15fbd4b722c7c14018839f42f268a9d0ca6",
+      "1f879e3662a7da142400cb58d3a22b8f43d3d95b",
+      "1fa476a160888a938f1aa3c18e0f559f74b62295",
+      "1fc2a550fc02f24c99f666b65fc554c019cd50bf",
+      "20856ce1254b1780a7bae2ff1126c313bce259e3",
+      "208f884754611fbaefaca12897b7570db3f51bfb",
+      "2130dfc97cc95bc71ea7a4e513b2cbccbb9d449b",
+      "215cf3abd481f0491189491c3e2ad37b7bf03e6d",
+      "215dabc7f7cf16822bbbd4354b68d06bc2ac263e",
+      "21ee5d593cd4b6e5785fc8a2e24b10d04c45cadf",
+      "21fff10fdee4152d1de40f8e874c1138d2ca3568",
+      "22635bc9e80fd04d47be6622d0cc9b6edc1f75d3",
+      "235af37582e075d0ebe4379aae722969f27183e5",
+      "235cd611dbafb1c9c574c954505b9437f1ee4866",
+      "23effb6405b8e1a0d0cd9ca00f7c54f5022998e6",
+      "24660359b3498be0118f28b6e3534b0d5fb75de3",
+      "24a951eaa1d83dc1779baecf08d9b88ef30051f7",
+      "259601d6cf4eec547cf96d0149ede347868f5025",
+      "26682d423207f8725aaf6ba100fc81d15e5539a4",
+      "26f9b017a8f6af8f41ac9ba39549a97f2d6a8d2d",
+      "2734acb538f924cd953ad4d0ad753f73a27b39db",
+      "27621c341c31d12c257db561603056479972efde",
+      "28000c4f23c44586f6d61747b69a5ebd2cb3b7a0",
+      "28ad82dc1d46767b5bae32020dd90c98acc7fe03",
+      "29181fb4052537f4c278cc4258e6bc7487299652",
+      "2a63c0d09b7dd85ef248da2082ae5b7469367235",
+      "2ae05f53b7396698aae67a58f991f19a08919560",
+      "2bdb53fa0b68aed63504c6a35505d072b8855b5a",
+      "2c4d30e64f5f74776cd33f4c2ab4c6f75185bf89",
+      "2cc2653f5597c88d2380b370bb84af47e5a311b6",
+      "2cca7dbf39be748fd8688474f1a3909e76e709d9",
+      "2e65cd3f1d6f4e608f6c86825122fdb4e91302b3",
+      "2ee3318c79ae2cbff7d4a3555889559b2c45355f",
+      "2f033ade86db4025a32346ae9acb63cd2f1be207",
+      "2f23973a0bd0a0763aa912ec103498d4a606fb48",
+      "2f86c30ea23ae7d85638a8d68e550e6943979888",
+      "2fa41446c5a664f15fc81254baa30dbb6e813d3d",
+      "304049c84c324e9adbbc9ed2b1447df146fd9a14",
+      "30be94ec28973699ddb13bd5df5c01e7f90a15b2",
+      "30c8d320d18efd0744da984c5a12d5d418b292f9",
+      "30d07b5e8e74b07cebe57888c7fda55bb943f927",
+      "31d1f937fb364f5839ac8007a7db8ff8172d4fbf",
+      "327519c24d4b1b08ad5bae77c233505a2933ee2d",
+      "3303dbd597bdb7568c2223e12be8cbb7acb14db5",
+      "3346f220fce03a16756f26d356827cf41d4c0707",
+      "334827375a5a87141ff966d51d57c35eb7d78d72",
+      "33dffa172826189498694c7247dc553a5b6d31ec",
+      "346b885650ccddf1acb01a85662f6d19d075ea12",
+      "348fa73780817f5f55ef79a09814dafb0fb74b9b",
+      "34951b0a1da2e6976331875a4af1b72d3da9946a",
+      "34cf2f6d45436afaab56ab425a8c15e6817a6e4d",
+      "35509d0ec8987c95c3d5fefbfc9851423be5e9bd",
+      "3558dc4bcd54abb536da6009953d58e24dc9fe6e",
+      "3832f6d7a2a9e7be3234e24f191fea00a7679ed4",
+      "3994d61934e313eab857088ce12f924846a5ea31",
+      "3a40de06d34247a19d0a89a414c700773459696e",
+      "3af948e9c2432a4decafa5dd0e6bc9e1aaa19a87",
+      "3b1bed655e34fdcba4674b56f5eb9c254b681c9a",
+      "3bde184e03395e2d06ec859513066361e563a861",
+      "3bf697b91a71904acc5ee30f6b63e9a1d24211c7",
+      "3c5ec19feff2cba819179903d408db76d0ab7a6a",
+      "3cbffc664e8cb36a6877d33f3f0450a8f8cbf05b",
+      "3cfe3c297acb973cde70f25a0531801ac3d0a7c6",
+      "3d1b184c66ae560056fed8eea14adc4d46e108d0",
+      "3df48b72c941f1bc76bbb973821ab1e9b44be273",
+      "3e0152e62c12f225f436c491c348b409d710c4bf",
+      "3e96b3bb623491b07186197fcf1b9768ac77f63d",
+      "3ec4fe6878ef2e2c40c0ef6376ad45569e528ee7",
+      "3fd6ce5beea19dc1e25d4e4fc5178a2af613975d",
+      "3ff94ae670c6f98cec86d178c3eeee0bf235d383",
+      "405a51ed73e1a592a9129f8bb1f6c56855d8a67a",
+      "41225989417533dfd2b3a191cc0044af23ac0b92",
+      "41dee6afd38d017625c21eec3127eb719cda8798",
+      "422768a28084ba6c38841c5f84141cb0e9b91887",
+      "43b83da237ad326d0062a5ab8304723475f7cd6c",
+      "43e64fda0703736a321f3c9f39ee60b5c20a1a25",
+      "45ccd343395ae4eb286308a7bdd82121b8119b73",
+      "46d20566f4ca291d50172c3b81da2379a59e9194",
+      "47c2e320034e76f25349e2a33565409a520c1765",
+      "47d53d50704fa61ea7a19e40ec0cf0516c58cca6",
+      "483403634cb1b650afe1fab64f79251a03e578f7",
+      "49699ce1a507873b9bb230c25f715580f83f49f6",
+      "4973b6986047fbf1f18f1734325fb4f82dc542c0",
+      "49e964fb222203291944846f2cf269f1bfa392b8",
+      "4a2964d6437aad8a46bfd9fa67e06f9abab05d32",
+      "4aa6afb922ca6e87b34f5df23a6abb8c084aabf2",
+      "4af9dffade2c9f49e38e230390aa89b8c0059e63",
+      "4b31abb3797593db529dbd73d9f50c676f1665cb",
+      "4b92dca06ecd6067224e36fca2ef4d7dee8b60fe",
+      "4c1b5ae9c80932c3082739b5b474c204b57d26ae",
+      "4c3d68d071dcae0318faf84161a6fada16d2a290",
+      "4c4aac29c4c73b236008b4c979c8b0380a8ed312",
+      "4ca9ef6ebead1810e947f4d8dfa1dfab74e22e34",
+      "4d3910aa2af7ad1f1ccc2dd513c6b4dbc0f0adbb",
+      "4ed6ab64e2c341be75f685b65d54cf05a85160b5",
+      "4f20ab3539e9c8a988ea17788b6dec8d0ea5b87d",
+      "4f6afc81fe15015dd2fd66c1fa6b1035f322c154",
+      "4fa8a38819cf3fc9bc67f8a85008f929125d6e6e",
+      "4fdcdb5305a6110967968cfb1781f56ad8943497",
+      "5021047da230b4c7280b3aef05de17fb9d584aa6",
+      "50392c2111eb49aba24dd5fa690da33252a1b875",
+      "5046f4bb82a04a004d62eda2d951c0c75234d01c",
+      "5153417ae5ddac2c335c8599f90678096388702c",
+      "51ca00e2b0ff5834e907e1baaeb7d735e6e3d471",
+      "51d558fbdd20f525cfc4f91bfd4fb657af40950a",
+      "51dab9e5c7e9972bb28ba5985aab0127d6d496c9",
+      "529779dd64f48072284e7ba4b549961251d186cb",
+      "529de30ffe4ab243a50c16485579c930d5bebdde",
+      "52d9ce3d194c90528609b5857bf863e998ec290d",
+      "52de5128207816773ac3f0508a15e086ea460ef5",
+      "53a2eb49b5d6acaa8017514f0cfb78a98c8c4ba5",
+      "53a4c36fd11b5cfd3f999d209647de6846683861",
+      "53dbe7d8dd84f0e02ce39570e3681a45c037f482",
+      "540c2382a31190d1c392618b9851a57ecb8de9fb",
+      "549735f70ced570b4f04d32f79f3a8ad8664e524",
+      "54be072f22b64d45d9fdb27f4e53ed1b2046276b",
+      "5698b366ec0ef85bfc213bcbe0d225baf174cdca",
+      "56ce31df27e3a5b8ca76a22d2a8b01c1a91debf0",
+      "573878d5379554c16b9debd6b3ce7f8c80e4b43d",
+      "578ca390113a3e5069386b350dd753462b5feed0",
+      "57e7c1099549bd75d8a28f5fa0baf9cb56f86f1b",
+      "582b29ecd08efb92a83715806cf7dfdfd00d3be9",
+      "58748a911f9b7226ed1b14a1b255af1bc0f11803",
+      "58a5117ca5b8cb6f3b35d84c9d8d36f735bbfb30",
+      "58c69a06725e3a0a8c9748ae7d30a7a00539f4da",
+      "5a1dca8084e5f2cead9a316a9d61e6c3d41847c7",
+      "5a221fa207a94ec4273ca7fadf98b2b00924b9fd",
+      "5a3ff17566a69c9d00ad7dad5077a64625106483",
+      "5a86b68f0eaa97174188542d1bececcb17078db4",
+      "5aeb55ac4d36619fe228863a2a3f61c59463a907",
+      "5aed04978af491675d7f1f76b1129a6b9a533fe3",
+      "5beb47091b768784a87d86821a60a82554ae92af",
+      "5c9edd199359c3396977c1323ba39b7a1167fc21",
+      "5cd073547e2c9daa4621a36abca857dba0d3f05d",
+      "5d21ff09bd1db405a115dc8dd4f73a035d51a650",
+      "5e1190e0629dc98313cfcea7792504df21313c02",
+      "5efb6abeafb8c370e7fb2186e2add7e106f53419",
+      "600e55495b44788553251b4beb7f8ac6c61faec7",
+      "607d7c0135a7183d915d5c9453264f3235f3994b",
+      "61795ef04cdbabb50b861f1312c1bcdddabc61e0",
+      "61b777422a3f5e3c1159b79455d6ad20eb342ed2",
+      "61d892ab011018040daaddc6b7c7e6053f3ae8de",
+      "62312880714efa97003c87110878809b444e251d",
+      "62317158c22cf51e00465e03968834147b7f4367",
+      "62497ff0494d625eb6704d07a913815593a1edc1",
+      "627379e23f8d6f9b048890b051c372e8a3f09b60",
+      "62df1ef8ac01ec4f8eb3b1128dad81877139ed10",
+      "633a080cc95de3e7cd325395868c0080e397d3a6",
+      "635c0e1fe5aca25ea2baf7a3b85dc3aaec9ca9d6",
+      "639fdf245f371f8fa1054dd4911b6f964a0b22ad",
+      "64160c3bb9db931649e0e81260307d77535f4003",
+      "643691c7fef64b2214be1c547f1c6bcf0ceebbcb",
+      "64f859ba36354e2da4d97392c8b6b7b96d78ccd4",
+      "64f88ef6a04b617cede61e77837af995c9d1f32f",
+      "6584aae8997a85f382cc33eca05847994c07a19a",
+      "66655b4bc8a5f2079f5c59640e52fa508b420cfd",
+      "66d4135fa7e41e62911a035df7a46e9d73b46906",
+      "670a782433ad5de8798187879412a446a7fc641a",
+      "671eb8afeca2d17d4075c5ad11ba2e78a4525000",
+      "68146a4c4fad34b4f19bd6234420cf97d9a8b7b5",
+      "685cee9c95680349b94fe19eecd3827bd7478830",
+      "692812942772a5bbf3b066700d1a5e74b2ea37bb",
+      "69da9321afa79b9d95e3edb35f6fa8d55869b810",
+      "69e1f18fd72790944b066e128e8159713a5bba15",
+      "69f4c0d3d220b93f96ad43099235588a8efd702e",
+      "6a83d25b2e4e2d31fbbf5e801b81c858c48bb92c",
+      "6ae300f2469c9617e6be9aa23b6feb63a949003a",
+      "6b248f97a5c84b20e339d3cf77a836d6d4ec379e",
+      "6b32bdb98843d1dd6ee5421f5e3eabbb61b7be79",
+      "6bf9f6a5484ca3795fc90ff01e74f633fdb1ab5c",
+      "6c46d20aeb3675abb2c6c94cff192ee957cc05eb",
+      "6c8d1414d9e79fd23ce2302c3246c83a338206d4",
+      "6cbef1d82d0fd7e9397af80044221cadba0114d9",
+      "6cf0dda9610e7941a2960e98f2b9f4669b9407d2",
+      "6d032c94158bf6bd49103edba8fe7b5ac56727df",
+      "6dada940a56a4767e5427aa963ec206478f03e58",
+      "6e65b93a142c167bb57125833e636686b79acc74",
+      "6f04863be20111bd025d6b8334ee99fd7a446a4d",
+      "6f38b6a31e0f51d3e1ca57023fcd75e619754af0",
+      "712619bea6eb8a1745d5c2a0bd9a4d029fa1df96",
+      "712b64cfe40bc88545764f6f1e701cc3abc194c0",
+      "71d0b9b1644cc81e6eb46cd4b252ca52385d4ad3",
+      "72072bc86e6be89ba7d44301f84680bf9c979943",
+      "725804b9f888336b42425f8ffd12a76d92ede991",
+      "72b3376405fb4af6250936b087753a81e2b8753a",
+      "72d51a7f31b111d2e14f0b852783c46b9b1a9f48",
+      "738bf79667aa9621f01f95b595167bd698e13c58",
+      "73cf80a9af23d6fbfa948314c19b68a4f56f72dd",
+      "74a51a26b8e825dfa1050cd52bab203df7e6b689",
+      "750b25f86d5424a51a36ee55053dcf2c1774c865",
+      "752ece4e6071961299e5a8d36e5a5b06d76337fc",
+      "75aaad7c2e1855a5a1733aaef07fced588296084",
+      "75d28955389ec9a2e88137206af07c4ab9755248",
+      "76421c20abb93fb8deef76e01a572b3c3de50f52",
+      "766eb988377a61304add6227e089a85739244c28",
+      "787d45fd29d41197954c379d1a1bf10514f26f48",
+      "789d11cfebd4c7d584293897512342bbbe5f9d83",
+      "7a27cf3d39c69f6be0b67a54ebbd757455221573",
+      "7a3a2082e5f69fc4bd5692082db0101ae5f27710",
+      "7a6a616ae1817a3c0d704ce2635f6c629ada5e5c",
+      "7a73735989b42f60732fd1f95538f620b32ce60a",
+      "7aa3cb301526b96e0def10075c5f333e9e5e700c",
+      "7bacd8e1a21a5fdebeac7ddcb776af23a5f07804",
+      "7c12bdd2e97c92f6d50746c3fd0fff88a059d4e5",
+      "7d2e1a6a0cdf380ff19e84b1039f410a6a16441c",
+      "7e84f691bf5d025e2459da98860e68d4c181f740",
+      "7f469bf8a947a8a7c4b42b7ac1ec2fa241f6cea7",
+      "7fb2810f7274ed96b7429dee1c1d798720b72d50",
+      "7fc2f8f2b816af8961a69683bff0ae8d8b151854",
+      "802d2f7e18e8e7b8371c6d47de0beb3fbbf09016",
+      "8083698d40b9ea5f89f9752dc13cd93256fbd578",
+      "8095aacc37c8f39944813894a0f12f80dd7d37cc",
+      "809a8036b99d09ccadfe9d595188910d73357468",
+      "81965054bd2325a5500cafaa37bbab1d3563c188",
+      "81d61ffcbc4e6bf881096af4835e33d16a987879",
+      "81dee9a4b59c1855a7ba5c203b5c5588f2c8d833",
+      "82361af7b407910fca3847eba86b5b2d73dfa23a",
+      "8265fb7154c23f56858e3c9f039e9fb3ec1d4b3f",
+      "828c2a38680206b5e032aa684adf597497eee1dd",
+      "82bdf2d6242ffadd5e7f9666bc1cb26e244c6d2c",
+      "82f2eaa3c45a7f8526f6b5f586af8c6fe595ee08",
+      "8398517f1cad643095dfc8594cc9968783dc1f2e",
+      "83c112582e01d691425c83ad0a7201ef90608515",
+      "83d1e849f0354e2da4097aac60285edc90fdc82a",
+      "83d9284b824fa46fe097a758c7f9578255e570b9",
+      "841eeffa2c3bdce45d8e093b8269e2a85f993274",
+      "85033fe3e21a1b4d47b98b02a4536431db40756c",
+      "85390eb20946830235be075ca3900b898181dab8",
+      "85f0d151282879709279721dfed358d0701a5f7b",
+      "86470dbebba513f13e673a3382e8f112be9f18e1",
+      "8668334b80ce4f30eeac00a283628389f38f4f5e",
+      "86b952cc7713aa1082756a9e07283c6126738d8e",
+      "87920d8696327ce7f598259085657df100448dc5",
+      "8974d0672eeadcce14da1684ba08cda58aaf1f0c",
+      "89d09f8a3515a7145ea7da6943c21604299eeed3",
+      "8a01c76a8ca785a48668ccdb1f11d569780045d9",
+      "8ab54c2da548809bd2b16d57dc91a342f010c4ab",
+      "8acb65157ab052eff079a27d8a24aab999c25042",
+      "8c6d2e9385c94325f47e27ebb92b53bf890a78e2",
+      "8d8157ea7b9694f791c0e45411b95ca93b8400ba",
+      "8e0c888d6bd846fecd110e4be627fae56670d41f",
+      "8e88e4b173e939824c593f142af363bbf1f7c2ee",
+      "8ec845363c290bce0a979e01c796e14cae8f077d",
+      "8fae3fa71654ec19685c8921a27e95dbabd78c01",
+      "901f13ab611ca70690948c62e3ab8ef88eff5e3d",
+      "91213645dbc6a0bb32e2248512f922e4a14f1166",
+      "9193300c5a5d289511194cf3e9f953ff76537dd8",
+      "919fd4eb388888c5ae63b5199759e8fc2026d28a",
+      "920a9df807ffcbd82cf8c612bc751791c3262c2b",
+      "93be1656b78867c61c1ffedfc23a9107e3cbaf7e",
+      "943260edfd3514b2d20f1462ba8949885c0bd393",
+      "9468b857884e3c99e54e7aa554b3c0aa5a5cd762",
+      "9488ff4e541a4c3fff64bdcfbbfd3d91440c88a3",
+      "94f21d7d54c5919492ae28471b9ac9397933cd13",
+      "952b64396314036d31811c92eac0bc0538a8f804",
+      "9545da761476d1dd99aa2c39ee804f3befc2f77b",
+      "956866509a6a5c3e632a2abb9fb7563977deb35d",
+      "9573de39fa3ece1b03d63c8d601a9f7a616d1de6",
+      "95b552779f20061cb00d96bf3dec3e414e2bfe08",
+      "95e388d3c9bfcd9cc30749dd710829c660d3f8ef",
+      "961a407bd3baccffa8d34564b03e4317c21a45e3",
+      "963b54279264305b932bbe9c15037e40a1ac46c5",
+      "970199e32190683955074992ba81bc535f99d813",
+      "970db195d43e61da8ea09e20bd09c8efa55c3969",
+      "9765f99c2f6af7f8218420f480811959dd4e2909",
+      "97d2729321a26e96a6e8bbb5edd21f0db1649492",
+      "97e859f954f0483568cef03860851576f5676d54",
+      "97f703ac292f658e974dc67b16f1355e4678a233",
+      "98277578dc8fe7ce80f8ddd43b9416a60c148f54",
+      "985674d1b74dde6d304ef70efa9536865ca8f5a5",
+      "98583632e114d8086161285bf67fcc131311eb0c",
+      "985b202f1b91e1173bbbcef0cbe4b9e86f35a29d",
+      "98de4ba6e7042bd35aa9e3e0afab181c097e452f",
+      "991c9e8f40c1ecb753612d14a5a0c1375a5eefaf",
+      "997c59dbcc41307e933802c4ca0e2f1e8b51ff8c",
+      "9a0084d1a2a8a15473e2a090c3aa0731f73df408",
+      "9a0a5eaf2d17bf89806eb15adba943161c2841af",
+      "9a2b17e586670a8797e0febdc993d1c315dfe200",
+      "9aaa3a88e17f81efc0e3a66c049b2fb5a3cbb653",
+      "9ac7d73eadb5666d64c226cf41009aea4281cd1c",
+      "9b1500ef833095e8c22166fbd82b8829254c8ba6",
+      "9b6f4ef3bd7ffcd7b0c121756ced034b31d2b10d",
+      "9bfca8707dc4742cf8f8015729324cb919b985fc",
+      "9c58b69913c9a07abe8e71491cbf477120262235",
+      "9db5c6b383e7e87ff15d26bffda195db683fc91c",
+      "9f103672914b458158ab2fd88c72950a1e60c6bb",
+      "9f41e265466f7985c9b843725cb0111869a28a42",
+      "9f99f8d0bed7cb4818786b0f70efb070b88a0065",
+      "9fc0b77234cb9195e8e4d0e716217429f6583321",
+      "a0660a04cfc540e9541e961bc457d51ee65c914c",
+      "a0f247e5384ee70d1e65dccd9d3a1f669d6f3497",
+      "a1278de0474f520c7d71f2a196413259f2eb4354",
+      "a13126327c0d2ced6029cf7a0fdae33de2dc1f43",
+      "a1560aa68f215ba01a9297662e66ac44fda031d4",
+      "a18a137b57338b221d7964b22869772943000041",
+      "a25a25292a7375cc5f98dddb8af77be29dd90b42",
+      "a2b2a7fe9a6eb1755df89dcb73eb9f45e3055d65",
+      "a30a4728485e8f49242275da0ff261827e973fbd",
+      "a321458c0b4fd06eb4da77368d89b4a1d5e98953",
+      "a3508b337dce26855c7552b347bb7347b6030f7e",
+      "a37c6b7d76cb3d9000a7015a3054ca461311e8f7",
+      "a38f8fefafc1b3ffb4abc48385f856b50f60a2db",
+      "a4322bd825ec7beee61b66e2f852c4dd29f0d8a0",
+      "a443cf0155ed374d4efe3be17f0193beec8ec406",
+      "a46168a3642787fa1b9fc30a9f161afe4404a75d",
+      "a4e8cfed979b533115fe081dc52331901f012085",
+      "a4ec6879943e174edcbddfddcdb8cecbae5b8aba",
+      "a59b3343c8e2ea03d52213a504fd50f64d941183",
+      "a66ace6cabaa7b5f3615c294e09d7d47c4d2a95e",
+      "a67d6eae8262b063b385b0cb161fe0bb895765dc",
+      "a705672356ab2af6d6c2737bc5d6221523980649",
+      "a708c7bea3e888755bf9cefb42d7c2c0948e9322",
+      "a7530d546232eb72df847a5821cd3c886b393e4d",
+      "a7f524f771ed03282f5e5757ef0e6e7c48f73ebf",
+      "a84bce22a689da90a17b47c247d70f85e14d7b02",
+      "a84dda644d9f5b2d74b5cf5384791c7941a12387",
+      "a8fa6d0530fc6c0db27eafb58ddfeee81533ae82",
+      "a90c10c102031c9cd9ddbdf6c286e4b9c4b37d02",
+      "a939397c1d41cf711d5030ecc8d646ca72a78ecb",
+      "a9d867a8bd8645e5e5455ce5b3a2d2dea3336f5a",
+      "aa06a239766c1fab9f339cd5a4312d61baf6bf51",
+      "aa23fc8c479c6b37c4b4221160b6c46d449ad33c",
+      "aa43bb625534ac47fb000a6cf6ce14c896444e9a",
+      "abec072a18297862bb4b0b525504bd37345a8231",
+      "ad9b83db19b78aec923012e6fda924518b271206",
+      "ae0a23c548979072cbfd9c77d04b2e4df2d78bc7",
+      "ae78f96c0f6bb7c3dd1f6ca033eef541e1585f16",
+      "ae9d4512a28d3e98ace0cc1593930cd684021cf9",
+      "aefe914fcf786fdce94b9cc1b2d525ed9915a2cc",
+      "af46f656ed7aa0137a82870b9cf2506dff455981",
+      "aff9adbd44b8ee4cb281839d447b559b3bef648f",
+      "b05c7f59e1d0ff5206c869a3a8bfc987534a83c5",
+      "b06e3d6afb33b202d0b52b5658b74fb75bb29bd6",
+      "b0baaa1e0246183e8ade3a301ed43e39fadf5567",
+      "b0d97f8618fcc96bee60bf238c3531a308a6647d",
+      "b154cfbd97a514a0e3dd70a436f9692b6da49fda",
+      "b1abf7722f476da3b58bbba0b3830f684b149195",
+      "b1d882062546fe4e00d16b921e39c4f98b73bac2",
+      "b2369df4d1b7242eeabcc7ac706a6c7b293c7508",
+      "b24a0d576db0149b98ee6fe7d72086dfba332e9e",
+      "b298a87e314645313e9d930a2b065098beeac41b",
+      "b2e6d9d10958703db2c69f835224033089b30823",
+      "b330bdd4979d4b397dbe6c5ce0c2552137643f23",
+      "b3413b54787ce1bcd3482dc61de598b0898ff4e8",
+      "b346b788e76bbac9f141ef8d589767abce70924c",
+      "b36ca086006cab6025592f3857e1a97d2d217059",
+      "b414c9a893a3ae754be900e3973f4b2581a9f42b",
+      "b4362963989cd83fcc0957dead6af8b2b7d6fe06",
+      "b468daf5c468afd650f816e2dfbb793f6a469505",
+      "b509fb5a1ce33f880f7da4cf81a9fe477da221a5",
+      "b55f0edb8e76033b26ac639138c3e59f5a0318a7",
+      "b57cf1eb0a8290de88f1d0026cc81a055dd16e7e",
+      "b5812111402f4ddb7a0b2c4ff63df9eec8eef74c",
+      "b5ae9ff49dbea97fa1c8922b84ac2bb67e1066e5",
+      "b5f30aa53c3326f39b17e1eff6e20c90f256ec54",
+      "b65f21cf5ac31519f523a63440f939a415ef438e",
+      "b680fc858904e1c23df5ca689627cd9fc434971d",
+      "b6bfd23384f5a5885b12cc280d22344222e6d3cf",
+      "b6c6e7f9d481513205f4224b1b15a09ff819b022",
+      "b6dd7a7f77bbc0881d62d7fa630415f7b498f4e6",
+      "b73ee6d9a59740e815d2e3dce465f0fa2b48b249",
+      "b75ba8a7e2044e7ec45dcc66997b958087f153ab",
+      "b80be622eb91a70dcfbe539f2623e9c1e79da0f3",
+      "b832ff2bc08817467df4f4ce36dc5b09f5187da1",
+      "b83f6c42bdba896d21a544c5b00bd514d9a1c517",
+      "b93de08e6732097ca8726f913078dc8828100d8a",
+      "b95a4e0d8318955a439ea79fea225f7809ec55ba",
+      "b978fd6dea465a110191a3adc170ffbceaecca8c",
+      "ba36ce8bee69dc72e8ec5dc97e1d9e661ec277a5",
+      "ba3a1e9d5b0a1beb575eeff413354f83f355be8a",
+      "baf4c8a18b1a4abd0fc09a17109ca18b8f7873f1",
+      "bb19ac4874c1c0e8f66ba43d6b847a92435202de",
+      "bb425f4b46d2f64087ae2563951f4a7839c31bf5",
+      "bca1bec67ce7a71ced1742f0e86d711cb6a0ea55",
+      "bcecd9999c3e974a739fee2ce9d2265a27aa03f7",
+      "bd0381f8773007c7d81e8e8434c3dfe1358263e7",
+      "bdc809cf1470d4c778bd1178681856a96c559382",
+      "bf22e9547dd6449ea3fa017a6896f21c2d396a0e",
+      "bf6343b03abc8254078b7b4bca3054bebcb9fdb9",
+      "c04d96fd18f975cd84a6197d3583145c61fc4654",
+      "c08d7889ba96019f8ad26c9c4d0b06a74397b9f7",
+      "c1bc5ff5f925b6e95a234b6b2766a5941561262d",
+      "c1c791958f978200942dbbda0d2b115ec7536fbc",
+      "c1ef000540493bbc718f9d7463353d6ea1e3cfba",
+      "c256d945b3a34bd4f1d3fc335df4a2b3cb064b3c",
+      "c2ee47fb1cf546a56e8ba7cc29b09b1ff1d0e3ff",
+      "c4aedcce9933e95251ae9a86729d2d051411d7e5",
+      "c4e712f52e333f2f9a562813d08d330c507fac4f",
+      "c5612ad3a7800fc1413a2f34b1e7782d0cb23933",
+      "c586a0bd2a6f33ba9bd26fe3a84e2aaee206bd9d",
+      "c5c0d9d7794449cc420bfd84a6f5215be678991c",
+      "c5cb9adfcc1cf31fb4e9cf2edc48e4473b17c6fa",
+      "c5fc341a1d72038fc78b098421b16bc3516369c6",
+      "c6688dfb69791fba13ed36b98fe462cbb8dda6fc",
+      "c6975afbf9b38850989a3232bb95fc2f80b0f73c",
+      "c6a3d8ac0ab496ce295f6c31f5409c929d64481a",
+      "c832c59ef39f90800c7a4c9c2b3541d8a7282b82",
+      "c83750dfdf393108c77c4e40f205e663accaf300",
+      "c846fad98ebc3ce567aa58e92b1dd9f35dd55a7b",
+      "c8e7b69235a5a8733017040d5b61974754ad0d2a",
+      "c934640819d6bc48364da709f4b324d2547b3247",
+      "c970cf15bcd1f44b227fd88927c9ac6f49503365",
+      "c9a92d9741ef0a3071dc7a495dc13edab5151a8f",
+      "c9e1b32fd3c423251ad5a085472b7117fe5a10a9",
+      "ca19498e0404d3c2effa1f34a4a1f73515d28b1d",
+      "ca5d53870d628cea8372f488ddc1aae4258d1022",
+      "cc5d386ad455f6597afa9cc2ce9ca3ea16c1a39f",
+      "cd10f4e857899456fae2e34e6b94d64bef2aae4d",
+      "ce2b81a0e2a53b0336590681c85ee5eb06c84984",
+      "cf43db1f4a836a60e4a79d15907282190b790fb4",
+      "cfc4f3fce1a1767754cc076039161dacd107c302",
+      "d0bd54a068a28ec5e496b625e0d4feff36f9f537",
+      "d17f6454d57e48eac7a2242d8251df0e8f1fae7c",
+      "d35e7a1a7d051ca75e246c1cae47feb345aef499",
+      "d3cbe1470533ccaa2f4e88ed72eb248f1ed4fe48",
+      "d4635834632d2cf14d26abecc951514a4176d59a",
+      "d493abd0a27ed1a00a6add82afd56a6167b4048a",
+      "d6150be17e174269e67cbd7ed3c1afae05f555cb",
+      "d62e35c71bc7a2c9ae0bf1b1f79a4f8bf0508ab2",
+      "d71da3b0de2dc2de02d2e293dc759eb81ae589a3",
+      "d75015a4ca34be659fdf3e663077e7cd0afe2e00",
+      "d84e36f68b54575e3ad9ab412b1ea44c5455e1e4",
+      "d88468c409ec00f8673c28c2ea7e5cab283049f6",
+      "da7054a8600fc206147653f29255a793f91fde11",
+      "dbadac1fab0f22394217b1748b06a8a106ba095a",
+      "dc23dfe08b9005cf445d010e42f36ff860298519",
+      "dd8aa9d1d91af4088515ac0123292ac38da0c712",
+      "de3cf9b1e368355e2c13917fe6bd2da35a71ed4a",
+      "df16b57c9fea18b77af576260ad3d3ebba37ded0",
+      "df3ed0c1d9319aac24fc7ad3f94d3e7478e89c69",
+      "df80769a92f48fc606efdcacf663a1de2b92425b",
+      "e051e0391f077fdbb4990a5eff92a85f2158b380",
+      "e0b51e10a4109ec09ed221476ed4dcd242764d65",
+      "e1737a155680b5de20d55cb043bf5e44e7db0748",
+      "e35b419430e4f1123ff7315f9f4c25d2d40ff93d",
+      "e3c6f03cd8ab6103961e2299e6c942c9c53110ff",
+      "e3f3498aac8f665760a3438cfc89a21d69cac1df",
+      "e4be567c6b1a4456955b2e6a758f551e02087306",
+      "e4cdbd5dcabed47a080a65d7246fdfd26187a6ad",
+      "e4df844565eaf8438d4054e6dee44f5afbe86887",
+      "e4e02b8f304c119f955afb1592e4518b3675269b",
+      "e4e4ec5cf2f03d98ae706cb5e27b7db5362a8775",
+      "e4fe0c1eac19047c843a85e1c1d92dd1ad7a186b",
+      "e5616e0c15d7caf81fe555fe8ecda99ce99c6460",
+      "e58e293c10ddb1833d98de502af7a503e3077433",
+      "e67a75be2b58182f462d907c917f12fc356069bd",
+      "e6af768f1d478d9fdcc74f41e3f48b3c93bcb8e0",
+      "e7006a0e60bb3e61b2896a7fdd7ccb77a9fa8343",
+      "e71f5618806ee0f50f55c53a7411bb4d03fb276a",
+      "e84eba189fb2a6e90d11381ea7411d7f8d1ee617",
+      "e8d33523c394d3c0438467775b30febda856af95",
+      "e8d44054f556ec4c8d01449fa08ab3050549dbfe",
+      "e8e61ecfc0f67b9609d1ac36aeea2f4d29e9c67d",
+      "e90368c3e8fad9161c491ef4fa50ed3de0a689a5",
+      "e935edb35cb47efd9a60c0ca4a45a1d7ec1f5336",
+      "e9531b2224125f37429d746e3c2e5f09e97efc9c",
+      "eb5806d58b2bffc5811a748b0952c77d63ea7b8b",
+      "ec13fad0a38b6816806ac859cae9f65ecbaf133b",
+      "ec38e00bbf2319f6266940c1f98623910f7943e3",
+      "ed4f7bdc5dfe23177d924b9c3a6dfadbb9997a4a",
+      "ed530f08b385c801a9770c267521d1da8031fb93",
+      "ee88bd2359ae5364192fc3817bc344ce5aabe2e7",
+      "ef3e088b8cd31355fdc3d68755dda9b92a1c5e9a",
+      "efeb3368e12ef580cdab95070731ea3aace8a496",
+      "f073eaa791ef99be91609e48d687fc99126fde48",
+      "f0a75558b8f596692652f79c60205e1309e0d389",
+      "f0ad548f1b8d8fcc5607d4587d0590b82e362eaf",
+      "f0c915c5b55caad7d2c109c1c63450406bd6650c",
+      "f2f30d9b76f626c9397d9624ae69867dee165063",
+      "f315e3d4c43750f9e92a8850dafd28c6457983bc",
+      "f37d9faa5796bd8dc1f8bcd91a4cac4df1690e23",
+      "f42e7160ad012386879cc6316d2bb161f017ea59",
+      "f440215f6bf9f47fc5c1e2679b36bbc7a7102b46",
+      "f4478eb29531321433f17aa10831853ff9b656bf",
+      "f4ab68fbc8c43e0de47009f2ae9cf6a0ba10801a",
+      "f4dd68bb67dee2b99d7425379597d0983c630271",
+      "f5a2a86f0a66c7aeccfe322a740b54a44788f73a",
+      "f5e702bead1a62a9157d2e77a1815b9ff8c2e8d1",
+      "f6507a508d0f0dba67207f7dbb28c1388fb0ea7f",
+      "f6c9c712ee40edf8186b7717847760ebc3a060f0",
+      "f6e6b070797b884e7bca05fb741dd4c9919fabaf",
+      "f73b6e2c5bb195f02ace257d9d49040e4ab7a438",
+      "f81a764196457ae9eefa8b5d1d34c3707cdc9d8f",
+      "f82989e9098864d81527573f129d90cd32ab147e",
+      "f863569f972b8ffa301304a6eed7c883a4eb5255",
+      "f89e28af481dd4057c55b2d39f097ccb70c12571",
+      "f8f9d8b4850e09ac8ff1e3976b74efbc2f480e0d",
+      "f95a733a990b1f6bc0668ebc651df8e26e95151a",
+      "fa999dae652277b96b249b97f940f9bb18e1d47e",
+      "fae633ee1d9570e4779bda9820be72ed8ecb42c0",
+      "faee2bc82e02192981e7fc63a46fe357d79a3976",
+      "fb05134c528ba4ddfc88e0d806d18747167918de",
+      "fb10f3accd67d3f9be65b6fd1264c7a5d939b10c",
+      "fb9f9d48312b58a821422f1c23e14b90626cfd89",
+      "fbaae819c26de0d48841ca82e353d617374efdac",
+      "fc84bda0eb65f7ffeabcb86a64821787549d9aac",
+      "fc9ba8c404328e55e570fbc57966b694e61c46ea",
+      "fce11f4788a910d4c3bbf188835f9aab339c22b1",
+      "fd0ed225336a22104d77d75ddf068934d39a422f",
+      "fd44c6642d236221bb373cb463afd262d522bab1",
+      "fdbe35afbec1a9d94710455bb83e6a3e17525000",
+      "fe4617a4a3dc0ab8dfbdaaf602f2834a0d414b93",
+      "ff776324665761b18ede6023ddb71bd4f8660df4",
+      "ff8224a20b1a8542b6e447a65ece4c7fe42473b6",
+      "ffe99ab9674c5e0e41f90fc13590668a7320b76d"
+    ],
+    "previous": [
+      "008cb45d195cdb76d1334233b227406068f2c5e1",
+      "0564eaae5280c88d1f893d8d8752f2575317a13b",
+      "07d8fb4cdd545a197695f812551039153e248275",
+      "088bbaf3780b460ddac4fff690d2250431263f85",
+      "091db352d53cd652dc379649eec5245f019938e0",
+      "098864af02d612e89a4d365a7e614da9703f047b",
+      "098c7e268fe14433f738e96ea0e3566087dc0290",
+      "09a4694d9af46edf7d0871733fedd6d190a901c2",
+      "0aa8233cb880fabcdadd098482a5169468307fce",
+      "0adbcf2d391b81bbb2ce74ec2d2814fe193f2f88",
+      "0affb200c789f012182d69ab2a59996bd55005c3",
+      "0b58852a2e74649d2ee91e3028b88fc0625dd52c",
+      "0c4e9a04b1b49e6f42a01632734a8d12beb0f27b",
+      "0c58e7f36ab86f6f0d33a1b6bfc7cdcfac9fe219",
+      "0e0474bce74d294a447f5f48effdbd96605d94fd",
+      "0eadaa4d8edd421964cb76069b4a9ff3e2d98541",
+      "0fd8330446debcf027955d414c1fffe8eb8fae96",
+      "10e1aa7910259524958ef317d9d7129d8320459d",
+      "12afb9bab9627c63782eedecf30b463e4993bf0d",
+      "135efb66d12e584e1b3a292d0317cca541d6b980",
+      "165526437d318ed51d49964e612347bee26819f3",
+      "1b30297ffda9b2379fd3225d552d3fb9c1cb6d9e",
+      "20361157ebb93fc6890d9659f38afda290d78682",
+      "203e9d8563d252b9210cf94413f094690b247302",
+      "231bbf0a865a48e22e5d3ca06b22c9294620907a",
+      "250f4ad47d63e67835280e8a60f9a02c3d3cfd69",
+      "2583960251b7e3fa264cbda6b603c1ff8dff7623",
+      "25b7ee9a8ab80b6b79e33a9d7f0806d8e6b18947",
+      "29e55edb6a2d4160c1110d04095fb2394640392f",
+      "29ea375ba8fe1e3f51bab119e07430e9dff9bcfd",
+      "2a42d8727576f72c7469f7c89e6ae6ce6729b21d",
+      "2b6bae24376798e5082b091590889b974e4d88f1",
+      "2d85f12c39779cf0f6ce8100401255e02ffca28c",
+      "30b04981e2e765418a1ac086945cffcd8a7216d7",
+      "32f8a3a835d4bef6a79ecee3d0c9255d18320863",
+      "342e93dcdd635acc7ea5541ca7142970fd5ce2b9",
+      "352e00ca202ed65d6816933baada1260a4771313",
+      "36c1c3e4394697b8605b00dc8c47ee7e06e7a12a",
+      "37a6dc5e0b64df9b20a9ea41e37dfbf240a29820",
+      "38ed4d0fea462e0c434b1110dcd1644e989e9e0d",
+      "39574c03695bccd3d2984a1ccd82bf7826a04ba6",
+      "39dcd8469d01c6323f5b17a1640db99924a12c7f",
+      "3b29e106cb7f4c1b9d3433f26c7d01efd4ffbb8e",
+      "3eddc70d25f623a598f4cc32953c0b9226cec9c9",
+      "3fe2db03f512a2e54ef37a00f57307d853e5257a",
+      "405b4fd6f6c0d52ff8c6de6de8a439f304210522",
+      "407cb526d9fa6d5718359107d12e7d895eaae8f9",
+      "42e80c71806f30779b9da005dd4cd195a13946a8",
+      "433ceb56b74eb574b51753c50b7898919cafee4f",
+      "43839db29748f4b991c89ede1c9b46fda38c6889",
+      "4b3d2323e6322abebdad8e16fe1b12bbb976d5c2",
+      "4c93c8d111505ec80cee13e367aede960f5d972d",
+      "500e276fb492302460724ee19e890c4d8a3a6672",
+      "508ea2bf49d680da48dc4c552497a665b79cf842",
+      "5142aaaf9ce64a76d043350591c4a130988a6cb3",
+      "51834bf80739996988235e02f36146036f8e67d5",
+      "52fa8fe69b280c894ff5114c98716e53675f8f5c",
+      "557aaf3158c4768d4af624182e88fcfb2f924598",
+      "55aa675a1558161576146c8910ecc25d53f64507",
+      "55ae7adc1daf95e1187b3fadd0865297aa4ccae6",
+      "5647ba7a390994873053b56955154061b6a04411",
+      "595e411aad4037c9f530e34a0a8f1150f3fbb00a",
+      "598fa6becee32cb7597ad9d9310fda5cbfbf429f",
+      "599cd9577882f6792d2a3e2be1ab2787381e220f",
+      "5a69f14bfabee1cfd8fc629e847b6a183ccb8ff3",
+      "5b05f58476ac94cd4b9ff3b4396a6873133e2315",
+      "5b3660351fd91c83399c033db5e733af334b72fb",
+      "5b374870f8c670a8c4611e8baf9e6f93c56fc5e0",
+      "5c4ebefb34fece8d4f3bf2c7e0c31f0280b67844",
+      "5cba29f5d0551ce28259f1476621165a323cc8b5",
+      "5d3ca0a643ff872a4a49c838a2574c753985e661",
+      "5f04128d7c6a8f0c9a73a28148b8ac3bfa778f90",
+      "63ae2294a34f26e738096b428580d7bce555196a",
+      "66253ffb37ca4954761bfa5f0df62ed2e9696019",
+      "69077d7a5aaeab2927b25ef634ec68d580f4f571",
+      "695ea18cd094560eaa65f907e32369ba2b69e64c",
+      "69d53354b0aa3a9833bdb244f84f773a52288e1b",
+      "6a77e6e13e170a8c059791b07557461bcc254aba",
+      "6b281fe2c8e8c45823c71334456e27bebc41b7a0",
+      "6b93731f708b1fb97682af4140c93d97d4c555c0",
+      "737864ebd0e86a0fd5adbf64d21d7a1dc6978333",
+      "740ec599c7f7c488956626c7506f6f4ff1e84b57",
+      "7525913147ac4250cb7a4afb9b428809786d1eca",
+      "76296c51deeb1886f1c910f20583818efd40610b",
+      "7d820f94eed0a567f19d4c2336d0d143ec7b9ae3",
+      "7f1ec77275c074f0405653954601032319791ffa",
+      "81c44ff4f2fab7b0f8ad34e2d99fb93fbf67a5c9",
+      "821a74876ed476d27f0bde9906bda11efb1045b1",
+      "8880004dbb6d43682eba3ad7277a80bdbe1efd54",
+      "8acb4a307d1e82d993f84c6deb8213fb26cb8712",
+      "8bbcbb35e807c7ba7ae7bdd6768c1211d2457c4d",
+      "8e395849972008e2bafaa0c11887dd78df18d4f7",
+      "906a1a09f50815d700e1515601be844cbdfb04b5",
+      "941fd7e1062ca1affbc32db0d4b7f6bcb5790d36",
+      "965546d842e42e7f2d93abc1564b4cb40cc81b22",
+      "967cf45282df358cf4f2c90ae894376420db514d",
+      "98d96cd9c3b899574f0659d9caa0e122d24048bd",
+      "9941d27838bd567eaf7651457c3c5496e17a15db",
+      "994a4035884b28c913e3da57dcbb5d0e94ed1fc3",
+      "9991399baa9e525d086e984f8e71f3a15599290a",
+      "9b45ec720c856fccb87f448d64e12ece5f3b407a",
+      "9c33d7beb6f065155f4a1b1fdecfe1a24a7c45e9",
+      "9d1140d5948146d5ae323a22ea94275b3b511f7d",
+      "9d67d91f0d1c3659db5583f9556bcaa71a9de11e",
+      "9ee90e30dcd13874594e0e6ff821b466467cad7a",
+      "a1a9227cf5945b15423b66cd6c5331bfc66800e7",
+      "a255a3d5b3bba67e9239adbcb3f3258ca64a13ac",
+      "a2700003dc540cddc0024ac7121a5d5de392f80b",
+      "a2a9fc7b4b7e2abd98265018d73b16382c6448d4",
+      "a2e4362facb4f8ffe0307452969ba8646cff2a78",
+      "aef5b19309dda1a5af2e5ae051150ffc8c4a9697",
+      "af15c7ce7c9cc4ca80d401eb856dcedad1e0e4cc",
+      "af5a541d9176db1cabfb15ce32cbb1cecf27b94f",
+      "b1683239a658cf4d18c74cc853aac14a5cd4c98c",
+      "b2bb6805519eac9e19a5b79c292b9706fdb1e0bd",
+      "b5bbb837411e8b3817e2c68db1325a39188f0b9d",
+      "b68bf8668b0df7f38e97d63d4694129a28792c31",
+      "b72c8704589bab38414d700cbc2a7c8f17c8d9ca",
+      "b7bcf0df323565bbacb23bfa0551b9eb6090acf1",
+      "b808c287d435971aecdb711a2d8aefabb7d8026e",
+      "b92bf889dcede0cf55e3e930bb912016c170fa6f",
+      "bf48fe3e8cf9852f1b337e9f5f8e3b697e565ab8",
+      "c1f07d5e6caaf4414855ed79e678328900824be7",
+      "c207b5eed58239318502d1f43034aa78a7da260b",
+      "c419f3dca92966b32d5d33003dc754bf401487ef",
+      "c48735cfd49e5441ccb70f9422a2dac14efb5fbf",
+      "c4db365185cca00fd6b2e3b5970cfc37842a1b76",
+      "c5aefff0f1e9d7d0757a7bf238ddf3a38f6f4e77",
+      "c8601812bdcf2187581280d2e82ee0fd87d2b651",
+      "cbcab6230f888b56fc66182606e8717bd6aa823d",
+      "cbd18e52b130dc3053a0a30fcedd00a3d4190633",
+      "cc4bb89d6899326d730220ad59fc8af6d782557a",
+      "ccfcf5090585e1327b396bef6423f8a73e500c3b",
+      "ceecb4c0f765f1b68260886ec02e633408af0d23",
+      "cf014e8f148523885193f987d1f957b1baa77d1b",
+      "cf2294b41247588a436407fdd4b6b831a53e3958",
+      "d149e0c0f3de36a45b1ff6948c9f33dab9e8fe06",
+      "d19ed9bcb27e8764b69b392889ca811bd4b38232",
+      "dbb644e1a07a4b8f75dc1bf488f6f3f8a7abea6e",
+      "dbd425f8f1292e83b9d7e4987ac91fc9f85f2b49",
+      "dc149cf994e5847eb2623f5543d3254c4dd84278",
+      "dcdc69a8683a905d17b744c4be68a2e205d84906",
+      "dd782b857c0793248c27b9bbc7663e36de7c7a30",
+      "de675987cf833c7e7680292d0b3cf1725e9da5b7",
+      "de693c00c6b7eb2288d9094a6641779df25c4ab1",
+      "e02435e396d783b5319c8c08ead98b8a9b99d96f",
+      "e89cff99b93d7d18cc8a84d30261ed797bd5d7e8",
+      "e9493a1c7a1db962d2b470734ecf74664c5f5876",
+      "ea019871797d7ae59ee849724406e75fa057a166",
+      "ead0b7fb4975290e4734f5f215412757ed6e42a4",
+      "eb4c1ef8454b025235242ff23ea35835b8e38f70",
+      "ec44675789806f166dd88a8f8f9ff6632256a922",
+      "ec8383a7a38cbd8183a51364d84bc9fc0482a593",
+      "ecdad87c099da6fb1f70668151a200a429e7075e",
+      "ee330d8d1a61dcffeb8bf6a9a4edc6095d212fa6",
+      "ee54eb834da2d319b9cd1c0b84c8075831e98030",
+      "eee0f098f814d57e542db4714dbf081c40d0ceb7",
+      "f17e9fd8be6697af3e738894fa679b8193407c1a",
+      "f237f56033a1494090d6e28391522f8fdf023c9f",
+      "f64eb824b3e20f826d023de1c3484433137eda33",
+      "f67baff3dbe86c44deaacf26fe2052f6bf7f3609",
+      "f793dbec5fe6943dbfae2c033e1072cb2071e39b",
+      "f8c7954b927074f285b4c681bc36557308b4dc95",
+      "fbdc66ac4acdf41545e22b2a8be0a00d98ecbea1",
+      "feddb264688067700a927d7c955af3c2d137c132"
+    ],
+    "reviewed": [
+      "0456f1f4018783643e745d974bb63cf92db6dbef",
+      "04f9ce07aca18df78ffd2027318ca9c90310d0e4",
+      "0add9794bd27cff5f5d97839b4ea41650a71fe30",
+      "12af373444e3542107d085e78e2d91bc2c345abb",
+      "1a09eb28ca4892d2d5bb03841a2626fb7139238b",
+      "1c43bd14aa71934844d6434bc28976ef0001d28d",
+      "1e72426d4ebcc26300ac45fa62efdee4636d2521",
+      "1edfe47d845a11e8ceb8664fa445c48058bce412",
+      "1f73a697c987731eb09cebfedcb767f62877a9f9",
+      "24ae5134a02e772d4585af5f75f15c5d6e54f54b",
+      "251c8451de376c368d57f6896c9c8b5386d0a591",
+      "29cfd58ca98796540c0930c1800348974ad9d224",
+      "2e5107d1af3e18160802a02b21cc6c5d33b0eb6c",
+      "33c30a6f05e66e253bc3f100334a43fa684dc4dc",
+      "34392d3714c98498738e63b83a82e6019d4d9e04",
+      "3a76722f5ac9c3e64440f8b3c9640a98516e9ede",
+      "3d555fa301d12861a9d261e58439428edf121fb7",
+      "4214f8dce137fb02b7c848c62d58d2109119c310",
+      "498c24d330950406e7bda2d3823d54e8517a36a6",
+      "4ce6810bab881740566ca5afa7c748d433919cd0",
+      "4fd7112bcdfbb24382a55b761cd17b18b92dffa5",
+      "6183bf3fb8576c6fecab2db41108f8915ec7ac04",
+      "6580f995391f97e6619f57788d693bfaa2a143e0",
+      "67e0639bd02e11d1e147ee6270f711b901f0626e",
+      "69b6083e3508401f1a7c27de1d7122bc4db7e11c",
+      "706b96ecbe671c5cd9b78de25c441947c8b44e83",
+      "75ebb03c840c9c0c3b334a0432fbb20f476f8b52",
+      "839352777516cfbe4a5433dd4f09d7ba67cbb4c8",
+      "8d96ae0d31343f4fd7181447a6e5d9fe77b44d5f",
+      "8dcee1706aecf271772f536ba2e724465b239ca8",
+      "8ec2fc04656a0aec3db90073066f70063f68af8c",
+      "9435d78dee6848265cd16d6a66a106fc29b25ff6",
+      "9a1d361cea945291836d27fae50896bd1534a2db",
+      "b26a1d914dab6f5fc12c5bfb604b48b9594e0ff1",
+      "b297aa5c7dcbdb64b87a5121d706db24a1458a09",
+      "c09c0170b038ab53c67976b0a2ea6536dc3c553d",
+      "d350a8701253f68b7914c2aeacaa608fb5a7e8a8",
+      "d9cd170b0bcf8d3c5e01c605385c4e79779cddad",
+      "dffcf97580e7d1ef6413242f098172f941e38c05",
+      "e0e24898c0d3bc8a89890fdc4b0c93a4eab71bc9",
+      "e448bc0bad60b619b4a4392f66b0413a88bc4625",
+      "eaa9e90d2bebf11ad6f0d5bcccd61467b325acc6",
+      "f7d7deecbee043b865d7dac1772885eb7cb5c8f3",
+      "ffe31e01410313f2d0bf75cdd257ec5146226775"
+    ]
+  },
+  "design_recorded": "2026-12-28T08:02:06+00:00",
+  "distinct_repositories": 279,
+  "failed_acquisitions": [
+    {
+      "sha256": "ce53c82dc2089366cc350ab792415205ede8d8ec3f4acec1109baf40cb62d073",
+      "status": 403,
+      "url": "https://api.github.com/repos/nerdocs/medimetry",
+      "utc": "2026-12-28T08:07:21+00:00"
+    },
+    {
+      "sha256": "ce53c82dc2089366cc350ab792415205ede8d8ec3f4acec1109baf40cb62d073",
+      "status": 403,
+      "url": "https://api.github.com/repos/stoneaaronstone/sg-frs-2023",
+      "utc": "2026-12-28T08:07:21+00:00"
+    },
+    {
+      "sha256": "ce53c82dc2089366cc350ab792415205ede8d8ec3f4acec1109baf40cb62d073",
+      "status": 403,
+      "url": "https://api.github.com/repos/wnl-icb-analytics/dbt-analytics",
+      "utc": "2026-12-28T08:07:21+00:00"
+    },
+    {
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "status": 404,
+      "url": "https://raw.githubusercontent.com/djibe/recommandations-medicales/839352777516cfbe4a5433dd4f09d7ba67cbb4c8/LICENSE",
+      "utc": "2026-12-28T08:08:38+00:00"
+    },
+    {
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "status": 404,
+      "url": "https://raw.githubusercontent.com/yigitcankzl/Clinica-Core/0456f1f4018783643e745d974bb63cf92db6dbef/LICENSE",
+      "utc": "2026-12-28T08:08:37+00:00"
+    },
+    {
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "status": 404,
+      "url": "https://raw.githubusercontent.com/zhaoxiongjun/heart-risk-calculator/8ec2fc04656a0aec3db90073066f70063f68af8c/LICENSE",
+      "utc": "2026-12-28T08:08:38+00:00"
+    }
+  ],
+  "histories": [
+    {
+      "returned": 31,
+      "sha256": "383566aac8668ab9dc9938f16b0c008c95fa7c112feed8f32087b585cfad3b62",
+      "status": 200,
+      "url": "https://api.github.com/repos/xino00/Calculadora_Lipidos/commits?per_page=100",
+      "utc": "2026-12-28T08:04:31+00:00"
+    },
+    {
+      "returned": 100,
+      "sha256": "a41904e20055ff745316446bf6e2a09bfa43c4e5b2999c499f6543d8901bc55c",
+      "status": 200,
+      "url": "https://api.github.com/repos/starriet9/gapcheck/commits?per_page=100",
+      "utc": "2026-12-28T08:04:31+00:00"
+    },
+    {
+      "returned": 100,
+      "sha256": "d78cd70a6021cc2be39dd656d0f88c93cc1d14581f8dd861838842f52059f412",
+      "status": 200,
+      "url": "https://api.github.com/repos/zilet/cairn/commits?per_page=100",
+      "utc": "2026-12-28T08:04:32+00:00"
+    },
+    {
+      "returned": 100,
+      "sha256": "75a42dd916e30d513b083b3ba1dec466c05e36134c9b623434de7c19437bb72d",
+      "status": 200,
+      "url": "https://api.github.com/repos/fhir-fli/orbweaver/commits?per_page=100",
+      "utc": "2026-12-28T08:04:32+00:00"
+    },
+    {
+      "returned": 33,
+      "sha256": "837a4901fdd0e0d5596cc86b3b56b083c27fc2ed6fccb8ef3277e55243ea8854",
+      "status": 200,
+      "url": "https://api.github.com/repos/Yasir-Alazmi/cardiovascular-risk-external-validation/commits?per_page=100",
+      "utc": "2026-12-28T08:05:00+00:00"
+    }
+  ],
+  "method": "Default GitHub commit search, first page, per_page=100. Batches end at 8, 14, 20, 25. First batch with four eligible distinct repositories completed at 25. History pages are follow-ups, h1 to h5. No new native output was obtained before closing this screen. Timestamps are local machine UTC, not an external attestation.",
+  "queries": [
+    {
+      "incomplete": false,
+      "query": "\"Framingham\" \"fix\" \"risk score\"",
+      "returned": 11,
+      "sha256": "923516675e7811dda93bd1b45bbfc9254e4946f2f9ec7f0b82ddc821f7e7afd8",
+      "status": 200,
+      "total": 11,
+      "utc": "2026-12-28T08:02:33+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"ASCVD\" \"fix\" \"PCE\"",
+      "returned": 23,
+      "sha256": "c27ceb3b846501074f2f8ac043fe6fd9815dfe34d320b0da0cdc1d9e808f1093",
+      "status": 200,
+      "total": 23,
+      "utc": "2026-12-28T08:02:33+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"ASCVD\" \"fix\" \"SBP\"",
+      "returned": 12,
+      "sha256": "ad140ca0da7a6e83d2ecf43af97cec3e8318dde1dc8bfa964daae6db4e32d753",
+      "status": 200,
+      "total": 12,
+      "utc": "2026-12-28T08:02:33+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"ASCVD\" \"fix\" \"HDL\"",
+      "returned": 17,
+      "sha256": "f994784c6870df53942cc42d42a659e1ab4796fd242dafe851bb3d8dfbe6e2cd",
+      "status": 200,
+      "total": 17,
+      "utc": "2026-12-28T08:02:34+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"SCORE2\" \"fix\" \"risk\"",
+      "returned": 49,
+      "sha256": "1731474ae4c4fd9a65c313981ffae7f4115e34870efd8f84bd07c531cc61f56a",
+      "status": 200,
+      "total": 49,
+      "utc": "2026-12-28T08:02:34+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"QRISK3\" \"correct\"",
+      "returned": 14,
+      "sha256": "8b7cc6978b1b9af0d949f7e865b2408b8aa1cb3592718691a7215428cea59e60",
+      "status": 200,
+      "total": 14,
+      "utc": "2026-12-28T08:02:34+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"PREVENT\" \"ASCVD\" \"coefficients\"",
+      "returned": 38,
+      "sha256": "77f995c11ae8341e05d8e5f26f7836825d1a927440af7dd6e452c10fcb5d821a",
+      "status": 200,
+      "total": 38,
+      "utc": "2026-12-28T08:02:35+00:00"
+    },
+    {
+      "incomplete": null,
+      "query": "\"10-year\" \"Framingham\" \"correct\"",
+      "returned": 0,
+      "sha256": "2da7042348f7370ebd633ccb5a7b6e5b9f1058c72452cece71d341c157dd9ff6",
+      "status": 403,
+      "total": null,
+      "utc": "2026-12-28T08:02:36+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"ascvd\" \"risk calculation\"",
+      "returned": 7,
+      "sha256": "05c8f93313c2752d439199d6b3139fdb8f830ab7716e5772e63ccfa4f95e061c",
+      "status": 200,
+      "total": 7,
+      "utc": "2026-12-28T08:04:39+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"PREVENT\" \"AHA\" \"risk calculator\"",
+      "returned": 1,
+      "sha256": "3e7ee8d747a5a95879734802699d7ed982d26dd574d271e8dc8a2e8ffc64e62a",
+      "status": 200,
+      "total": 1,
+      "utc": "2026-12-28T08:04:39+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"Framingham\" \"fix\" \"cardiovascular\"",
+      "returned": 15,
+      "sha256": "821c787e989f5aef99e6c18147438464ea1d2617926b0b79f72d3ff0215e48dc",
+      "status": 200,
+      "total": 15,
+      "utc": "2026-12-28T08:04:39+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"Framingham\" \"corrige\" risco",
+      "returned": 2,
+      "sha256": "60f2ad332ef89afacfc1a8a7e9dcce8dde50e05a2ac0e5602c755a1f11beb276",
+      "status": 200,
+      "total": 2,
+      "utc": "2026-12-28T08:04:40+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"SCORE2\" \"correction\" \"risk\"",
+      "returned": 4,
+      "sha256": "e0eec5773c878932fd72c824312f21ea30191835c3c7fdb35710b4c8c50158f9",
+      "status": 200,
+      "total": 4,
+      "utc": "2026-12-28T08:04:40+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"10-year ASCVD\"",
+      "returned": 6,
+      "sha256": "4da98d72c8f7230f697e1a3b9af9080f2d79b3bfe59588672510bde539db595d",
+      "status": 200,
+      "total": 6,
+      "utc": "2026-12-28T08:04:41+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"ASCVD\"",
+      "returned": 100,
+      "sha256": "ce6bd6e6bb3406a1366cb33fdd53232188954ea6e31e8a351b56d0b2ea7be05a",
+      "status": 200,
+      "total": 237,
+      "utc": "2026-12-28T08:05:52+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"Framingham\" \"risk\"",
+      "returned": 96,
+      "sha256": "9d052ec553a432c2e85fafacb149668f426ff5c05d6f9483dd11a597b43e7201",
+      "status": 200,
+      "total": 96,
+      "utc": "2026-12-28T08:05:52+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"SCORE2\" \"calculator\"",
+      "returned": 20,
+      "sha256": "040c61043dabe7c145f94321ce992ad407977637494817e24f6a0e20e724fee1",
+      "status": 200,
+      "total": 20,
+      "utc": "2026-12-28T08:05:52+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"QRISK\" \"score\"",
+      "returned": 11,
+      "sha256": "3c7f25657653da210df8c62f9dee850a8ec90948dc2c96d7e3a7a9da5498b619",
+      "status": 200,
+      "total": 11,
+      "utc": "2026-12-28T08:05:54+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"PREVENT\" \"eGFR\"",
+      "returned": 100,
+      "sha256": "1ee788bd5f336a94b166e38b1422d8adb54432fbd4e4f0d0c920ce7e6eab70b9",
+      "status": 200,
+      "total": 129,
+      "utc": "2026-12-28T08:05:55+00:00"
+    },
+    {
+      "incomplete": null,
+      "query": "\"fórmula\" \"Framingham\" correção",
+      "returned": 0,
+      "sha256": "341b4710a6e1d72669b9d2b5c7755afbb40a5f8cc494eeeaca98fb739f69a2f7",
+      "status": 403,
+      "total": null,
+      "utc": "2026-12-28T08:05:56+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"PREVENT-ASCVD\"",
+      "returned": 13,
+      "sha256": "55755e158e5651998bd389c5354938f1bd6438b1ca5b8f32ddbe3222cac4afe3",
+      "status": 200,
+      "total": 13,
+      "utc": "2026-12-28T08:08:15+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"Framingham\" \"HDL\" \"risk\" correct",
+      "returned": 8,
+      "sha256": "7b42e98c2b000612f2b3e53435e03a401030f0407a3fe68b71e1b2e3bf44136f",
+      "status": 200,
+      "total": 8,
+      "utc": "2026-12-28T08:08:15+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"ASCVD calculator\"",
+      "returned": 4,
+      "sha256": "c4b6337eba5159779d03fc14c164dde2fa45c60f4b5a1fef6d71253a4d85b5b5",
+      "status": 200,
+      "total": 4,
+      "utc": "2026-12-28T08:08:15+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"SCORE2\" \"fix\" \"SCORE2-OP\"",
+      "returned": 22,
+      "sha256": "7b5235f4d7f382daaa4d968faf85a64030649dd8e5a0e2455b47d019da753f07",
+      "status": 200,
+      "total": 22,
+      "utc": "2026-12-28T08:08:16+00:00"
+    },
+    {
+      "incomplete": false,
+      "query": "\"fix\" \"cardiovascular risk calculator\"",
+      "returned": 1,
+      "sha256": "881de73c9b155d2ff2e7b80e80bb8da86b2a74c6d08501c5654981d6138e7d9e",
+      "status": 200,
+      "total": 1,
+      "utc": "2026-12-28T08:08:16+00:00"
+    }
+  ],
+  "repository_sha256": [
+    "00b314d0c6cff72ff28ea5dcae484251d04602ed09fe2f84540d07a003d0dafc",
+    "01e7036d1eb28a1715d142a3399dc48ce6679d4ef14caacd35ffdac8c931ed44",
+    "024de3126d9c77e2417ac517c7642d92cbc6fda2bbcc8c7be70e151a68a3024e",
+    "0406b9259fcbeabc87a8a085f1cd2f73688e4e36546becc8f43c46d88338abc1",
+    "045e70f434e9f3588e7cf3c28fbe3f0e512f26d3693690b487b5068b2cbbcded",
+    "0503422fd3adb983ad2ad2c16e9dbff34a46f06547ed584a58642e8873e22d89",
+    "056cc50ac228b72e7e920439752fd0a11c98754207aef7ab713b04c517c5047a",
+    "05df15993ee62d447554f2ffcd5582ce8c2ea679422ae7b2a64b9771e5110f16",
+    "06def2a3a8acb128f4b35d3845250812372bf1a490e0d8cc46bce56da00c2d70",
+    "06f0496c3178d351241d805fe8a29a4e9205fc2ef9a9fa97eaedd855ac434820",
+    "07dfe84c12279289d40644ac1bc7857e2262d7653166025e7d6659e555e5f990",
+    "080cfc17911f6968e554f9362d3813743a72e9655fd184449af51165403d37f7",
+    "08ba585b0b6273b8b1d2c2eed7715bf5e0f34a45ddd207c51991e15f45168ebe",
+    "08cb4d337ed120fa6134e5f7a107d78f2d5adc9c06f37107437821b0f60a8253",
+    "09c0350ca678c78e0fba1e695c8ab8da5b29dd11995dad360e7fcd3e621c479e",
+    "0b0c8e7fa4020eae0ba12dd3dc78262aa158baa8c8fc76f13d645ae799c8d872",
+    "0bc7eccc92fa168e0d29165c0621cb4b22b181645d0cc839b85327246b966a9f",
+    "0c0f2951e4f389f11869b1e8f8a98a51b72a2f648f7699c5c6668f828154ad80",
+    "0d78f960507f64e41ff8a378b02a17f0ceb9a68f29e5ac142f3cc8e1c3013e8d",
+    "0da62a557909466ab860159e91e57ba93b0670dd944dbd1be2add3090abfdd10",
+    "0de5ac547af79afb63603fd16fa307d1f901f44240aecec12a8e1b171df9620b",
+    "0e2b4788fcbe39b6ebbd873f031f330f02bfde1ce6b66262d7d9b266b8b74f4c",
+    "117383d565942278ad2df1e7c41a8cb3978ebd85a515da5b2793c7c44f3e69a8",
+    "11fa010ef842b48e67b8f5af3244deb67f287780f5f697dbfbdb1f97930fe04a",
+    "14780de0bddf75d51a8bc253458ab1ce4c3cd4f1db9b59018b18ca39491a8ebe",
+    "14db7b5ed576852dc546ce16152b5cdf1946ef41c1a0ba89cbbbd918d85abcc6",
+    "15853168fa40c763d8992da0fa618d1bdee82517aee3c1d1414dbda7714cdd9a",
+    "177c000e04c4281354931b0665a9685d35d060388015887694fbb3b066ba7923",
+    "187a5c4ff12c2afdb5fd84373f6cd07f716ad29deb4b1367204d382d23448187",
+    "1a0dd1fc2cb7e6f101a504964032ff661e249ad060c79d786efcdcbf1752743d",
+    "1a5d7250d88bb1bd5668295d837b7cd7b73af6ca7f210debab377163a31dcce8",
+    "1ab07664966e96be0596005ebcb80d223d46c3a897bd3c5e39da23bf59017cb9",
+    "1fc312028bff2c0db6d02867dc62125d45bc373f75a4bd27187f55e5ba392374",
+    "1fd3de879185d06dfce50ea064adea4192ed290a6cd63e4ad8ae096269ae9b95",
+    "21431684a7642d090e95e382ad285aa873ecf45418827e31e46c44170053cb6e",
+    "2170cad05b86b9c9413431f889fe41201c5afeca72d56612828c7ed4fe83c0c0",
+    "219b1289232ef9266de9160dc274e667aef66e6857b2ac6106bacb908883be8b",
+    "220800f9cf2a9e51cefd33b69d903bdf6c63c1271a551851b48520efd1e89e89",
+    "2219bee4504b0d4f7174247e1729d4084368f98b3cd8a699be163de5a944926f",
+    "227442e4a07f8eea9c218db53ca2f87de6136eeb7cda137e65f38a8b1e6c39ee",
+    "22c21e6312f994faf4fff43e636b39a56cd05497d74d30df516c1aba96c1c594",
+    "22e5639722e5c0b550c1056a28247dd767d1aca02f27794af060039c857e6f34",
+    "22f082ab989036646d65b3222f9d41cddc7070b75e85cef825193f7b43b6d957",
+    "2452818612a2f5263066fcee92cee20e502cc2daaa0ff4c37baf4d5d13484ed3",
+    "256c5092697ca4d0b17af250462864e82d86eca9b79d4e8433b249b0cc93d6a8",
+    "25f3c2ba032eefec05b6a5156a26cf9961ca35ed47037bde5403aea47f716ea8",
+    "268210d47d919971d4d0e9dce5323835fa93472984265b69cb3166a63d481c2f",
+    "26bb557e507436d85f0db84f060de2aadd5f83dbe4b97ecc6177c4fbebc4156b",
+    "29f6c1d201912d9ec44712ee1957d62c4f32d4642e7bcb12888815c9d58a8ef0",
+    "2c30f1dfdf24abee0a65455bdb1b3108524ed4bc887e1fee59f9565778647134",
+    "2c6e044e5306cc1b4dd59653a001c09f8c8184e4d39bc86a4cb96d0d0a33d547",
+    "2d2d66da8e317231bcbc1869fd34edf11fd87004ca8be13173d26951bb9231e1",
+    "2e010d30ef417ca810338d55eae3a8e8a0199d74dcd7c2df32aded5aa34231a6",
+    "2f14b70dadc29c7f8acbda42756456d524374692b9c109c08bae6303931e69c2",
+    "32752b22115389556821c8ed8c2ed3ac0639d389b2a4114d1613ef63fe4d07b4",
+    "358b1c380e22ff03536c8817249f8ae458c9fd35434cc4e4bf6b6c6f44fec041",
+    "36590b891622179bf3fe232cc100363756fa5c81290683ca117984db4b3dbec7",
+    "385f94834dd9c385ad0ced327c30d97f01fb570ee983b1fc3da6c96450fbf4b9",
+    "3885aecad5d5e0f9c580427dcca0498b63bc58b714787e4963afd64047ed843d",
+    "3af2b96aa16a15cd023cf6f2d2b6414d3ea9ad5c9753a19057262ea55bc81b6f",
+    "3c1736f6a7740795fe563054b914ff96c9bcba0d6812c81adfb8ce05c6c2cd22",
+    "3c43dd50ee13ec74e84913f0965b5d82ce64d0f2bbb9f81b0d65a87a9c59f68b",
+    "3d0d38dc4000dc90edfa397da2da4260e022217879040d1bc52b620b4e085e5a",
+    "3d2963cd1af73e10244b8dd5c5ff4126d718929a6217e45ef881278305754a07",
+    "3e0216911eebd36ec865446e5d0e4d15e69960d6a4bba80239e63581502e8d13",
+    "3e3f9837d685c0f0845dc90a7843da727195c7708b3d363bd0c154af26482bfa",
+    "3f12d7b9074a6b9dd292c4559a321624fa0f66621ce1961849096f0d11419710",
+    "3f4a7cc8748dfe3fa955e6161d0aadd893e311d1f145b71ae271d50619a6fd2e",
+    "3f7bbe37a87217b394c93c3bc8a70d84dd679ec7a6e31b927ca88ca22548c71e",
+    "3fbe8501e7a6d65c629e60d85e0eeead04ac0c008707c614b20757652ff2219e",
+    "4033536bc7b2d511f5c25bcf5cc8f9c3be89ab69043f7bc04c06a54c138ac598",
+    "412511a8175a0942fc9a930a3c50f4d87095ff061bd208db1ad118c61c79ac38",
+    "4217aa1bb8f02db195364ebf9e272a2c2f8220530be4922530e380bc5e9c51b3",
+    "421e3a556d4cc0dcb0b6d45daaf08e2828916f1c8c338117c852a711eed0c92b",
+    "42e7342481d9f9b53ba608a884dafae33dc8b999a3280bf393aecc68760e0531",
+    "4311b683c16debd804cd5466fc859e2dd2bb3e3af6077d85a471655fa3267cc1",
+    "4380ccc0dd604ac9d1e4b846733e37b372117270cf30f477b9cabb964cfe1cfa",
+    "43bf4451790faad416881642224e397fa88102005ec92972af6c655c8528c94d",
+    "462fdb7647d01d9e02262e3d8912f683d8b8e238f18720d8156b0b97df923185",
+    "46976db525398d8bb65fa0e3af11974f31b5bb49f7517e99311114121c9fa6de",
+    "47ddad8536780ad58a1f8cc2665668ec864731a484e4061228c9309f3b80094e",
+    "48e4017cdea2d212b6818af8c0d9d6262a3fe69f2eebc5ad377c5b52bea8810c",
+    "4953dcb24982843434c8aa30ee610f80c6e66e7bd99fffc8995030148420f6b0",
+    "49693dd418af287ecc5cfbf2c9eaab23de2d31612dd2332880762d17c4398d71",
+    "4b80fcf85d5984ac77b7fdb13c8d406a4e84d2c45324d040d440191bf23c1046",
+    "4d56bb2067881f8623dbe6dda1c5e3c138982f41dfa550a9f3c9e5f91654ea09",
+    "4db66c614edd602cd65d7088edc3b2b21f29cdb62d9629e429ac547808400cbe",
+    "4efbf461ea2ec7acdd9dc83638dc8e5bbb18a01e82667e47b677d9363bbf5752",
+    "4fce7c242f0db209dd40a3a06c66c4e77b59369a634a9cc4050bea4e3c8a7525",
+    "514518b0e97c833e253a85443414c9fcf285f0ee976a83fca9c494c8cd4c71b3",
+    "5231f03c1e5694e342c8d0ec9c58a2d2c4d8641082d825a3fecab48a9f5f1aec",
+    "538137d9e5596e5a106ede8912ed5cccd92d0ebaf0fea172ecad8bbb7c33f0b6",
+    "547cdcddb18a5681ec3cee9875dbe4db1e5f8745767964cf89f937657e537f8e",
+    "54ca8676fd65000cebbf483fdf2d2f7fa9e386ddf434494cf1cf597feb4ec502",
+    "54e4377b63811c748d37da28bf63ff1afacf5d25c1735f38e51f80b5ff445390",
+    "552509b162208795f830f19bf561da613b972ceefcf5f015f37bc7d2c6f5b9e3",
+    "56d32470ea3cfcd400cd79175bb4064ca3dd402829a56c43a8c01f3313cadc48",
+    "5872d0a61dd549a20a838c4bb8cc23109fed301dcf74f0d9e1cd616dbbc3f7d8",
+    "594126bdebc6a1934883b2013d781f22f2a15f15ccd163f21f2c30347e45fd0e",
+    "598ae0b44cd5c0f3eea512f8c0a0a7934a460c4138767ffa74573c3e9f26c2a7",
+    "5bdf11f577d942305d0e4cd5d8f8201870b2f4c25ec1be6c694969e0edc4fbce",
+    "5eba2c4edc764743d221790a7fd3c31aab3341303026a7bb0f9534fda117f984",
+    "5fc51e29634f41c13b0069afa0782c7bcd073f6f6565b99765d9f84e86fe1579",
+    "614bf12ef318dbeab06814e6fce7936edac2bd9b29e1b425cef445ba3e1618a9",
+    "616223bf6a0ca65a8ae24f3aff861370cd972d588f975bd47d9fc653bfc60983",
+    "6201b58e9be9bd31ed5facf6c55cce61a9df238ed46d4a672658218eb5055387",
+    "65a8c7e67d4da24fa392960240162cde926d6c6e3c995cf404193288d55a9fab",
+    "67ae85e9e663339337889c101d3e0bf8ef884a432783fcfc12d778e10e719d9a",
+    "67cf0ec28818c209930e7758fe08d003d4924447a9d0771154a2194a12c164ea",
+    "689b45dc92584e6f29b2d9ed66372889abeb4636462709645de3dc2dd3874b7a",
+    "6980c680ade53a4cd3cc7fe73605bb13916cd2ea974d027ce93537d05f087843",
+    "6a925c270b4c234e326185523269b7766b178f8e4fc606b6babfaa394dcbeeee",
+    "6aa29c5da8d88646c99a7578365219dca8d9d22a6b41a76167493ddf997491e8",
+    "6b785fdf67d8cb7477cd5c56207a20ebb85153ff0464852f20724881e00945d5",
+    "6c560864241ab24df41048c58ebca9200a4a072c2ded1d427f07cf52f7b78e33",
+    "6c97aaf728893d61085e42f0a6aef6ff977a380b4ae0244aa2a172ec9d6aee68",
+    "6ce9a56c2c9c7c27a1a2bdb14da3da0f2d4870f14f5185ec927ffbf43a525490",
+    "6f80df6257d243982aef62d4ab7085715a6feec4295a4a211eda210f39aa5af5",
+    "6f8f1adde28f6713b761bc0152686e270c85e64dd6d1f541b0bbc9999b51f17f",
+    "7295b8e6f1eb69f41a739a7c4c0f597b999b5057996c3ba867d48f0c17c5b6a2",
+    "72f84b968c05c58f1b153d492eab95a9d751b5b6172602c09b79bc0f3abcc846",
+    "746b218ab0581ea9aedf837539dc2849fa1b0e0d1343ffe52520cfd0dc80e618",
+    "74b5b37490b43fc3595a7dfa40b5eb265d4ec8aaf8b68fc483d5e6640db666c8",
+    "754b124e1c01b04b24274e96d54bbee09fe3abc179552942bd151b65eccfa97f",
+    "7585b0ca0255124d146ce8f4e87e6069d26048115633b311f07df0b55290983e",
+    "75b65701cfb0a025afb054ff5043f5285cdbacf7daa6a1a5b6cceaaddf051d93",
+    "772418c926b0d04d08c3f1922f6a2eb41c7d7cf3d17d7f1ffbe94c5173c98dec",
+    "774f1fba2afeddb391522793c2870454f49ba36bdc0b79ebd5764ec34d57beb7",
+    "77fc023af830a6af5fd4d4866c605d2229387b5c71a08472a750b752b1e5c55d",
+    "77ff742c4f434073cec765b3faf36517f10026979003ee1bb1a305c16ff62e05",
+    "7acdbb3ea2c5aadf805448e17cd32f4cc7399389218d27a34fefe437ecb5ce85",
+    "7c9943a3df0812116b7a4ded325da9cac749c678b0d58e64551fe127804a7a6e",
+    "7d56ec80bd5620bafef4a53a0c368b0a8ff7552e298f7e5a48ed8c0155d0ae79",
+    "7d7ad3b259f5efefc6c06408fcbb4cdab2d41e474a86ad116fd0677a533c560b",
+    "7e20cb9934688b7df7ecd807f4d68d0f626990a7e5ffff08d729bcb1ad8f3eab",
+    "7e7fc62395b379904047cd15e3b7a057faf13864f8abeb58b4edbdacaff88dd6",
+    "7e98bcccf05d692772d473d036aa2044e6c1193a7d97f1013548f6e65ee64066",
+    "7ff615f3b388488d6f06153c69e0565201afdb1d4665ee84688b867d07cc217f",
+    "80a5ebe4f6aa8d8b3c181e53b491813ea6186869f971e5379b526e04df2fc250",
+    "82c4e11ddaa48b29be6df0f4069d65ee84eaef91cc95d9b96b0acf168f825a78",
+    "82f9a47ce0a60fed23841310bd8c4f1e9ef31e63e544a699ddca3f7593354cd7",
+    "8334494ae388ef350ffdd0d8eb85d656501a98e2b261a41533ceaf209e6bdbef",
+    "83f1153b9a3619e35d9309c6e57a07dfbb09cb2d8e488e86fc123ae1533d05a3",
+    "849862e764fa68450096f2492d57283db472c6dbe5ce4716b06a6d88e3342011",
+    "84a830272459510d637831a95dffda1fb9ee680271721932e957effef5b76726",
+    "84d2f75f5e8861cadde2f14e93275029f71042631e636d63fe3d0ecac60cc141",
+    "8a3b6eb2123d6bb5423e6f79fcc3c971fd5ea4c0a7ae89c401565819a2b980b9",
+    "8a94242234e8d52f334ee19b13e8b8780d218140ffb8d924b407017a0949c4c1",
+    "8beef3b30b2dfd7753b87722a64740817de1edff3a0c3df5fa528abbf722717d",
+    "8c28c069026ede3ba4c3f4c3a303b6213ba081b0ea66747cf1b2f9010e5a7de6",
+    "8c8fc1c10ae0ed208bb8976c655f3e64de14e071744cd605b030ee7bf116cc42",
+    "8d8313a64472522432c13e1e3ef030cfd5d501f08d2bed946632eaf848f9d143",
+    "8ee3476a76637c33d8bad8aa0d54f3ec6de9ea10fbb74297e5cb5ac9e947ec15",
+    "9078ecef555d5857a36660797c90303b8f366bcb8192b7f71705c3a0de87ae4f",
+    "90ac06728fb1b0430d8a8092e90553eca3a66d42c6b1ab98e5965ace04111829",
+    "9113a8e236632e55d314aecfc65a7a6ac1097daef10fafcfe498ceabefaf6fd7",
+    "911eb22da482719742958d4c885e63faf8e83847f69dcce19b7f5cd5d10ceb0e",
+    "9186adec8098f1329762e0ae44ed716be6756b7ccf6ea52b36c0f23efe1979ae",
+    "92229860d2e5d6ddef457f0649a2e9870f51ba8c7463d7b32a894ff73494a845",
+    "922f84c4d8ba63c3053cacbbfc6b3ad989244c491198a8277f2b7d16ac3dfcbf",
+    "9289f09bef432f9ed443a9b7fa613c1ede281d91bf7575ee7d9ae87d37dab797",
+    "92d80b544956a88ecf737bc80c6f8f92ad0613e7fa2d11b24349815b8131211b",
+    "930c7e31b5e4c50e130cbcb4ad6fd789397d02494f16ec0b89856055a069c518",
+    "951a9bbbc1310874a5bc14fb5defd2205bfa66dcc8f74ceca2aea2d3d2675fa3",
+    "95e5f419d90cb21bf8c6b106b8763d96500613d4d433116c1970f1a83f0e0907",
+    "963ce6625d9216c62d1a28cf0053d8c936971f36850dbcee7c63c01b7152a940",
+    "96bd962d44df2f41855e30b84cd10eef12b872050a2d624e6589381cb9542d3f",
+    "97cab02c60d712f33a0339261602f8bd12582b4dd254b888bbb172176d08448c",
+    "97eb70bf14a9001c74da2e5ff2e160b026d49be45703d88ab460223b47f7011b",
+    "98784610663aa7252035f98569af62e0023d793cecadafe007e586a04e764ba8",
+    "99d6a264e3cd822c9f737778080ead34b48c7d1da478365b298ba0c4868ede51",
+    "9b141f8179edf326ad742c36b4e4e99e7c9f1ce613c298ceb748bc8f9ef535bc",
+    "9b38c37cf0b58d79cd9d76dde646dd5a7ee157c679bef461ded739bb10293848",
+    "9be5a3ca4bd20493a736ef2d6f55cb45a2d1b6eaa2574c96a06fc985d932f389",
+    "9e376885f17ec5b9cf947993fd41b852e51b8febe008aff1292ee214a58983a1",
+    "9e81fea9bca34f309e650be4b8087f19cb9a7589a3809162acfdb70ca65ac32d",
+    "9f813d62c89ab46079f32f91d8dc00cfed3db6f060777dc182d4ea746d759a53",
+    "9fcfb8d40a0d8d3dd6387e5cc995fb13b1ae633e1ea3f5fee674ed675f97dd76",
+    "a13ceb2cd60883a1d0f448f69f2c810a8d0a16b6daf1b47415b54a8c18557186",
+    "a15c70d683ec7c2cc6b9c39587c69f84bb3ab8aa23d717d8321aaec831c808a3",
+    "a2a9254584b58e175dbb0528b78b582ca26269e37d6e67ef20d76aff002161b2",
+    "a2bb7071cfede66f478df25e76e0d40502cfe4928f26264920b4eb29498a448a",
+    "a343abffd733349c5f5a2652000fdb6e91b2248df62574cf923f81bf78fe6fa0",
+    "a44a3d9ed65b48bee411935b567bd88580cb245c2e9ce2ae83e9a1924d65452a",
+    "a535ee6b88c4a5a24917dc90cccb4699353e04536401c7a29c8841376dc061cb",
+    "a5e0a0c821d9a374b1f3a263abf8b3a85b8eeb6b9f87e50ceb006af33dbf7041",
+    "a6bb2ee4a0536f751411b4394e1daeb64b1cf4d58d9a3cb71a448e3ce87e45ea",
+    "a7df3cd4aefa2b06aaaef22221e9a8a2b33ead6300b86b22b2c3cbbd911200f2",
+    "a8977f70a7f43ca5ae5d04455508f8d7e6904df3b4cd4a3b571e1cb856f2bdec",
+    "a8f701104944c6353b5f43b640a54c9063288d532133e4774e9acfe89e6be569",
+    "aa3cfdcc03f7978d9076f140d9250055670d5841e54a0d4c6b7a38346c900902",
+    "ab06a868d7e6bee3e08d6513c42d23ebb6d4f184b6fbc24bc2e58ca569d324e0",
+    "ac3d056c9c55cb66be1925ea762f46d3a0b198343d8022629568bddfe026ba4b",
+    "ae6efc5620aa0203a6e718ae82e83f4b0ef73adf3b7a7232613e8bba828d0f9f",
+    "aecad17104eef4b5aefebc10faf3310c67ff4b5d80ba607e5ec57e91335597d4",
+    "afad9367b0aed7d9c3472c5e92969410d30b2c9f2bb4bbb2a1f4c1715d74048a",
+    "afb6f99a6d89fb97385223057c553b55215ed2766bcd289704f5d1b6c743b8b8",
+    "b0fee7f2bc25e9d6f992aa540a20c82cdc31a4d3782b2dac5784e4ab64d37a7a",
+    "b3185b3f345afa43c517d6fb91f1da9a9beb472ecc15bd822b6beb1d6dfd220b",
+    "b43c61030d45c759c47384cfc11c283123f5f7d8c1a6482d8c62d58fdf68cb90",
+    "b5155fd1623945c8ddfd50f2a5b2cfcf5c619636ab25d5b8365ccbbff75d5165",
+    "b51b7b75e6516f4da95c93b1c5cb88acabf62651177426606fc531a3bb84a408",
+    "b6ca92e4e8e5eb817e5e377d713842e7fa7d867837ccccc064714cbe2c23e2fc",
+    "b7afb509538b8a500148f9073d25e952222bed8b64845461287b289b4d72241e",
+    "b8c8c30be1101adf245ba4bbc8e5419d457945cfd212c7afaeaea34a2475b40b",
+    "b9ae431bd83753f0c17db25aa572d6a765acbd937775d6c44dffd7508adf9199",
+    "b9feed23bdba74ab5cd991c1fd2ffc96d76799c83640187cbbb8311ea7a4d05c",
+    "ba4c6b7bbefd57195425212026f6d9ad9736ad8cc4c0865e5f514d04a9a2414b",
+    "ba8c09699474ef34eaa16276e492ff3f4e9dc94493bd78da1d53ac4f91d78a81",
+    "baedc2ee840595f60559f06844d3a8bcab7052f013af396a71a51f7ea71451c7",
+    "bbbc02ad9eec5fb15c480040ca8bfdc2d0387d5ecac996918b7dcdf4b947891e",
+    "bda1496d473e2a08b8bfccb974e2b48634d56cfe7d4e17c69b38e8cfbd468743",
+    "be1a16b1531c10c6975432c62d92efa10cf68df02615f18232aaa8375ba0cfbe",
+    "bf2c34f348bbeca9a7e50ee6e33ebe99f7973dcd788878947dae28e00c418f93",
+    "c0211c79e81feb014a78257c174c8038e57c44df18db2fbc8c341e98f692f6ae",
+    "c0c7c2557acd64e101a6107f308b5022402290364eded346bf3bcb4c2a4ed37d",
+    "c2c887a28c517be3849be64b7fafed6dc0fc53753072cba3dc117cfafa20e907",
+    "c3cb732f3a828c1ab20b63acf2ffae03e777d722df1f010b25fda6780bb763ea",
+    "c57d7f0d5ae2b93a5b9d26b2debf029135998c5ad56c56252ef79f6e88445462",
+    "c6e9632e0692c0e085a6498cbf85f80465aeef23c9d5d2c9b19e1c883191cda9",
+    "c728c6ea940732dfac16d548a33b1b4b3e926334ad1d44840b3e95fc5df30e4c",
+    "c916cb3c0ea9e9a9c96238c98eea55d6e88f87fc03a4f8f85ee6fad5f3a4c520",
+    "c9364293d5f23bf68f088321b8a91b194879fcdb448c9c4347f7980e839cb0d4",
+    "ca146e15276f26b5256a0b1445e3435c3ab03bb77e7a880e98518b680dfbfa8f",
+    "ca5dc4061b8d54896e804cd484e7e0f710ab915befa6884840739a2200948ad5",
+    "cb1a35aa2c038d2eb9458b15e82e883cc445e73f4bc56d91299696489a7a6322",
+    "cb85819d49c602cdf149b74c8e7a0ea70445fbc05cded42dc47020c81bdf7a8f",
+    "ccbadb89b29f2e48a264e4674ce5d4cad050f9198f33a9151e9be457b5b36a84",
+    "cd74c11abd6f6ff6d677fdbe73e527d7d74b34b2a606bf450dcc49d5cf4ecdbd",
+    "ce46c382e706a4da27eb067fbdc7c0d8cd29f8b6dfa5d55df9045ded047d80ae",
+    "ceb37b8292de8af0f252524d95efa22df6aba8c6c5655e5b3121998041b8321f",
+    "d0daf9162d336a3212c06a9960779723ea2fc9ec9750bf6a46f5665ba07896eb",
+    "d13d09935b0f90e2eb74a8e826eb892b280efbb7128a7727c0663e5879529896",
+    "d1727a2b61ed1382df5cebabee67dacdd58a1938266a33bc2696168674a201c2",
+    "d2f51d0692ce5a16c0468f6809e9e01ce661a621ffe3253e56b558354805cd93",
+    "d360e2679efd1394fbaba1b06242a48f75311005e0259a5e39a045c2d53e36d2",
+    "d71a337b5da7ebba946d4de70135afe69cd2a78ec101995d662ec37ee3b48aaa",
+    "d755b832bc169ac1e2674fc87fdf152b19c4bb960df92fa8c2de3c49382e9cb3",
+    "d966e38d9c84d50a463d5f80a7e0e9c2da43831f4f17a6338442d7f21bd18797",
+    "d9775b61e263cd8d47d78f2afe00b31bb86876e36014efeb91b4953409409d92",
+    "d9ff4f4859b28ec0687b7d95a324a415fbb4780d8a13d5c702c4c2c023e91d2a",
+    "db3551fc6def3acdf8bc422b48f7f90c28e3cb087320d0290e1c68f9e0df935a",
+    "dc480dae75e9188534d322b45363e0749a157c165b575da5fbb78862d412c58d",
+    "dd709118e55bc599e8339b7afa302946b46fd9c8035f7bc120fa31cba43144ed",
+    "de0a7920f596289644afaa4c5674712b67b36bbc438355082560885591181fba",
+    "deb250388653a666b73ff366a0f1b72a9f76e38dd7639a92eac63e2e11c8083a",
+    "def19a1afd89c79b31831f15dbbda1fb1ec61da34bb76e7bbfdef2210f16855b",
+    "e098cda7172c141fcab748292d9a87ec36094f2eea4bd014daf32d4ef26d5d19",
+    "e0df30b472f19d94d9d7334c47b605716b5a08b538db33f3609a0083375b55a0",
+    "e10756e858703bbfdddbf7ef8a2ef49ad172fdebdbbec6fc46932a4622a96b54",
+    "e2de076357d793f2ad61693dd07098d63c2b2d52076b8aa2622bdc4251c0e098",
+    "e495c796adf5415441324ea256c273c5a7f23129aa25e7324c5a97bf49ce1426",
+    "e4b173a4a71829f133059d0949919fa167dad7b91c51603ea9d70465503b271d",
+    "e4ba655989258a365747eb1cb8b9c1d3fd6b8da32591d48d972e13e40bb4f86c",
+    "e4fb00150582429d7cfc169b162970cd681458dd61a68e44fc190a87dddadd6d",
+    "e5f1970837f1a6d8180185070c2497bb362bbe2200681221d35f453893c09e88",
+    "e75ed18b626b14b0d6d45031c608e05744754d983e5e0d8499792d813992148d",
+    "e7f66c6a7fa74b61f231bafb6b69e1058331f68aa32a100346925069775beae5",
+    "e805a384107e848fb6c0a8b86fc5c76f525e1b3d4133deec52de28a297ffef36",
+    "e824eb6133e52cfbbfeaba974f105c549b3996db3aaacd4f39a608d2040ef313",
+    "e87c6ddad36c23fa3f2510dd8a5545f26c077b9d9e4cdcbec6af860a2a4c7797",
+    "eb64d2c87355d967b525752ba2a9c61a1247b4e84de1951abd2bfff54457a2ea",
+    "ec11db0e22806937cbc86e65ebb88ce6a300ba7982f5dd81f225a073dc9d8a97",
+    "ec42314542ce9afd8a16701a7d0c5ce9353e580b5024da3c935907115b111c78",
+    "edd609b4442b65e962f258a357069428927e05941db4cf940ada9ececf6b6f05",
+    "eeb99c93752c04794e3419c7e7384396599fe4651c457370f04cf7d2f0d612de",
+    "ef1bb6cda7af1dca2be238fc2c1f8b29288b7fdcf4db56a83fdb02c44f759e9c",
+    "efa339a0503c20051741b664580786767b925ae374960a5f4bda5ec4a24b6617",
+    "f081bac8904fcb135cc06c004f4c6c3f623c09179e7fb1f7265fbae7267332bc",
+    "f093ee5a21cbd31040282831713f32986ac9b3b342e43c2a928179c67eada1ed",
+    "f36c5a09bbad1cc1ac1aef7a08da08930a35fad4d490517e7283dab4dbadd06a",
+    "f710fab6e0882179eec36f301742ab7e8febb678ece82d8eeacdb3000fe7c08b",
+    "f7d7501f310b6691d681a9f01e126617d7fb98e1ef420315230eb46ef2164b19",
+    "f81bd68086e2399321eff4f1ddfae19f064064f7d0cba723a49723c4bf4bf46a",
+    "fa080a74167a81482479c1f346a3a3bff34d49d5b0b310fe5256fcc217886e47",
+    "fb5388532e8007b38937af766416df8860d51e401812b097556952720d2b2e72",
+    "fb6d7ce6ffe554e459aad2e9b63b5dcb35dfe2fdebd747bafea3ac9092be1718",
+    "fda7639e9efda442037b380180dd7b4c7a7197f037f75fbd6cbb668a7c7e27a8",
+    "ff077083eaad95bb761cfab89df0aabcbbbaed9abd4d7b3da9c0764f8e4545e2"
+  ],
+  "screen": "Deduplicated by commit across search and history. Previous = excluded repository or commit. Reviewed = plausible leads with explicit disposition. Other hits were not advanced by targeted title/message triage (including unrelated uses of the same words, introductions, non-implementation and non-score changes). Not a systematic dual review. No inference from the number not advanced. Commit digests permit future exclusions without redistributing author identities or search text."
+}

@@ -1,0 +1,39 @@
+{
+  "appendix_1.pdf": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10361012.1/appendix_1.pdf",
+    "revision": "PMC10361012.1",
+    "date": "2026-12-28",
+    "bytes": 193824,
+    "sha256": "8816848e79d00db5ff716f59f7b1d186da28f4086da47cdb92a22e53c3fd332b",
+    "locator": "SCORE2-Diabetes Working Group and ESC Cardiovascular Risk Collaboration, 2023, doi:10.1093/eurheartj/ehad260. Appendix 1, pp. 2–5, steps 1–4 and chart footers. Compare with Appendix 2 (diabook in sources.json).",
+    "rights": "Article CC BY-NC 4.0. Noncommercial research only. Read externally, apply categories, sum points and compare percentages. See docs/third-party.md for credit and changes. Do not include tables."
+  },
+  "8631949": {
+    "url": "https://backoffice.biblio.ugent.be/download/8631939/8631949",
+    "publication": "https://biblio.ugent.be/publication/8631939/file/8631949.pdf",
+    "revision": "2019 publication",
+    "date": "2026-12-28",
+    "bytes": 681710,
+    "sha256": "dd17607de2e85c9ca8ee25873d054c5f7c4b371c6a9cf2c3ea8db671b1dfa58b",
+    "locator": "WHO CVD Risk Chart Working Group, 2019, doi:10.1016/S2214-109X(19)30318-3. Figure 2, e1337, and Results. The later notice doi:10.1016/S2214-109X(22)00522-8 refers to an appendix but gives no numerical detail.",
+    "rights": "Article CC BY 4.0. Read plotted coordinates in the published PDF and summarize gaps. No figure redistribution or claim of unrounded answers."
+  },
+  "cvd-risk-laboratory-based-charts.pdf": {
+    "url": "https://www.who.int/docs/default-source/ncds/cvd-risk-laboratory-based-charts.pdf",
+    "revision": "WHO laboratory charts, 2019",
+    "date": "2026-12-28",
+    "bytes": 874902,
+    "sha256": "c106eb1d4357f0813da22a8164633517006cf3d476b602242299d299fa8eb6a0",
+    "locator": "WHO laboratory charts, 21 regions in page order, PDF pp. 2–22.",
+    "rights": "Read externally to compare printed labels with the previously checked Appendix 2 grid. No chart redistribution, new reference observations or model fitting."
+  },
+  "cvd-risk-non-laboratory-based-charts.pdf": {
+    "url": "https://www.who.int/docs/default-source/ncds/cvd-risk-non-laboratory-based-charts.pdf",
+    "revision": "WHO non-laboratory charts, 2019",
+    "date": "2026-12-28",
+    "bytes": 754596,
+    "sha256": "4f07546840a916d6c53160c8deb1fcdc085cd9a7137765b92c87a2e6d9896e8f",
+    "locator": "WHO non-laboratory charts, 21 regions in page order, PDF pp. 2–22.",
+    "rights": "Read externally to compare printed labels with the previously checked Appendix 2 grid. No chart redistribution, new reference observations or model fitting."
+  }
+}

@@ -1,0 +1,13 @@
+panel,revision,basis,accepted,compared,matches,max_abs_pp
+Framingham default,parent,"local, mg/dL times 0.02586",62,62,0,57.900000000000006
+Framingham default,fixed,"local, mg/dL times 0.02586",62,62,62,0.0
+SCORE2 access,parent,"local, mg/dL times 0.02586",62,62,8,5.197886136087959e-05
+SCORE2 access,fixed,"local, mg/dL times 0.02586",62,62,8,5.197886136087959e-05
+SCORE2 access,parent,post hoc: mg/dL divided by 38.67,62,62,62,1.432187701766452e-14
+SCORE2 access,fixed,post hoc: mg/dL divided by 38.67,62,62,62,1.432187701766452e-14
+SCORE2 products,parent,"local, mg/dL times 0.02586",56,56,0,17.599999999999998
+SCORE2 products,fixed,"local, mg/dL times 0.02586",56,56,56,0.0
+SCORE2-OP access,parent,"local, mg/dL times 0.02586",62,62,6,0.0003507504190878308
+SCORE2-OP access,fixed,"local, mg/dL times 0.02586",62,62,6,0.0003507504190878308
+SCORE2-OP access,parent,post hoc: mg/dL divided by 38.67,62,62,62,2.1316282072803006e-14
+SCORE2-OP access,fixed,post hoc: mg/dL divided by 38.67,62,62,62,2.1316282072803006e-14

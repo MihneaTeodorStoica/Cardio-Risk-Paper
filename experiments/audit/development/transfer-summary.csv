@@ -1,0 +1,223 @@
+pool,calls,strategy,sets,task,series,resolution,targets,detected_sum,mean,worst,best,none,all,histogram
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,previous,,11,6828313,3.837179,2,11,0,2,0;0;376992;577813;354329;106245;216253;105222;25853;16619;186;2
+Framingham-CVD-labs,5,uniform,1779514,Framingham-CVD-labs,common,,6,5478123,3.078438,0,6,50186,155999,50186;242416;331982;479068;400770;119093;155999
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,previous,,11,695753,3.496211,2,10,0,0,0;0;58905;68532;32032;7151;21927;7835;1527;1089;4;0
+Framingham-CVD-labs,4,uniform,199002,Framingham-CVD-labs,common,,6,523944,2.632858,0,6,11688,11152,11688;40996;39286;53548;34840;7492;11152
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,previous,,11,71906,3.934880,2,9,0,0,0;0;7462;3458;364;0;5226;1040;0;724;0;0
+Framingham-CVD-labs,5,boundary,18274,Framingham-CVD-labs,common,,6,72914,3.990040,0,6,56,4260,56;784;2064;3764;5580;1766;4260
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,previous,,11,21291,3.612931,2,9,0,0,0;0;2821;1092;91;0;1508;234;0;147;0;0
+Framingham-CVD-labs,4,boundary,5893,Framingham-CVD-labs,common,,6,20660,3.505854,0,6,70,979,70;560;870;1474;1636;304;979
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,previous,,11,740,10.000000,10,10,0,0,0;0;0;0;0;0;0;0;0;0;74;0
+Framingham-CVD-labs,5,flags and units,74,Framingham-CVD-labs,common,,6,442,5.972973,5,6,0,72,0;0;0;0;0;2;72
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,previous,,11,3078,9.000000,9,9,0,0,0;0;0;0;0;0;0;0;0;342;0;0
+Framingham-CVD-labs,4,flags and units,342,Framingham-CVD-labs,common,,6,2034,5.947368,5,6,0,324,0;0;0;0;0;18;324
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,previous,,2,1528,1.929293,1,2,0,736,0;56;736
+PREVENT-ASCVD-UACR,5,uniform,792,PREVENT-ASCVD-UACR,common,,6,3744,4.727273,1,6,0,260,0;1;11;149;141;230;260
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,previous,,2,919,1.856566,1,2,0,424,0;71;424
+PREVENT-ASCVD-UACR,4,uniform,495,PREVENT-ASCVD-UACR,common,,6,2108,4.258586,0,6,1,109,1;4;24;147;89;121;109
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,previous,,2,1528,1.929293,1,2,0,736,0;56;736
+PREVENT-ASCVD-UACR,5,boundary,792,PREVENT-ASCVD-UACR,common,,6,3744,4.727273,1,6,0,260,0;1;11;149;141;230;260
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,previous,,2,919,1.856566,1,2,0,424,0;71;424
+PREVENT-ASCVD-UACR,4,boundary,495,PREVENT-ASCVD-UACR,common,,6,2108,4.258586,0,6,1,109,1;4;24;147;89;121;109
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,previous,,2,24,2.000000,2,2,0,12,0;0;12
+PREVENT-ASCVD-UACR,5,flags and units,12,PREVENT-ASCVD-UACR,common,,6,72,6.000000,6,6,0,12,0;0;0;0;0;0;12
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,previous,,2,2,2.000000,2,2,0,1,0;0;1
+PREVENT-ASCVD-UACR,4,flags and units,1,PREVENT-ASCVD-UACR,common,,6,6,6.000000,6,6,0,1,0;0;0;0;0;0;1
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,previous,,2,1,1.000000,1,1,0,0,0;1;0
+PREVENT-ASCVD-UACR,4,age extremes,1,PREVENT-ASCVD-UACR,common,,6,6,6.000000,6,6,0,1,0;0;0;0;0;0;1
+QRISK3,5,uniform,106308566,QRISK3,previous,,2,148171108,1.393783,1,2,0,41862542,0;64446024;41862542
+QRISK3,5,uniform,106308566,QRISK3,common,,6,99419885,0.935201,0,4,32801517,0,32801517;50284957;20603540;2546360;72192;0;0
+QRISK3,4,uniform,5160610,QRISK3,previous,,2,6856379,1.328599,0,2,1,1695770,1;3464839;1695770
+QRISK3,4,uniform,5160610,QRISK3,common,,6,3952589,0.765915,0,4,2024785,0,2024785;2376517;702620;55920;768;0;0
+QRISK3,5,boundary,17664,QRISK3,previous,,2,35328,2.000000,2,2,0,17664,0;0;17664
+QRISK3,5,boundary,17664,QRISK3,common,,6,39168,2.217391,1,4,0,0,0;2816;8800;5440;608;0;0
+QRISK3,4,boundary,3008,QRISK3,previous,,2,6016,2.000000,2,2,0,3008,0;0;3008
+QRISK3,4,boundary,3008,QRISK3,common,,6,5984,1.989362,1,4,0,0,0;720;1632;624;32;0;0
+QRISK3,5,flags and units,22656,QRISK3,previous,,2,45312,2.000000,2,2,0,22656,0;0;22656
+QRISK3,5,flags and units,22656,QRISK3,common,,6,34128,1.506356,1,2,0,0,0;11184;11472;0;0;0;0
+QRISK3,4,flags and units,576,QRISK3,previous,,2,1152,2.000000,2,2,0,576,0;0;576
+QRISK3,4,flags and units,576,QRISK3,common,,6,864,1.500000,1,2,0,0,0;288;288;0;0;0;0
+QRISK3,4,age extremes,1,QRISK3,previous,,2,2,2.000000,2,2,0,1,0;0;1
+QRISK3,4,age extremes,1,QRISK3,common,,6,2,2.000000,2,2,0,0,0;0;1;0;0;0;0
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,previous,,2,1147140,1.992403,1,2,0,571383,0;4374;571383
+SCORE2-Diabetes,5,uniform,575757,SCORE2-Diabetes,common,,6,3209976,5.575227,3,6,0,494235,0;0;0;81522;0;0;494235
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,previous,,2,162667,1.977690,0,2,1,80417,1;1833;80417
+SCORE2-Diabetes,4,uniform,82251,SCORE2-Diabetes,common,,6,439371,5.341832,3,6,0,64206,0;0;0;18045;0;0;64206
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,previous,,2,1024,2.000000,2,2,0,512,0;0;512
+SCORE2-Diabetes,5,boundary,512,SCORE2-Diabetes,common,,6,3072,6.000000,6,6,0,512,0;0;0;0;0;0;512
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,previous,,2,32,2.000000,2,2,0,16,0;0;16
+SCORE2-Diabetes,4,boundary,16,SCORE2-Diabetes,common,,6,96,6.000000,6,6,0,16,0;0;0;0;0;0;16
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,previous,,2,14512,2.000000,2,2,0,7256,0;0;7256
+SCORE2-Diabetes,5,flags and units,7256,SCORE2-Diabetes,common,,6,43536,6.000000,6,6,0,7256,0;0;0;0;0;0;7256
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,previous,,2,4164,2.000000,2,2,0,2082,0;0;2082
+SCORE2-Diabetes,4,flags and units,2082,SCORE2-Diabetes,common,,6,12492,6.000000,6,6,0,2082,0;0;0;0;0;0;2082
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,previous,,2,2,2.000000,2,2,0,1,0;0;1
+SCORE2-Diabetes,4,age extremes,1,SCORE2-Diabetes,common,,6,6,6.000000,6,6,0,1,0;0;0;0;0;0;1
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,internal,4,1160285593,2.498963,0,4,20349,29328000,20349;23878233;214145423;196934838;29328000
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,correction,public,4,1151132812,2.479250,0,4,42504,28085226,42504;26682691;216380049;193116373;28085226
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,internal,4,0,0.000000,0,0,464306843,0,464306843;0;0;0;0
+preventr full,5,uniform,464306843,PREVENT-ASCVD-full,post,public,4,0,0.000000,0,0,464306843,0,464306843;0;0;0;0
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,internal,4,1160285593,2.498963,0,4,20349,29328000,20349;23878233;214145423;196934838;29328000
+preventr full,5,uniform,464306843,PREVENT-CVD-full,correction,public,4,1154316357,2.486107,0,4,33649,28506816,33649;25689951;215630139;194446288;28506816
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,internal,4,0,0.000000,0,0,464306843,0,464306843;0;0;0;0
+preventr full,5,uniform,464306843,PREVENT-CVD-full,post,public,4,0,0.000000,0,0,464306843,0,464306843;0;0;0;0
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,internal,4,1160285593,2.498963,0,4,20349,29328000,20349;23878233;214145423;196934838;29328000
+preventr full,5,uniform,464306843,PREVENT-HF-full,correction,public,4,1151132812,2.479250,0,4,42504,28085226,42504;26682691;216380049;193116373;28085226
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,internal,4,0,0.000000,0,0,464306843,0,464306843;0;0;0;0
+preventr full,5,uniform,464306843,PREVENT-HF-full,post,public,4,0,0.000000,0,0,464306843,0,464306843;0;0;0;0
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,internal,4,37489525,2.244655,0,4,5985,366600,5985;1849376;9265423;5214301;366600
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,correction,public,4,37087300,2.220572,0,4,10626,344604,10626;2025716;9279049;5041690;344604
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,internal,4,0,0.000000,0,0,16701685,0,16701685;0;0;0;0
+preventr full,4,uniform,16701685,PREVENT-ASCVD-full,post,public,4,0,0.000000,0,0,16701685,0,16701685;0;0;0;0
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,internal,4,37489525,2.244655,0,4,5985,366600,5985;1849376;9265423;5214301;366600
+preventr full,4,uniform,16701685,PREVENT-CVD-full,correction,public,4,37225715,2.228860,0,4,8855,351936,8855;1964375;9275961;5100558;351936
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,internal,4,0,0.000000,0,0,16701685,0,16701685;0;0;0;0
+preventr full,4,uniform,16701685,PREVENT-CVD-full,post,public,4,0,0.000000,0,0,16701685,0,16701685;0;0;0;0
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,internal,4,37489525,2.244655,0,4,5985,366600,5985;1849376;9265423;5214301;366600
+preventr full,4,uniform,16701685,PREVENT-HF-full,correction,public,4,37087300,2.220572,0,4,10626,344604,10626;2025716;9279049;5041690;344604
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,internal,4,0,0.000000,0,0,16701685,0,16701685;0;0;0;0
+preventr full,4,uniform,16701685,PREVENT-HF-full,post,public,4,0,0.000000,0,0,16701685,0,16701685;0;0;0;0
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,internal,4,1662484,2.246551,0,4,6,15456,6;48232;476538;199784;15456
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,correction,public,4,1662484,2.246551,0,4,6,15456,6;48232;476538;199784;15456
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,internal,4,0,0.000000,0,0,740016,0,740016;0;0;0;0
+preventr full,5,boundary,740016,PREVENT-ASCVD-full,post,public,4,0,0.000000,0,0,740016,0,740016;0;0;0;0
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,internal,4,1662484,2.246551,0,4,6,15456,6;48232;476538;199784;15456
+preventr full,5,boundary,740016,PREVENT-CVD-full,correction,public,4,1662484,2.246551,0,4,6,15456,6;48232;476538;199784;15456
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,internal,4,0,0.000000,0,0,740016,0,740016;0;0;0;0
+preventr full,5,boundary,740016,PREVENT-CVD-full,post,public,4,0,0.000000,0,0,740016,0,740016;0;0;0;0
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,internal,4,1662484,2.246551,0,4,6,15456,6;48232;476538;199784;15456
+preventr full,5,boundary,740016,PREVENT-HF-full,correction,public,4,1649089,2.228450,0,4,21,14708,21;55248;475108;194931;14708
+preventr full,5,boundary,740016,PREVENT-HF-full,post,internal,4,0,0.000000,0,0,740016,0,740016;0;0;0;0
+preventr full,5,boundary,740016,PREVENT-HF-full,post,public,4,0,0.000000,0,0,740016,0,740016;0;0;0;0
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,internal,4,213082,2.070044,0,4,15,784,15;13952;68561;19624;784
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,correction,public,4,213082,2.070044,0,4,15,784,15;13952;68561;19624;784
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,internal,4,0,0.000000,0,0,102936,0,102936;0;0;0;0
+preventr full,4,boundary,102936,PREVENT-ASCVD-full,post,public,4,0,0.000000,0,0,102936,0,102936;0;0;0;0
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,internal,4,213082,2.070044,0,4,15,784,15;13952;68561;19624;784
+preventr full,4,boundary,102936,PREVENT-CVD-full,correction,public,4,213082,2.070044,0,4,15,784,15;13952;68561;19624;784
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,internal,4,0,0.000000,0,0,102936,0,102936;0;0;0;0
+preventr full,4,boundary,102936,PREVENT-CVD-full,post,public,4,0,0.000000,0,0,102936,0,102936;0;0;0;0
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,internal,4,213082,2.070044,0,4,15,784,15;13952;68561;19624;784
+preventr full,4,boundary,102936,PREVENT-HF-full,correction,public,4,210622,2.046145,0,4,35,728,35;15484;67841;18848;728
+preventr full,4,boundary,102936,PREVENT-HF-full,post,internal,4,0,0.000000,0,0,102936,0,102936;0;0;0;0
+preventr full,4,boundary,102936,PREVENT-HF-full,post,public,4,0,0.000000,0,0,102936,0,102936;0;0;0;0
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,internal,4,1188,2.414634,2,3,0,0,0;0;288;204;0
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,correction,public,4,1164,2.365854,2,3,0,0,0;0;312;180;0
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,internal,4,0,0.000000,0,0,492,0,492;0;0;0;0
+preventr full,5,flags and units,492,PREVENT-ASCVD-full,post,public,4,0,0.000000,0,0,492,0,492;0;0;0;0
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,internal,4,1188,2.414634,2,3,0,0,0;0;288;204;0
+preventr full,5,flags and units,492,PREVENT-CVD-full,correction,public,4,1164,2.365854,2,3,0,0,0;0;312;180;0
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,internal,4,0,0.000000,0,0,492,0,492;0;0;0;0
+preventr full,5,flags and units,492,PREVENT-CVD-full,post,public,4,0,0.000000,0,0,492,0,492;0;0;0;0
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,internal,4,1188,2.414634,2,3,0,0,0;0;288;204;0
+preventr full,5,flags and units,492,PREVENT-HF-full,correction,public,4,1164,2.365854,2,3,0,0,0;0;312;180;0
+preventr full,5,flags and units,492,PREVENT-HF-full,post,internal,4,0,0.000000,0,0,492,0,492;0;0;0;0
+preventr full,5,flags and units,492,PREVENT-HF-full,post,public,4,0,0.000000,0,0,492,0,492;0;0;0;0
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,internal,4,72,2.000000,2,2,0,0,0;0;36;0;0
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,correction,public,4,72,2.000000,2,2,0,0,0;0;36;0;0
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,internal,4,0,0.000000,0,0,36,0,36;0;0;0;0
+preventr full,4,flags and units,36,PREVENT-ASCVD-full,post,public,4,0,0.000000,0,0,36,0,36;0;0;0;0
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,internal,4,72,2.000000,2,2,0,0,0;0;36;0;0
+preventr full,4,flags and units,36,PREVENT-CVD-full,correction,public,4,72,2.000000,2,2,0,0,0;0;36;0;0
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,internal,4,0,0.000000,0,0,36,0,36;0;0;0;0
+preventr full,4,flags and units,36,PREVENT-CVD-full,post,public,4,0,0.000000,0,0,36,0,36;0;0;0;0
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,internal,4,72,2.000000,2,2,0,0,0;0;36;0;0
+preventr full,4,flags and units,36,PREVENT-HF-full,correction,public,4,72,2.000000,2,2,0,0,0;0;36;0;0
+preventr full,4,flags and units,36,PREVENT-HF-full,post,internal,4,0,0.000000,0,0,36,0,36;0;0;0;0
+preventr full,4,flags and units,36,PREVENT-HF-full,post,public,4,0,0.000000,0,0,36,0,36;0;0;0;0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,internal,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,correction,public,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,internal,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr full,4,age extremes,1,PREVENT-ASCVD-full,post,public,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,internal,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr full,4,age extremes,1,PREVENT-CVD-full,correction,public,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,internal,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr full,4,age extremes,1,PREVENT-CVD-full,post,public,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,internal,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr full,4,age extremes,1,PREVENT-HF-full,correction,public,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr full,4,age extremes,1,PREVENT-HF-full,post,internal,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr full,4,age extremes,1,PREVENT-HF-full,post,public,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,internal,4,79407869,2.149071,0,4,15504,553728,15504;4325401;23298116;8757108;553728
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,correction,public,4,78611688,2.127523,0,4,26334,527310,26334;4790143;23105905;8500165;527310
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,internal,4,0,0.000000,0,0,36949857,0,36949857;0;0;0;0
+preventr hba1c,5,uniform,36949857,PREVENT-ASCVD-HbA1c,post,public,4,0,0.000000,0,0,36949857,0,36949857;0;0;0;0
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,internal,4,79407869,2.149071,0,4,15504,553728,15504;4325401;23298116;8757108;553728
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,correction,public,4,73990127,2.002447,0,4,118755,408576,118755;7625143;21661469;7135914;408576
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,internal,4,0,0.000000,0,0,36949857,0,36949857;0;0;0;0
+preventr hba1c,5,uniform,36949857,PREVENT-CVD-HbA1c,post,public,4,0,0.000000,0,0,36949857,0,36949857;0;0;0;0
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,internal,4,79407869,2.149071,0,4,15504,553728,15504;4325401;23298116;8757108;553728
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,correction,public,4,58056369,1.571220,0,4,1370754,125388,1370754;16513596;15779136;3160983;125388
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,internal,4,0,0.000000,0,0,36949857,0,36949857;0;0;0;0
+preventr hba1c,5,uniform,36949857,PREVENT-HF-HbA1c,post,public,4,0,0.000000,0,0,36949857,0,36949857;0;0;0;0
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,internal,4,4340278,1.949902,0,4,4845,10752,4845;465406;1402812;342080;10752
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,correction,public,4,4281534,1.923511,0,4,7315,10044,7315;503041;1378168;327327;10044
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,internal,4,0,0.000000,0,0,2225895,0,2225895;0;0;0;0
+preventr hba1c,4,uniform,2225895,PREVENT-ASCVD-HbA1c,post,public,4,0,0.000000,0,0,2225895,0,2225895;0;0;0;0
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,internal,4,4340278,1.949902,0,4,4845,10752,4845;465406;1402812;342080;10752
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,correction,public,4,3981019,1.788503,0,4,23751,7296,23751;698311;1236087;260450;7296
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,internal,4,0,0.000000,0,0,2225895,0,2225895;0;0;0;0
+preventr hba1c,4,uniform,2225895,PREVENT-CVD-HbA1c,post,public,4,0,0.000000,0,0,2225895,0,2225895;0;0;0;0
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,internal,4,4340278,1.949902,0,4,4845,10752,4845;465406;1402812;342080;10752
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,correction,public,4,3054442,1.372231,0,4,163185,1944,163185;1175693;784246;100827;1944
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,internal,4,0,0.000000,0,0,2225895,0,2225895;0;0;0;0
+preventr hba1c,4,uniform,2225895,PREVENT-HF-HbA1c,post,public,4,0,0.000000,0,0,2225895,0,2225895;0;0;0;0
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,internal,4,146759,1.871210,0,2,6,0,6;10089;68335;0;0
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,correction,public,4,146759,1.871210,0,2,6,0,6;10089;68335;0;0
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,internal,4,0,0.000000,0,0,78430,0,78430;0;0;0;0
+preventr hba1c,5,boundary,78430,PREVENT-ASCVD-HbA1c,post,public,4,0,0.000000,0,0,78430,0,78430;0;0;0;0
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,internal,4,146759,1.871210,0,2,6,0,6;10089;68335;0;0
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,correction,public,4,133112,1.697208,0,2,252,0,252;23244;54934;0;0
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,internal,4,0,0.000000,0,0,78430,0,78430;0;0;0;0
+preventr hba1c,5,boundary,78430,PREVENT-CVD-HbA1c,post,public,4,0,0.000000,0,0,78430,0,78430;0;0;0;0
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,internal,4,146759,1.871210,0,2,6,0,6;10089;68335;0;0
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,correction,public,4,110163,1.404603,0,2,1782,0,1782;43133;33515;0;0
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,internal,4,0,0.000000,0,0,78430,0,78430;0;0;0;0
+preventr hba1c,5,boundary,78430,PREVENT-HF-HbA1c,post,public,4,0,0.000000,0,0,78430,0,78430;0;0;0;0
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,internal,4,30405,1.762609,0,2,15,0,15;4065;13170;0;0
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,correction,public,4,30405,1.762609,0,2,15,0,15;4065;13170;0;0
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,internal,4,0,0.000000,0,0,17250,0,17250;0;0;0;0
+preventr hba1c,4,boundary,17250,PREVENT-ASCVD-HbA1c,post,public,4,0,0.000000,0,0,17250,0,17250;0;0;0;0
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,internal,4,30405,1.762609,0,2,15,0,15;4065;13170;0;0
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,correction,public,4,26866,1.557449,0,2,210,0,210;7214;9826;0;0
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,internal,4,0,0.000000,0,0,17250,0,17250;0;0;0;0
+preventr hba1c,4,boundary,17250,PREVENT-CVD-HbA1c,post,public,4,0,0.000000,0,0,17250,0,17250;0;0;0;0
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,internal,4,30405,1.762609,0,2,15,0,15;4065;13170;0;0
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,correction,public,4,21830,1.265507,0,2,935,0,935;10800;5515;0;0
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,internal,4,0,0.000000,0,0,17250,0,17250;0;0;0;0
+preventr hba1c,4,boundary,17250,PREVENT-HF-HbA1c,post,public,4,0,0.000000,0,0,17250,0,17250;0;0;0;0
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,internal,4,3170,2.990566,2,4,0,250,0;0;260;550;250
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,correction,public,4,3170,2.990566,2,4,0,250,0;0;260;550;250
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,internal,4,0,0.000000,0,0,1060,0,1060;0;0;0;0
+preventr hba1c,5,flags and units,1060,PREVENT-ASCVD-HbA1c,post,public,4,0,0.000000,0,0,1060,0,1060;0;0;0;0
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,internal,4,3170,2.990566,2,4,0,250,0;0;260;550;250
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,correction,public,4,3041,2.868868,1,4,0,210,0;20;309;521;210
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,internal,4,0,0.000000,0,0,1060,0,1060;0;0;0;0
+preventr hba1c,5,flags and units,1060,PREVENT-CVD-HbA1c,post,public,4,0,0.000000,0,0,1060,0,1060;0;0;0;0
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,internal,4,3170,2.990566,2,4,0,250,0;0;260;550;250
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,correction,public,4,2514,2.371698,1,4,0,60,0;130;466;404;60
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,internal,4,0,0.000000,0,0,1060,0,1060;0;0;0;0
+preventr hba1c,5,flags and units,1060,PREVENT-HF-HbA1c,post,public,4,0,0.000000,0,0,1060,0,1060;0;0;0;0
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,internal,4,437,2.801282,2,4,0,25,0;0;56;75;25
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,correction,public,4,437,2.801282,2,4,0,25,0;0;56;75;25
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,internal,4,0,0.000000,0,0,156,0,156;0;0;0;0
+preventr hba1c,4,flags and units,156,PREVENT-ASCVD-HbA1c,post,public,4,0,0.000000,0,0,156,0,156;0;0;0;0
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,internal,4,437,2.801282,2,4,0,25,0;0;56;75;25
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,correction,public,4,411,2.634615,1,4,0,20,0;8;61;67;20
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,internal,4,0,0.000000,0,0,156,0,156;0;0;0;0
+preventr hba1c,4,flags and units,156,PREVENT-CVD-HbA1c,post,public,4,0,0.000000,0,0,156,0,156;0;0;0;0
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,internal,4,437,2.801282,2,4,0,25,0;0;56;75;25
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,correction,public,4,341,2.185897,1,4,0,5,0;28;76;47;5
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,internal,4,0,0.000000,0,0,156,0,156;0;0;0;0
+preventr hba1c,4,flags and units,156,PREVENT-HF-HbA1c,post,public,4,0,0.000000,0,0,156,0,156;0;0;0;0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,internal,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,correction,public,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,internal,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr hba1c,4,age extremes,1,PREVENT-ASCVD-HbA1c,post,public,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,internal,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,correction,public,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,internal,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr hba1c,4,age extremes,1,PREVENT-CVD-HbA1c,post,public,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,internal,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,correction,public,4,2,2.000000,2,2,0,0,0;0;1;0;0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,internal,4,0,0.000000,0,0,1,0,1;0;0;0;0
+preventr hba1c,4,age extremes,1,PREVENT-HF-HbA1c,post,public,4,0,0.000000,0,0,1,0,1;0;0;0;0

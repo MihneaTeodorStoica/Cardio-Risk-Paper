@@ -1,0 +1,38 @@
+{
+  "case": "McClelland 2015 Figure 2",
+  "inputs": {
+    "age": 70,
+    "sex": "male",
+    "race": "hispanic",
+    "diabetes": 0,
+    "smoker": 0,
+    "family_history": 0,
+    "total_chol_mgdl": 190,
+    "hdl_chol_mgdl": 50,
+    "sbp": 130,
+    "lipid_meds": 0,
+    "bp_meds": 1,
+    "cac": 0
+  },
+  "figure_percent": {"nocac_riskscore": 9.3, "cac_riskscore": 3.1},
+  "figure6": [
+    {
+      "case": "Blaha 2016 Figure 6A",
+      "inputs": {
+        "age": 60, "sex": "male", "race": "white", "diabetes": 1, "smoker": 1,
+        "family_history": 0, "total_chol_mgdl": 155, "hdl_chol_mgdl": 55, "sbp": 140,
+        "lipid_meds": 0, "bp_meds": 1, "cac": 0
+      },
+      "figure_percent": {"nocac_riskscore": 14.6, "cac_riskscore": 4.8}
+    },
+    {
+      "case": "Blaha 2016 Figure 6B",
+      "inputs": {
+        "age": 60, "sex": "male", "race": "white", "diabetes": 0, "smoker": 0,
+        "family_history": 0, "total_chol_mgdl": 165, "hdl_chol_mgdl": 60, "sbp": 130,
+        "lipid_meds": 0, "bp_meds": 0, "cac": 260
+      },
+      "figure_percent": {"nocac_riskscore": 3.7, "cac_riskscore": 7.6}
+    }
+  ]
+}

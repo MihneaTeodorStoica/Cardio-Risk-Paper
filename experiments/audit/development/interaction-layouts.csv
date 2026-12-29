@@ -1,0 +1,137 @@
+task,through,sex,added,status,scaled_minor,error_bound,gain_z,best
+Framingham-CVD-labs,boundary,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,both,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,both,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,95364205686069971877900,1,10.486114709,1
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol,dependent,0,256777597185288744585108,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol,dependent,0,256777597185288744585108,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,170791098662915156939564,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+sbp;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,independent,6121847898388174425648070248853424295811700400,381456822744279887511604,42.936677424,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,independent,4071839365560027795163304615739398557499931000,381456822744279887511604,65.203944598,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,3158363983784066838405682227774432533587403700,381456822744279887511604,82.760999347,0
+Framingham-CVD-labs,FHS cached,both,lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,15090286014780878883670809863656924296489681900,632953880597786816059048,16.401274768,1
+Framingham-CVD-labs,FHS cached,both,lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,11704935184133728051872455309612092856825052300,490957172030154700073352,20.016435112,0
+Framingham-CVD-labs,paper,both,lab:0:age+sbp;lab:0:age+total_chol,dependent,0,380371053641419956566214012821850640887778318189850545032656737295877888,,0
+Framingham-CVD-labs,paper,both,lab:0:age+sbp;lab:0:age+hdl_chol,dependent,0,177509698008532163639742305188950498381991893160297996549778577003885312,,0
+Framingham-CVD-labs,paper,both,lab:0:age+sbp;lab:0:sbp+total_chol,dependent,0,380371053641419956566214012821850640887778318189850545032656737295877888,,0
+Framingham-CVD-labs,paper,both,lab:0:age+sbp;lab:0:sbp+hdl_chol,dependent,0,380371053641419956566214012821850640887778318189850545032656737295877888,,0
+Framingham-CVD-labs,paper,both,lab:0:age+sbp;lab:0:total_chol+hdl_chol,dependent,0,380371053641419956566214012821850640887778318189850545032656737295877888,,0
+Framingham-CVD-labs,paper,both,lab:0:age+total_chol;lab:0:age+hdl_chol,independent,-684767480066578925466235600782422444375605898658625801167394865831644249621896708565556400,83258277245615583844508981729540582864911444424610370302913015666915296,1104.896817331,0
+Framingham-CVD-labs,paper,both,lab:0:age+total_chol;lab:0:sbp+total_chol,independent,7731188220397668017055520469974184894076928366569670733059983903681594356222005243687840800,380371053641419956566214012821850640887778318189850545032656737295877888,226.593701794,0
+Framingham-CVD-labs,paper,both,lab:0:age+total_chol;lab:0:sbp+hdl_chol,independent,-33705175913437999585873012640371466723292808499714026300217985440993290706083773338019456600,380371053641419956566214012821850640887778318189850545032656737295877888,49.477553519,0
+Framingham-CVD-labs,paper,both,lab:0:age+total_chol;lab:0:total_chol+hdl_chol,independent,-28094998196170770638961677429272283592310946528209771869017377416084827186138883219550936800,380371053641419956566214012821850640887778318189850545032656737295877888,59.472939772,0
+Framingham-CVD-labs,paper,both,lab:0:age+hdl_chol;lab:0:sbp+total_chol,independent,6270691975718081620563332554842352299127822653447118887257139251630622450726781245700929600,177509698008532163639742305188950498381991893160297996549778577003885312,227.961921344,0
+Framingham-CVD-labs,paper,both,lab:0:age+hdl_chol;lab:0:sbp+hdl_chol,independent,-27074084548099685357584729102907324142832385675893101058339751341957396631211794407931292600,177509698008532163639742305188950498381991893160297996549778577003885312,49.384959446,1
+Framingham-CVD-labs,paper,both,lab:0:age+hdl_chol;lab:0:total_chol+hdl_chol,independent,-22552277057666974005126607101294174584798090618426426684125223852580566267550098659042674600,177509698008532163639742305188950498381991893160297996549778577003885312,59.197562354,0
+Framingham-CVD-labs,paper,both,lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,independent,-2979015014037871728074333575558755800853215308036715962314765360090913790955622873982965200,380371053641419956566214012821850640887778318189850545032656737295877888,589.881888673,0
+Framingham-CVD-labs,paper,both,lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,independent,-2656640492018784728699360963016545712157784092090838638699337526830312936674016514994554000,380371053641419956566214012821850640887778318189850545032656737295877888,416.4256726,0
+Framingham-CVD-labs,paper,both,lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,756302072826162922943351001525811788741507867659043632579986115155285850949820890670206300,380371053641419956566214012821850640887778318189850545032656737295877888,2280.124917597,0
+Framingham-CVD-labs,boundary,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,0,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,0,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,95364205686069971877900,1,10.486114709,1
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol,dependent,0,256777597185288744585108,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol,dependent,0,256777597185288744585108,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,170791098662915156939564,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+sbp;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,independent,6121847898388174425648070248853424295811700400,381456822744279887511604,42.936677424,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,independent,4071839365560027795163304615739398557499931000,381456822744279887511604,65.203944598,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,3158363983784066838405682227774432533587403700,381456822744279887511604,82.760999347,0
+Framingham-CVD-labs,FHS cached,0,lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,15090286014780878883670809863656924296489681900,632953880597786816059048,16.401274768,1
+Framingham-CVD-labs,FHS cached,0,lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,11704935184133728051872455309612092856825052300,490957172030154700073352,20.016435112,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:age+hdl_chol,dependent,0,74176576218281706981472695735987062839937293122,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+total_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:sbp+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:age+total_chol;lab:0:total_chol+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+total_chol,dependent,0,271168812863827781109695422759802042003453080392,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol,dependent,0,271168812863827781109695422759802042003453080392,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:age+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,271168812863827781109695422759802042003453080392,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,0,lab:0:age+sbp;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,0,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+total_chol,independent,-12007587845344469399583461858357960446198708600854881120525752107600,163697971070431086402758007239169641864138984418,1852.608131852,0
+Framingham-CVD-labs,paper,0,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:sbp+hdl_chol,independent,-41619294756141370837927336191609221523460081923422531609957765169000,163697971070431086402758007239169641864138984418,531.196005856,0
+Framingham-CVD-labs,paper,0,lab:0:age+total_chol;lab:0:age+hdl_chol;lab:0:total_chol+hdl_chol,independent,-21487425358391729246072136449629250927636831690548719364932376402200,163697971070431086402758007239169641864138984418,706.717696002,0
+Framingham-CVD-labs,paper,0,lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,independent,1060921382996603304391577758140479315084649413573673374322711323477400,450709441834272040836214378724805848804050499592,22.469426813,1
+Framingham-CVD-labs,paper,0,lab:0:age+total_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,independent,735251750891901209785289340707914828084106044449410172359350518279600,450709441834272040836214378724805848804050499592,32.965730519,0
+Framingham-CVD-labs,paper,0,lab:0:age+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,649938223446238203693771245482256976576240021959718939978264887693700,450709441834272040836214378724805848804050499592,35.675952451,0
+Framingham-CVD-labs,paper,0,lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:sbp+hdl_chol,independent,855876254738306642027093688956601365197641345753705360116975584799400,271168812863827781109695422759802042003453080392,22.658243509,0
+Framingham-CVD-labs,paper,0,lab:0:age+hdl_chol;lab:0:sbp+total_chol;lab:0:total_chol+hdl_chol,independent,592229458117317618852295055518665567629011509972602697237401185822200,271168812863827781109695422759802042003453080392,31.959390586,0
+Framingham-CVD-labs,paper,0,lab:0:age+hdl_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,521136744660290891789726931213737755437248927407553655735167706541200,271168812863827781109695422759802042003453080392,34.71254525,0
+Framingham-CVD-labs,paper,0,lab:0:sbp+total_chol;lab:0:sbp+hdl_chol;lab:0:total_chol+hdl_chol,independent,81250214327394592433115213148948135950652915739896931115374119682100,450709441834272040836214378724805848804050499592,313.027007645,0
+Framingham-CVD-labs,boundary,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,1,lab:1:age+sbp;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,1,,0
+Framingham-CVD-labs,boundary,1,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,independent,95364205686069971877900,1,10.486114709,1
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol,dependent,0,256777597185288744585108,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+hdl_chol,dependent,0,256777597185288744585108,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,170791098662915156939564,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:sbp+total_chol;lab:1:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:total_chol+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:age+hdl_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,490957172030154700073352,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+sbp;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,632953880597786816059048,,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol,independent,6121847898388174425648070248853424295811700400,381456822744279887511604,42.936677424,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:total_chol+hdl_chol,independent,4071839365560027795163304615739398557499931000,381456822744279887511604,65.203944598,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,independent,3158363983784066838405682227774432533587403700,381456822744279887511604,82.760999347,0
+Framingham-CVD-labs,FHS cached,1,lab:1:age+total_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,independent,15090286014780878883670809863656924296489681900,632953880597786816059048,16.401274768,1
+Framingham-CVD-labs,FHS cached,1,lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,independent,11704935184133728051872455309612092856825052300,490957172030154700073352,20.016435112,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:age+hdl_chol,dependent,0,74176576218281706981472695735987062839937293122,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:sbp+total_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:sbp+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:age+total_chol;lab:1:total_chol+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:age+hdl_chol;lab:1:sbp+total_chol,dependent,0,271168812863827781109695422759802042003453080392,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:age+hdl_chol;lab:1:sbp+hdl_chol,dependent,0,271168812863827781109695422759802042003453080392,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:age+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,271168812863827781109695422759802042003453080392,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:sbp+total_chol;lab:1:total_chol+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,1,lab:1:age+sbp;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,dependent,0,450709441834272040836214378724805848804050499592,,0
+Framingham-CVD-labs,paper,1,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+total_chol,independent,39522638598529201799796131654352882135629975298826842691538747860800,163697971070431086402758007239169641864138984418,362.725238198,0
+Framingham-CVD-labs,paper,1,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:sbp+hdl_chol,independent,-212127368640911573907210920524024798270547959740056257034504112903600,163697971070431086402758007239169641864138984418,73.995199138,0
+Framingham-CVD-labs,paper,1,lab:1:age+total_chol;lab:1:age+hdl_chol;lab:1:total_chol+hdl_chol,independent,-161483177113681450890392029081110305710017666719629532605126128191400,163697971070431086402758007239169641864138984418,97.517549238,0
+Framingham-CVD-labs,paper,1,lab:1:age+total_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol,independent,449611198101833312510910906743797972678887379038814311274342066704000,450709441834272040836214378724805848804050499592,42.586543506,0
+Framingham-CVD-labs,paper,1,lab:1:age+total_chol;lab:1:sbp+total_chol;lab:1:total_chol+hdl_chol,independent,201628115497939455956321204175111693852747932658439773198999584761200,450709441834272040836214378724805848804050499592,96.893520638,0
+Framingham-CVD-labs,paper,1,lab:1:age+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,independent,754853527210589738095646273174024594047795255648044575503213328249100,450709441834272040836214378724805848804050499592,22.538186549,1
+Framingham-CVD-labs,paper,1,lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:sbp+hdl_chol,independent,379904328051464037904382911215716632250219587681412184990504332743200,271168812863827781109695422759802042003453080392,40.28685025,0
+Framingham-CVD-labs,paper,1,lab:1:age+hdl_chol;lab:1:sbp+total_chol;lab:1:total_chol+hdl_chol,independent,177119636587237289632970978912860201787108337920121109366317515798400,271168812863827781109695422759802042003453080392,88.191319183,0
+Framingham-CVD-labs,paper,1,lab:1:age+hdl_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,independent,601585225384935314641370545820844981130597133647215211011580216695300,271168812863827781109695422759802042003453080392,23.351604988,0
+Framingham-CVD-labs,paper,1,lab:1:sbp+total_chol;lab:1:sbp+hdl_chol;lab:1:total_chol+hdl_chol,independent,76806063220039247272369324043409352157026094795084358216349697572200,450709441834272040836214378724805848804050499592,256.24291304,0
+Framingham-CVD-BMI,boundary,both,bmi:0:age+sbp;bmi:0:age+bmi,dependent,0,1,,0
+Framingham-CVD-BMI,boundary,both,bmi:0:age+sbp;bmi:0:sbp+bmi,dependent,0,1,,0
+Framingham-CVD-BMI,boundary,both,bmi:0:age+bmi;bmi:0:sbp+bmi,independent,95364205686069971877900,1,10.486114709,1
+Framingham-CVD-BMI,FHS cached,both,bmi:0:age+sbp,dependent,0,577250010435450244101476,,0
+Framingham-CVD-BMI,FHS cached,both,bmi:0:age+bmi,independent,3713492227966319521759418376028825288616149500,381456822744279887511604,62.372091264,0
+Framingham-CVD-BMI,FHS cached,both,bmi:0:sbp+bmi,independent,13762247181863078692939911778420396348498567200,577250010435450244101476,14.096446822,1
+Framingham-CVD-BMI,boundary,0,bmi:0:age+sbp;bmi:0:age+bmi,dependent,0,1,,0
+Framingham-CVD-BMI,boundary,0,bmi:0:age+sbp;bmi:0:sbp+bmi,dependent,0,1,,0
+Framingham-CVD-BMI,boundary,0,bmi:0:age+bmi;bmi:0:sbp+bmi,independent,95364205686069971877900,1,10.486114709,1
+Framingham-CVD-BMI,FHS cached,0,bmi:0:age+sbp,dependent,0,577250010435450244101476,,0
+Framingham-CVD-BMI,FHS cached,0,bmi:0:age+bmi,independent,3713492227966319521759418376028825288616149500,381456822744279887511604,62.372091264,0
+Framingham-CVD-BMI,FHS cached,0,bmi:0:sbp+bmi,independent,13762247181863078692939911778420396348498567200,577250010435450244101476,14.096446822,1
+Framingham-CVD-BMI,boundary,1,bmi:1:age+sbp;bmi:1:age+bmi,dependent,0,1,,0
+Framingham-CVD-BMI,boundary,1,bmi:1:age+sbp;bmi:1:sbp+bmi,dependent,0,1,,0
+Framingham-CVD-BMI,boundary,1,bmi:1:age+bmi;bmi:1:sbp+bmi,independent,95364205686069971877900,1,10.486114709,1
+Framingham-CVD-BMI,FHS cached,1,bmi:1:age+sbp,dependent,0,577250010435450244101476,,0
+Framingham-CVD-BMI,FHS cached,1,bmi:1:age+bmi,independent,3713492227966319521759418376028825288616149500,381456822744279887511604,62.372091264,0
+Framingham-CVD-BMI,FHS cached,1,bmi:1:sbp+bmi,independent,13762247181863078692939911778420396348498567200,577250010435450244101476,14.096446822,1

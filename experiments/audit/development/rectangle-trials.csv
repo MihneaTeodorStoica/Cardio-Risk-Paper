@@ -1,0 +1,811 @@
+step_pp,cap_30,pair,perturbation,coefficient,changed,status
+unrounded,0,bmi:0:age+sbp,prior BMI combination,,0,compatible
+unrounded,0,bmi:0:age+sbp,single,-0.001,1,alarm
+unrounded,0,bmi:0:age+sbp,single,0.001,1,alarm
+unrounded,0,bmi:0:age+sbp,single,-0.01,1,alarm
+unrounded,0,bmi:0:age+sbp,single,0.01,1,alarm
+unrounded,0,bmi:0:age+sbp,single,-0.1,1,alarm
+unrounded,0,bmi:0:age+sbp,single,0.1,1,alarm
+unrounded,0,bmi:0:age+sbp,single,-1,1,alarm
+unrounded,0,bmi:0:age+sbp,single,1,1,alarm
+unrounded,0,bmi:0:age+bmi,prior BMI combination,,1,alarm
+unrounded,0,bmi:0:age+bmi,single,-0.001,1,alarm
+unrounded,0,bmi:0:age+bmi,single,0.001,1,alarm
+unrounded,0,bmi:0:age+bmi,single,-0.01,1,alarm
+unrounded,0,bmi:0:age+bmi,single,0.01,1,alarm
+unrounded,0,bmi:0:age+bmi,single,-0.1,1,alarm
+unrounded,0,bmi:0:age+bmi,single,0.1,1,alarm
+unrounded,0,bmi:0:age+bmi,single,-1,1,alarm
+unrounded,0,bmi:0:age+bmi,single,1,1,alarm
+unrounded,0,bmi:0:sbp+bmi,prior BMI combination,,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,-0.001,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,0.001,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,-0.01,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,0.01,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,-0.1,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,0.1,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,-1,1,alarm
+unrounded,0,bmi:0:sbp+bmi,single,1,1,alarm
+unrounded,0,bmi:1:age+sbp,prior BMI combination,,0,compatible
+unrounded,0,bmi:1:age+sbp,single,-0.001,1,alarm
+unrounded,0,bmi:1:age+sbp,single,0.001,1,alarm
+unrounded,0,bmi:1:age+sbp,single,-0.01,1,alarm
+unrounded,0,bmi:1:age+sbp,single,0.01,1,alarm
+unrounded,0,bmi:1:age+sbp,single,-0.1,1,alarm
+unrounded,0,bmi:1:age+sbp,single,0.1,1,alarm
+unrounded,0,bmi:1:age+sbp,single,-1,1,alarm
+unrounded,0,bmi:1:age+sbp,single,1,1,alarm
+unrounded,0,bmi:1:age+bmi,prior BMI combination,,1,alarm
+unrounded,0,bmi:1:age+bmi,single,-0.001,1,alarm
+unrounded,0,bmi:1:age+bmi,single,0.001,1,alarm
+unrounded,0,bmi:1:age+bmi,single,-0.01,1,alarm
+unrounded,0,bmi:1:age+bmi,single,0.01,1,alarm
+unrounded,0,bmi:1:age+bmi,single,-0.1,1,alarm
+unrounded,0,bmi:1:age+bmi,single,0.1,1,alarm
+unrounded,0,bmi:1:age+bmi,single,-1,1,alarm
+unrounded,0,bmi:1:age+bmi,single,1,1,alarm
+unrounded,0,bmi:1:sbp+bmi,prior BMI combination,,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,-0.001,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,0.001,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,-0.01,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,0.01,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,-0.1,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,0.1,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,-1,1,alarm
+unrounded,0,bmi:1:sbp+bmi,single,1,1,alarm
+unrounded,0,lab:0:age+sbp,prior BMI combination,,0,compatible
+unrounded,0,lab:0:age+sbp,single,-0.001,1,alarm
+unrounded,0,lab:0:age+sbp,single,0.001,1,alarm
+unrounded,0,lab:0:age+sbp,single,-0.01,1,alarm
+unrounded,0,lab:0:age+sbp,single,0.01,1,alarm
+unrounded,0,lab:0:age+sbp,single,-0.1,1,alarm
+unrounded,0,lab:0:age+sbp,single,0.1,1,alarm
+unrounded,0,lab:0:age+sbp,single,-1,1,alarm
+unrounded,0,lab:0:age+sbp,single,1,1,alarm
+unrounded,0,lab:0:age+total_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:0:age+total_chol,single,-0.001,1,alarm
+unrounded,0,lab:0:age+total_chol,single,0.001,1,alarm
+unrounded,0,lab:0:age+total_chol,single,-0.01,1,alarm
+unrounded,0,lab:0:age+total_chol,single,0.01,1,alarm
+unrounded,0,lab:0:age+total_chol,single,-0.1,1,alarm
+unrounded,0,lab:0:age+total_chol,single,0.1,1,alarm
+unrounded,0,lab:0:age+total_chol,single,-1,1,alarm
+unrounded,0,lab:0:age+total_chol,single,1,1,alarm
+unrounded,0,lab:0:age+hdl_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:0:age+hdl_chol,single,-0.001,1,alarm
+unrounded,0,lab:0:age+hdl_chol,single,0.001,1,alarm
+unrounded,0,lab:0:age+hdl_chol,single,-0.01,1,alarm
+unrounded,0,lab:0:age+hdl_chol,single,0.01,1,alarm
+unrounded,0,lab:0:age+hdl_chol,single,-0.1,1,alarm
+unrounded,0,lab:0:age+hdl_chol,single,0.1,1,alarm
+unrounded,0,lab:0:age+hdl_chol,single,-1,1,alarm
+unrounded,0,lab:0:age+hdl_chol,single,1,1,alarm
+unrounded,0,lab:0:sbp+total_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:0:sbp+total_chol,single,-0.001,1,alarm
+unrounded,0,lab:0:sbp+total_chol,single,0.001,1,alarm
+unrounded,0,lab:0:sbp+total_chol,single,-0.01,1,alarm
+unrounded,0,lab:0:sbp+total_chol,single,0.01,1,alarm
+unrounded,0,lab:0:sbp+total_chol,single,-0.1,1,alarm
+unrounded,0,lab:0:sbp+total_chol,single,0.1,1,alarm
+unrounded,0,lab:0:sbp+total_chol,single,-1,1,alarm
+unrounded,0,lab:0:sbp+total_chol,single,1,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:0:sbp+hdl_chol,single,-0.001,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,single,0.001,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,single,-0.01,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,single,0.01,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,single,-0.1,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,single,0.1,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,single,-1,1,alarm
+unrounded,0,lab:0:sbp+hdl_chol,single,1,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:0:total_chol+hdl_chol,single,-0.001,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,single,0.001,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,single,-0.01,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,single,0.01,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,single,-0.1,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,single,0.1,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,single,-1,1,alarm
+unrounded,0,lab:0:total_chol+hdl_chol,single,1,1,alarm
+unrounded,0,lab:1:age+sbp,prior BMI combination,,0,compatible
+unrounded,0,lab:1:age+sbp,single,-0.001,1,alarm
+unrounded,0,lab:1:age+sbp,single,0.001,1,alarm
+unrounded,0,lab:1:age+sbp,single,-0.01,1,alarm
+unrounded,0,lab:1:age+sbp,single,0.01,1,alarm
+unrounded,0,lab:1:age+sbp,single,-0.1,1,alarm
+unrounded,0,lab:1:age+sbp,single,0.1,1,alarm
+unrounded,0,lab:1:age+sbp,single,-1,1,alarm
+unrounded,0,lab:1:age+sbp,single,1,1,alarm
+unrounded,0,lab:1:age+total_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:1:age+total_chol,single,-0.001,1,alarm
+unrounded,0,lab:1:age+total_chol,single,0.001,1,alarm
+unrounded,0,lab:1:age+total_chol,single,-0.01,1,alarm
+unrounded,0,lab:1:age+total_chol,single,0.01,1,alarm
+unrounded,0,lab:1:age+total_chol,single,-0.1,1,alarm
+unrounded,0,lab:1:age+total_chol,single,0.1,1,alarm
+unrounded,0,lab:1:age+total_chol,single,-1,1,alarm
+unrounded,0,lab:1:age+total_chol,single,1,1,alarm
+unrounded,0,lab:1:age+hdl_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:1:age+hdl_chol,single,-0.001,1,alarm
+unrounded,0,lab:1:age+hdl_chol,single,0.001,1,alarm
+unrounded,0,lab:1:age+hdl_chol,single,-0.01,1,alarm
+unrounded,0,lab:1:age+hdl_chol,single,0.01,1,alarm
+unrounded,0,lab:1:age+hdl_chol,single,-0.1,1,alarm
+unrounded,0,lab:1:age+hdl_chol,single,0.1,1,alarm
+unrounded,0,lab:1:age+hdl_chol,single,-1,1,alarm
+unrounded,0,lab:1:age+hdl_chol,single,1,1,alarm
+unrounded,0,lab:1:sbp+total_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:1:sbp+total_chol,single,-0.001,1,alarm
+unrounded,0,lab:1:sbp+total_chol,single,0.001,1,alarm
+unrounded,0,lab:1:sbp+total_chol,single,-0.01,1,alarm
+unrounded,0,lab:1:sbp+total_chol,single,0.01,1,alarm
+unrounded,0,lab:1:sbp+total_chol,single,-0.1,1,alarm
+unrounded,0,lab:1:sbp+total_chol,single,0.1,1,alarm
+unrounded,0,lab:1:sbp+total_chol,single,-1,1,alarm
+unrounded,0,lab:1:sbp+total_chol,single,1,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:1:sbp+hdl_chol,single,-0.001,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,single,0.001,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,single,-0.01,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,single,0.01,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,single,-0.1,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,single,0.1,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,single,-1,1,alarm
+unrounded,0,lab:1:sbp+hdl_chol,single,1,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,prior BMI combination,,0,compatible
+unrounded,0,lab:1:total_chol+hdl_chol,single,-0.001,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,single,0.001,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,single,-0.01,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,single,0.01,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,single,-0.1,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,single,0.1,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,single,-1,1,alarm
+unrounded,0,lab:1:total_chol+hdl_chol,single,1,1,alarm
+0.1,0,bmi:0:age+sbp,prior BMI combination,,0,compatible
+0.1,0,bmi:0:age+sbp,single,-0.001,1,compatible
+0.1,0,bmi:0:age+sbp,single,0.001,1,compatible
+0.1,0,bmi:0:age+sbp,single,-0.01,1,compatible
+0.1,0,bmi:0:age+sbp,single,0.01,1,compatible
+0.1,0,bmi:0:age+sbp,single,-0.1,1,compatible
+0.1,0,bmi:0:age+sbp,single,0.1,1,compatible
+0.1,0,bmi:0:age+sbp,single,-1,1,alarm
+0.1,0,bmi:0:age+sbp,single,1,1,alarm
+0.1,0,bmi:0:age+bmi,prior BMI combination,,1,alarm
+0.1,0,bmi:0:age+bmi,single,-0.001,1,compatible
+0.1,0,bmi:0:age+bmi,single,0.001,1,compatible
+0.1,0,bmi:0:age+bmi,single,-0.01,1,compatible
+0.1,0,bmi:0:age+bmi,single,0.01,1,compatible
+0.1,0,bmi:0:age+bmi,single,-0.1,1,compatible
+0.1,0,bmi:0:age+bmi,single,0.1,1,compatible
+0.1,0,bmi:0:age+bmi,single,-1,1,alarm
+0.1,0,bmi:0:age+bmi,single,1,1,alarm
+0.1,0,bmi:0:sbp+bmi,prior BMI combination,,1,alarm
+0.1,0,bmi:0:sbp+bmi,single,-0.001,1,compatible
+0.1,0,bmi:0:sbp+bmi,single,0.001,1,compatible
+0.1,0,bmi:0:sbp+bmi,single,-0.01,1,compatible
+0.1,0,bmi:0:sbp+bmi,single,0.01,1,compatible
+0.1,0,bmi:0:sbp+bmi,single,-0.1,1,compatible
+0.1,0,bmi:0:sbp+bmi,single,0.1,1,compatible
+0.1,0,bmi:0:sbp+bmi,single,-1,1,alarm
+0.1,0,bmi:0:sbp+bmi,single,1,1,alarm
+0.1,0,bmi:1:age+sbp,prior BMI combination,,0,compatible
+0.1,0,bmi:1:age+sbp,single,-0.001,1,compatible
+0.1,0,bmi:1:age+sbp,single,0.001,1,compatible
+0.1,0,bmi:1:age+sbp,single,-0.01,1,compatible
+0.1,0,bmi:1:age+sbp,single,0.01,1,compatible
+0.1,0,bmi:1:age+sbp,single,-0.1,1,compatible
+0.1,0,bmi:1:age+sbp,single,0.1,1,compatible
+0.1,0,bmi:1:age+sbp,single,-1,1,alarm
+0.1,0,bmi:1:age+sbp,single,1,1,alarm
+0.1,0,bmi:1:age+bmi,prior BMI combination,,1,alarm
+0.1,0,bmi:1:age+bmi,single,-0.001,1,compatible
+0.1,0,bmi:1:age+bmi,single,0.001,1,compatible
+0.1,0,bmi:1:age+bmi,single,-0.01,1,compatible
+0.1,0,bmi:1:age+bmi,single,0.01,1,compatible
+0.1,0,bmi:1:age+bmi,single,-0.1,1,compatible
+0.1,0,bmi:1:age+bmi,single,0.1,1,compatible
+0.1,0,bmi:1:age+bmi,single,-1,1,alarm
+0.1,0,bmi:1:age+bmi,single,1,1,alarm
+0.1,0,bmi:1:sbp+bmi,prior BMI combination,,1,alarm
+0.1,0,bmi:1:sbp+bmi,single,-0.001,1,compatible
+0.1,0,bmi:1:sbp+bmi,single,0.001,1,compatible
+0.1,0,bmi:1:sbp+bmi,single,-0.01,1,compatible
+0.1,0,bmi:1:sbp+bmi,single,0.01,1,compatible
+0.1,0,bmi:1:sbp+bmi,single,-0.1,1,compatible
+0.1,0,bmi:1:sbp+bmi,single,0.1,1,compatible
+0.1,0,bmi:1:sbp+bmi,single,-1,1,alarm
+0.1,0,bmi:1:sbp+bmi,single,1,1,alarm
+0.1,0,lab:0:age+sbp,prior BMI combination,,0,compatible
+0.1,0,lab:0:age+sbp,single,-0.001,1,compatible
+0.1,0,lab:0:age+sbp,single,0.001,1,compatible
+0.1,0,lab:0:age+sbp,single,-0.01,1,compatible
+0.1,0,lab:0:age+sbp,single,0.01,1,compatible
+0.1,0,lab:0:age+sbp,single,-0.1,1,compatible
+0.1,0,lab:0:age+sbp,single,0.1,1,compatible
+0.1,0,lab:0:age+sbp,single,-1,1,alarm
+0.1,0,lab:0:age+sbp,single,1,1,alarm
+0.1,0,lab:0:age+total_chol,prior BMI combination,,0,compatible
+0.1,0,lab:0:age+total_chol,single,-0.001,1,compatible
+0.1,0,lab:0:age+total_chol,single,0.001,1,compatible
+0.1,0,lab:0:age+total_chol,single,-0.01,1,compatible
+0.1,0,lab:0:age+total_chol,single,0.01,1,compatible
+0.1,0,lab:0:age+total_chol,single,-0.1,1,compatible
+0.1,0,lab:0:age+total_chol,single,0.1,1,compatible
+0.1,0,lab:0:age+total_chol,single,-1,1,alarm
+0.1,0,lab:0:age+total_chol,single,1,1,alarm
+0.1,0,lab:0:age+hdl_chol,prior BMI combination,,0,compatible
+0.1,0,lab:0:age+hdl_chol,single,-0.001,1,compatible
+0.1,0,lab:0:age+hdl_chol,single,0.001,1,compatible
+0.1,0,lab:0:age+hdl_chol,single,-0.01,1,compatible
+0.1,0,lab:0:age+hdl_chol,single,0.01,1,compatible
+0.1,0,lab:0:age+hdl_chol,single,-0.1,1,alarm
+0.1,0,lab:0:age+hdl_chol,single,0.1,1,alarm
+0.1,0,lab:0:age+hdl_chol,single,-1,1,alarm
+0.1,0,lab:0:age+hdl_chol,single,1,1,alarm
+0.1,0,lab:0:sbp+total_chol,prior BMI combination,,0,compatible
+0.1,0,lab:0:sbp+total_chol,single,-0.001,1,compatible
+0.1,0,lab:0:sbp+total_chol,single,0.001,1,compatible
+0.1,0,lab:0:sbp+total_chol,single,-0.01,1,compatible
+0.1,0,lab:0:sbp+total_chol,single,0.01,1,compatible
+0.1,0,lab:0:sbp+total_chol,single,-0.1,1,compatible
+0.1,0,lab:0:sbp+total_chol,single,0.1,1,compatible
+0.1,0,lab:0:sbp+total_chol,single,-1,1,alarm
+0.1,0,lab:0:sbp+total_chol,single,1,1,alarm
+0.1,0,lab:0:sbp+hdl_chol,prior BMI combination,,0,compatible
+0.1,0,lab:0:sbp+hdl_chol,single,-0.001,1,compatible
+0.1,0,lab:0:sbp+hdl_chol,single,0.001,1,compatible
+0.1,0,lab:0:sbp+hdl_chol,single,-0.01,1,compatible
+0.1,0,lab:0:sbp+hdl_chol,single,0.01,1,compatible
+0.1,0,lab:0:sbp+hdl_chol,single,-0.1,1,compatible
+0.1,0,lab:0:sbp+hdl_chol,single,0.1,1,alarm
+0.1,0,lab:0:sbp+hdl_chol,single,-1,1,alarm
+0.1,0,lab:0:sbp+hdl_chol,single,1,1,alarm
+0.1,0,lab:0:total_chol+hdl_chol,prior BMI combination,,0,compatible
+0.1,0,lab:0:total_chol+hdl_chol,single,-0.001,1,compatible
+0.1,0,lab:0:total_chol+hdl_chol,single,0.001,1,compatible
+0.1,0,lab:0:total_chol+hdl_chol,single,-0.01,1,compatible
+0.1,0,lab:0:total_chol+hdl_chol,single,0.01,1,compatible
+0.1,0,lab:0:total_chol+hdl_chol,single,-0.1,1,alarm
+0.1,0,lab:0:total_chol+hdl_chol,single,0.1,1,alarm
+0.1,0,lab:0:total_chol+hdl_chol,single,-1,1,alarm
+0.1,0,lab:0:total_chol+hdl_chol,single,1,1,alarm
+0.1,0,lab:1:age+sbp,prior BMI combination,,0,compatible
+0.1,0,lab:1:age+sbp,single,-0.001,1,compatible
+0.1,0,lab:1:age+sbp,single,0.001,1,compatible
+0.1,0,lab:1:age+sbp,single,-0.01,1,compatible
+0.1,0,lab:1:age+sbp,single,0.01,1,compatible
+0.1,0,lab:1:age+sbp,single,-0.1,1,alarm
+0.1,0,lab:1:age+sbp,single,0.1,1,compatible
+0.1,0,lab:1:age+sbp,single,-1,1,alarm
+0.1,0,lab:1:age+sbp,single,1,1,alarm
+0.1,0,lab:1:age+total_chol,prior BMI combination,,0,compatible
+0.1,0,lab:1:age+total_chol,single,-0.001,1,compatible
+0.1,0,lab:1:age+total_chol,single,0.001,1,compatible
+0.1,0,lab:1:age+total_chol,single,-0.01,1,compatible
+0.1,0,lab:1:age+total_chol,single,0.01,1,compatible
+0.1,0,lab:1:age+total_chol,single,-0.1,1,alarm
+0.1,0,lab:1:age+total_chol,single,0.1,1,compatible
+0.1,0,lab:1:age+total_chol,single,-1,1,alarm
+0.1,0,lab:1:age+total_chol,single,1,1,alarm
+0.1,0,lab:1:age+hdl_chol,prior BMI combination,,0,compatible
+0.1,0,lab:1:age+hdl_chol,single,-0.001,1,compatible
+0.1,0,lab:1:age+hdl_chol,single,0.001,1,compatible
+0.1,0,lab:1:age+hdl_chol,single,-0.01,1,compatible
+0.1,0,lab:1:age+hdl_chol,single,0.01,1,compatible
+0.1,0,lab:1:age+hdl_chol,single,-0.1,1,alarm
+0.1,0,lab:1:age+hdl_chol,single,0.1,1,alarm
+0.1,0,lab:1:age+hdl_chol,single,-1,1,alarm
+0.1,0,lab:1:age+hdl_chol,single,1,1,alarm
+0.1,0,lab:1:sbp+total_chol,prior BMI combination,,0,compatible
+0.1,0,lab:1:sbp+total_chol,single,-0.001,1,compatible
+0.1,0,lab:1:sbp+total_chol,single,0.001,1,compatible
+0.1,0,lab:1:sbp+total_chol,single,-0.01,1,compatible
+0.1,0,lab:1:sbp+total_chol,single,0.01,1,compatible
+0.1,0,lab:1:sbp+total_chol,single,-0.1,1,compatible
+0.1,0,lab:1:sbp+total_chol,single,0.1,1,compatible
+0.1,0,lab:1:sbp+total_chol,single,-1,1,alarm
+0.1,0,lab:1:sbp+total_chol,single,1,1,alarm
+0.1,0,lab:1:sbp+hdl_chol,prior BMI combination,,0,compatible
+0.1,0,lab:1:sbp+hdl_chol,single,-0.001,1,compatible
+0.1,0,lab:1:sbp+hdl_chol,single,0.001,1,compatible
+0.1,0,lab:1:sbp+hdl_chol,single,-0.01,1,compatible
+0.1,0,lab:1:sbp+hdl_chol,single,0.01,1,compatible
+0.1,0,lab:1:sbp+hdl_chol,single,-0.1,1,alarm
+0.1,0,lab:1:sbp+hdl_chol,single,0.1,1,alarm
+0.1,0,lab:1:sbp+hdl_chol,single,-1,1,alarm
+0.1,0,lab:1:sbp+hdl_chol,single,1,1,alarm
+0.1,0,lab:1:total_chol+hdl_chol,prior BMI combination,,0,compatible
+0.1,0,lab:1:total_chol+hdl_chol,single,-0.001,1,compatible
+0.1,0,lab:1:total_chol+hdl_chol,single,0.001,1,compatible
+0.1,0,lab:1:total_chol+hdl_chol,single,-0.01,1,compatible
+0.1,0,lab:1:total_chol+hdl_chol,single,0.01,1,compatible
+0.1,0,lab:1:total_chol+hdl_chol,single,-0.1,1,alarm
+0.1,0,lab:1:total_chol+hdl_chol,single,0.1,1,alarm
+0.1,0,lab:1:total_chol+hdl_chol,single,-1,1,alarm
+0.1,0,lab:1:total_chol+hdl_chol,single,1,1,alarm
+0.1,1,bmi:0:age+sbp,prior BMI combination,,0,compatible
+0.1,1,bmi:0:age+sbp,single,-0.001,1,compatible
+0.1,1,bmi:0:age+sbp,single,0.001,1,compatible
+0.1,1,bmi:0:age+sbp,single,-0.01,1,compatible
+0.1,1,bmi:0:age+sbp,single,0.01,1,compatible
+0.1,1,bmi:0:age+sbp,single,-0.1,1,compatible
+0.1,1,bmi:0:age+sbp,single,0.1,1,compatible
+0.1,1,bmi:0:age+sbp,single,-1,1,alarm
+0.1,1,bmi:0:age+sbp,single,1,1,alarm
+0.1,1,bmi:0:age+bmi,prior BMI combination,,1,alarm
+0.1,1,bmi:0:age+bmi,single,-0.001,1,compatible
+0.1,1,bmi:0:age+bmi,single,0.001,1,compatible
+0.1,1,bmi:0:age+bmi,single,-0.01,1,compatible
+0.1,1,bmi:0:age+bmi,single,0.01,1,compatible
+0.1,1,bmi:0:age+bmi,single,-0.1,1,compatible
+0.1,1,bmi:0:age+bmi,single,0.1,1,compatible
+0.1,1,bmi:0:age+bmi,single,-1,1,alarm
+0.1,1,bmi:0:age+bmi,single,1,1,alarm
+0.1,1,bmi:0:sbp+bmi,prior BMI combination,,1,alarm
+0.1,1,bmi:0:sbp+bmi,single,-0.001,1,compatible
+0.1,1,bmi:0:sbp+bmi,single,0.001,1,compatible
+0.1,1,bmi:0:sbp+bmi,single,-0.01,1,compatible
+0.1,1,bmi:0:sbp+bmi,single,0.01,1,compatible
+0.1,1,bmi:0:sbp+bmi,single,-0.1,1,compatible
+0.1,1,bmi:0:sbp+bmi,single,0.1,1,compatible
+0.1,1,bmi:0:sbp+bmi,single,-1,1,alarm
+0.1,1,bmi:0:sbp+bmi,single,1,1,alarm
+0.1,1,bmi:1:age+sbp,prior BMI combination,,0,compatible
+0.1,1,bmi:1:age+sbp,single,-0.001,1,compatible
+0.1,1,bmi:1:age+sbp,single,0.001,1,compatible
+0.1,1,bmi:1:age+sbp,single,-0.01,1,compatible
+0.1,1,bmi:1:age+sbp,single,0.01,1,compatible
+0.1,1,bmi:1:age+sbp,single,-0.1,1,compatible
+0.1,1,bmi:1:age+sbp,single,0.1,1,compatible
+0.1,1,bmi:1:age+sbp,single,-1,1,alarm
+0.1,1,bmi:1:age+sbp,single,1,1,alarm
+0.1,1,bmi:1:age+bmi,prior BMI combination,,1,alarm
+0.1,1,bmi:1:age+bmi,single,-0.001,1,compatible
+0.1,1,bmi:1:age+bmi,single,0.001,1,compatible
+0.1,1,bmi:1:age+bmi,single,-0.01,1,compatible
+0.1,1,bmi:1:age+bmi,single,0.01,1,compatible
+0.1,1,bmi:1:age+bmi,single,-0.1,1,compatible
+0.1,1,bmi:1:age+bmi,single,0.1,1,compatible
+0.1,1,bmi:1:age+bmi,single,-1,1,alarm
+0.1,1,bmi:1:age+bmi,single,1,1,alarm
+0.1,1,bmi:1:sbp+bmi,prior BMI combination,,1,alarm
+0.1,1,bmi:1:sbp+bmi,single,-0.001,1,compatible
+0.1,1,bmi:1:sbp+bmi,single,0.001,1,compatible
+0.1,1,bmi:1:sbp+bmi,single,-0.01,1,compatible
+0.1,1,bmi:1:sbp+bmi,single,0.01,1,compatible
+0.1,1,bmi:1:sbp+bmi,single,-0.1,1,compatible
+0.1,1,bmi:1:sbp+bmi,single,0.1,1,compatible
+0.1,1,bmi:1:sbp+bmi,single,-1,1,alarm
+0.1,1,bmi:1:sbp+bmi,single,1,1,alarm
+0.1,1,lab:0:age+sbp,prior BMI combination,,0,compatible
+0.1,1,lab:0:age+sbp,single,-0.001,1,compatible
+0.1,1,lab:0:age+sbp,single,0.001,1,compatible
+0.1,1,lab:0:age+sbp,single,-0.01,1,compatible
+0.1,1,lab:0:age+sbp,single,0.01,1,compatible
+0.1,1,lab:0:age+sbp,single,-0.1,1,compatible
+0.1,1,lab:0:age+sbp,single,0.1,1,compatible
+0.1,1,lab:0:age+sbp,single,-1,1,alarm
+0.1,1,lab:0:age+sbp,single,1,1,alarm
+0.1,1,lab:0:age+total_chol,prior BMI combination,,0,compatible
+0.1,1,lab:0:age+total_chol,single,-0.001,1,compatible
+0.1,1,lab:0:age+total_chol,single,0.001,1,compatible
+0.1,1,lab:0:age+total_chol,single,-0.01,1,compatible
+0.1,1,lab:0:age+total_chol,single,0.01,1,compatible
+0.1,1,lab:0:age+total_chol,single,-0.1,1,compatible
+0.1,1,lab:0:age+total_chol,single,0.1,1,compatible
+0.1,1,lab:0:age+total_chol,single,-1,1,alarm
+0.1,1,lab:0:age+total_chol,single,1,1,alarm
+0.1,1,lab:0:age+hdl_chol,prior BMI combination,,0,compatible
+0.1,1,lab:0:age+hdl_chol,single,-0.001,1,compatible
+0.1,1,lab:0:age+hdl_chol,single,0.001,1,compatible
+0.1,1,lab:0:age+hdl_chol,single,-0.01,1,compatible
+0.1,1,lab:0:age+hdl_chol,single,0.01,1,compatible
+0.1,1,lab:0:age+hdl_chol,single,-0.1,1,alarm
+0.1,1,lab:0:age+hdl_chol,single,0.1,1,alarm
+0.1,1,lab:0:age+hdl_chol,single,-1,1,alarm
+0.1,1,lab:0:age+hdl_chol,single,1,1,alarm
+0.1,1,lab:0:sbp+total_chol,prior BMI combination,,0,compatible
+0.1,1,lab:0:sbp+total_chol,single,-0.001,1,compatible
+0.1,1,lab:0:sbp+total_chol,single,0.001,1,compatible
+0.1,1,lab:0:sbp+total_chol,single,-0.01,1,compatible
+0.1,1,lab:0:sbp+total_chol,single,0.01,1,compatible
+0.1,1,lab:0:sbp+total_chol,single,-0.1,1,compatible
+0.1,1,lab:0:sbp+total_chol,single,0.1,1,compatible
+0.1,1,lab:0:sbp+total_chol,single,-1,1,alarm
+0.1,1,lab:0:sbp+total_chol,single,1,1,alarm
+0.1,1,lab:0:sbp+hdl_chol,prior BMI combination,,0,compatible
+0.1,1,lab:0:sbp+hdl_chol,single,-0.001,1,compatible
+0.1,1,lab:0:sbp+hdl_chol,single,0.001,1,compatible
+0.1,1,lab:0:sbp+hdl_chol,single,-0.01,1,compatible
+0.1,1,lab:0:sbp+hdl_chol,single,0.01,1,compatible
+0.1,1,lab:0:sbp+hdl_chol,single,-0.1,1,compatible
+0.1,1,lab:0:sbp+hdl_chol,single,0.1,1,alarm
+0.1,1,lab:0:sbp+hdl_chol,single,-1,1,alarm
+0.1,1,lab:0:sbp+hdl_chol,single,1,1,alarm
+0.1,1,lab:0:total_chol+hdl_chol,prior BMI combination,,0,compatible
+0.1,1,lab:0:total_chol+hdl_chol,single,-0.001,1,compatible
+0.1,1,lab:0:total_chol+hdl_chol,single,0.001,1,compatible
+0.1,1,lab:0:total_chol+hdl_chol,single,-0.01,1,compatible
+0.1,1,lab:0:total_chol+hdl_chol,single,0.01,1,compatible
+0.1,1,lab:0:total_chol+hdl_chol,single,-0.1,1,alarm
+0.1,1,lab:0:total_chol+hdl_chol,single,0.1,1,alarm
+0.1,1,lab:0:total_chol+hdl_chol,single,-1,1,alarm
+0.1,1,lab:0:total_chol+hdl_chol,single,1,1,alarm
+0.1,1,lab:1:age+sbp,prior BMI combination,,0,compatible
+0.1,1,lab:1:age+sbp,single,-0.001,1,compatible
+0.1,1,lab:1:age+sbp,single,0.001,1,compatible
+0.1,1,lab:1:age+sbp,single,-0.01,1,compatible
+0.1,1,lab:1:age+sbp,single,0.01,1,compatible
+0.1,1,lab:1:age+sbp,single,-0.1,1,alarm
+0.1,1,lab:1:age+sbp,single,0.1,1,compatible
+0.1,1,lab:1:age+sbp,single,-1,1,alarm
+0.1,1,lab:1:age+sbp,single,1,1,alarm
+0.1,1,lab:1:age+total_chol,prior BMI combination,,0,compatible
+0.1,1,lab:1:age+total_chol,single,-0.001,1,compatible
+0.1,1,lab:1:age+total_chol,single,0.001,1,compatible
+0.1,1,lab:1:age+total_chol,single,-0.01,1,compatible
+0.1,1,lab:1:age+total_chol,single,0.01,1,compatible
+0.1,1,lab:1:age+total_chol,single,-0.1,1,alarm
+0.1,1,lab:1:age+total_chol,single,0.1,1,compatible
+0.1,1,lab:1:age+total_chol,single,-1,1,alarm
+0.1,1,lab:1:age+total_chol,single,1,1,alarm
+0.1,1,lab:1:age+hdl_chol,prior BMI combination,,0,compatible
+0.1,1,lab:1:age+hdl_chol,single,-0.001,1,compatible
+0.1,1,lab:1:age+hdl_chol,single,0.001,1,compatible
+0.1,1,lab:1:age+hdl_chol,single,-0.01,1,compatible
+0.1,1,lab:1:age+hdl_chol,single,0.01,1,compatible
+0.1,1,lab:1:age+hdl_chol,single,-0.1,1,alarm
+0.1,1,lab:1:age+hdl_chol,single,0.1,1,alarm
+0.1,1,lab:1:age+hdl_chol,single,-1,1,alarm
+0.1,1,lab:1:age+hdl_chol,single,1,1,alarm
+0.1,1,lab:1:sbp+total_chol,prior BMI combination,,0,compatible
+0.1,1,lab:1:sbp+total_chol,single,-0.001,1,compatible
+0.1,1,lab:1:sbp+total_chol,single,0.001,1,compatible
+0.1,1,lab:1:sbp+total_chol,single,-0.01,1,compatible
+0.1,1,lab:1:sbp+total_chol,single,0.01,1,compatible
+0.1,1,lab:1:sbp+total_chol,single,-0.1,1,compatible
+0.1,1,lab:1:sbp+total_chol,single,0.1,1,compatible
+0.1,1,lab:1:sbp+total_chol,single,-1,1,alarm
+0.1,1,lab:1:sbp+total_chol,single,1,1,alarm
+0.1,1,lab:1:sbp+hdl_chol,prior BMI combination,,0,compatible
+0.1,1,lab:1:sbp+hdl_chol,single,-0.001,1,compatible
+0.1,1,lab:1:sbp+hdl_chol,single,0.001,1,compatible
+0.1,1,lab:1:sbp+hdl_chol,single,-0.01,1,compatible
+0.1,1,lab:1:sbp+hdl_chol,single,0.01,1,compatible
+0.1,1,lab:1:sbp+hdl_chol,single,-0.1,1,alarm
+0.1,1,lab:1:sbp+hdl_chol,single,0.1,1,alarm
+0.1,1,lab:1:sbp+hdl_chol,single,-1,1,alarm
+0.1,1,lab:1:sbp+hdl_chol,single,1,1,alarm
+0.1,1,lab:1:total_chol+hdl_chol,prior BMI combination,,0,compatible
+0.1,1,lab:1:total_chol+hdl_chol,single,-0.001,1,compatible
+0.1,1,lab:1:total_chol+hdl_chol,single,0.001,1,compatible
+0.1,1,lab:1:total_chol+hdl_chol,single,-0.01,1,compatible
+0.1,1,lab:1:total_chol+hdl_chol,single,0.01,1,compatible
+0.1,1,lab:1:total_chol+hdl_chol,single,-0.1,1,alarm
+0.1,1,lab:1:total_chol+hdl_chol,single,0.1,1,alarm
+0.1,1,lab:1:total_chol+hdl_chol,single,-1,1,alarm
+0.1,1,lab:1:total_chol+hdl_chol,single,1,1,alarm
+1,0,bmi:0:age+sbp,prior BMI combination,,0,unbounded
+1,0,bmi:0:age+sbp,single,-0.001,1,unbounded
+1,0,bmi:0:age+sbp,single,0.001,1,unbounded
+1,0,bmi:0:age+sbp,single,-0.01,1,unbounded
+1,0,bmi:0:age+sbp,single,0.01,1,unbounded
+1,0,bmi:0:age+sbp,single,-0.1,1,unbounded
+1,0,bmi:0:age+sbp,single,0.1,1,compatible
+1,0,bmi:0:age+sbp,single,-1,1,unbounded
+1,0,bmi:0:age+sbp,single,1,1,compatible
+1,0,bmi:0:age+bmi,prior BMI combination,,1,compatible
+1,0,bmi:0:age+bmi,single,-0.001,1,compatible
+1,0,bmi:0:age+bmi,single,0.001,1,compatible
+1,0,bmi:0:age+bmi,single,-0.01,1,compatible
+1,0,bmi:0:age+bmi,single,0.01,1,compatible
+1,0,bmi:0:age+bmi,single,-0.1,1,compatible
+1,0,bmi:0:age+bmi,single,0.1,1,compatible
+1,0,bmi:0:age+bmi,single,-1,1,compatible
+1,0,bmi:0:age+bmi,single,1,1,compatible
+1,0,bmi:0:sbp+bmi,prior BMI combination,,1,compatible
+1,0,bmi:0:sbp+bmi,single,-0.001,1,compatible
+1,0,bmi:0:sbp+bmi,single,0.001,1,compatible
+1,0,bmi:0:sbp+bmi,single,-0.01,1,compatible
+1,0,bmi:0:sbp+bmi,single,0.01,1,compatible
+1,0,bmi:0:sbp+bmi,single,-0.1,1,compatible
+1,0,bmi:0:sbp+bmi,single,0.1,1,compatible
+1,0,bmi:0:sbp+bmi,single,-1,1,compatible
+1,0,bmi:0:sbp+bmi,single,1,1,compatible
+1,0,bmi:1:age+sbp,prior BMI combination,,0,compatible
+1,0,bmi:1:age+sbp,single,-0.001,1,compatible
+1,0,bmi:1:age+sbp,single,0.001,1,compatible
+1,0,bmi:1:age+sbp,single,-0.01,1,compatible
+1,0,bmi:1:age+sbp,single,0.01,1,compatible
+1,0,bmi:1:age+sbp,single,-0.1,1,compatible
+1,0,bmi:1:age+sbp,single,0.1,1,compatible
+1,0,bmi:1:age+sbp,single,-1,1,compatible
+1,0,bmi:1:age+sbp,single,1,1,compatible
+1,0,bmi:1:age+bmi,prior BMI combination,,1,compatible
+1,0,bmi:1:age+bmi,single,-0.001,1,compatible
+1,0,bmi:1:age+bmi,single,0.001,1,compatible
+1,0,bmi:1:age+bmi,single,-0.01,1,compatible
+1,0,bmi:1:age+bmi,single,0.01,1,compatible
+1,0,bmi:1:age+bmi,single,-0.1,1,compatible
+1,0,bmi:1:age+bmi,single,0.1,1,compatible
+1,0,bmi:1:age+bmi,single,-1,1,compatible
+1,0,bmi:1:age+bmi,single,1,1,compatible
+1,0,bmi:1:sbp+bmi,prior BMI combination,,1,alarm
+1,0,bmi:1:sbp+bmi,single,-0.001,1,compatible
+1,0,bmi:1:sbp+bmi,single,0.001,1,compatible
+1,0,bmi:1:sbp+bmi,single,-0.01,1,compatible
+1,0,bmi:1:sbp+bmi,single,0.01,1,compatible
+1,0,bmi:1:sbp+bmi,single,-0.1,1,compatible
+1,0,bmi:1:sbp+bmi,single,0.1,1,compatible
+1,0,bmi:1:sbp+bmi,single,-1,1,compatible
+1,0,bmi:1:sbp+bmi,single,1,1,alarm
+1,0,lab:0:age+sbp,prior BMI combination,,0,compatible
+1,0,lab:0:age+sbp,single,-0.001,1,compatible
+1,0,lab:0:age+sbp,single,0.001,1,compatible
+1,0,lab:0:age+sbp,single,-0.01,1,compatible
+1,0,lab:0:age+sbp,single,0.01,1,compatible
+1,0,lab:0:age+sbp,single,-0.1,1,compatible
+1,0,lab:0:age+sbp,single,0.1,1,compatible
+1,0,lab:0:age+sbp,single,-1,1,unbounded
+1,0,lab:0:age+sbp,single,1,1,compatible
+1,0,lab:0:age+total_chol,prior BMI combination,,0,compatible
+1,0,lab:0:age+total_chol,single,-0.001,1,compatible
+1,0,lab:0:age+total_chol,single,0.001,1,compatible
+1,0,lab:0:age+total_chol,single,-0.01,1,compatible
+1,0,lab:0:age+total_chol,single,0.01,1,compatible
+1,0,lab:0:age+total_chol,single,-0.1,1,compatible
+1,0,lab:0:age+total_chol,single,0.1,1,compatible
+1,0,lab:0:age+total_chol,single,-1,1,compatible
+1,0,lab:0:age+total_chol,single,1,1,compatible
+1,0,lab:0:age+hdl_chol,prior BMI combination,,0,compatible
+1,0,lab:0:age+hdl_chol,single,-0.001,1,compatible
+1,0,lab:0:age+hdl_chol,single,0.001,1,compatible
+1,0,lab:0:age+hdl_chol,single,-0.01,1,compatible
+1,0,lab:0:age+hdl_chol,single,0.01,1,compatible
+1,0,lab:0:age+hdl_chol,single,-0.1,1,compatible
+1,0,lab:0:age+hdl_chol,single,0.1,1,compatible
+1,0,lab:0:age+hdl_chol,single,-1,1,alarm
+1,0,lab:0:age+hdl_chol,single,1,1,alarm
+1,0,lab:0:sbp+total_chol,prior BMI combination,,0,compatible
+1,0,lab:0:sbp+total_chol,single,-0.001,1,compatible
+1,0,lab:0:sbp+total_chol,single,0.001,1,compatible
+1,0,lab:0:sbp+total_chol,single,-0.01,1,compatible
+1,0,lab:0:sbp+total_chol,single,0.01,1,compatible
+1,0,lab:0:sbp+total_chol,single,-0.1,1,compatible
+1,0,lab:0:sbp+total_chol,single,0.1,1,compatible
+1,0,lab:0:sbp+total_chol,single,-1,1,compatible
+1,0,lab:0:sbp+total_chol,single,1,1,compatible
+1,0,lab:0:sbp+hdl_chol,prior BMI combination,,0,compatible
+1,0,lab:0:sbp+hdl_chol,single,-0.001,1,compatible
+1,0,lab:0:sbp+hdl_chol,single,0.001,1,compatible
+1,0,lab:0:sbp+hdl_chol,single,-0.01,1,compatible
+1,0,lab:0:sbp+hdl_chol,single,0.01,1,compatible
+1,0,lab:0:sbp+hdl_chol,single,-0.1,1,compatible
+1,0,lab:0:sbp+hdl_chol,single,0.1,1,compatible
+1,0,lab:0:sbp+hdl_chol,single,-1,1,compatible
+1,0,lab:0:sbp+hdl_chol,single,1,1,alarm
+1,0,lab:0:total_chol+hdl_chol,prior BMI combination,,0,compatible
+1,0,lab:0:total_chol+hdl_chol,single,-0.001,1,compatible
+1,0,lab:0:total_chol+hdl_chol,single,0.001,1,compatible
+1,0,lab:0:total_chol+hdl_chol,single,-0.01,1,compatible
+1,0,lab:0:total_chol+hdl_chol,single,0.01,1,compatible
+1,0,lab:0:total_chol+hdl_chol,single,-0.1,1,compatible
+1,0,lab:0:total_chol+hdl_chol,single,0.1,1,compatible
+1,0,lab:0:total_chol+hdl_chol,single,-1,1,alarm
+1,0,lab:0:total_chol+hdl_chol,single,1,1,alarm
+1,0,lab:1:age+sbp,prior BMI combination,,0,compatible
+1,0,lab:1:age+sbp,single,-0.001,1,compatible
+1,0,lab:1:age+sbp,single,0.001,1,compatible
+1,0,lab:1:age+sbp,single,-0.01,1,compatible
+1,0,lab:1:age+sbp,single,0.01,1,compatible
+1,0,lab:1:age+sbp,single,-0.1,1,compatible
+1,0,lab:1:age+sbp,single,0.1,1,compatible
+1,0,lab:1:age+sbp,single,-1,1,compatible
+1,0,lab:1:age+sbp,single,1,1,compatible
+1,0,lab:1:age+total_chol,prior BMI combination,,0,compatible
+1,0,lab:1:age+total_chol,single,-0.001,1,compatible
+1,0,lab:1:age+total_chol,single,0.001,1,compatible
+1,0,lab:1:age+total_chol,single,-0.01,1,compatible
+1,0,lab:1:age+total_chol,single,0.01,1,compatible
+1,0,lab:1:age+total_chol,single,-0.1,1,compatible
+1,0,lab:1:age+total_chol,single,0.1,1,compatible
+1,0,lab:1:age+total_chol,single,-1,1,compatible
+1,0,lab:1:age+total_chol,single,1,1,compatible
+1,0,lab:1:age+hdl_chol,prior BMI combination,,0,compatible
+1,0,lab:1:age+hdl_chol,single,-0.001,1,compatible
+1,0,lab:1:age+hdl_chol,single,0.001,1,compatible
+1,0,lab:1:age+hdl_chol,single,-0.01,1,compatible
+1,0,lab:1:age+hdl_chol,single,0.01,1,compatible
+1,0,lab:1:age+hdl_chol,single,-0.1,1,compatible
+1,0,lab:1:age+hdl_chol,single,0.1,1,compatible
+1,0,lab:1:age+hdl_chol,single,-1,1,alarm
+1,0,lab:1:age+hdl_chol,single,1,1,alarm
+1,0,lab:1:sbp+total_chol,prior BMI combination,,0,compatible
+1,0,lab:1:sbp+total_chol,single,-0.001,1,compatible
+1,0,lab:1:sbp+total_chol,single,0.001,1,compatible
+1,0,lab:1:sbp+total_chol,single,-0.01,1,compatible
+1,0,lab:1:sbp+total_chol,single,0.01,1,compatible
+1,0,lab:1:sbp+total_chol,single,-0.1,1,compatible
+1,0,lab:1:sbp+total_chol,single,0.1,1,compatible
+1,0,lab:1:sbp+total_chol,single,-1,1,compatible
+1,0,lab:1:sbp+total_chol,single,1,1,compatible
+1,0,lab:1:sbp+hdl_chol,prior BMI combination,,0,compatible
+1,0,lab:1:sbp+hdl_chol,single,-0.001,1,compatible
+1,0,lab:1:sbp+hdl_chol,single,0.001,1,compatible
+1,0,lab:1:sbp+hdl_chol,single,-0.01,1,compatible
+1,0,lab:1:sbp+hdl_chol,single,0.01,1,compatible
+1,0,lab:1:sbp+hdl_chol,single,-0.1,1,compatible
+1,0,lab:1:sbp+hdl_chol,single,0.1,1,compatible
+1,0,lab:1:sbp+hdl_chol,single,-1,1,alarm
+1,0,lab:1:sbp+hdl_chol,single,1,1,alarm
+1,0,lab:1:total_chol+hdl_chol,prior BMI combination,,0,compatible
+1,0,lab:1:total_chol+hdl_chol,single,-0.001,1,compatible
+1,0,lab:1:total_chol+hdl_chol,single,0.001,1,compatible
+1,0,lab:1:total_chol+hdl_chol,single,-0.01,1,compatible
+1,0,lab:1:total_chol+hdl_chol,single,0.01,1,compatible
+1,0,lab:1:total_chol+hdl_chol,single,-0.1,1,compatible
+1,0,lab:1:total_chol+hdl_chol,single,0.1,1,compatible
+1,0,lab:1:total_chol+hdl_chol,single,-1,1,alarm
+1,0,lab:1:total_chol+hdl_chol,single,1,1,alarm
+1,1,bmi:0:age+sbp,prior BMI combination,,0,unbounded
+1,1,bmi:0:age+sbp,single,-0.001,1,unbounded
+1,1,bmi:0:age+sbp,single,0.001,1,unbounded
+1,1,bmi:0:age+sbp,single,-0.01,1,unbounded
+1,1,bmi:0:age+sbp,single,0.01,1,unbounded
+1,1,bmi:0:age+sbp,single,-0.1,1,unbounded
+1,1,bmi:0:age+sbp,single,0.1,1,compatible
+1,1,bmi:0:age+sbp,single,-1,1,unbounded
+1,1,bmi:0:age+sbp,single,1,1,compatible
+1,1,bmi:0:age+bmi,prior BMI combination,,1,compatible
+1,1,bmi:0:age+bmi,single,-0.001,1,compatible
+1,1,bmi:0:age+bmi,single,0.001,1,compatible
+1,1,bmi:0:age+bmi,single,-0.01,1,compatible
+1,1,bmi:0:age+bmi,single,0.01,1,compatible
+1,1,bmi:0:age+bmi,single,-0.1,1,compatible
+1,1,bmi:0:age+bmi,single,0.1,1,compatible
+1,1,bmi:0:age+bmi,single,-1,1,compatible
+1,1,bmi:0:age+bmi,single,1,1,compatible
+1,1,bmi:0:sbp+bmi,prior BMI combination,,1,compatible
+1,1,bmi:0:sbp+bmi,single,-0.001,1,compatible
+1,1,bmi:0:sbp+bmi,single,0.001,1,compatible
+1,1,bmi:0:sbp+bmi,single,-0.01,1,compatible
+1,1,bmi:0:sbp+bmi,single,0.01,1,compatible
+1,1,bmi:0:sbp+bmi,single,-0.1,1,compatible
+1,1,bmi:0:sbp+bmi,single,0.1,1,compatible
+1,1,bmi:0:sbp+bmi,single,-1,1,compatible
+1,1,bmi:0:sbp+bmi,single,1,1,compatible
+1,1,bmi:1:age+sbp,prior BMI combination,,0,compatible
+1,1,bmi:1:age+sbp,single,-0.001,1,compatible
+1,1,bmi:1:age+sbp,single,0.001,1,compatible
+1,1,bmi:1:age+sbp,single,-0.01,1,compatible
+1,1,bmi:1:age+sbp,single,0.01,1,compatible
+1,1,bmi:1:age+sbp,single,-0.1,1,compatible
+1,1,bmi:1:age+sbp,single,0.1,1,compatible
+1,1,bmi:1:age+sbp,single,-1,1,compatible
+1,1,bmi:1:age+sbp,single,1,1,compatible
+1,1,bmi:1:age+bmi,prior BMI combination,,1,compatible
+1,1,bmi:1:age+bmi,single,-0.001,1,compatible
+1,1,bmi:1:age+bmi,single,0.001,1,compatible
+1,1,bmi:1:age+bmi,single,-0.01,1,compatible
+1,1,bmi:1:age+bmi,single,0.01,1,compatible
+1,1,bmi:1:age+bmi,single,-0.1,1,compatible
+1,1,bmi:1:age+bmi,single,0.1,1,compatible
+1,1,bmi:1:age+bmi,single,-1,1,compatible
+1,1,bmi:1:age+bmi,single,1,1,compatible
+1,1,bmi:1:sbp+bmi,prior BMI combination,,1,alarm
+1,1,bmi:1:sbp+bmi,single,-0.001,1,compatible
+1,1,bmi:1:sbp+bmi,single,0.001,1,compatible
+1,1,bmi:1:sbp+bmi,single,-0.01,1,compatible
+1,1,bmi:1:sbp+bmi,single,0.01,1,compatible
+1,1,bmi:1:sbp+bmi,single,-0.1,1,compatible
+1,1,bmi:1:sbp+bmi,single,0.1,1,compatible
+1,1,bmi:1:sbp+bmi,single,-1,1,compatible
+1,1,bmi:1:sbp+bmi,single,1,1,alarm
+1,1,lab:0:age+sbp,prior BMI combination,,0,compatible
+1,1,lab:0:age+sbp,single,-0.001,1,compatible
+1,1,lab:0:age+sbp,single,0.001,1,compatible
+1,1,lab:0:age+sbp,single,-0.01,1,compatible
+1,1,lab:0:age+sbp,single,0.01,1,compatible
+1,1,lab:0:age+sbp,single,-0.1,1,compatible
+1,1,lab:0:age+sbp,single,0.1,1,compatible
+1,1,lab:0:age+sbp,single,-1,1,unbounded
+1,1,lab:0:age+sbp,single,1,1,compatible
+1,1,lab:0:age+total_chol,prior BMI combination,,0,compatible
+1,1,lab:0:age+total_chol,single,-0.001,1,compatible
+1,1,lab:0:age+total_chol,single,0.001,1,compatible
+1,1,lab:0:age+total_chol,single,-0.01,1,compatible
+1,1,lab:0:age+total_chol,single,0.01,1,compatible
+1,1,lab:0:age+total_chol,single,-0.1,1,compatible
+1,1,lab:0:age+total_chol,single,0.1,1,compatible
+1,1,lab:0:age+total_chol,single,-1,1,compatible
+1,1,lab:0:age+total_chol,single,1,1,compatible
+1,1,lab:0:age+hdl_chol,prior BMI combination,,0,compatible
+1,1,lab:0:age+hdl_chol,single,-0.001,1,compatible
+1,1,lab:0:age+hdl_chol,single,0.001,1,compatible
+1,1,lab:0:age+hdl_chol,single,-0.01,1,compatible
+1,1,lab:0:age+hdl_chol,single,0.01,1,compatible
+1,1,lab:0:age+hdl_chol,single,-0.1,1,compatible
+1,1,lab:0:age+hdl_chol,single,0.1,1,compatible
+1,1,lab:0:age+hdl_chol,single,-1,1,alarm
+1,1,lab:0:age+hdl_chol,single,1,1,alarm
+1,1,lab:0:sbp+total_chol,prior BMI combination,,0,compatible
+1,1,lab:0:sbp+total_chol,single,-0.001,1,compatible
+1,1,lab:0:sbp+total_chol,single,0.001,1,compatible
+1,1,lab:0:sbp+total_chol,single,-0.01,1,compatible
+1,1,lab:0:sbp+total_chol,single,0.01,1,compatible
+1,1,lab:0:sbp+total_chol,single,-0.1,1,compatible
+1,1,lab:0:sbp+total_chol,single,0.1,1,compatible
+1,1,lab:0:sbp+total_chol,single,-1,1,compatible
+1,1,lab:0:sbp+total_chol,single,1,1,compatible
+1,1,lab:0:sbp+hdl_chol,prior BMI combination,,0,compatible
+1,1,lab:0:sbp+hdl_chol,single,-0.001,1,compatible
+1,1,lab:0:sbp+hdl_chol,single,0.001,1,compatible
+1,1,lab:0:sbp+hdl_chol,single,-0.01,1,compatible
+1,1,lab:0:sbp+hdl_chol,single,0.01,1,compatible
+1,1,lab:0:sbp+hdl_chol,single,-0.1,1,compatible
+1,1,lab:0:sbp+hdl_chol,single,0.1,1,compatible
+1,1,lab:0:sbp+hdl_chol,single,-1,1,compatible
+1,1,lab:0:sbp+hdl_chol,single,1,1,alarm
+1,1,lab:0:total_chol+hdl_chol,prior BMI combination,,0,compatible
+1,1,lab:0:total_chol+hdl_chol,single,-0.001,1,compatible
+1,1,lab:0:total_chol+hdl_chol,single,0.001,1,compatible
+1,1,lab:0:total_chol+hdl_chol,single,-0.01,1,compatible
+1,1,lab:0:total_chol+hdl_chol,single,0.01,1,compatible
+1,1,lab:0:total_chol+hdl_chol,single,-0.1,1,compatible
+1,1,lab:0:total_chol+hdl_chol,single,0.1,1,compatible
+1,1,lab:0:total_chol+hdl_chol,single,-1,1,alarm
+1,1,lab:0:total_chol+hdl_chol,single,1,1,alarm
+1,1,lab:1:age+sbp,prior BMI combination,,0,compatible
+1,1,lab:1:age+sbp,single,-0.001,1,compatible
+1,1,lab:1:age+sbp,single,0.001,1,compatible
+1,1,lab:1:age+sbp,single,-0.01,1,compatible
+1,1,lab:1:age+sbp,single,0.01,1,compatible
+1,1,lab:1:age+sbp,single,-0.1,1,compatible
+1,1,lab:1:age+sbp,single,0.1,1,compatible
+1,1,lab:1:age+sbp,single,-1,1,compatible
+1,1,lab:1:age+sbp,single,1,1,compatible
+1,1,lab:1:age+total_chol,prior BMI combination,,0,compatible
+1,1,lab:1:age+total_chol,single,-0.001,1,compatible
+1,1,lab:1:age+total_chol,single,0.001,1,compatible
+1,1,lab:1:age+total_chol,single,-0.01,1,compatible
+1,1,lab:1:age+total_chol,single,0.01,1,compatible
+1,1,lab:1:age+total_chol,single,-0.1,1,compatible
+1,1,lab:1:age+total_chol,single,0.1,1,compatible
+1,1,lab:1:age+total_chol,single,-1,1,compatible
+1,1,lab:1:age+total_chol,single,1,1,compatible
+1,1,lab:1:age+hdl_chol,prior BMI combination,,0,compatible
+1,1,lab:1:age+hdl_chol,single,-0.001,1,compatible
+1,1,lab:1:age+hdl_chol,single,0.001,1,compatible
+1,1,lab:1:age+hdl_chol,single,-0.01,1,compatible
+1,1,lab:1:age+hdl_chol,single,0.01,1,compatible
+1,1,lab:1:age+hdl_chol,single,-0.1,1,compatible
+1,1,lab:1:age+hdl_chol,single,0.1,1,compatible
+1,1,lab:1:age+hdl_chol,single,-1,1,alarm
+1,1,lab:1:age+hdl_chol,single,1,1,alarm
+1,1,lab:1:sbp+total_chol,prior BMI combination,,0,compatible
+1,1,lab:1:sbp+total_chol,single,-0.001,1,compatible
+1,1,lab:1:sbp+total_chol,single,0.001,1,compatible
+1,1,lab:1:sbp+total_chol,single,-0.01,1,compatible
+1,1,lab:1:sbp+total_chol,single,0.01,1,compatible
+1,1,lab:1:sbp+total_chol,single,-0.1,1,compatible
+1,1,lab:1:sbp+total_chol,single,0.1,1,compatible
+1,1,lab:1:sbp+total_chol,single,-1,1,compatible
+1,1,lab:1:sbp+total_chol,single,1,1,compatible
+1,1,lab:1:sbp+hdl_chol,prior BMI combination,,0,compatible
+1,1,lab:1:sbp+hdl_chol,single,-0.001,1,compatible
+1,1,lab:1:sbp+hdl_chol,single,0.001,1,compatible
+1,1,lab:1:sbp+hdl_chol,single,-0.01,1,compatible
+1,1,lab:1:sbp+hdl_chol,single,0.01,1,compatible
+1,1,lab:1:sbp+hdl_chol,single,-0.1,1,compatible
+1,1,lab:1:sbp+hdl_chol,single,0.1,1,compatible
+1,1,lab:1:sbp+hdl_chol,single,-1,1,alarm
+1,1,lab:1:sbp+hdl_chol,single,1,1,alarm
+1,1,lab:1:total_chol+hdl_chol,prior BMI combination,,0,compatible
+1,1,lab:1:total_chol+hdl_chol,single,-0.001,1,compatible
+1,1,lab:1:total_chol+hdl_chol,single,0.001,1,compatible
+1,1,lab:1:total_chol+hdl_chol,single,-0.01,1,compatible
+1,1,lab:1:total_chol+hdl_chol,single,0.01,1,compatible
+1,1,lab:1:total_chol+hdl_chol,single,-0.1,1,compatible
+1,1,lab:1:total_chol+hdl_chol,single,0.1,1,compatible
+1,1,lab:1:total_chol+hdl_chol,single,-1,1,alarm
+1,1,lab:1:total_chol+hdl_chol,single,1,1,alarm
