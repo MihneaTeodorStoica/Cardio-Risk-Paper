@@ -426,9 +426,12 @@ cd Cardio-Risk-Paper
 
 Linux x86-64, CPython 3.13, uv, curl and a C99 compiler are required. Run from the repository root. Start each run with a fresh destination. Development downloads pinned public evidence into scratch; it does not query interactive calculators. Smoke uses separate seeds and four fixed tasks, **not** a study roster. Smoke and reference collection reject stale development evidence. After any change to scientific inputs, regenerate and review the development files before using them. The protocol lock also covers the resulting manifest. In coverage, new comparable pairs include disagreements but exclude rejections. In contrasts, individual tasks and both aggregate weightings use the same paired profile draws.
 
+Use the CPU setting below even when replaying the signed tag. The control fingerprints include the exact floating-point scores. NumPy can round the last bits differently on AVX-512 processors. Set `NPY_DISABLE_CPU_FEATURES` before starting Python to use the same arithmetic paths as the freeze machine. This does not change the stored scores or comparison tolerances.
+
 ```sh
 tmp=$(mktemp -d)
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 BLIS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+export NPY_DISABLE_CPU_FEATURES=X86_V4,AVX512_ICL,AVX512_SPR
 uv venv --python 3.13 "$tmp/study"
 py="$tmp/study/bin/python"
 uv pip sync --require-hashes --only-binary :all: --python "$py" experiments/public_synthetic/requirements.lock

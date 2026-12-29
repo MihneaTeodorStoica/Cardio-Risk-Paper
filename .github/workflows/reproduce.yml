@@ -12,6 +12,8 @@ jobs:
       MKL_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
       BLIS_NUM_THREADS: '1'
+      # The frozen receipts include float64 scores from a CPU without AVX-512.
+      NPY_DISABLE_CPU_FEATURES: X86_V4,AVX512_ICL,AVX512_SPR
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
@@ -60,6 +62,23 @@ jobs:
           uv pip sync --require-hashes --only-binary :all: --python "$RUNNER_TEMP/study/bin/python" experiments/public_synthetic/requirements.lock
           uv pip sync --require-hashes --only-binary :all: --python "$RUNNER_TEMP/paper/bin/python" paper/requirements.lock
           echo "AUDIT_PAPER_PYTHON=$RUNNER_TEMP/paper/bin/python" >> "$GITHUB_ENV"
+      - name: Compare native and replay arithmetic on fixed controls
+        run: |
+          for disabled in '' "$NPY_DISABLE_CPU_FEATURES"; do
+            NPY_DISABLE_CPU_FEATURES="$disabled" "$RUNNER_TEMP/study/bin/python" - <<'PY'
+          import os
+          import numpy as np
+          from experiments.audit import readiness
+          from experiments.audit.registry import read_csv
+
+          print('Disabled CPU features:', os.environ['NPY_DISABLE_CPU_FEATURES'] or 'none')
+          paths = np.lib.introspect.opt_func_info(func_name='^(log|exp|expm1)$', signature='float64')
+          print({name: info['dd']['current'] for name, info in paths.items()})
+          for row in read_csv(readiness.RECEIPT):
+              keys, _, _ = readiness._controls(row['task'])
+              print(row['task'], 'matches frozen fingerprint:', keys['inputs_sha256'] == row['inputs_sha256'])
+          PY
+          done
       - name: Check legacy aggregates and development evidence
         run: |
           py="$RUNNER_TEMP/study/bin/python"
